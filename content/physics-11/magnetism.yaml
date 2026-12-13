@@ -1,0 +1,63 @@
+# Electricity and magnetism (PY-11-03): Magnetism. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: magnetism
+practicals: "Conduct a practical investigation into the factors affecting the strength of an electromagnet, and a secondary-source investigation to assess the choice of materials used in the core of electromagnets."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the north and south poles of a magnet, and state that unlike poles attract and like poles repel.", covers: []}
+      - {text: "I can recall that a magnet has a magnetic field around it, drawn as field lines.", covers: [em-01]}
+      - {text: "I can state that a wire carrying a current has a magnetic field around it.", covers: [em-02]}
+    application:
+      - {text: "I can follow instructions to plot the field around a bar magnet with a compass and draw the field lines.", covers: [em-02]}
+      - {text: "I can follow instructions to coil wire around a nail to make an electromagnet, and record how many paper clips it picks up.", covers: [em-08]}
+      - {text: "I can point the thumb of my right hand along the current to find which way the field circles the wire, with help.", covers: [em-02]}
+  developing:
+    knowledge:
+      - {text: "I can describe magnetic field lines as continuous loops that leave a north pole and enter a south pole, closer together where the field is stronger.", covers: [em-01]}
+      - {text: "I can describe the magnetic field around a bar magnet, a current-carrying wire and a current-carrying loop.", covers: [em-02]}
+      - {text: "I can describe a simple solenoid as a coil of wire wound in a long, tight spiral.", covers: [em-04]}
+      - {text: "I can describe an electromagnet as a solenoid with an iron core, and name factors that change its strength.", covers: [em-07, em-08]}
+    application:
+      - {text: "I can draw field line diagrams for a bar magnet, a current-carrying wire and a current-carrying loop.", covers: [em-02]}
+      - {text: "I can calculate the field strength around a straight wire using B = μ_0 I/2πr.", covers: [em-03]}
+      - {text: "I can calculate the field strength inside a solenoid using B = μ_0 NI/L.", covers: [em-06]}
+      - {text: "I can record the results of an electromagnet experiment in a table and plot a graph.", covers: [em-08]}
+  competent:
+    knowledge:
+      - {text: "I can explain how the spacing of field lines shows the strength of a field, and why field lines are continuous and never cross.", covers: [em-01]}
+      - {text: "I can account for the shape and direction of the magnetic field produced by a direct current in a solenoid, using the right-hand rule.", covers: [em-04, em-05]}
+      - {text: "I can explain why the field around a wire gets weaker with distance and stronger with current.", covers: [em-03]}
+      - {text: "I can explain why an iron core makes an electromagnet stronger, and compare materials such as soft iron and steel for a core.", covers: [em-07]}
+    application:
+      - {text: "I can use field line diagrams to analyse the field around a bar magnet, a wire and a loop, including its direction.", covers: [em-02]}
+      - {text: "I can solve problems using B = μ_0 I/2πr and B = μ_0 NI/L, showing formula, substitution and units.", covers: [em-03, em-06]}
+      - {text: "I can conduct an investigation into how current, number of turns and core affect the strength of an electromagnet.", covers: [em-08]}
+      - {text: "I can conduct a secondary-source investigation, and assess the choice of core material using evidence from reliable sources.", covers: [em-07]}
+  proficient:
+    knowledge:
+      - {text: "I can justify why the field inside a solenoid is strong and uniform and much smaller outside, by combining the fields of the separate loops.", covers: [em-05, em-06]}
+      - {text: "I can link the properties of a core material, such as how easily it is magnetised and how well it keeps its magnetism, to its use in an electromagnet.", covers: [em-07]}
+      - {text: "I can predict the direction of the net field at a point near two currents or magnets by adding their fields as vectors.", covers: [em-02, em-03]}
+    application:
+      - {text: "I can rearrange B = μ_0 I/2πr and B = μ_0 NI/L to find an unknown current, distance, number of turns or length.", covers: [em-03, em-06]}
+      - {text: "I can analyse my electromagnet data, graph strength against current or turns, and describe the relationship.", covers: [em-08]}
+      - {text: "I can identify anomalies in my electromagnet results and suggest causes, such as the wire heating up.", covers: []}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how well field lines model a magnetic field, and what the model leaves out.", covers: [em-01]}
+      - {text: "I can predict how the strength of an electromagnet changes when several factors change together, and justify the prediction using B = μ_0 NI/L and the core.", covers: [em-06, em-08]}
+      - {text: "I can assess an electromagnet design for a purpose such as lifting scrap metal, weighing the core, the current and the heating of the wire.", covers: [em-07]}
+    application:
+      - {text: "I can solve a complex problem that combines the fields of a wire and a solenoid in an unfamiliar situation.", covers: [em-03, em-06]}
+      - {text: "I can evaluate the reliability of my electromagnet measurements, separating random and systematic error, and refine the method.", covers: []}
+      - {text: "I can design an investigation to compare core materials, and justify the controls.", covers: []}
+  extending:
+    knowledge:
+      - {text: "I can explain how Ampère's law gives the field of a long wire and of a solenoid.", covers: []}
+      - {text: "I can explain how magnetic domains and hysteresis make some core materials better than others.", covers: []}
+      - {text: "I can explain why B = μ_0 NI/L is accurate well inside a long solenoid and changes near its ends.", covers: []}
+    application:
+      - {text: "I can use the Biot–Savart law to find the field on the axis of a current-carrying loop.", covers: []}
+      - {text: "I can model the field of a solenoid in a spreadsheet by adding the fields of many loops.", covers: []}
+      - {text: "I can quantify the uncertainty in μ_0 found from a graph of field strength against current.", covers: []}

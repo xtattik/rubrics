@@ -34,3 +34,14 @@ units:
       - content/physics-11/wave-properties.yaml
       - content/physics-11/light-and-sound.yaml
       - content/physics-11/wave-behaviours.yaml
+
+  - name: Electricity and magnetism
+    subject: Physics
+    year: 11
+    syllabus: physics-11
+    page: year11-physics/electricity-and-magnetism/index.md
+    pdf: physics-11-electricity-and-magnetism
+    topics:
+      - content/physics-11/electrostatics.yaml
+      - content/physics-11/electric-circuits.yaml
+      - content/physics-11/magnetism.yaml
