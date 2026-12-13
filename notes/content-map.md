@@ -29,7 +29,7 @@ ID prefixes follow the syllabus headings:
 | SAF-01 risk and safe practice | 4 | 2 | Small, but practical-heavy, so fine |
 | DEP-01 technical and practical skills | 6 | 2 | |
 | MAT-01 materials | 3 | 2 | |
-| USE-01 select and justify tools/processes | 1 | 6 | Thin. Built mostly from shared points, see Q2 |
+| USE-01 select and justify tools/processes | 1 | 5 | Thin. Built mostly from shared points, see Q2 |
 | EVL-01 develop and evaluate solutions | 14 | 6 | |
 | IVT-01 current and emerging technologies | 6 | 3 | |
 

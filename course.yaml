@@ -1,0 +1,34 @@
+# Design Innovation Technology Stage 5 outcome rubrics, as a course for Marking_Tools/Rubric_Generator.
+# Check and print:  "C:/Code Projects/Marking_Tools/Rubric_Generator/venv/Scripts/python.exe" "C:/Code Projects/Marking_Tools/Rubric_Generator/rubrics.py" pdf .
+# Design: DESIGN.md. Content points: syllabus/dit-5.yaml (made from notes/content-map.md).
+
+name: Design Innovation Technology Stage 5
+ladder: ladder.yaml
+
+# The six levels. The caption is the Common Grade Scale word for each grade, shown under the level name.
+levels:
+- {key: emerging, name: Emerging, grade: E, caption: Elementary}
+- {key: developing, name: Developing, grade: D, caption: Basic}
+- {key: competent, name: Competent, grade: C, caption: Sound}
+- {key: proficient, name: Proficient, grade: B, caption: Thorough}
+- {key: mastery, name: Mastery, grade: A, caption: Extensive}
+- {key: extending, name: Extending, grade: A+, caption: Beyond Stage 5}
+
+# The first page of the PDF.
+front_page:
+  intro: >-
+    Each rubric describes what you can do across every design project, not in one task. Read across from left to right: the level where
+    most of the statements are true for you is where you are now, and the level to its right is your next step. A tick on a rubric is not a mark.
+  levels:
+    emerging: Elementary knowledge and a very limited level of skill. I can do this with step-by-step help.
+    developing: Basic knowledge and a limited level of skill. I can do this with some help, in a familiar task.
+    competent: Sound knowledge and an adequate level of skill. I can do this on my own, in a familiar task.
+    proficient: Thorough knowledge and a high level of skill. I can do this on my own, choosing between options and refining my work.
+    mastery: Extensive knowledge and a very high level of skill. I can apply it in new situations and judge the trade-offs.
+    extending: Beyond Stage 5, at the level of a strong Year 11 Design and Technology or Engineering Studies student.
+
+pdfs:
+  - name: dit-stage5-outcome-rubrics
+    title: "Design Innovation Technology Stage 5: Outcome Rubrics"
+    syllabus: dit-5
+    topics: []        # add each sheet (content/dit-5/<section id>.yaml) as it is written

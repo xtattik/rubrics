@@ -1,0 +1,250 @@
+# Made from notes/content-map.md. Each point has one home section; `also` lists points from other sections a sheet may cite.
+course: Design Innovation Technology
+stage: 5
+source: notes/content-map.md (reviewed by Nathan 2026-12-14); NESA Design Innovation Technology 7–10 Syllabus (2025), Stage 5
+sections:
+- id: wor-practice
+  title: Designers and design practice
+  outcome: DIT5-WOR-01
+  outcome_text: evaluates the responsibilities of designers and factors affecting their work
+  points:
+  - id: de-01
+    text: Describe the purposes of design
+  - id: de-02
+    text: Investigate disciplines of design, including product design, architecture, interior design, graphic design, fashion design and the nature of their own design solutions
+  - id: dp-03
+    text: Compare past and contemporary designers and the impact of their work on society and the environment
+  - id: dp-04
+    text: Investigate and apply design processes used by designers
+  - id: dp-05
+    text: Investigate and discuss interdisciplinary and collaborative practices and their importance when creating innovative and effective design solutions
+  - id: dp-07
+    text: Investigate culturally specific features of work by Aboriginal and/or Torres Strait Islander designers across a range of design disciplines
+  - id: dp-09
+    text: Examine career opportunities across a range of design disciplines
+  - id: ie-11
+    text: Investigate the technical and enterprise skills required in design industries
+  also: []
+- id: wor-responsibilities
+  title: Responsibilities, ethics and sustainability
+  outcome: DIT5-WOR-01
+  outcome_text: evaluates the responsibilities of designers and factors affecting their work
+  points:
+  - id: de-03
+    text: Apply protocols for designing with respect to Aboriginal and/or Torres Strait Islander Communities, practitioners and/or Knowledges, including ICIP
+  - id: de-04
+    text: Investigate ethical and legal considerations of intellectual property in design and impact on own work including copyright, patents, trademarks, registered designs and design rights
+  - id: de-05
+    text: Describe how industrial practices and workplace legislation have an impact on design and production
+  - id: de-06
+    text: Analyse the importance of sustainability in design
+  - id: de-07
+    text: Examine the sustainable use of resources in Aboriginal and Torres Strait Islander Peoples' design solutions
+  - id: dp-01
+    text: Apply ethical perspectives when designing and producing including sustainability, safety, accessibility, inclusivity, cultural sensitivity, IP and ICIP
+  - id: dp-02
+    text: Analyse factors affecting design and consider their impact on design solutions including function, aesthetics, cultural considerations, accessibility, durability, safety, ergonomics, quality,
+      cost, location and trends
+  - id: dp-06
+    text: Analyse cultural, environmental, social, economic and security responsibilities of a designer to inform their own designs and development of solutions
+  also:
+  - inv-06
+  - idg-08
+  - at-06
+- id: wor-innovation
+  title: Innovation and enterprise
+  outcome: DIT5-WOR-01
+  outcome_text: evaluates the responsibilities of designers and factors affecting their work
+  points:
+  - id: ie-01
+    text: Discuss the concept of innovation and explain its importance in the fields of design and technology
+  - id: ie-02
+    text: Describe and compare types of innovation in real-world contexts, including incremental, disruptive and radical innovation
+  - id: ie-04
+    text: Investigate how identified examples of innovation impact on society, resource management and environmental conservation
+  - id: ie-10
+    text: Identify entrepreneurial skills, including business planning, market analysis, pitching, collaborating with industry and financial planning
+  also:
+  - dp-08
+  - ie-03
+  - ie-12
+  - ie-13
+- id: usr
+  title: End users
+  outcome: DIT5-USR-01
+  outcome_text: assesses the needs of end users to support innovative design solutions
+  points:
+  - id: ie-05
+    text: Describe innovative design solutions that improve accessibility, participation and inclusivity for diverse populations
+  - id: ie-06
+    text: Construct design briefs that consider universal design principles or safety by design principles to improve accessibility and safety
+  - id: ie-07
+    text: Apply innovative design processes and approaches to identify opportunities for innovation in own projects
+  - id: inv-04
+    text: Identify and evaluate needs and opportunities for design solutions and innovation
+  - id: inv-05
+    text: Construct design briefs in response to identified problems, needs or opportunities
+  - id: inv-06
+    text: Consider factors affecting design when analysing design briefs including function, aesthetics, sustainability, cultural considerations, accessibility, durability, safety, ergonomics, quality,
+      cost and location
+  also:
+  - dp-01
+  - dp-02
+  - inv-07
+  - inv-10
+  - ev-02
+  - ut-03
+- id: com
+  title: Communication
+  outcome: DIT5-COM-01
+  outcome_text: communicates ideas, concepts, processes and solutions for design and production
+  points:
+  - id: ie-09
+    text: Use collaborative practices in design and production, including teamwork, communication and shared decision-making, to develop solutions
+  - id: ie-12
+    text: Participate in entrepreneurial activities including developing business plans and pitching ideas and concepts, that support innovation in design projects
+  - id: ie-13
+    text: Create written texts to explain the relationship between entrepreneurship and innovation
+  - id: idg-01
+    text: Develop and use a range of graphical communication techniques to formulate and refine ideas
+  - id: idg-02
+    text: Annotate design and production folios to record design decisions
+  - id: ev-05
+    text: Create written texts to document, reflect on and evaluate design processes
+  - id: ut-04
+    text: Create written texts to critique technologies and identify their impact on society and the environment
+  - id: at-05
+    text: Select and apply digital presentation and communication technologies in the development of ideas and solutions
+  - id: at-07
+    text: Select and apply digital collaborative tools for group activities in the development of ideas and solutions
+  also:
+  - dp-05
+  - inv-03
+  - idg-03
+  - idg-09
+  - at-03
+- id: saf
+  title: Risk management and safe work
+  outcome: DIT5-SAF-01
+  outcome_text: applies risk management and safe work practices through design and production
+  points:
+  - id: inv-03
+    text: Use strategies to safely manage data and information
+  - id: idg-08
+    text: Outline regulations, standards and codes of practice when designing and producing
+  - id: pr-04
+    text: Identify and implement safe work practices, including the use of tools, workshop equipment, materials and digital technologies
+  - id: at-01
+    text: Safely apply a range of tools, equipment and technologies, including in online environments, to develop innovative ideas and solutions
+  also:
+  - de-05
+  - ie-06
+- id: dep
+  title: Technical and practical skills
+  outcome: DIT5-DEP-01
+  outcome_text: applies technical and practical skills for design and production
+  points:
+  - id: inv-02
+    text: Apply project management strategies to manage time, finance and resources in design and production processes
+  - id: idg-07
+    text: Use physical or digital modelling to explore functional elements and form
+  - id: pr-01
+    text: Construct and test physical prototypes, digital prototypes, working models, simulations or mock-ups to refine design ideas
+  - id: at-02
+    text: Investigate and evaluate the use of digital control technologies to create functioning design solutions
+  - id: at-03
+    text: Use computer-aided design (CAD) applications to conceptualise, visualise and refine ideas and solutions
+  - id: at-04
+    text: Use computer-aided manufacturing (CAM) technologies to create prototypes, parts, components or final products
+  also:
+  - pr-03
+  - at-01
+- id: mat
+  title: Materials
+  outcome: DIT5-MAT-01
+  outcome_text: selects and justifies the use of materials based on their properties and suitability for purpose
+  points:
+  - id: inv-01
+    text: Investigate materials, technologies and Practices used by Aboriginal and Torres Strait Islander Peoples to inform Customary and contemporary design solutions
+  - id: inv-08
+    text: Investigate sustainable materials for use in design projects and related strategies, including circular economy, design for disassembly, life-cycle assessment, reducing, reusing, repairing, recycling,
+      lightweighting and design for durability
+  - id: pr-02
+    text: Justify the use of materials by considering their properties and characteristics to produce sustainable design solutions
+  also:
+  - de-07
+  - idg-04
+- id: use
+  title: Tools, equipment and processes
+  outcome: DIT5-USE-01
+  outcome_text: selects and justifies the use of materials, tools, equipment and processes to make products
+  points:
+  - id: pr-03
+    text: Select and use tools, workshop equipment and resources to produce design solutions
+  also:
+  - inv-01
+  - pr-02
+  - at-01
+  - at-02
+  - at-04
+- id: evl
+  title: Developing and evaluating solutions
+  outcome: DIT5-EVL-01
+  outcome_text: develops and evaluates innovative design solutions using quality principles and design processes
+  points:
+  - id: ie-03
+    text: Investigate the innovative practices of designers and their design solutions to inform the generation of ideas for own projects
+  - id: ie-08
+    text: Apply and evaluate innovative design methods and technologies to inform design solutions
+  - id: inv-07
+    text: Conduct research and use findings to inform design decisions
+  - id: inv-09
+    text: Evaluate existing design solutions to inspire and inform idea generation
+  - id: inv-10
+    text: Develop specifications for design solutions to guide idea generation and provide criteria for evaluation
+  - id: idg-03
+    text: Generate a range of innovative design ideas using sketching and creative thinking strategies
+  - id: idg-04
+    text: Apply sustainable design strategies to minimise negative effects of design solutions
+  - id: idg-05
+    text: Identify the most appropriate idea to develop by evaluating ideas against specifications
+  - id: idg-06
+    text: Critique ideas to identify potential improvements
+  - id: idg-09
+    text: Refine selected design ideas through iterative processes by sketching, modelling and simulating
+  - id: ev-01
+    text: Apply ongoing evaluation through the stages of designing and modify plans when needed with consideration of design specifications
+  - id: ev-02
+    text: Apply suitability and end-user testing to evaluate and justify the effectiveness of design solutions
+  - id: ev-03
+    text: Evaluate the effectiveness of design solutions against specifications and identified criteria
+  - id: ev-04
+    text: Evaluate the effectiveness of the design process used
+  also:
+  - dp-04
+  - ie-07
+  - inv-02
+  - idg-07
+  - pr-01
+  - ev-05
+- id: ivt
+  title: Current and emerging technologies
+  outcome: DIT5-IVT-01
+  outcome_text: explains the influence of current and emerging technologies on the practice of designers
+  points:
+  - id: dp-08
+    text: Analyse the impact of innovation, enterprise and emerging technologies on design solutions for global preferred futures
+  - id: ut-01
+    text: Investigate Aboriginal and Torres Strait Islander Peoples' technologies to inform design innovation
+  - id: ut-02
+    text: Investigate historic, contemporary and emerging technologies in design and production to evaluate their impact on industry, society and the environment
+  - id: ut-03
+    text: Explain how assistive and adaptive technologies support participation and inclusion for individuals with diverse needs
+  - id: ut-05
+    text: Evaluate the impact of technologies that promote sustainability for preferred futures
+  - id: at-06
+    text: Critique and ethically use artificial intelligence (AI) tools to support design activities and the development of design solutions
+  also:
+  - ie-08
+  - ut-04
+  - at-02
