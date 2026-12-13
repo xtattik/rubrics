@@ -15,7 +15,7 @@ The grade words come from NESA's Common Grade Scale for Years 1 to 10, which the
 | Competent | C | Sound | sound knowledge of the main content, with adequate competence in the skills | **Connected, in a familiar context:** I can explain how ideas relate and why (relational) |
 | Proficient | B | Thorough | thorough knowledge and high competence, applied to most situations | **Connected and justified:** I can link ideas across the topic and give reasons and evidence (relational, deeper) |
 | Mastery | A | Extensive | extensive knowledge readily applied, and very high competence that carries over to new situations | **Transferred:** I can apply the ideas to an unfamiliar context and judge between options (extended abstract) |
-| Beyond Stage 5 | A+ | Beyond Stage 5 | outside the grade scale: what a strong Year 11 Design and Technology or Engineering Studies student does | **Generalised:** I can form a principle or argument that reaches beyond the course |
+| Beyond Stage 5 | A+ | Beyond the syllabus | outside the grade scale: what a strong Year 11 Design and Technology or Engineering Studies student does | **Generalised:** I can form a principle or argument that reaches beyond the course |
 
 A student below Emerging has no tick yet. That is not a level. **Competent is the middle of the rubric** and the standard we aim everyone at. The grade scale is clear that an A or B never requires work beyond the syllabus: Mastery is about *how well* and *how independently*, not extra content. Beyond Stage 5 is the only level that goes past the course, and it is never required.
 

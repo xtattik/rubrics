@@ -12,7 +12,7 @@ levels:
 - {key: competent, name: Competent, grade: C, caption: Sound}
 - {key: proficient, name: Proficient, grade: B, caption: Thorough}
 - {key: mastery, name: Mastery, grade: A, caption: Extensive}
-- {key: extending, name: Extending, grade: A+, caption: Beyond Stage 5}
+- {key: extending, name: Beyond Stage 5, grade: A+, caption: Beyond the syllabus}
 
 # The first page of the PDF.
 front_page:
@@ -25,7 +25,7 @@ front_page:
     competent: Sound knowledge and an adequate level of skill. I can do this on my own, in a familiar task.
     proficient: Thorough knowledge and a high level of skill. I can do this on my own, choosing between options and refining my work.
     mastery: Extensive knowledge and a very high level of skill. I can apply it in new situations and judge the trade-offs.
-    extending: Beyond Stage 5, at the level of a strong Year 11 Design and Technology or Engineering Studies student.
+    extending: Work past the Stage 5 course, at the level of a strong Year 11 Design and Technology or Engineering Studies student.
 
 pdfs:
   - name: dit-stage5-outcome-rubrics

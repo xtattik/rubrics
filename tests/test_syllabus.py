@@ -42,7 +42,7 @@ def test_every_also_id_is_a_home_point_elsewhere():
 
 def test_course_loads():
     dit = course.load_course(COURSE)
-    assert dit.ladder['levels'][5]['caption'] == 'Beyond Stage 5'
+    assert dit.ladder['levels'][5]['name'] == 'Beyond Stage 5' and dit.ladder['levels'][5]['caption'] == 'Beyond the syllabus'
     assert [l['caption'] for l in dit.ladder['levels'][:5]] == ['Elementary', 'Basic', 'Sound', 'Thorough', 'Extensive']
 
 
