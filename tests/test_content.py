@@ -17,6 +17,7 @@ LEVELS, ROWS = model.LEVELS, model.ROWS
 ANCHORS = {
     'evl': ['specifications', 'criteria', 'design process', 'iterative', 'end-user testing', 'critique', 'existing design solutions',
             'sustainable design', 'research'],
+    'saf': ['risk', 'safe work practices', 'tools', 'equipment', 'regulations', 'standards', 'codes of practice', 'data', 'online'],
 }
 
 # Named materials, machines, software and brands: a bullet naming one stops fitting other projects.

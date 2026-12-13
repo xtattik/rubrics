@@ -1,0 +1,61 @@
+# DIT5-SAF-01: applies risk management and safe work practices through design and production. Written to LANGUAGE-GUIDE.md.
+sheet: saf
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the safety gear I need for a workshop task, such as safety glasses or an apron.", covers: [pr-04]}
+      - {text: "I can recognise a safety sign or a warning label on tools, equipment or materials.", covers: [idg-08]}
+      - {text: "I can state one rule for staying safe online, such as keeping my password private.", covers: [inv-03]}
+    application:
+      - {text: "I can follow my teacher's step-by-step safety instructions when I use tools and equipment.", covers: [at-01, pr-04]}
+      - {text: "I can wear the right safety gear and keep my work area tidy, when reminded.", covers: [pr-04]}
+      - {text: "I can put tools and equipment away safely at the end of a lesson, with help.", covers: [pr-04]}
+  developing:
+    knowledge:
+      - {text: "I can describe the hazards of the tools, equipment and materials I am using.", covers: [pr-04]}
+      - {text: "I can outline what a risk assessment is and why it is done before production starts.", covers: [pr-04]}
+      - {text: "I can describe how to keep my design data and personal information safe, such as saving backups and checking file permissions.", covers: [inv-03]}
+      - {text: "I can identify that rules such as regulations, standards and codes of practice apply to designing and producing.", covers: [idg-08]}
+    application:
+      - {text: "I can use tools and equipment safely in a familiar task, following the safe work practices I have been shown.", covers: [at-01, pr-04]}
+      - {text: "I can complete a risk assessment template for a task, with some help, listing hazards and how to avoid them.", covers: [pr-04]}
+      - {text: "I can follow safe practices when I save, back up and share my files, and when I work in online environments.", covers: [inv-03, at-01]}
+  competent:
+    knowledge:
+      - {text: "I can explain how risk management works: identifying hazards, assessing the risk, and choosing controls before and during production.", covers: [pr-04]}
+      - {text: "I can outline the regulations, standards and codes of practice that apply when designing and producing my design solution.", covers: [idg-08]}
+      - {text: "I can explain strategies to safely manage data and information, including privacy, permissions, backups and safe sharing.", covers: [inv-03]}
+      - {text: "I can explain how workplace safety legislation shapes the way designers and makers work.", covers: [de-05]}
+    application:
+      - {text: "I can identify and implement safe work practices when I use tools, workshop equipment, materials and digital technologies.", covers: [pr-04]}
+      - {text: "I can apply a range of tools, equipment and technologies safely, including in online environments, to develop my ideas and solutions.", covers: [at-01]}
+      - {text: "I can plan a risk assessment for my own project on my own, and carry out the controls I chose.", covers: [pr-04]}
+      - {text: "I can use strategies to safely manage my design data and information across my project.", covers: [inv-03]}
+  proficient:
+    knowledge:
+      - {text: "I can justify my choice of risk controls using the hierarchy of controls, from removing a hazard to protective gear.", covers: [pr-04]}
+      - {text: "I can analyse how a regulation, standard or code of practice changes the design of a product, and link it to user safety.", covers: [idg-08, ie-06]}
+      - {text: "I can analyse the risks to data and information in an online design project, and justify the strategies I use to manage them.", covers: [inv-03]}
+    application:
+      - {text: "I can modify my risk assessment as my project changes, and justify each new control.", covers: [pr-04]}
+      - {text: "I can select the safest tool, equipment or technology for a task, and justify my choice by comparing the risks.", covers: [at-01]}
+      - {text: "I can modify my design so that it meets the relevant standards or codes of practice, and record the change in my folio.", covers: [idg-08]}
+      - {text: "I can manage data, permissions and online collaboration safely in a group project, and justify the settings I use.", covers: [inv-03, at-01]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how effectively a risk management plan controls the hazards in an unfamiliar production process, and propose improvements.", covers: [pr-04]}
+      - {text: "I can assess how safety by design principles reduce risk for both the maker and the end user of a design solution.", covers: [ie-06, idg-08]}
+      - {text: "I can evaluate the risks of a new or emerging technology, including online risks, and propose safe work practices for it.", covers: [at-01, inv-03]}
+    application:
+      - {text: "I can plan the risk management for an unfamiliar project on my own, from the first design idea to the finished product.", covers: [pr-04]}
+      - {text: "I can design a safe work procedure for a tool, equipment or process that others could follow.", covers: [at-01, pr-04]}
+      - {text: "I can judge the trade-offs between safety, cost and time in production, and justify the balance I chose.", covers: [pr-04]}
+  extending:
+    knowledge:
+      - {text: "I can critique how work health and safety legislation, standards and codes of practice work together to control risk in industry.", covers: [de-05, idg-08]}
+      - {text: "I can analyse the duty of care a designer owes the people who make, use and dispose of a design solution.", covers: [ie-06]}
+      - {text: "I can explain how risk is rated using likelihood and consequence, and how industry decides what level of risk is acceptable.", covers: [pr-04]}
+    application:
+      - {text: "I can document a risk assessment to an industry format, rating each risk by likelihood and consequence and recording residual risk.", covers: [pr-04]}
+      - {text: "I can validate my design solution against a published safety standard and record the evidence.", covers: [idg-08]}
+      - {text: "I can specify a safe work procedure and the training needed for a new process, the way a workplace would.", covers: [at-01]}
