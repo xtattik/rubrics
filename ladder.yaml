@@ -1,0 +1,27 @@
+# The six levels and the verbs that belong at each. Used by the build to check wording and by the Language guide sheet.
+# A bullet opens "I can <verb> ...". If the verb is more than one level away from where the bullet sits, the build warns.
+# This file is a reviewing aid, not a rule: add a verb when a new one is genuinely right for a level.
+
+levels:
+  - {key: emerging, name: Emerging, grade: E, band: Band 2}
+  - {key: developing, name: Developing, grade: D, band: Band 3}
+  - {key: competent, name: Competent, grade: C, band: Band 4}
+  - {key: proficient, name: Proficient, grade: B, band: Band 5}
+  - {key: mastery, name: Mastery, grade: A, band: Band 6}
+  - {key: extending, name: Extending, grade: A+, band: Beyond Stage 6}
+
+verbs:
+  knowledge:
+    emerging: [name, state, recall, recognise, identify, label, list, match, give, define, find, tell, point, sort]
+    developing: [describe, outline, identify, define, state, recognise, give, summarise, sketch, distinguish, classify, relate, match, sort, name, recall]
+    competent: [explain, compare, classify, describe, relate, distinguish, interpret, predict, illustrate, connect, link, summarise, identify, outline]
+    proficient: [justify, link, apply, relate, analyse, predict, interpret, compare, connect, explain, integrate, contrast, illustrate, use]
+    mastery: [evaluate, propose, distinguish, justify, analyse, critique, assess, synthesise, integrate, judge, discuss, argue, apply, predict, explain, link]
+    extending: [derive, show, extend, prove, generalise, critique, evaluate, model, explain, analyse, connect, justify, relate]
+  application:
+    emerging: [follow, use, measure, read, record, label, draw, copy, identify, name, collect, select, sort, order, complete, handle, wear, set, point, carry]
+    developing: [calculate, draw, record, plot, measure, follow, identify, convert, substitute, perform, set, state, describe, label, select, sketch, collect, complete, construct, organise, read, name, recognise, use, carry]
+    competent: [solve, plan, construct, draw, plot, represent, process, interpret, convert, use, apply, identify, measure, record, rearrange, organise, communicate, conduct, select, analyse, describe, calculate, carry, choose, evaluate, predict, compare]
+    proficient: [rearrange, resolve, design, solve, analyse, calculate, evaluate, modify, improve, justify, interpret, apply, plan, construct, select, determine, use, communicate, assess, represent, process, explain, predict, conduct, compare, choose, identify]
+    mastery: [model, evaluate, propose, design, solve, plan, justify, assess, select, communicate, modify, critique, analyse, apply, combine, determine, predict, refine, distinguish, argue, integrate, develop, rearrange, improve]
+    extending: [derive, quantify, critique, model, propagate, apply, extend, design, analyse, evaluate, use, develop, implement, formulate, simulate, write, justify, integrate, generalise, test, estimate, show, construct, assess, propose]
