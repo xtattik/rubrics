@@ -1,5 +1,6 @@
 """Render loaded rubric sheets for the website (Markdown) and for printing (HTML)."""
 import html as _html
+import re
 
 from builder.model import LEVELS, ROWS
 from builder.style import LEVEL_FILLS
@@ -7,15 +8,34 @@ from builder.style import LEVEL_FILLS
 ROW_TITLES = {'knowledge': 'Knowledge and understanding', 'application': 'Application'}
 
 
-def escape(text):
-    """Make a bullet literal in Markdown: symbols like F_⊥ must not become emphasis or break a table."""
+# A subscript is "_" right after a letter, then letters or digits (and the symbols ⊥ and ∥), for example F_x, f_s,max, v_AB.
+# Write a space before anything that is not part of the subscript: "μ_s N", not "μ_sN".
+SUBSCRIPT = re.compile(r'(?<=[^\W\d_])_([A-Za-z0-9⊥∥]+(?:,[A-Za-z0-9]+)*)')
+
+
+def _convert(text, literal):
+    parts, pos = [], 0
+    for m in SUBSCRIPT.finditer(text):
+        parts.append(literal(text[pos:m.start()]))
+        parts.append(f'<sub>{m.group(1)}</sub>')
+        pos = m.end()
+    parts.append(literal(text[pos:]))
+    return ''.join(parts)
+
+
+def _markdown_literal(text):
     for ch in ('\\', '_', '*', '|'):
         text = text.replace(ch, '\\' + ch)
     return text
 
 
+def escape(text):
+    """Make a bullet safe in Markdown: subscripts become <sub>, and other symbols stay literal (never emphasis or a table break)."""
+    return _convert(text, _markdown_literal)
+
+
 def escape_html(text):
-    return _html.escape(text, quote=False)
+    return _convert(text, lambda t: _html.escape(t, quote=False))
 
 
 def _levels(ladder):

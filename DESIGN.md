@@ -112,3 +112,5 @@ The rubrics are shown on the site as well as in Excel (design: `SITE-DESIGN.md`)
 - To add a unit, add an entry under `units:` in `rubrics/site.yaml` (name, subject, year, syllabus, page, pdf and its topic files). To show the skills rubric on another subject's Working scientifically page, add it under `skills.pages`.
 - A test (`test_the_published_blocks_match_the_yaml`) fails if the site pages are out of date with the YAML.
 - The Excel workbook is still built separately with `rubrics/build.py`.
+
+**Subscripts.** In the YAML, write a subscript as `F_x`, `f_s,max`, `v_AB`. The site and PDFs show a real subscript. Excel cells are plain text, so there it stays `F_x` (the Read me sheet explains this). Put a space before anything that is not part of the subscript: `μ_s N`, not `μ_sN`.

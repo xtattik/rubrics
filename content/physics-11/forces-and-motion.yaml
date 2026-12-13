@@ -29,13 +29,13 @@ levels:
       - {text: "I can compare static and kinetic friction.", covers: [fm-10]}
     application:
       - {text: "I can resolve a force into perpendicular components using F_x = F cos θ and F_y = F sin θ, and use free-body diagrams and vector analysis to find the net force.", covers: [fm-01, fm-02]}
-      - {text: "I can solve multi-step problems with F_net = ma, f_s,max = μ_sN and f_k = μ_kN, showing formula, substitution, units and direction.", covers: [fm-07, fm-11]}
+      - {text: "I can solve multi-step problems with F_net = ma, f_s,max = μ_s N and f_k = μ_k N, showing formula, substitution, units and direction.", covers: [fm-07, fm-11]}
       - {text: "I can analyse the forces on an object moving at constant velocity and on an accelerating object, including friction and applied forces.", covers: [fm-04, fm-06]}
       - {text: "I can conduct an investigation of force, mass and acceleration, controlling variables and evaluating risks, then graph my data and describe the relationship.", covers: [fm-05]}
   proficient:
     knowledge:
       - {text: "I can explain motion in unfamiliar situations, such as lifts or connected objects, by linking the forces to the acceleration step by step.", covers: [fm-06, fm-09]}
-      - {text: "I can use F = ma, f_k = μ_kN and f_s,max = μ_sN to predict what happens when one quantity changes.", covers: [fm-11]}
+      - {text: "I can use F = ma, f_k = μ_k N and f_s,max = μ_s N to predict what happens when one quantity changes.", covers: [fm-11]}
       - {text: "I can justify whether two forces are a third-law pair or balanced forces.", covers: [fm-08]}
     application:
       - {text: "I can rearrange before substituting and resolve forces into perpendicular components in unfamiliar problems.", covers: [fm-01, fm-07]}
