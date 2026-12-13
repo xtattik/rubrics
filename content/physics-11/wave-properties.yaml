@@ -1,0 +1,65 @@
+# Waves (PY-11-02): Wave properties. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: wave-properties
+practicals: "Conduct a practical investigation to model the oscillation of particles in transverse waves and longitudinal waves and relate to the direction of energy transfer."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name a transverse wave and a longitudinal wave and give an example of each, such as a wave on a rope and a sound wave.", covers: [wp-02, wp-03]}
+      - {text: "I can label the crest, trough and amplitude on a drawing of a transverse wave.", covers: [wp-02]}
+      - {text: "I can recall that frequency is measured in hertz and that a wave carries energy from one place to another.", covers: []}
+    application:
+      - {text: "I can follow instructions to make waves on a rope or a spring and record which way the wave and the coils move.", covers: [wp-01]}
+      - {text: "I can read the wavelength and the amplitude from a wave diagram that has a scale.", covers: [wp-06]}
+      - {text: "I can put numbers into v = fλ, with help.", covers: [wp-04]}
+  developing:
+    knowledge:
+      - {text: "I can describe a transverse wave, where the particles move at right angles to the direction of energy transfer, and a longitudinal wave, where they move parallel to it.", covers: [wp-01]}
+      - {text: "I can describe the wavelength, frequency, period, crest, trough and amplitude of a transverse wave.", covers: [wp-02]}
+      - {text: "I can describe the compressions and rarefactions of a longitudinal wave.", covers: [wp-03]}
+      - {text: "I can describe an example of how Aboriginal and/or Torres Strait Islander Peoples use their observations of water waves to judge the depth of water.", covers: [wp-07]}
+    application:
+      - {text: "I can calculate frequency from period and period from frequency, using f = 1/T, with the correct unit.", covers: [wp-04]}
+      - {text: "I can calculate wave speed using v = fλ when the other quantities are given.", covers: [wp-04]}
+      - {text: "I can read the period and the amplitude from a displacement–time graph.", covers: [wp-05]}
+      - {text: "I can draw a transverse wave and a longitudinal wave and label their main features.", covers: [wp-02, wp-03]}
+  competent:
+    knowledge:
+      - {text: "I can explain how the particles in a wave oscillate about a fixed position while the energy moves forward, for both transverse and longitudinal waves.", covers: [wp-01]}
+      - {text: "I can compare transverse and longitudinal waves in terms of crests and troughs, compressions and rarefactions, and the direction of energy transfer.", covers: [wp-02, wp-03]}
+      - {text: "I can explain the difference between a displacement–time graph and a displacement–distance graph for a wave.", covers: [wp-05, wp-06]}
+      - {text: "I can explain that the source sets the frequency of a wave and the medium sets its speed.", covers: [wp-04]}
+    application:
+      - {text: "I can solve problems using f = 1/T and v = fλ, showing formula, substitution and units.", covers: [wp-04]}
+      - {text: "I can analyse a displacement–time graph to find the period, frequency and amplitude of a wave.", covers: [wp-05]}
+      - {text: "I can analyse a displacement–distance graph to find the wavelength and amplitude, and identify crests, troughs, compressions or rarefactions.", covers: [wp-06]}
+      - {text: "I can conduct an investigation with a rope, a spring or a simulation to model particle oscillation and the direction of energy transfer.", covers: [wp-01]}
+  proficient:
+    knowledge:
+      - {text: "I can justify why the particles of a wave do not travel with its energy, using the movement of a marker on a rope or spring.", covers: [wp-01]}
+      - {text: "I can link a displacement–time graph and a displacement–distance graph of the same wave, and explain what each one shows about it.", covers: [wp-05, wp-06]}
+      - {text: "I can justify why doubling the frequency of a wave in the same medium halves its wavelength.", covers: [wp-04]}
+      - {text: "I can examine how observations of the wavelength and speed of water waves can be used to estimate depth, and why this is an approximation.", covers: [wp-07]}
+    application:
+      - {text: "I can rearrange v = fλ and f = 1/T before substituting, to solve multi-step problems such as finding a wavelength from a period and a speed.", covers: [wp-04]}
+      - {text: "I can determine the speed of a wave from a displacement–time graph and a displacement–distance graph of the same wave.", covers: [wp-05, wp-06]}
+      - {text: "I can analyse my data from a wave experiment to find the frequency, wavelength and speed, and compare them with a prediction.", covers: []}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate a model of wave motion, such as a rope or a spring, and say where it represents particle motion and energy transfer well and where it does not.", covers: [wp-01]}
+      - {text: "I can predict how the speed, frequency and wavelength change when a wave moves from one medium into another, and justify each change.", covers: [wp-04]}
+      - {text: "I can distinguish between the speed of a wave and the speed of the particles in the medium, and compare their sizes.", covers: [wp-01]}
+      - {text: "I can evaluate how reliable an estimate of water depth from wave observations is, and which measurements limit it.", covers: [wp-07]}
+    application:
+      - {text: "I can solve a multi-step problem in an unfamiliar context, such as sound in different materials, by combining v = fλ with f = 1/T and checking that the answer is reasonable.", covers: []}
+      - {text: "I can analyse a graph of a wave that has an unfamiliar scale or unit and explain what each feature of the graph shows.", covers: []}
+      - {text: "I can evaluate the reliability of my wave experiment, separating random and systematic error, and refine the method.", covers: []}
+  extending:
+    knowledge:
+      - {text: "I can derive v = fλ from the definition of wave speed, as the distance moved by a crest in one period.", covers: []}
+      - {text: "I can explain why the speed of shallow water waves depends on the depth, v ≈ √(gd), and connect this to estimating depth from waves.", covers: []}
+      - {text: "I can explain how a travelling wave is written as y = A sin(kx − ωt) and what each symbol means.", covers: []}
+    application:
+      - {text: "I can use y = A sin(kx − ωt) to find the wavelength, frequency and speed of a wave from its equation.", covers: []}
+      - {text: "I can model a wave in a spreadsheet by calculating the displacement at many positions and times, and compare it with a measured wave.", covers: []}
+      - {text: "I can quantify the uncertainty in a wave speed calculated from a measured frequency and wavelength.", covers: []}

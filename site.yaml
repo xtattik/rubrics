@@ -23,3 +23,14 @@ units:
       - content/physics-11/forces-and-motion.yaml
       - content/physics-11/motion-on-inclined-planes.yaml
       - content/physics-11/momentum-and-energy.yaml
+
+  - name: Waves
+    subject: Physics
+    year: 11
+    syllabus: physics-11
+    page: year11-physics/waves/index.md
+    pdf: physics-11-waves
+    topics:
+      - content/physics-11/wave-properties.yaml
+      - content/physics-11/light-and-sound.yaml
+      - content/physics-11/wave-behaviours.yaml
