@@ -102,3 +102,13 @@ Whether a progression feels right, and whether the physics is correct, stay with
 ## 10. Left to the builder
 
 The YAML layout, the exact colours and column widths, the print set-up, the wording of every cell (within the guide), and the check tool.
+
+## Publishing to the website
+
+The rubrics are shown on the site as well as in Excel (design: `SITE-DESIGN.md`). Both come from the same YAML.
+
+- Rebuild after changing any bullet: `venv/Scripts/python.exe rubrics/build_site.py` (add `--no-pdf` to skip the PDFs; the PDFs need Chrome or Edge). Then commit the changed pages and the PDFs in `docs/downloads/rubrics/`.
+- Each unit home page, each subject's Working scientifically overview and the resources page get a block between `<!-- rubrics: managed by rubrics/build_site.py -->` and `<!-- /rubrics -->`. Never edit inside the markers: it is rewritten on every build. Sub-topic pages get one managed "Rubrics for this unit" line at the end of their Syllabus mapping box.
+- To add a unit, add an entry under `units:` in `rubrics/site.yaml` (name, subject, year, syllabus, page, pdf and its topic files). To show the skills rubric on another subject's Working scientifically page, add it under `skills.pages`.
+- A test (`test_the_published_blocks_match_the_yaml`) fails if the site pages are out of date with the YAML.
+- The Excel workbook is still built separately with `rubrics/build.py`.

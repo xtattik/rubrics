@@ -1,0 +1,157 @@
+"""Publish the rubrics on the website.
+
+    venv/Scripts/python.exe rubrics/build_site.py            # rewrite the page blocks and print the PDFs
+    venv/Scripts/python.exe rubrics/build_site.py --no-pdf   # page blocks only
+
+Reads rubrics/site.yaml. Every block is rewritten between markers, so running it twice changes nothing.
+"""
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from builder import model, pages, site  # noqa: E402
+from builder.model import RubricError  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent
+DOCS = ROOT.parent / 'docs'
+PDF_DIR = 'downloads/rubrics'
+
+
+def _rel(target, start_dir):
+    return os.path.relpath(target, start_dir).replace(os.sep, '/')
+
+
+def _load_config(root):
+    path = root / 'site.yaml'
+    try:
+        config = yaml.safe_load(path.read_text(encoding='utf-8'))
+    except (OSError, yaml.YAMLError) as exc:
+        raise RubricError(f'site.yaml: could not read it ({exc})') from None
+    if not isinstance(config, dict) or not isinstance(config.get('skills'), dict) or not isinstance(config.get('units'), list):
+        raise RubricError('site.yaml: needs a skills section and a list of units')
+    for key in ('title', 'source', 'syllabus', 'pages', 'pdf'):
+        if key not in config['skills']:
+            raise RubricError(f"site.yaml: skills is missing '{key}'")
+    for n, unit in enumerate(config['units'], 1):
+        for key in ('name', 'subject', 'year', 'syllabus', 'page', 'topics', 'pdf'):
+            if not isinstance(unit, dict) or key not in unit:
+                raise RubricError(f"site.yaml: unit {n} is missing '{key}'")
+    config.setdefault('resources_page', 'resources/index.md')
+    return config
+
+
+def _syllabus(root, name):
+    path = root / 'syllabus' / f'{name}.yaml'
+    if not path.exists():
+        raise RubricError(f"site.yaml: no syllabus file called '{name}' (looked for {path})")
+    return yaml.safe_load(path.read_text(encoding='utf-8'))
+
+
+def _read_page(docs, rel):
+    path = docs / rel
+    if not path.exists():
+        raise RubricError(f'site.yaml: the page {rel} does not exist under {docs}')
+    return path, path.read_text(encoding='utf-8')
+
+
+def _write(path, text, written):
+    if not path.exists() or path.read_text(encoding='utf-8') != text:
+        path.write_text(text, encoding='utf-8', newline='\n')
+    written.append(path)
+
+
+def find_browser():
+    for p in (r'C:\Program Files\Google\Chrome\Application\chrome.exe',
+              r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe',
+              shutil.which('chrome') or '', shutil.which('msedge') or ''):
+        if p and os.path.exists(p):
+            return p
+    raise RubricError('no Chrome or Edge found for printing the PDFs (use --no-pdf to skip them)')
+
+
+def print_pdf(html, pdf_path):
+    pdf_path.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory() as tmp:
+        source = Path(tmp) / 'rubrics.html'
+        source.write_text(html, encoding='utf-8')
+        subprocess.run([find_browser(), '--headless=new', '--disable-gpu', '--no-pdf-header-footer',
+                        '--run-all-compositor-stages-before-draw', '--virtual-time-budget=20000',
+                        f'--print-to-pdf={pdf_path}', source.as_uri()], check=True, capture_output=True, timeout=180)
+
+
+def build(root, docs, pdf, log):
+    config = _load_config(root)
+    ladder = model.load_ladder(root / 'ladder.yaml')
+    written, groups = [], {'Skills': [], 'Year 11': [], 'Year 12': []}
+    pdf_dir = docs / PDF_DIR
+
+    skills_cfg = config['skills']
+    syllabus = _syllabus(root, skills_cfg['syllabus'])
+    skills = model.load_skills(root / skills_cfg['source'], syllabus)
+    skills_pdf = pdf_dir / f"{skills_cfg['pdf']}.pdf"
+    for entry in skills_cfg['pages']:
+        path, text = _read_page(docs, entry['page'])
+        md = site.render_sheets_markdown(skills, ladder, pdf_href=_rel(skills_pdf, path.parent))
+        _write(path, pages.set_block(text, pages.unit_block(md)), written)
+        groups['Skills'].append({'label': f"{entry['subject']}: {skills_cfg['title']}", 'page': path, 'pdf': skills_pdf})
+    if pdf:
+        print_pdf(site.render_print_html(skills_cfg['title'], skills, ladder, pages.INTRO), skills_pdf)
+        written.append(skills_pdf)
+
+    for unit in config['units']:
+        syllabus = _syllabus(root, unit['syllabus'])
+        sheets = [model.load_sheet(root / topic, syllabus) for topic in unit['topics']]
+        unit_pdf = pdf_dir / f"{unit['pdf']}.pdf"
+        path, text = _read_page(docs, unit['page'])
+        md = site.render_sheets_markdown(sheets, ladder, pdf_href=_rel(unit_pdf, path.parent))
+        _write(path, pages.set_block(text, pages.unit_block(md)), written)
+        for sheet in sheets:
+            sub = path.parent / f'{sheet.id}.md'
+            if sub.exists():
+                new = pages.mapping_line(sub.read_text(encoding='utf-8'), 'index.md#rubrics', _rel(unit_pdf, sub.parent), unit['name'])
+                _write(sub, new, written)
+        group = f"Year {unit['year']}"
+        if group not in groups:
+            raise RubricError(f"site.yaml: unit '{unit['name']}' has year {unit['year']}; use 11 or 12")
+        groups[group].append({'label': f"{unit['subject']}: {unit['name']}", 'page': path, 'pdf': unit_pdf})
+        if pdf:
+            print_pdf(site.render_print_html(f"{unit['subject']} Year {unit['year']}: {unit['name']}", sheets, ladder, pages.INTRO), unit_pdf)
+            written.append(unit_pdf)
+
+    res_path, res_text = _read_page(docs, config['resources_page'])
+    link_groups = {name: [{'label': i['label'], 'href': _rel(i['page'], res_path.parent) + '#rubrics', 'pdf': _rel(i['pdf'], res_path.parent)}
+                          for i in items] for name, items in groups.items()}
+    _write(res_path, pages.set_block(res_text, pages.resources_block(link_groups), before=r'^## Syllabuses and exam resources'), written)
+    for path in written:
+        log(f'wrote {path}')
+    return written
+
+
+def main(argv, root=ROOT, docs=DOCS, pdf=None):
+    argv = list(argv)
+    if pdf is None:
+        pdf = '--no-pdf' not in argv
+    try:
+        build(Path(root), Path(docs), pdf, log=print)
+    except RubricError as error:
+        print(error, file=sys.stderr)
+        return 1
+    except PermissionError as error:
+        print(f'could not write a file: {error} (is a PDF open in a viewer? close it and try again)', file=sys.stderr)
+        return 1
+    except (OSError, KeyError, yaml.YAMLError, subprocess.SubprocessError) as error:
+        print(f'could not publish the rubrics: {error!r}', file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == '__main__':
+    sys.stdout.reconfigure(encoding='utf-8')
+    sys.exit(main(sys.argv[1:]))
