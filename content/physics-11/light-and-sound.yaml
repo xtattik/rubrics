@@ -9,7 +9,7 @@ levels:
       - {text: "I can state that light is a wave that can travel through empty space.", covers: [ls-05]}
       - {text: "I can name the colours of visible light and some other waves of the electromagnetic spectrum, such as radio waves and X-rays.", covers: []}
     application:
-      - {text: "I can follow a method that shows pitch changing with the speed of a vibration, for example with a ruler or a tuning fork.", covers: [ls-03]}
+      - {text: "I can follow a method that shows pitch changing with how fast an object vibrates, for example with a ruler or tuning forks of different frequencies.", covers: [ls-03]}
       - {text: "I can use the words pitch and loudness to describe a sound.", covers: [ls-03]}
       - {text: "I can measure how far I am from a light and record how bright it looks, with help.", covers: [ls-11]}
   developing:
@@ -22,11 +22,11 @@ levels:
       - {text: "I can calculate the speed, frequency or wavelength of a sound wave using v = fλ, with the correct unit.", covers: [ls-03]}
       - {text: "I can record the frequency, amplitude and loudness of a sound in a table from a given experiment.", covers: [ls-03, ls-04]}
       - {text: "I can substitute into c = fλ to find the wavelength or the frequency of an electromagnetic wave.", covers: [ls-07]}
-      - {text: "I can measure the distance from a light source and the brightness at each distance, following a given method.", covers: [ls-11]}
+      - {text: "I can measure the distance from a light source and the light intensity at each distance, using a light meter or sensor, following a given method.", covers: [ls-11]}
   competent:
     knowledge:
       - {text: "I can explain why sound needs a medium to travel through but light does not.", covers: [ls-01, ls-05]}
-      - {text: "I can explain how a sound wave transfers energy through a medium by particles passing on vibrations, without the medium travelling with the wave.", covers: [ls-02]}
+      - {text: "I can explain how a sound wave transfers energy through a medium, linking compressions and rarefactions to regions of higher and lower pressure, without the medium travelling with the wave.", covers: [ls-02]}
       - {text: "I can explain how oscillating charges produce electromagnetic waves, which transfer energy as oscillating electric and magnetic fields.", covers: [ls-06]}
       - {text: "I can explain why the intensity of radiation from a point source falls with distance, because the same energy spreads over a larger area.", covers: [ls-10]}
     application:
@@ -36,11 +36,11 @@ levels:
       - {text: "I can conduct a laboratory experiment on how light intensity changes with distance, and graph the results.", covers: [ls-11]}
   proficient:
     knowledge:
-      - {text: "I can justify why a louder sound carries more energy, and why a higher frequency at the same amplitude also carries more energy.", covers: [ls-04]}
+      - {text: "I can justify why a sound with a larger amplitude carries more energy, and why a higher frequency at the same amplitude also carries more energy, using how fast the particles move.", covers: [ls-04]}
       - {text: "I can link the properties of each region of the electromagnetic spectrum, such as penetration and energy, to its uses and to the risks of its use.", covers: [ls-08]}
-      - {text: "I can justify why high-frequency radiation such as X-rays is more energetic and more hazardous than low-frequency radiation, using E = hf.", covers: [ls-07]}
+      - {text: "I can justify, using E = hf, why each photon of high-frequency radiation such as X-rays carries more energy than one of low-frequency radiation, and link this to why X-rays can ionise atoms.", covers: [ls-07]}
     application:
-      - {text: "I can rearrange c = fλ and E = hf before substituting, to solve multi-step problems that combine them.", covers: [ls-07]}
+      - {text: "I can rearrange c = fλ and E = hf before substituting, to solve multi-step problems that combine them, such as finding the wavelength from a given photon energy.", covers: [ls-07]}
       - {text: "I can rearrange the inverse square law to find an unknown intensity or distance, and check that the answer is reasonable.", covers: [ls-09]}
       - {text: "I can analyse my graphs of intensity against distance and of intensity against 1/r², and explain what the shape of each shows.", covers: [ls-11]}
       - {text: "I can analyse the data from a sound investigation to show how frequency and amplitude relate to the energy of the wave.", covers: []}
@@ -48,17 +48,17 @@ levels:
     knowledge:
       - {text: "I can evaluate whether a point-source model of light applies in a real situation, and say how a large source or reflections would change the intensity.", covers: [ls-10]}
       - {text: "I can assess a claim about a use or a hazard of a region of the electromagnetic spectrum, using frequency, wavelength and energy as evidence.", covers: [ls-08]}
-      - {text: "I can predict how sound or light would behave in an unfamiliar medium, and justify the prediction using wave properties.", covers: [ls-01]}
+      - {text: "I can predict how the speed of sound would change in an unfamiliar medium, such as helium or steel, and justify it using how the particles pass on vibrations.", covers: [ls-01]}
     application:
-      - {text: "I can solve a complex problem that uses several relationships, such as the intensity of a radio signal at different distances, and check the limits of the answer.", covers: []}
+      - {text: "I can solve a complex problem that combines several relationships, such as the intensity of a radio signal at different distances, its power and the energy of its photons, and check the limits of the answer.", covers: []}
       - {text: "I can evaluate the reliability of my intensity measurements, separating random and systematic error such as stray light, and refine the method.", covers: []}
       - {text: "I can design an investigation to compare the loudness or intensity of different sources at different distances, and justify the controls.", covers: []}
   extending:
     knowledge:
-      - {text: "I can derive the inverse square law from a point source spreading its energy evenly over a sphere of area 4πr².", covers: []}
-      - {text: "I can explain how Maxwell's equations predict electromagnetic waves that travel at c = 1/√(μ_0ε_0).", covers: []}
+      - {text: "I can derive I = P/(4πr²) for a point source and extend it to explain why real sound or light weakens faster than the inverse square law when the medium absorbs energy.", covers: []}
+      - {text: "I can explain why sound travels faster in solids than in gases, using the stiffness and density of the medium, v = √(B/ρ).", covers: []}
       - {text: "I can explain how sound level is measured in decibels on a logarithmic scale.", covers: []}
     application:
       - {text: "I can use the decibel scale to calculate how the sound level changes when the distance from a source doubles.", covers: []}
-      - {text: "I can quantify the uncertainty in the intensity law from my measured intensities and distances.", covers: []}
+      - {text: "I can quantify the uncertainty in the power of r found from a log–log graph of my intensity data.", covers: []}
       - {text: "I can model the radiation from a point source in a spreadsheet and compare it with measurements that include background light.", covers: []}

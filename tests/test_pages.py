@@ -72,3 +72,11 @@ def test_mapping_line_is_inserted_inside_the_box_once_and_replaced_after():
 
 def test_a_page_with_no_mapping_box_is_left_alone():
     assert pages.mapping_line(PAGE, 'index.md#rubrics', 'x.pdf', 'U') == PAGE
+
+
+def test_a_block_with_a_start_marker_but_no_end_marker_is_a_named_error():
+    import pytest
+    from builder.model import RubricError
+    broken = PAGE + '\n' + pages.START + '\n## Rubrics\n\nhalf a block\n'
+    with pytest.raises(RubricError, match='no closing'):
+        pages.set_block(broken, pages.unit_block('X'))

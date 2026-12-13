@@ -5,6 +5,8 @@
 
 Reads rubrics/site.yaml. Every block is rewritten between markers, so running it twice changes nothing.
 """
+import hashlib
+import json
 import os
 import shutil
 import subprocess
@@ -43,6 +45,20 @@ def _load_config(root):
         for key in ('name', 'subject', 'year', 'syllabus', 'page', 'topics', 'pdf'):
             if not isinstance(unit, dict) or key not in unit:
                 raise RubricError(f"site.yaml: unit {n} is missing '{key}'")
+    problems = []
+    for unit in config['units']:
+        if unit['year'] not in (11, 12):
+            problems.append(f"site.yaml: unit '{unit['name']}' has year {unit['year']}; use 11 or 12")
+    pages_used = [e['page'] for e in config['skills']['pages']] + [u['page'] for u in config['units']]
+    for value in dict.fromkeys(pages_used):
+        if pages_used.count(value) > 1:
+            problems.append(f"site.yaml: the page '{value}' is used by more than one unit or skills entry")
+    pdfs_used = [config['skills']['pdf']] + [u['pdf'] for u in config['units']]
+    for value in dict.fromkeys(pdfs_used):
+        if pdfs_used.count(value) > 1:
+            problems.append(f"site.yaml: the pdf name '{value}' is used by more than one unit")
+    if problems:
+        raise RubricError('\n'.join(problems))
     config.setdefault('resources_page', 'resources/index.md')
     return config
 
@@ -84,6 +100,16 @@ def print_pdf(html, pdf_path):
         subprocess.run([find_browser(), '--headless=new', '--disable-gpu', '--no-pdf-header-footer',
                         '--run-all-compositor-stages-before-draw', '--virtual-time-budget=20000',
                         f'--print-to-pdf={pdf_path}', source.as_uri()], check=True, capture_output=True, timeout=180)
+    if not pdf_path.exists() or pdf_path.stat().st_size == 0:
+        raise RubricError(f'the browser did not produce {pdf_path}')
+
+
+def _print_if_changed(html, pdf_path, hashes):
+    """Chrome writes a fresh timestamp each time, so only print when the content changed (or the PDF is missing)."""
+    digest = hashlib.sha256(html.encode('utf-8')).hexdigest()
+    if not pdf_path.exists() or hashes.get(pdf_path.name) != digest:
+        print_pdf(html, pdf_path)
+    hashes[pdf_path.name] = digest
 
 
 def _validate(skills, skills_syllabus, skills_source, units, ladder, log):
@@ -108,6 +134,8 @@ def build(root, docs, pdf, log):
     config = _load_config(root)
     ladder = model.load_ladder(root / 'ladder.yaml')
     written, groups = [], {'Skills': [], 'Year 11': [], 'Year 12': []}
+    manifest = root / 'pdf-hashes.json'
+    hashes = json.loads(manifest.read_text(encoding='utf-8')) if manifest.exists() else {}
     pdf_dir = docs / PDF_DIR
 
     skills_cfg = config['skills']
@@ -126,7 +154,7 @@ def build(root, docs, pdf, log):
         _write(path, pages.set_block(text, pages.unit_block(md)), written)
         groups['Skills'].append({'label': f"{entry['subject']}: {skills_cfg['title']}", 'page': path, 'pdf': skills_pdf})
     if pdf:
-        print_pdf(site.render_print_html(skills_cfg['title'], skills, ladder, pages.INTRO), skills_pdf)
+        _print_if_changed(site.render_print_html(skills_cfg['title'], skills, ladder, pages.INTRO), skills_pdf, hashes)
         written.append(skills_pdf)
 
     for unit, syllabus, sheets in loaded:
@@ -134,19 +162,20 @@ def build(root, docs, pdf, log):
         path, text = _read_page(docs, unit['page'])
         md = site.render_sheets_markdown(sheets, ladder, pdf_href=_rel(unit_pdf, path.parent))
         _write(path, pages.set_block(text, pages.unit_block(md)), written)
+        pages_by_section = {sec['id']: sec['page'] for sec in syllabus['sections']}
         for sheet in sheets:
-            sub = path.parent / f'{sheet.id}.md'
+            sub = docs / pages_by_section.get(sheet.id, f'{sheet.id}.md')
             if sub.exists():
                 new = pages.mapping_line(sub.read_text(encoding='utf-8'), 'index.md#rubrics', _rel(unit_pdf, sub.parent), unit['name'])
                 _write(sub, new, written)
         group = f"Year {unit['year']}"
-        if group not in groups:
-            raise RubricError(f"site.yaml: unit '{unit['name']}' has year {unit['year']}; use 11 or 12")
         groups[group].append({'label': f"{unit['subject']}: {unit['name']}", 'page': path, 'pdf': unit_pdf})
         if pdf:
-            print_pdf(site.render_print_html(f"{unit['subject']} Year {unit['year']}: {unit['name']}", sheets, ladder, pages.INTRO), unit_pdf)
+            _print_if_changed(site.render_print_html(f"{unit['subject']} Year {unit['year']}: {unit['name']}", sheets, ladder, pages.INTRO), unit_pdf, hashes)
             written.append(unit_pdf)
 
+    if pdf:
+        manifest.write_text(json.dumps(hashes, indent=1, sort_keys=True) + '\n', encoding='utf-8', newline='\n')
     res_path, res_text = _read_page(docs, config['resources_page'])
     link_groups = {name: [{'label': i['label'], 'href': _rel(i['page'], res_path.parent) + '#rubrics', 'pdf': _rel(i['pdf'], res_path.parent)}
                           for i in items] for name, items in groups.items()}

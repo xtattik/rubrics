@@ -1,6 +1,8 @@
 """Edit generated blocks inside existing docs pages. Text outside the markers is never touched."""
 import re
 
+from builder.model import RubricError
+
 START = '<!-- rubrics: managed by rubrics/build_site.py -->'
 END = '<!-- /rubrics -->'
 LINK_START = '<!-- rubrics-link: managed by rubrics/build_site.py -->'
@@ -17,6 +19,8 @@ def wrap(body):
 def set_block(text, body, before=None):
     """Replace the managed block, or insert it before the `before` match, or append it at the end of the page."""
     block = wrap(body)
+    if START in text and END not in text.split(START, 1)[1]:
+        raise RubricError(f'a page has the opening marker {START} but no closing {END}; add the closing marker or remove the block')
     if START in text:
         pattern = re.escape(START) + r'.*?' + re.escape(END)
         return re.sub(pattern, lambda m: block, text, count=1, flags=re.S)

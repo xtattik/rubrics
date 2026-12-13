@@ -5,9 +5,9 @@ skills: [planning-scientific-investigations, conducting-scientific-investigation
 levels:
   emerging:
     knowledge:
-      - {text: "I can state the law of reflection in simple words: the angle of reflection equals the angle of incidence.", covers: []}
+      - {text: "I can state the law of reflection in simple words: the angle of reflection equals the angle of incidence.", covers: [wb-01]}
       - {text: "I can name behaviours of waves, such as reflection, refraction, diffraction and interference.", covers: []}
-      - {text: "I can recall that a ray of light bends when it passes from one material into another.", covers: [wb-03]}
+      - {text: "I can recall that a ray of light bends when it passes at an angle from one material into another.", covers: [wb-03]}
     application:
       - {text: "I can use a ruler and a protractor to measure an angle on a ray diagram.", covers: []}
       - {text: "I can follow a method to see light bend as it moves from air into water or glass, and record what I see.", covers: [wb-03]}
@@ -15,40 +15,40 @@ levels:
   developing:
     knowledge:
       - {text: "I can describe examples of the law of reflection, such as a mirror, a periscope and an echo.", covers: [wb-01]}
-      - {text: "I can describe refraction as a change in direction of a wave at a boundary, caused by a change in its speed.", covers: [wb-04]}
-      - {text: "I can describe diffraction as waves spreading out through a gap or around an obstacle.", covers: [wb-12]}
+      - {text: "I can describe refraction as a wave changing speed as it crosses a boundary, which changes its direction when it meets the boundary at an angle.", covers: [wb-04]}
+      - {text: "I can describe diffraction as waves spreading out through a gap or around an obstacle, most when the gap is about the size of the wavelength.", covers: [wb-12]}
       - {text: "I can describe constructive and destructive interference as waves adding to make a bigger or a smaller wave.", covers: [wb-14]}
     application:
       - {text: "I can draw the normal, the incident ray and the reflected ray for a plane mirror, and measure the angles.", covers: [wb-01, wb-09]}
       - {text: "I can substitute into n = c/v to find the refractive index of a material.", covers: [wb-05]}
       - {text: "I can carry out a given refraction experiment and record the angles of incidence and refraction in a table.", covers: [wb-03, wb-10]}
-      - {text: "I can sketch the wavefronts of waves spreading out through a narrow gap.", covers: [wb-12]}
+      - {text: "I can sketch the wavefronts of waves spreading out through a narrow gap.", covers: [wb-12, wb-02]}
   competent:
     knowledge:
       - {text: "I can explain refraction using the change in the speed of light between two media, and relate the speed to the refractive index of each medium.", covers: [wb-04, wb-08]}
       - {text: "I can explain how the principle of superposition produces constructive and destructive interference, and patterns with maxima and minima.", covers: [wb-13, wb-14, wb-15]}
       - {text: "I can explain how a standing wave forms and why it has nodes and antinodes.", covers: [wb-16, wb-17]}
-      - {text: "I can explain how the frequency of sound and light changes when a source moves towards or away from an observer, including blueshift and redshift.", covers: [wb-19]}
+      - {text: "I can explain how the observed frequency of sound and light changes when a source moves towards or away from an observer, including blueshift and redshift.", covers: [wb-19]}
     application:
       - {text: "I can solve problems using n = c/v, n_1 sin θ_1 = n_2 sin θ_2 and sin θ_c = n_2/n_1, showing formula, substitution and units.", covers: [wb-05, wb-06, wb-07]}
       - {text: "I can solve problems on standing waves in a string fixed at both ends, and on the frequency shift of sound from a moving source or observer.", covers: [wb-18, wb-20]}
       - {text: "I can construct ray diagrams for reflection from plane mirrors and refraction at a boundary, and use wavefront diagrams to analyse a wave.", covers: [wb-09, wb-02]}
-      - {text: "I can conduct investigations that demonstrate refraction between two media, model diffraction and superposition, and demonstrate a standing wave.", covers: [wb-03, wb-12, wb-13, wb-16]}
+      - {text: "I can conduct investigations of refraction, diffraction, superposition, standing waves and spectacle lenses, and determine the refractive index of a material and assess its accuracy.", covers: [wb-03, wb-12, wb-13, wb-16, wb-10, wb-11]}
   proficient:
     knowledge:
-      - {text: "I can justify why total internal reflection happens only when light moves from a higher to a lower refractive index at an angle greater than the critical angle.", covers: [wb-07]}
+      - {text: "I can justify why total internal reflection happens only when light moves from a higher to a lower refractive index at an angle of incidence greater than the critical angle.", covers: [wb-07]}
       - {text: "I can link the change in the speed of light at a boundary to the change in wavelength, with the frequency unchanged, and justify the bending of the ray.", covers: [wb-08]}
-      - {text: "I can link the size of a gap, compared with the wavelength, to how much a wave diffracts.", covers: [wb-12]}
-      - {text: "I can justify why the frequency shift of sound depends on the speed of the wave in the medium, and relate blueshift and redshift to the motion of a source.", covers: [wb-19]}
+      - {text: "I can predict how much a wave diffracts in an unfamiliar situation, such as sound or radio waves around a building compared with light, by comparing the gap or obstacle with the wavelength.", covers: [wb-12]}
+      - {text: "I can justify why the frequency shift of sound depends on the speed of the wave in the medium, and predict whether a moving source or a moving observer at the same speed gives the bigger shift.", covers: [wb-19]}
     application:
       - {text: "I can rearrange Snell's law and the critical angle relationship to find an unknown refractive index, angle or speed, and check that the answer is reasonable.", covers: [wb-06, wb-07]}
-      - {text: "I can determine the refractive index of a material from my own measurements of angles, and assess the accuracy of the result.", covers: [wb-10]}
+      - {text: "I can determine the refractive index from the gradient of a graph of sin θ_1 against sin θ_2 from my own measurements, and justify an improvement to the method.", covers: [wb-10]}
       - {text: "I can analyse how the lenses in spectacles bend light to help short-sight or long-sight, using ray diagrams from my investigation.", covers: [wb-11]}
-      - {text: "I can analyse the frequencies and wavelengths of standing waves on a string, and use superposition to predict where interference gives maxima and minima.", covers: [wb-15, wb-18]}
+      - {text: "I can analyse the frequencies and wavelengths of standing waves on a string, and use superposition to predict where interference gives maxima and minima on a diagram of overlapping wavefronts.", covers: [wb-15, wb-18]}
   mastery:
     knowledge:
       - {text: "I can evaluate how well the ray model and the wave model of light each explain reflection, refraction and diffraction.", covers: []}
-      - {text: "I can propose how refraction can solve a practical problem, such as in an optical fibre or a lens, and justify the design.", covers: []}
+      - {text: "I can propose how refraction or total internal reflection can solve a practical problem, such as guiding light in an optical fibre or focusing it with a lens, and justify the design.", covers: []}
       - {text: "I can distinguish a standing wave from a travelling wave, and explain why a standing wave carries no net energy along the string.", covers: [wb-17]}
       - {text: "I can evaluate the limits of the frequency shift formula for sound, for example when the source moves at or above the speed of the wave.", covers: [wb-20]}
     application:
@@ -61,6 +61,6 @@ levels:
       - {text: "I can derive the Doppler shift for a moving source from the bunching of its wavefronts.", covers: []}
       - {text: "I can explain how an evanescent wave forms at a boundary during total internal reflection.", covers: []}
     application:
-      - {text: "I can use the Fresnel equations to find how much light is reflected and how much is transmitted at a boundary.", covers: []}
+      - {text: "I can use the Fresnel equations to find how much light is reflected and how much is transmitted at a boundary at normal incidence.", covers: []}
       - {text: "I can model the superposition of two waves of different frequency in a spreadsheet and identify the beats.", covers: []}
       - {text: "I can quantify the uncertainty in a refractive index found from my measured angles.", covers: []}

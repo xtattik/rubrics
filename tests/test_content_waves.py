@@ -24,5 +24,5 @@ def test_each_waves_sheet_has_no_errors_or_warnings(name, syllabus):
 def test_no_bullet_in_a_waves_sheet_names_a_specific_people_or_place(name, syllabus):
     sheet = model.load_sheet(RUBRICS / 'content' / 'physics-11' / f'{name}.yaml', syllabus)
     text = ' '.join(b.text for bullets in sheet.cells.values() for b in bullets)
-    for specific in ('Wurundjeri', 'Mount William', 'Torres Strait Islander Peoples of'):
+    for specific in ('Wurundjeri', 'Mount William', 'Mabuiag', 'Torres Strait Islander Peoples of'):
         assert specific not in text
