@@ -1,0 +1,61 @@
+# Fundamentals of mechanics (PY-11-01): Motion on inclined planes. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: motion-on-inclined-planes
+practicals: "Conduct a laboratory experiment to analyse the relationship between the angle of an inclined plane and the acceleration of an object."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the forces on an object on a slope: weight, normal force and friction.", covers: [ip-02]}
+      - {text: "I can recall that the normal force acts at right angles to the surface.", covers: [ip-01]}
+      - {text: "I can state that an object slides more easily down a steeper slope.", covers: []}
+    application:
+      - {text: "I can draw a slope and label the weight, normal force and friction with arrows.", covers: [ip-02]}
+      - {text: "I can measure the angle of a slope with a protractor.", covers: []}
+      - {text: "I can follow the steps to time an object sliding or rolling down a slope.", covers: [ip-07]}
+  developing:
+    knowledge:
+      - {text: "I can describe the direction of each force on an object on an inclined plane, using the surface as the reference.", covers: [ip-02]}
+      - {text: "I can describe how the weight has a part that pulls the object down the slope and a part that presses it into the slope.", covers: [ip-03]}
+      - {text: "I can describe an example of how Aboriginal and Torres Strait Islander Peoples used a slope to help move a heavy object.", covers: [ip-06]}
+    application:
+      - {text: "I can draw a free-body diagram for an object on a slope, with each force labelled.", covers: [ip-02]}
+      - {text: "I can calculate the weight of an object, W = mg, and find the components of the weight for a given angle, with help.", covers: [ip-03]}
+      - {text: "I can carry out a given experiment with different angles and record the angle and the acceleration or time in a table.", covers: [ip-07]}
+  competent:
+    knowledge:
+      - {text: "I can explain why the normal force on a slope is smaller than the weight, and why it is mg cos θ when no other force acts perpendicular to the surface.", covers: [ip-01]}
+      - {text: "I can explain why the weight is resolved into components parallel and perpendicular to the plane, and what each component does.", covers: [ip-03]}
+      - {text: "I can explain why an object accelerates down a slope only when the parallel component of its weight is larger than the maximum friction.", covers: [ip-05]}
+      - {text: "I can explain, using an example such as Mount William Quarry, why a slope helps to move heavy stone, and that this is a scientific explanation of what archaeologists observed, not proof of what people intended.", covers: [ip-06]}
+    application:
+      - {text: "I can construct a free-body diagram for an object on an incline that shows the gravitational, normal, frictional and net forces.", covers: [ip-02]}
+      - {text: "I can resolve the weight into components using F_⊥ = mg cos θ and F_∥ = mg sin θ, and determine the normal force.", covers: [ip-01, ip-03]}
+      - {text: "I can solve problems with objects moving at constant velocity and objects accelerating on an incline, showing formula, substitution, units and direction.", covers: [ip-05]}
+      - {text: "I can conduct an experiment to analyse how the angle of an incline affects acceleration, and graph the results.", covers: [ip-07]}
+  proficient:
+    knowledge:
+      - {text: "I can link the forces on a slope to the acceleration, and justify why the mass cancels in a = g sin θ − μg cos θ.", covers: [ip-04]}
+      - {text: "I can predict how the acceleration changes with angle, with the coefficient of friction and with mass, and justify each prediction.", covers: [ip-04, ip-07]}
+      - {text: "I can justify why the normal force changes with the angle, and why friction depends on it.", covers: [ip-01]}
+    application:
+      - {text: "I can derive a = g sin θ − μg cos θ for an object sliding down a slope with friction, using Newton's second law parallel to the plane.", covers: [ip-04]}
+      - {text: "I can rearrange for the unknown before substituting, for example to find the coefficient of friction from the acceleration or from the angle at which an object slides at constant velocity.", covers: [ip-05]}
+      - {text: "I can analyse my data by plotting acceleration against sin θ and comparing the gradient with theory.", covers: [ip-07]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the assumptions in a model of an incline, such as a uniform surface, a constant coefficient of friction and negligible air resistance, and say how a real slope would differ.", covers: []}
+      - {text: "I can explain the angle at which an object just begins to slide, and propose how to change a system to hold or move a load.", covers: [ip-05]}
+      - {text: "I can distinguish the conditions for constant velocity from the conditions for acceleration on a slope, and show how each appears in the equation.", covers: [ip-05]}
+    application:
+      - {text: "I can solve a complex incline problem, such as connected objects or an applied force up the slope, by planning the solution path and checking the limits.", covers: [ip-05]}
+      - {text: "I can evaluate the reliability of my experiment, separating random and systematic error such as angle measurement and surface friction, and refine the method.", covers: [ip-07]}
+      - {text: "I can design a solution to a practical problem, such as the best angle for a ramp or the force needed to move a load up it, and justify it.", covers: []}
+  extending:
+    knowledge:
+      - {text: "I can derive the acceleration on an incline from the equations of motion in a rotated coordinate system.", covers: []}
+      - {text: "I can explain why a rolling object accelerates differently from a sliding one, using rotational inertia.", covers: []}
+      - {text: "I can explain where a simple friction model breaks down, for example at high speed or on a soft surface.", covers: []}
+    application:
+      - {text: "I can model sliding with friction that changes with speed, using a spreadsheet or code, and compare it with an experiment.", covers: []}
+      - {text: "I can quantify the uncertainty in a measured coefficient of friction from my angle and acceleration data.", covers: []}
+      - {text: "I can analyse a cylinder or sphere rolling down an incline and compare it with sliding.", covers: []}

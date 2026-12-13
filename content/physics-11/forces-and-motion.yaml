@@ -1,0 +1,63 @@
+# Fundamentals of mechanics (PY-11-01): Forces and motion. Written to rubrics/LANGUAGE-GUIDE.md (grown from the approved sample).
+sheet: forces-and-motion
+practicals: "Conduct a scientific investigation to illustrate the relationship between force, mass and acceleration."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name common forces such as weight, friction, normal force and tension.", covers: []}
+      - {text: "I can state Newton's three laws in simple words.", covers: []}
+      - {text: "I can recall that force is measured in newtons.", covers: []}
+    application:
+      - {text: "I can draw a simple diagram with an arrow for each force on an object.", covers: [fm-02]}
+      - {text: "I can substitute numbers into F = ma, with help.", covers: [fm-07]}
+      - {text: "I can outline a method to test how force affects motion.", covers: [fm-05]}
+  developing:
+    knowledge:
+      - {text: "I can describe what each of Newton's three laws says and give an everyday example of each.", covers: [fm-08]}
+      - {text: "I can identify the forces on an object and which way each one acts.", covers: [fm-02]}
+      - {text: "I can identify balanced and unbalanced forces.", covers: []}
+    application:
+      - {text: "I can draw a labelled free-body diagram for one object.", covers: [fm-02]}
+      - {text: "I can calculate force, mass or acceleration in a one-step problem, with units.", covers: [fm-07]}
+      - {text: "I can follow a given method safely, identify a risk and record data in a table.", covers: [fm-05]}
+  competent:
+    knowledge:
+      - {text: "I can explain how net force, mass and acceleration are related using F = ma.", covers: [fm-07]}
+      - {text: "I can explain why an object at rest, or moving at constant velocity, has zero net force, using Newton's first law.", covers: [fm-03, fm-04]}
+      - {text: "I can describe a pair of forces from Newton's third law and explain why the two forces do not cancel.", covers: [fm-08]}
+      - {text: "I can compare static and kinetic friction.", covers: [fm-10]}
+    application:
+      - {text: "I can resolve a force into perpendicular components using F_x = F cos θ and F_y = F sin θ, and use free-body diagrams and vector analysis to find the net force.", covers: [fm-01, fm-02]}
+      - {text: "I can solve multi-step problems with F_net = ma, f_s,max = μ_sN and f_k = μ_kN, showing formula, substitution, units and direction.", covers: [fm-07, fm-11]}
+      - {text: "I can analyse the forces on an object moving at constant velocity and on an accelerating object, including friction and applied forces.", covers: [fm-04, fm-06]}
+      - {text: "I can conduct an investigation of force, mass and acceleration, controlling variables and evaluating risks, then graph my data and describe the relationship.", covers: [fm-05]}
+  proficient:
+    knowledge:
+      - {text: "I can explain motion in unfamiliar situations, such as lifts or connected objects, by linking the forces to the acceleration step by step.", covers: [fm-06, fm-09]}
+      - {text: "I can use F = ma and f = μN to predict what happens when one quantity changes.", covers: [fm-11]}
+      - {text: "I can justify whether two forces are a third-law pair or balanced forces.", covers: [fm-08]}
+    application:
+      - {text: "I can rearrange before substituting and resolve forces into perpendicular components in unfamiliar problems.", covers: [fm-01, fm-07]}
+      - {text: "I can analyse connected bodies, in contact or linked by ropes, with a free-body diagram for each object and Newton's laws applied to each.", covers: [fm-09]}
+      - {text: "I can solve a variety of static and dynamic real-world problems by choosing which of Newton's laws applies and why.", covers: [fm-12]}
+      - {text: "I can determine acceleration from the gradient of a best-fit line and compare it with theory, and change my method when results show a problem.", covers: [fm-05]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the free-body diagram and assumptions behind a complex model, such as a massless rope or a frictionless pulley, and say how they affect the prediction.", covers: []}
+      - {text: "I can explain the effect of changing several variables at once.", covers: []}
+      - {text: "I can propose a change to a system to reach a required acceleration or tension.", covers: []}
+    application:
+      - {text: "I can solve a complex, multi-step problem, such as a lift with friction and a pulley, by planning the solution path and checking it against the physics.", covers: [fm-12]}
+      - {text: "I can judge the reliability of my results, separating random and systematic error.", covers: []}
+      - {text: "I can use my data to make and test predictions and explain where and why they differ.", covers: []}
+      - {text: "I can communicate my working succinctly, with labelled diagrams.", covers: []}
+  extending:
+    knowledge:
+      - {text: "I can explain why Newton's laws apply in inertial frames and what extra effects appear in an accelerating frame.", covers: []}
+      - {text: "I can explain terminal velocity from a force that depends on speed.", covers: []}
+      - {text: "I can relate F = ma to F = Δp/Δt.", covers: []}
+    application:
+      - {text: "I can quantify the uncertainty in my result and show how it carries through the calculation.", covers: []}
+      - {text: "I can build a spreadsheet or program that predicts motion and test it against data.", covers: []}
+      - {text: "I can design an extended investigation of Newton's second law across a wide range of values.", covers: []}

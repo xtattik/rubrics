@@ -17,7 +17,7 @@ ANCHORS = {
     'quantities-of-motion': ['scalar', 'vector', 'displacement', 'components', 'instantaneous', 'average velocity', 'two dimensions'],
     'motion-relationships': ['gradient', 'area', 'v = u + at', 's = ut', 'v² = u² + 2as', 'relative velocity', 'acceleration due to gravity', 'best-fit'],
     'forces-and-motion': ['free-body diagram', 'net force', 'newton', 'f = ma', 'friction', 'normal force', 'components', 'third law'],
-    'motion-on-inclined-planes': ['inclined plane', 'component', 'normal force', 'friction', 'angle', 'gravity'],
+    'motion-on-inclined-planes': ['inclined plane', 'component', 'normal force', 'friction', 'angle', 'gravitational'],
     'momentum-and-energy': ['momentum', 'impulse', 'kinetic energy', 'conservation', 'elastic', 'work', 'potential energy'],
 }
 # Sections whose syllabus content names a required practical (checked from the syllabus text).
@@ -37,7 +37,7 @@ def all_text(sheet):
 
 
 def test_the_five_mechanics_files_exist_as_they_are_written():
-    expected = {'quantities-of-motion', 'motion-relationships'}
+    expected = {'quantities-of-motion', 'motion-relationships', 'forces-and-motion', 'motion-on-inclined-planes'}
     assert expected <= {p.stem for p in files()}
 
 
