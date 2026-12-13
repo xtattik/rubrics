@@ -65,3 +65,13 @@ def write_yaml(path, data):
 
 def deep(data):
     return copy.deepcopy(data)
+
+
+def make_project(root, topic=None, skills=None, title='Fixture Rubrics'):
+    """Write a tiny syllabus, a skills file and one topic file under `root`; return the workbook definition."""
+    (root / 'syllabus').mkdir(parents=True, exist_ok=True)
+    (root / 'content').mkdir(parents=True, exist_ok=True)
+    write_yaml(root / 'syllabus' / 'fx.yaml', SYLLABUS)
+    write_yaml(root / 'content' / 'ws.yaml', {'skills': skills or [skill_sheet('skill-a'), skill_sheet('skill-b', ('ws2-01',))]})
+    write_yaml(root / 'content' / 'sec.yaml', topic or topic_sheet())
+    return {'title': title, 'syllabus': 'fx', 'skills': 'content/ws.yaml', 'topics': ['content/sec.yaml']}
