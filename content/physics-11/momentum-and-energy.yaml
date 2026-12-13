@@ -1,0 +1,64 @@
+# Fundamentals of mechanics (PY-11-01): Momentum and energy. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: momentum-and-energy
+practicals: "Conduct a practical investigation to analyse the conservation of momentum in collisions."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name forms of energy, such as kinetic, gravitational potential and thermal, and give the joule as the unit of energy.", covers: []}
+      - {text: "I can recall that work is done when a force moves an object, and that work is measured in joules.", covers: [me-03]}
+      - {text: "I can state that momentum is mass times velocity and that it is a vector.", covers: [me-11]}
+    application:
+      - {text: "I can calculate kinetic energy or momentum by substituting into a formula, with help.", covers: [me-05, me-11]}
+      - {text: "I can identify whether an object has more gravitational potential energy or more kinetic energy by looking at its height and its speed.", covers: [me-04]}
+      - {text: "I can follow the steps to record the speeds of two objects before and after they collide.", covers: [me-14]}
+  developing:
+    knowledge:
+      - {text: "I can describe energy changing form, such as gravitational potential energy becoming kinetic energy as an object falls.", covers: [me-07]}
+      - {text: "I can state the condition for conservation of mechanical energy: only conservative forces do work on the system.", covers: [me-02]}
+      - {text: "I can state the condition for conservation of momentum: no net external force acts on the system.", covers: [me-08]}
+      - {text: "I can describe an elastic collision as one that keeps kinetic energy and an inelastic collision as one that does not, and give an example of each.", covers: [me-10]}
+    application:
+      - {text: "I can calculate kinetic energy, K = ½mv², with the correct unit.", covers: [me-05]}
+      - {text: "I can calculate a change in gravitational potential energy, ΔU = mgΔh.", covers: [me-04]}
+      - {text: "I can calculate momentum, p = mv, and the work done by a force acting in the direction of motion.", covers: [me-11, me-03]}
+      - {text: "I can carry out a given collision experiment and record the masses and speeds in a table.", covers: [me-14]}
+  competent:
+    knowledge:
+      - {text: "I can compare conservative forces, such as gravity, with non-conservative forces, such as friction, in terms of the path taken and the energy transferred.", covers: [me-01]}
+      - {text: "I can explain why the work done on an object equals its change in kinetic energy, and why the angle between the force and the displacement matters.", covers: [me-03]}
+      - {text: "I can explain why momentum is conserved in a collision, using Newton's third law and equal and opposite impulses.", covers: [me-09]}
+      - {text: "I can classify a collision as elastic or inelastic and explain what happens to the kinetic energy.", covers: [me-10]}
+    application:
+      - {text: "I can solve problems using W = Fs cos θ, K = ½mv², ΔU = mgΔh and W_net = ΔK, showing formula, substitution and units.", covers: [me-03, me-04, me-05, me-06]}
+      - {text: "I can apply conservation of mechanical energy and W = −ΔU to find a speed, a height or the work done, identifying the forces that do the work.", covers: [me-06, me-07]}
+      - {text: "I can solve problems using p = mv, Δp = F_netΔt and conservation of momentum, Σmv_before = Σmv_after, with the direction of each velocity.", covers: [me-11, me-12]}
+      - {text: "I can conduct a practical investigation of collisions, measure the momentum before and after, and compare the totals.", covers: [me-14]}
+  proficient:
+    knowledge:
+      - {text: "I can link work, kinetic energy, potential energy and thermal energy to track where the energy goes when a system changes, and justify each transfer.", covers: [me-07, me-06]}
+      - {text: "I can justify whether energy, momentum or both are conserved in a situation such as an explosion, a bouncing ball or a car crash.", covers: [me-02, me-08]}
+      - {text: "I can link impulse, force and time to explain why a longer collision time reduces the force, as in a crumple zone or an air bag.", covers: [me-11]}
+    application:
+      - {text: "I can calculate and compare the total kinetic energy before and after a collision to classify it as elastic or inelastic, and solve elastic collisions using conservation of both momentum and kinetic energy.", covers: [me-10, me-12, me-13]}
+      - {text: "I can analyse energy transformations, including friction, and calculate the work done on an object moving in a gravitational field, using an energy bar chart to track each form.", covers: [me-07]}
+      - {text: "I can rearrange the equations to solve multi-step problems that combine energy and momentum, such as a ballistic pendulum or a block sliding after a collision.", covers: [me-12]}
+      - {text: "I can analyse my collision data to show whether momentum is conserved within experimental error, using percentage difference.", covers: [me-14]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the assumptions in a conservation model, such as a closed system and negligible friction, and say how a real situation differs.", covers: []}
+      - {text: "I can distinguish between conservation of momentum, which holds in any isolated system, and conservation of kinetic energy, which holds only in elastic collisions.", covers: []}
+      - {text: "I can propose a design that changes the force or the energy transfer in a collision, such as safety equipment, and justify it.", covers: []}
+    application:
+      - {text: "I can plan a solution path for a complex problem that links several energy and momentum steps, such as a collision followed by a slide against friction, and check each step.", covers: []}
+      - {text: "I can evaluate the reliability of my collision experiment, separating random and systematic error such as friction and timing, and refine the method.", covers: []}
+      - {text: "I can design a safety or sports solution, such as a crumple zone or a catching glove, and use impulse and energy calculations to justify it.", covers: []}
+  extending:
+    knowledge:
+      - {text: "I can derive the work–energy theorem from Newton's second law, and show that conservation of momentum follows from Newton's third law.", covers: []}
+      - {text: "I can explain how the centre of mass of a system moves under an external force, and why internal forces do not change it.", covers: []}
+      - {text: "I can relate the work done by a variable force to the area under a force–displacement graph and to an integral.", covers: []}
+    application:
+      - {text: "I can use calculus to find the work done by a variable force and the impulse from a force that changes with time.", covers: []}
+      - {text: "I can analyse a collision in the centre-of-mass frame and use it to check my solution.", covers: []}
+      - {text: "I can quantify the uncertainty in the total momentum and total kinetic energy after a collision, and test whether they are conserved.", covers: []}

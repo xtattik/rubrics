@@ -37,7 +37,7 @@ def all_text(sheet):
 
 
 def test_the_five_mechanics_files_exist_as_they_are_written():
-    expected = {'quantities-of-motion', 'motion-relationships', 'forces-and-motion', 'motion-on-inclined-planes'}
+    expected = {'quantities-of-motion', 'motion-relationships', 'forces-and-motion', 'motion-on-inclined-planes', 'momentum-and-energy'}
     assert expected <= {p.stem for p in files()}
 
 
