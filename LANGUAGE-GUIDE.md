@@ -52,7 +52,7 @@ A student below Emerging has no tick yet. That is not a level. **Competent is th
 | Competent | The process step **on my own, in a familiar task**, as the syllabus words it | I can develop… construct… apply… evaluate… |
 | Proficient | **On my own, with refinement**: choosing between options and improving my work from feedback or testing | I can refine… justify my choice of… modify… |
 | Mastery | **In an unfamiliar project**, planning my own approach and judging trade-offs | I can plan… design… evaluate trade-offs… |
-| Beyond Stage 5 | **Senior practice**: industry-standard documentation, testing against published standards, justified trade-offs between competing specifications | I can specify… validate… document to a standard… |
+| Beyond Stage 5 | **Senior practice**: industry-standard documentation, testing against published standards, trade-offs quantified and weighted with figures | I can specify… validate… document to a standard… |
 
 ## 4. The Competent anchor
 
@@ -70,7 +70,7 @@ Beyond Stage 5 describes work past the Stage 5 course that a very able Year 10 s
 
 - documenting work to an industry or published standard;
 - testing a product against a published standard or regulation;
-- making justified trade-offs between competing specifications;
+- quantifying and weighting trade-offs with figures, such as cost, time, material or energy (judging a trade-off between two named factors in an unfamiliar project is Mastery);
 - quantifying performance (cost, time, materials, energy) to support a decision;
 - critiquing a design process the way a professional reviewer would.
 

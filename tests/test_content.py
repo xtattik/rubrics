@@ -110,3 +110,34 @@ def test_pdf_lists_every_written_sheet():
     order = [s['id'] for s in SYLLABUS['sections']]
     written = [f'content/dit-5/{p.stem}.yaml' for p in sorted(files(), key=lambda p: order.index(p.stem))]
     assert listed == written
+
+
+# Syllabus wording that must appear in the Competent column itself (the anchor rule), beyond the covers tags.
+COMPETENT_TERMS = {
+    'evl': ['quality', 'develop specifications', 'conduct research', 'sustainable design strategies', 'most appropriate idea',
+            'justify the effectiveness'],
+    'wor-responsibilities': ['cultural considerations', 'quality', 'location'],
+}
+
+
+@pytest.mark.parametrize('path', files(), ids=lambda p: p.stem)
+def test_competent_uses_the_full_syllabus_terms(path):
+    sheet = load(path)
+    text = ' '.join(b.text for row in ROWS for b in sheet.cells[('competent', row)]).lower()
+    assert [t for t in COMPETENT_TERMS.get(path.stem, []) if t not in text] == []
+
+
+@pytest.mark.parametrize('path', files(), ids=lambda p: p.stem)
+def test_mastery_trade_offs_are_in_unfamiliar_contexts(path):
+    """Guide §3: judging trade-offs is Mastery only in an unfamiliar project; quantified trade-offs are Beyond Stage 5."""
+    sheet = load(path)
+    loose = [b.text for row in ROWS for b in sheet.cells[('mastery', row)] if 'trade-off' in b.text.lower() and 'unfamiliar' not in b.text.lower()]
+    assert loose == []
+
+
+@pytest.mark.parametrize('path', files(), ids=lambda p: p.stem)
+def test_hierarchy_of_controls_only_beyond_stage_5(path):
+    """Not a syllabus term, and an A or B never needs work beyond the syllabus."""
+    sheet = load(path)
+    early = [b.text for level in LEVELS[:-1] for row in ROWS for b in sheet.cells[(level, row)] if 'hierarchy of controls' in b.text.lower()]
+    assert early == []
