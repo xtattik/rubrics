@@ -14,7 +14,7 @@ verbs:
     emerging: [name, state, recall, recognise, identify, label, list, match, give, define, find, tell, point, sort]
     developing: [describe, outline, identify, define, state, recognise, give, summarise, sketch, distinguish, classify, relate, match, sort, name, recall]
     competent: [explain, compare, classify, describe, relate, distinguish, interpret, predict, illustrate, connect, link, summarise, identify, outline]
-    proficient: [justify, link, apply, relate, analyse, predict, interpret, compare, connect, explain, integrate, contrast, illustrate, use, examine, derive]
+    proficient: [justify, link, apply, relate, analyse, predict, interpret, compare, connect, explain, integrate, contrast, illustrate, use, examine]
     mastery: [evaluate, propose, distinguish, justify, analyse, critique, assess, synthesise, integrate, judge, discuss, argue, apply, predict, explain, link, examine]
     extending: [derive, show, extend, prove, generalise, critique, evaluate, model, explain, analyse, connect, justify, relate]
   application:
