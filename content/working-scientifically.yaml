@@ -350,7 +350,7 @@ skills:
         application:
           - {text: "I can apply scientific principles to a real-world application or problem and set out my steps clearly.", covers: [ws6-01]}
           - {text: "I can use modelling and cause-and-effect relationships, including mathematical models, to make predictions, explain phenomena and solve problems.", covers: [ws6-02]}
-          - {text: "I can evaluate my investigation against new evidence and modify it.", covers: [ws6-03]}
+          - {text: "I can change my investigation in response to new evidence and say what I changed.", covers: [ws6-03]}
           - {text: "I can test a prediction from a model against evidence and say whether the model is supported.", covers: [ws6-04]}
       proficient:
         knowledge:

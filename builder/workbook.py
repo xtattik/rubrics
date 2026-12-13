@@ -5,6 +5,7 @@ from pathlib import Path
 import yaml
 from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
+from openpyxl.worksheet.pagebreak import Break
 from openpyxl.worksheet.properties import PageSetupProperties
 
 from builder import checks, front, model
@@ -12,9 +13,9 @@ from builder.style import BORDER, DOT, INK, LEVEL_FILLS
 from builder.model import LEVELS, ROWS, RubricError
 
 ROW_LABELS = {'knowledge': 'Knowledge and understanding', 'application': 'Application'}
-LABEL_WIDTH, LEVEL_WIDTH = 22, 38
-CHARS_PER_LINE, LINE_POINTS, PAD_POINTS, MAX_HEIGHT = 42, 13.5, 8, 400
-MERGED_CHARS = 240
+LABEL_WIDTH, LEVEL_WIDTH = 20, 31
+CHARS_PER_LINE, LINE_POINTS, PAD_POINTS, MAX_HEIGHT = 34, 13.5, 8, 400
+MERGED_CHARS = 195
 BULLET = '• '
 
 
@@ -37,7 +38,7 @@ def _problems(sheet, syllabus, ladder, log):
     problems.extend(report.errors)
     for warning in report.warnings:
         log(warning)
-    if len(sheet.title) > 31 or any(ch in sheet.title for ch in '[]:*?/\\'):
+    if sheet.kind == 'topic' and (len(sheet.title) > 31 or any(ch in sheet.title for ch in '[]:*?/\\')):
         problems.append(f"sheet {sheet.id}: the tab name '{sheet.title}' is longer than 31 characters or has a character Excel does not allow")
     for level in LEVELS:
         for row in ROWS:
@@ -107,7 +108,9 @@ def _page_setup(ws, title_rows, freeze):
     ws.print_title_rows = title_rows
     ws.oddHeader.center.text = ws.title
     ws.page_margins.left = ws.page_margins.right = 0.4
-    ws.page_margins.top = ws.page_margins.bottom = 0.6
+    ws.page_margins.top = 0.8
+    ws.page_margins.bottom = 0.6
+    ws.page_margins.header = 0.3
     ws.freeze_panes = freeze
     ws.sheet_view.zoomScale = 90
 
@@ -119,7 +122,9 @@ def add_skills_sheet(wb, skills, ladder):
                      'Physics, Chemistry and the other Stage 6 sciences.', italic=True)
     _header_rows(ws, 3, ladder)
     row = 5
-    for skill in skills:
+    for index, skill in enumerate(skills):
+        if index:
+            ws.row_breaks.append(Break(id=row - 1))   # each skill starts a fresh page, so a skill is never split
         _text_row(ws, row, f'{skill.outcome}{DOT}{skill.title}: a student {skill.statement}', size=11, bold=True, fill='E7E6E6')
         _body_rows(ws, row + 1, skill)
         row += 3

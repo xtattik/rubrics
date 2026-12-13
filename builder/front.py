@@ -4,6 +4,7 @@ from pathlib import Path
 
 import yaml
 from openpyxl.styles import Alignment, Font, PatternFill
+from openpyxl.worksheet.pagebreak import Break
 from openpyxl.worksheet.properties import PageSetupProperties
 
 from builder.model import LEVELS, RubricError
@@ -58,7 +59,9 @@ def _page(ws, widths):
     ws.sheet_properties.pageSetUpPr = PageSetupProperties(fitToPage=True)
     ws.oddHeader.center.text = ws.title
     ws.page_margins.left = ws.page_margins.right = 0.4
-    ws.page_margins.top = ws.page_margins.bottom = 0.6
+    ws.page_margins.top = 0.8
+    ws.page_margins.bottom = 0.6
+    ws.page_margins.header = 0.3
     ws.sheet_view.zoomScale = 90
 
 
@@ -134,6 +137,8 @@ def add_language_guide(wb, data, ladder):
     for name, heading, second in (('knowledge', 'Knowledge and understanding: what changes at each level', 'The thinking move'),
                                   ('application', 'Application: what changes at each level', 'What I can do')):
         row += 1
+        if name == 'knowledge':
+            ws.row_breaks.append(Break(id=row - 1))   # the two ladder tables start on a fresh page so neither is split
         _merged(ws, row, heading, 3, 156, size=12, bold=True)
         _table_header(ws, row + 1, ['Level', second, 'Typical stems'], widths)
         row += 2

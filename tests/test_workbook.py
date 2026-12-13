@@ -88,8 +88,9 @@ def test_level_headers_use_the_level_colours_and_always_say_the_level_in_text(tm
 
 def test_column_widths(tmp_path):
     ws = built(tmp_path)[0]['Sec']
-    assert ws.column_dimensions['A'].width == 22
-    assert all(ws.column_dimensions[c].width == 38 for c in 'BCDEFG')
+    assert ws.column_dimensions['A'].width == workbook.LABEL_WIDTH
+    assert all(ws.column_dimensions[c].width == workbook.LEVEL_WIDTH for c in 'BCDEFG')
+    assert workbook.LABEL_WIDTH + 6 * workbook.LEVEL_WIDTH <= 210   # narrow enough to print at a readable size
 
 
 def test_row_heights_fit_the_wrapped_text(tmp_path):
@@ -97,7 +98,7 @@ def test_row_heights_fit_the_wrapped_text(tmp_path):
     for row in (7, 8):
         longest = 0
         for col in range(2, 8):
-            lines = sum(math.ceil((len(line) + 2) / 42) for line in ws.cell(row, col).value.split('\n'))
+            lines = sum(math.ceil((len(line) + 2) / workbook.CHARS_PER_LINE) for line in ws.cell(row, col).value.split('\n'))
             longest = max(longest, lines)
         assert ws.row_dimensions[row].height == pytest.approx(longest * 13.5 + 8)
         assert ws.row_dimensions[row].height <= 400
@@ -181,3 +182,25 @@ def test_the_command_line_reports_errors_without_a_traceback(tmp_path, capsys):
 def test_the_command_line_names_a_missing_definition(tmp_path, capsys):
     assert build.main(['nope'], root=tmp_path) == 1
     assert 'nope' in capsys.readouterr().err
+
+
+def test_a_long_skill_title_is_fine_because_skills_share_one_tab(tmp_path):
+    root, out = tmp_path / 'proj', tmp_path / 'out'
+    definition = make_project(root)
+    path = root / 'syllabus' / 'fx.yaml'
+    path.write_text(path.read_text(encoding='utf-8').replace('title: Skill A', 'title: Planning scientific investigations in a long title'), encoding='utf-8')
+    built_path = workbook.build_workbook(definition, root, out, log=lambda m: None)
+    assert load_workbook(built_path).sheetnames == ['Working scientifically', 'Sec']
+
+
+def test_each_working_scientifically_skill_after_the_first_starts_a_new_page(tmp_path):
+    ws = built(tmp_path)[0]['Working scientifically']
+    blocks = [r for r in range(5, ws.max_row + 1) if str(ws.cell(r, 1).value).startswith('PY-11WS')]
+    breaks = {b.id for b in ws.row_breaks.brk}
+    assert len(blocks) == 2 and blocks[0] - 1 not in breaks and blocks[1] - 1 in breaks
+
+
+def test_the_top_margin_leaves_room_for_the_page_header(tmp_path):
+    wb = built(tmp_path)[0]
+    for name in ('Sec', 'Working scientifically'):
+        assert wb[name].page_margins.top >= 0.75 and wb[name].page_margins.header <= 0.35

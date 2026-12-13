@@ -12,6 +12,7 @@ readme:
         Open the sheet for your topic. Read across the Knowledge and understanding row, then the Application row, from left to right. Every
         statement starts with "I can". The level where most of the statements are true for you is where you are now. Then read the column
         to the right: those statements are your next steps. Choose one or two and aim at them in your next task. A tick on a rubric is not a mark.
+        Formulas are written in plain text: F_x means F with a small x below it, and Δ means "change in".
     - heading: The six levels
       text: >-
         Emerging (E), Developing (D), Competent (C), Proficient (B), Mastery (A) and Extending (A+). Competent is the middle of the rubric and

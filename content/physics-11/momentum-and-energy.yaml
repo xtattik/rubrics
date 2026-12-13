@@ -26,7 +26,7 @@ levels:
   competent:
     knowledge:
       - {text: "I can compare conservative forces, such as gravity, with non-conservative forces, such as friction, in terms of the path taken and the energy transferred.", covers: [me-01]}
-      - {text: "I can explain why the work done on an object equals its change in kinetic energy, and why the angle between the force and the displacement matters.", covers: [me-03]}
+      - {text: "I can explain why the net work done on an object equals its change in kinetic energy, and why the angle between the force and the displacement matters.", covers: [me-03]}
       - {text: "I can explain why momentum is conserved in a collision, using Newton's third law and equal and opposite impulses.", covers: [me-09]}
       - {text: "I can classify a collision as elastic or inelastic and explain what happens to the kinetic energy.", covers: [me-10]}
     application:

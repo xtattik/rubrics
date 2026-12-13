@@ -41,7 +41,7 @@ def test_read_me_has_the_title_and_every_paragraph(tmp_path):
 
 def test_read_me_covers_the_points_a_student_needs():
     text = ' '.join(p['text'] for p in yaml.safe_load(FRONT.read_text(encoding='utf-8'))['readme']['paragraphs'])
-    for needle in ['I can', 'next', 'Competent', 'Band 4', '60%', '40%', 'Year 12', 'not NESA', 'Extending', 'whole course']:
+    for needle in ['I can', 'next', 'Competent', 'Band 4', '60%', '40%', 'Year 12', 'not NESA', 'Extending', 'whole course', 'F_x']:
         assert needle in text, needle
 
 
@@ -102,6 +102,7 @@ def test_front_sheets_print_landscape_a4_one_page_wide(tmp_path):
         ws = wb[name]
         assert ws.page_setup.orientation == 'landscape' and ws.page_setup.paperSize == 9
         assert (ws.page_setup.fitToWidth, ws.page_setup.fitToHeight) == (1, 0)
+        assert ws.page_margins.top >= 0.75 and ws.page_margins.header <= 0.35
         assert all(ws.row_dimensions[r].height and ws.row_dimensions[r].height < 400 for r in range(1, ws.max_row + 1) if ws.cell(r, 1).value)
 
 
@@ -124,3 +125,11 @@ def test_a_broken_front_file_is_a_named_error(tmp_path, mutate, expected):
     path = write_yaml(tmp_path / 'front.yaml', data)
     with pytest.raises(model.RubricError, match=expected):
         front.load_front(path)
+
+
+def test_the_language_guide_starts_each_ladder_table_on_a_fresh_page_so_a_table_is_never_split(tmp_path):
+    wb, data = built(tmp_path)
+    ws = wb['Language guide']
+    heading_rows = [r for r in range(1, ws.max_row + 1) if str(ws.cell(r, 1).value).startswith('Knowledge and understanding: what changes')]
+    breaks = {b.id for b in ws.row_breaks.brk}
+    assert heading_rows and heading_rows[0] - 1 in breaks
