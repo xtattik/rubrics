@@ -9,14 +9,14 @@ levels:
       - {text: "I can name the symbols for a cell, a switch, a lamp, a resistor, an ammeter and a voltmeter.", covers: [ec-14]}
       - {text: "I can state that a series circuit has one path for current and a parallel circuit has more than one.", covers: [ec-13]}
     application:
-      - {text: "I can follow instructions to build a simple circuit and record the readings on an ammeter and a voltmeter.", covers: [ec-08, ec-22]}
+      - {text: "I can follow instructions to build a simple circuit and record the readings on an ammeter and a voltmeter.", covers: [ec-08]}
       - {text: "I can draw a simple series circuit using circuit symbols, with help.", covers: [ec-14]}
       - {text: "I can use a given equation, such as V = IR, to find an answer when I am told the steps.", covers: [ec-07]}
   developing:
     knowledge:
-      - {text: "I can describe current as a flow of charge, and conventional current as flowing from the positive to the negative terminal, opposite to the flow of electrons.", covers: [ec-02]}
+      - {text: "I can describe current as a flow of charge, and conventional current as flowing from the positive to the negative terminal, opposite to the flow of electrons around the external circuit.", covers: [ec-02]}
       - {text: "I can describe the difference between direct current and alternating current.", covers: [ec-04]}
-      - {text: "I can describe resistance as the opposition to current, and describe power as the rate at which energy is transformed.", covers: [ec-05, ec-09]}
+      - {text: "I can describe resistance as the opposition to current, and describe how a bigger voltage drives a bigger current when the resistance is constant.", covers: [ec-05, ec-07]}
       - {text: "I can describe how an ammeter and a voltmeter are connected to a component.", covers: [ec-15]}
     application:
       - {text: "I can calculate current from charge and time using I = q/t, with the correct unit.", covers: [ec-01]}
@@ -26,24 +26,24 @@ levels:
   competent:
     knowledge:
       - {text: "I can explain why electrons flow through a metal conductor when it is connected to an external voltage, and relate this flow to conventional current.", covers: [ec-02, ec-03]}
-      - {text: "I can compare direct current and alternating current in terms of the direction of the flow and how the voltage changes with time.", covers: [ec-04]}
-      - {text: "I can explain why the resistance of a conductor depends on its material, length, cross-sectional area and temperature, using collisions between electrons and the atoms of the conductor.", covers: [ec-06]}
-      - {text: "I can compare series and parallel circuits, and explain why ammeters are connected in series and voltmeters in parallel.", covers: [ec-13, ec-15]}
+      - {text: "I can explain why the resistance of a conductor depends on its material, length, cross-sectional area and temperature, using collisions between electrons and the vibrating atoms and the number of paths available.", covers: [ec-06]}
+      - {text: "I can compare series and parallel circuits, and account for the current and the total voltage in each using conservation of charge and conservation of energy.", covers: [ec-13, ec-16, ec-17, ec-20]}
+      - {text: "I can explain why ammeters are connected in series and voltmeters in parallel to a component.", covers: [ec-15]}
     application:
       - {text: "I can analyse the relationships between voltage, current and resistance using V = IR, for circuits with constant and variable resistance.", covers: [ec-05, ec-07]}
-      - {text: "I can solve problems using P = W/Δt, P = VI and P = I²R, relating power to energy transformations and using conservation of energy to account for energy loss.", covers: [ec-09, ec-10, ec-11, ec-12]}
-      - {text: "I can solve problems for series, parallel and combination circuits, accounting for the current, the total voltage and the total resistance.", covers: [ec-14, ec-16, ec-17, ec-18, ec-19, ec-20, ec-21]}
-      - {text: "I can conduct experiments on ohmic and non-ohmic conductors and on a combination circuit, and account for variation from the calculated values.", covers: [ec-08, ec-22]}
+      - {text: "I can solve problems using P = W/Δt, P = VI and P = I²R, using conservation of energy to find the energy transformed to heat in the wires.", covers: [ec-09, ec-10, ec-11, ec-12]}
+      - {text: "I can solve problems for series, parallel and combination circuits, using the rules for total voltage, total resistance and current.", covers: [ec-14, ec-18, ec-19, ec-21]}
+      - {text: "I can conduct experiments on ohmic and non-ohmic conductors, classifying each from the shape of its voltage–current graph, and on a combination circuit, accounting for variation from the calculated values.", covers: [ec-08, ec-22]}
   proficient:
     knowledge:
-      - {text: "I can justify why current is the same at every point in a series circuit but splits in a parallel circuit, using conservation of charge.", covers: [ec-16, ec-20]}
+      - {text: "I can justify how the voltage shares between series resistors in proportion to their resistances, and how the current splits between parallel branches in inverse proportion to their resistances.", covers: [ec-17, ec-20]}
       - {text: "I can justify why adding a resistor in series increases the total resistance while adding one in parallel decreases it, using the paths available to charge.", covers: [ec-18, ec-19]}
-      - {text: "I can link the shape of a voltage–current graph to ohmic and non-ohmic behaviour, and explain how temperature changes the resistance of a lamp filament.", covers: [ec-06, ec-07, ec-08]}
-      - {text: "I can justify why a thin wire loses more energy as heat than a thick wire carrying the same current, using P = I²R.", covers: [ec-12]}
+      - {text: "I can interpret the changing gradient of a non-ohmic voltage–current graph as a changing resistance, and link it to the filament heating up.", covers: [ec-06, ec-08]}
+      - {text: "I can justify why a thin wire transforms more electrical energy into heat than a thick wire carrying the same current, using P = I²R.", covers: [ec-12]}
     application:
       - {text: "I can rearrange V = IR, P = VI and P = I²R before substituting, to solve multi-step problems.", covers: [ec-07, ec-11, ec-12]}
       - {text: "I can solve combination circuits by reducing them to an equivalent resistance in stages, then finding each current and voltage.", covers: [ec-19, ec-21]}
-      - {text: "I can analyse my data from a combination circuit, compare measured and calculated values, and explain the differences, such as meter and wire resistance.", covers: [ec-22]}
+      - {text: "I can calculate the percentage difference between measured and calculated values, and judge which source of error, such as resistor tolerance or meter resistance, matters most.", covers: [ec-22]}
   mastery:
     knowledge:
       - {text: "I can evaluate the water-flow analogy for a circuit, and say where it matches the physics and where it breaks down.", covers: [ec-03]}
@@ -51,7 +51,7 @@ levels:
       - {text: "I can justify why a real ammeter or voltmeter changes the circuit it measures, and judge when the effect matters.", covers: [ec-15]}
     application:
       - {text: "I can solve a complex circuit in an unfamiliar arrangement, with a variable resistor or a non-ohmic component, and check the answer using conservation of energy and charge.", covers: [ec-21]}
-      - {text: "I can evaluate the reliability of my circuit experiment, separating random and systematic error, and refine the method.", covers: []}
+      - {text: "I can evaluate the reliability of my circuit experiment, separating random and systematic error and allowing for effects such as heating of the resistors, and refine the method.", covers: []}
       - {text: "I can design an investigation into how length or thickness changes the resistance of a wire, and justify the variables.", covers: [ec-06]}
   extending:
     knowledge:
