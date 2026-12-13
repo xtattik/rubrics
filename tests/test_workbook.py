@@ -204,3 +204,22 @@ def test_the_top_margin_leaves_room_for_the_page_header(tmp_path):
     wb = built(tmp_path)[0]
     for name in ('Sec', 'Working scientifically'):
         assert wb[name].page_margins.top >= 0.75 and wb[name].page_margins.header <= 0.35
+
+
+def test_a_missing_skill_stops_the_build(tmp_path):
+    root, out = tmp_path / 'proj', tmp_path / 'out'
+    definition = make_project(root, skills=[skill_sheet('skill-a')])
+    with pytest.raises(model.RubricError) as caught:
+        workbook.build_workbook(definition, root, out, log=lambda m: None)
+    assert 'skill-b' in str(caught.value) and 'missing' in str(caught.value)
+    assert not out.exists() or list(out.iterdir()) == []
+
+
+def test_skills_in_the_wrong_order_or_twice_stop_the_build(tmp_path):
+    root, out = tmp_path / 'proj', tmp_path / 'out'
+    reordered = make_project(root, skills=[skill_sheet('skill-b', ('ws2-01',)), skill_sheet('skill-a')])
+    with pytest.raises(model.RubricError, match='syllabus order'):
+        workbook.build_workbook(reordered, root, out, log=lambda m: None)
+    twice = make_project(root, skills=[skill_sheet('skill-a'), skill_sheet('skill-a'), skill_sheet('skill-b', ('ws2-01',))])
+    with pytest.raises(model.RubricError, match='more than once'):
+        workbook.build_workbook(twice, root, out, log=lambda m: None)

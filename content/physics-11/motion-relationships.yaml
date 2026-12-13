@@ -10,7 +10,7 @@ levels:
       - {text: "I can recall that, when air resistance is small, objects fall with the same acceleration due to gravity, about 9.8 m s⁻² downwards.", covers: [mr-05]}
     application:
       - {text: "I can read a displacement or velocity value from a motion graph.", covers: [mr-02]}
-      - {text: "I can plot points from a table of time and displacement on a grid, with help.", covers: [mr-01]}
+      - {text: "I can complete a graph by marking points from a table of time and displacement, with help.", covers: [mr-01]}
       - {text: "I can follow the steps to time an object falling or rolling a measured distance.", covers: [mr-05]}
   developing:
     knowledge:

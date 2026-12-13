@@ -263,8 +263,8 @@ skills:
           - {text: "I can state common prefixes, such as kilo, milli and micro, and what they mean.", covers: [ws5-08]}
         application:
           - {text: "I can read values and a simple trend from a graph or table.", covers: [ws5-01]}
-          - {text: "I can calculate a mean from repeated measurements, with help.", covers: [ws5-03]}
-          - {text: "I can write each number with its unit.", covers: []}
+          - {text: "I can complete a mean calculation from repeated measurements, with help.", covers: [ws5-03]}
+          - {text: "I can point to the highest and lowest value in a set of measurements.", covers: []}
           - {text: "I can point to a result that does not fit the pattern.", covers: [ws5-05]}
       developing:
         knowledge:
@@ -284,7 +284,7 @@ skills:
           - {text: "I can explain the difference between random and systematic error and how each affects accuracy or precision.", covers: [ws5-03]}
           - {text: "I can explain what validity, reliability, accuracy and precision mean for a set of data and a conclusion.", covers: [ws5-04]}
         application:
-          - {text: "I can calculate percentage error, range and mean, and use them to say how reliable my results are.", covers: [ws5-03]}
+          - {text: "I can calculate percentage error, range and mean, and use percentage error to judge accuracy and the range to judge reliability.", covers: [ws5-03]}
           - {text: "I can interpret a graph, table or equation to make predictions and draw conclusions that match the evidence.", covers: [ws5-05]}
           - {text: "I can identify outliers and explain results that do not follow the trend.", covers: [ws5-02, ws5-05]}
           - {text: "I can express answers with appropriate significant figures and scale prefixes.", covers: [ws5-07, ws5-08]}
@@ -292,7 +292,7 @@ skills:
         knowledge:
           - {text: "I can link a pattern in the data to the scientific idea that explains it, and predict what should happen outside the range that I collected.", covers: [ws5-02, ws5-05]}
           - {text: "I can justify a conclusion by pointing to the evidence and to the limits of the data.", covers: [ws5-05]}
-          - {text: "I can explain how percentage error, range and standard deviation each describe a different feature of uncertainty.", covers: [ws5-03]}
+          - {text: "I can explain how percentage error shows how far a result is from an accepted value, while range and standard deviation show how spread out repeated results are.", covers: [ws5-03]}
           - {text: "I can justify the number of significant figures in an answer, based on the precision of the data that I used.", covers: [ws5-07]}
         application:
           - {text: "I can calculate standard deviation and use it with the range to compare the spread of two data sets.", covers: [ws5-03]}
@@ -338,7 +338,7 @@ skills:
           - {text: "I can outline how an investigation changes when new evidence is found.", covers: [ws6-03]}
         application:
           - {text: "I can identify the scientific principle needed for a simple problem.", covers: [ws6-01]}
-          - {text: "I can solve a one-step problem by substituting into an equation and giving the unit.", covers: [ws6-02]}
+          - {text: "I can calculate the answer to a one-step problem by substituting into an equation and giving the unit.", covers: [ws6-02]}
           - {text: "I can use a model to make a simple prediction.", covers: [ws6-02]}
           - {text: "I can suggest a change to my investigation when the results are not what I expected.", covers: [ws6-03]}
       competent:
@@ -389,7 +389,7 @@ skills:
           - {text: "I can recall the scientific terms and symbols that I have been taught.", covers: [ws7-03]}
           - {text: "I can state that scientists check each other's work.", covers: [ws7-01]}
         application:
-          - {text: "I can write labelled diagrams and short sentences about what I did and found.", covers: [ws7-02]}
+          - {text: "I can draw labelled diagrams and write short sentences about what I did and found.", covers: [ws7-02]}
           - {text: "I can use the scientific words and symbols that I have been taught.", covers: [ws7-03]}
           - {text: "I can follow a template, such as a report or table, to share my results.", covers: []}
           - {text: "I can give a short spoken or written answer to a question.", covers: [ws7-04]}
@@ -402,7 +402,7 @@ skills:
         application:
           - {text: "I can write a report or answer with a title, a method, results and a conclusion.", covers: [ws7-01]}
           - {text: "I can label diagrams, graphs and tables clearly, with units.", covers: [ws7-03]}
-          - {text: "I can use scientific terms and symbols correctly most of the time.", covers: [ws7-04]}
+          - {text: "I can use the scientific terms and symbols for a topic correctly in my writing.", covers: [ws7-03]}
           - {text: "I can present information to my class in a format that I am given.", covers: [ws7-02]}
       competent:
         knowledge:

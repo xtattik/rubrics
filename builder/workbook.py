@@ -49,6 +49,17 @@ def _problems(sheet, syllabus, ladder, log):
     return problems
 
 
+def _skill_set_problems(skills, syllabus, source):
+    """Every skill in the syllabus must appear exactly once, in syllabus order, so a skill can never go missing silently."""
+    ids = [s.id for s in skills]
+    expected = [s['id'] for s in syllabus['skills']]
+    problems = [f'{source}: skill {i} is listed more than once' for i in dict.fromkeys(ids) if ids.count(i) > 1]
+    problems += [f'{source}: skill {i} is missing' for i in expected if i not in ids]
+    if not problems and ids != expected:
+        problems.append(f'{source}: skills must follow syllabus order ({", ".join(expected)})')
+    return problems
+
+
 def _header_rows(ws, first_row, ladder):
     names = {l['key']: l for l in ladder['levels']}
     ws.cell(first_row, 1, 'Level')
@@ -151,8 +162,8 @@ def build_workbook(definition, root, out_dir, log=print):
     ladder = model.load_ladder()
     skills = model.load_skills(root / definition['skills'], syllabus)
     topics = [model.load_sheet(root / path, syllabus) for path in definition['topics']]
+    problems = _skill_set_problems(skills, syllabus, definition['skills'])
     front_data = front.load_front(root / definition['front']) if definition.get('front') else None
-    problems = []
     for sheet in skills + topics:
         problems.extend(_problems(sheet, syllabus, ladder, log))
     if problems:

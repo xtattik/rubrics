@@ -5,7 +5,10 @@ from dataclasses import dataclass, field
 from builder.model import LEVELS, ROWS
 
 DEFICIT = {'cannot', "can't", 'unable', "doesn't", "don't", 'struggle', 'struggles', 'fail', 'fails',
-           'poor', 'weak', 'limited', 'minimal', 'incorrect', 'misconception'}
+           'poor', 'weak', 'limited', 'minimal', 'incorrect', 'misconception', 'nothing'}
+# "I can not yet ...", "I can only ...": the word right after "I can" must not hedge or negate.
+HEDGES = {'not', 'never', 'only', 'rarely', 'sometimes', 'seldom', 'hardly', 'barely', 'partly'}
+HEDGE_PHRASES = ('most of the time', 'some of the time', 'with lots of help')
 WARN_WORDS, MAX_WORDS = 40, 60
 QUOTED = re.compile(r'"[^"]*"|“[^”]*”')
 
@@ -48,6 +51,12 @@ def check_sheet(sheet, syllabus, ladder):
                 for word in re.findall(r"[A-Za-z']+", outside_quotes):
                     if word.lower() in DEFICIT:
                         report.errors.append(f'{where}: deficit word "{word}" (write what the student can do)')
+                verb_word = _first_verb(text) if text.startswith('I can ') else None
+                if verb_word in HEDGES:
+                    report.errors.append(f'{where}: hedged wording "{verb_word}" after "I can" (say what I can do, not how often or how much)')
+                for phrase in HEDGE_PHRASES:
+                    if phrase in text.lower():
+                        report.errors.append(f'{where}: hedged wording "{phrase}" (say what I can do, not how often or how much)')
                 words = len(text.split())
                 if words > MAX_WORDS:
                     report.errors.append(f'{where}: {words} words (over {MAX_WORDS} is a paragraph, not a bullet)')
@@ -77,7 +86,7 @@ def check_sheet(sheet, syllabus, ladder):
 def _verb_warning(verb, level, row, ladder):
     verbs = ladder['verbs'][row]
     at = LEVELS.index(level)
-    near = {LEVELS[i] for i in (at - 1, at, at + 1) if 0 <= i < len(LEVELS)}
+    near = {level}   # the lists already overlap where a verb really spans two levels, so there is no extra tolerance
     homes = [name for name in LEVELS if verb in verbs[name]]
     if not homes:
         return f'new verb "{verb}": add it to ladder.yaml or reword'

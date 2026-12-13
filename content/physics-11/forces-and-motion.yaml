@@ -10,7 +10,7 @@ levels:
       - {text: "I can recall that force is measured in newtons.", covers: []}
     application:
       - {text: "I can draw a simple diagram with an arrow for each force on an object.", covers: [fm-02]}
-      - {text: "I can substitute numbers into F = ma, with help.", covers: [fm-07]}
+      - {text: "I can put numbers into F = ma, with help.", covers: [fm-07]}
       - {text: "I can outline a method to test how force affects motion.", covers: [fm-05]}
   developing:
     knowledge:
@@ -50,13 +50,13 @@ levels:
     application:
       - {text: "I can solve a complex, multi-step problem, such as a lift with friction and a pulley, by planning the solution path and checking it against the physics.", covers: [fm-12]}
       - {text: "I can judge the reliability of my results, separating random and systematic error.", covers: []}
-      - {text: "I can use my data to make and test predictions and explain where and why they differ.", covers: []}
+      - {text: "I can test predictions made from my data and explain where and why they differ.", covers: []}
       - {text: "I can communicate my working succinctly, with labelled diagrams.", covers: []}
   extending:
     knowledge:
       - {text: "I can explain why Newton's laws apply in inertial frames and what extra effects appear in an accelerating frame.", covers: []}
       - {text: "I can explain terminal velocity from a force that depends on speed.", covers: []}
-      - {text: "I can relate F = ma to F = Δp/Δt.", covers: []}
+      - {text: "I can explain why F = Δp/Δt is more general than F = ma, for example for a rocket or a conveyor belt gaining mass.", covers: []}
     application:
       - {text: "I can quantify the uncertainty in my result and show how it carries through the calculation.", covers: []}
       - {text: "I can build a spreadsheet or program that predicts motion and test it against data.", covers: []}

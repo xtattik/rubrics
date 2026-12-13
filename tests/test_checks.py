@@ -114,11 +114,11 @@ def test_a_skill_sheet_is_checked_against_the_skills_points(tmp_path):
     assert run(tmp_path, data).errors == ['sheet skill-a: content point ws1-02 is not covered by any bullet ("Do a again")']
 
 
-def test_a_verb_from_a_neighbouring_level_is_fine(tmp_path):
+def test_a_verb_listed_for_this_level_is_fine_but_one_listed_only_for_the_next_level_warns(tmp_path):
     data = with_text(topic_sheet(), 'competent', 'knowledge', 0, 'I can describe an idea about knowledge')
     assert run(tmp_path, data).warnings == []
     data = with_text(topic_sheet(), 'competent', 'knowledge', 0, 'I can justify an idea about knowledge')
-    assert run(tmp_path, data).warnings == []
+    assert len(run(tmp_path, data).warnings) == 1
 
 
 def test_a_verb_from_two_levels_away_warns(tmp_path):
@@ -145,3 +145,32 @@ def test_every_message_names_the_sheet(tmp_path):
     data['levels']['emerging']['knowledge'][1]['covers'] = ['bad']
     for message in run(tmp_path, data).errors:
         assert message.startswith('sheet sec')
+
+
+@pytest.mark.parametrize('text', [
+    'I can not yet explain friction.', 'I can never remember the units of force.',
+    'I can only draw a diagram if someone shows me how.', 'I can rarely solve problems.',
+    'I can sometimes get the right answer with lots of help.', 'I can explain nothing about friction yet.',
+    'I can name the forces most of the time.', 'I can hardly ever name a force.', 'I can partly explain friction.',
+])
+def test_hedged_and_negative_bullets_are_errors(tmp_path, text):
+    report = run(tmp_path, with_text(topic_sheet(), 'competent', 'knowledge', 0, text))
+    assert any(e.startswith('sheet sec / competent / knowledge / bullet 1:') and ('hedg' in e or 'deficit' in e) for e in report.errors), report.errors
+
+
+def test_only_and_not_are_fine_when_they_are_not_the_word_after_i_can(tmp_path):
+    text = 'I can explain why only conservative forces do work, and why this is not true of friction'
+    assert run(tmp_path, with_text(topic_sheet(), 'competent', 'knowledge', 0, text)).errors == []
+
+
+@pytest.mark.parametrize('verb', ['evaluate', 'propose', 'critique'])
+@pytest.mark.parametrize('level, row', [('developing', 'knowledge'), ('competent', 'knowledge'), ('developing', 'application')])
+def test_top_level_verbs_warn_below_their_level(tmp_path, verb, level, row):
+    report = run(tmp_path, with_text(topic_sheet(), level, row, 0, f'I can {verb} an idea about {row}'))
+    assert len(report.warnings) == 1 and f'"{verb}" usually belongs at' in report.warnings[0]
+
+
+@pytest.mark.parametrize('verb', ['propose', 'critique'])
+def test_propose_and_critique_warn_at_competent_application_too(tmp_path, verb):
+    report = run(tmp_path, with_text(topic_sheet(), 'competent', 'application', 0, f'I can {verb} an idea about application'))
+    assert len(report.warnings) == 1 and verb in report.warnings[0]

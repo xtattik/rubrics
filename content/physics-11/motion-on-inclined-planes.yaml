@@ -25,7 +25,7 @@ levels:
     knowledge:
       - {text: "I can explain why the normal force on a slope is smaller than the weight, and why it is mg cos θ when no other force acts perpendicular to the surface.", covers: [ip-01]}
       - {text: "I can explain why the weight is resolved into components parallel and perpendicular to the plane, and what each component does.", covers: [ip-03]}
-      - {text: "I can explain why an object accelerates down a slope only when the parallel component of its weight is larger than the maximum friction.", covers: [ip-05]}
+      - {text: "I can explain why an object at rest on a slope starts to slide only when the parallel component of its weight exceeds maximum static friction, and why a sliding object speeds up when it exceeds kinetic friction.", covers: [ip-05]}
       - {text: "I can explain, using an example such as Mount William Quarry, why a slope helps to move heavy stone, and that this is a scientific explanation of what archaeologists observed, not proof of what people intended.", covers: [ip-06]}
     application:
       - {text: "I can construct a free-body diagram for an object on an incline that shows the gravitational, normal, frictional and net forces.", covers: [ip-02]}
@@ -40,7 +40,7 @@ levels:
     application:
       - {text: "I can derive a = g sin θ − μg cos θ for an object sliding down a slope with friction, using Newton's second law parallel to the plane.", covers: [ip-04]}
       - {text: "I can rearrange for the unknown before substituting, for example to find the coefficient of friction from the acceleration or from the angle at which an object slides at constant velocity.", covers: [ip-05]}
-      - {text: "I can analyse my data by plotting acceleration against sin θ and comparing the gradient with theory.", covers: [ip-07]}
+      - {text: "I can analyse my data by plotting acceleration against sin θ for a low-friction trolley and comparing the gradient with g, and explain why friction or rolling changes the gradient.", covers: [ip-07]}
   mastery:
     knowledge:
       - {text: "I can evaluate the assumptions in a model of an incline, such as a uniform surface, a constant coefficient of friction and negligible air resistance, and say how a real slope would differ.", covers: []}
@@ -52,7 +52,7 @@ levels:
       - {text: "I can design a solution to a practical problem, such as the best angle for a ramp or the force needed to move a load up it, and justify it.", covers: []}
   extending:
     knowledge:
-      - {text: "I can derive the acceleration on an incline from the equations of motion in a rotated coordinate system.", covers: []}
+      - {text: "I can derive the accelerations of a block on a frictionless wedge that is itself free to slide.", covers: []}
       - {text: "I can explain why a rolling object accelerates differently from a sliding one, using rotational inertia.", covers: []}
       - {text: "I can explain where a simple friction model breaks down, for example at high speed or on a soft surface.", covers: []}
     application:
