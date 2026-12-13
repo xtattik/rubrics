@@ -1,14 +1,7 @@
-# The six levels and the verbs that belong at each. Used by the build to check wording and by the Language guide sheet.
+# The verbs that belong at each level (the levels themselves are in course.yaml). Used by the build to check wording and by the Language guide sheet.
 # A bullet opens "I can <verb> ...". If the verb is more than one level away from where the bullet sits, the build warns.
 # This file is a reviewing aid, not a rule: add a verb when a new one is genuinely right for a level.
 
-levels:
-- {key: emerging, name: Emerging, grade: E, band: Band 2}
-- {key: developing, name: Developing, grade: D, band: Band 3}
-- {key: competent, name: Competent, grade: C, band: Band 4}
-- {key: proficient, name: Proficient, grade: B, band: Band 5}
-- {key: mastery, name: Mastery, grade: A, band: Band 6}
-- {key: extending, name: Extending, grade: A+, band: Beyond Stage 6}
 verbs:
   knowledge:
     emerging: [name, state, recall, recognise, identify, label, list, match, give, define, find, tell, point, sort]

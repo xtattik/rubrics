@@ -29,6 +29,6 @@ Students should be able to see the outcome rubrics on the site itself, without o
 ## Decisions I made (Nathan can change them)
 
 - Layout: tabs per level inside an expandable per rubric, so a phone shows one level at a time.
-- Unit-to-page mapping lives in `rubrics/site.yaml`, so adding a unit means adding a few lines there.
+- Unit-to-page mapping lives in `rubrics/course.yaml` (under `site:`; it was `rubrics/site.yaml` until 2026-12-14), so adding a unit means adding a few lines there.
 - A drift test fails if a managed block no longer matches the YAML, so a changed bullet cannot be left unpublished.
 - Escaped characters in bullets (`_`, `*`, `|`) so symbols such as F_⊥ never turn into emphasis.

@@ -5,10 +5,10 @@ import pytest
 import yaml
 
 from builder import checks, model
-from conftest import RUBRICS
+from conftest import LADDER, RUBRICS
 
 SYLLABUS = yaml.safe_load((RUBRICS / 'syllabus' / 'physics-11.yaml').read_text(encoding='utf-8'))
-LADDER = model.load_ladder()
+
 SKILL_IDS = ['questioning-and-predicting', 'planning-scientific-investigations', 'conducting-scientific-investigations',
              'processing-data-and-information', 'analysing-data-and-information', 'problem-solving', 'communicating']
 # Words that would tie the rubric to one subject. It has to read true in Chemistry, Biology and Earth and Environmental Science too.

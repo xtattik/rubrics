@@ -3,7 +3,7 @@ import pytest
 import yaml
 
 from builder import checks, model
-from conftest import RUBRICS
+from conftest import LADDER, RUBRICS
 
 SHEETS = ['electrostatics', 'electric-circuits', 'magnetism']
 
@@ -16,7 +16,7 @@ def syllabus():
 @pytest.mark.parametrize('name', SHEETS)
 def test_each_electricity_sheet_has_no_errors_or_warnings(name, syllabus):
     sheet = model.load_sheet(RUBRICS / 'content' / 'physics-11' / f'{name}.yaml', syllabus)
-    report = checks.check_sheet(sheet, syllabus, model.load_ladder())
+    report = checks.check_sheet(sheet, syllabus, LADDER)
     assert report.errors == [] and report.warnings == []
 
 

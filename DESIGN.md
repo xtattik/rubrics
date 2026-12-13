@@ -109,9 +109,11 @@ The rubrics are shown on the site as well as in Excel (design: `SITE-DESIGN.md`)
 
 - Rebuild after changing any bullet: `venv/Scripts/python.exe rubrics/build_site.py` (add `--no-pdf` to skip the PDFs; the PDFs need Chrome or Edge). Then commit the changed pages and the PDFs in `docs/downloads/rubrics/`.
 - Each unit home page, each subject's Working scientifically overview and the resources page get a block between `<!-- rubrics: managed by rubrics/build_site.py -->` and `<!-- /rubrics -->`. Never edit inside the markers: it is rewritten on every build. Sub-topic pages get one managed "Rubrics for this unit" line at the end of their Syllabus mapping box.
-- To add a unit, add an entry under `units:` in `rubrics/site.yaml` (name, subject, year, syllabus, page, pdf and its topic files). To show the skills rubric on another subject's Working scientifically page, add it under `skills.pages`.
+- To add a unit, add an entry under `site: units:` in `rubrics/course.yaml` (name, subject, year, syllabus, page, pdf and its topic files). To show the skills rubric on another subject's Working scientifically page, add it under `skills.pages`.
 - A test (`test_the_published_blocks_match_the_yaml`) fails if the site pages are out of date with the YAML.
 - The Excel workbook is still built separately with `rubrics/build.py`.
+
+**Where the code lives (moved 2026-12-14).** The rubric code is now shared with other courses in `Marking_Tools/Rubric_Generator` (see `DIT_Rubrics/DESIGN.md`). This folder keeps only the course: `course.yaml` (level labels and the site settings that used to be `site.yaml`), `ladder.yaml` (verbs only), `syllabus/`, `content/` and the content tests. `build_site.py` and `build.py` are thin wrappers that find the generator in `Marking_Tools/Rubric_Generator` next to this repo; set `RUBRIC_GENERATOR` to its folder if it lives elsewhere. The tests need it too.
 
 **Subscripts.** In the YAML, write a subscript as `F_x`, `f_s,max`, `v_AB`. The site and PDFs show a real subscript. Excel cells are plain text, so there it stays `F_x` (the Read me sheet explains this). Put a space before anything that is not part of the subscript: `μ_s N`, not `μ_sN`.
 

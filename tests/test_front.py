@@ -5,7 +5,7 @@ import yaml
 from openpyxl import load_workbook
 
 from builder import front, model, workbook
-from conftest import RUBRICS
+from conftest import LADDER, RUBRICS
 from helpers import LEVELS, deep, make_project, write_yaml
 
 FRONT = RUBRICS / 'content' / 'front.yaml'
@@ -17,7 +17,7 @@ def built(tmp_path):
     definition = make_project(root)
     shutil.copy(FRONT, root / 'content' / 'front.yaml')
     definition['front'] = 'content/front.yaml'
-    path = workbook.build_workbook(definition, root, out, log=lambda m: None)
+    path = workbook.build_workbook(definition, root, out, log=lambda m: None, ladder=LADDER)
     return load_workbook(path), yaml.safe_load(FRONT.read_text(encoding='utf-8'))
 
 
@@ -47,9 +47,9 @@ def test_read_me_covers_the_points_a_student_needs():
 
 def test_the_language_guide_level_table_comes_from_the_ladder_file(tmp_path):
     wb, data = built(tmp_path)
-    ladder = model.load_ladder()
+    ladder = LADDER
     table = [r for r in rows(wb['Language guide']) if r[0] in [l['name'] for l in ladder['levels']]][:6]
-    assert [(r[0], r[2]) for r in table] == [(l['name'], f"{l['grade']} · {l['band']}") for l in ladder['levels']]
+    assert [(r[0], r[2]) for r in table] == [(l['name'], f"{l['grade']} · {l['caption']}") for l in ladder['levels']]
     assert [r[1] for r in table] == [data['levels'][l] for l in LEVELS]
 
 
@@ -91,7 +91,7 @@ def test_an_outcome_with_no_sheet_yet_says_so(tmp_path):
     write_yaml(root / 'syllabus' / 'fx.yaml', syllabus)
     shutil.copy(FRONT, root / 'content' / 'front.yaml')
     definition['front'] = 'content/front.yaml'
-    ws = load_workbook(workbook.build_workbook(definition, root, out, log=lambda m: None))['Outcomes']
+    ws = load_workbook(workbook.build_workbook(definition, root, out, log=lambda m: None, ladder=LADDER))['Outcomes']
     table = {r[0]: r for r in rows(ws) if r[0] and str(r[0]).startswith('PY-')}
     assert table['PY-11-02'][2] == 'Not in this workbook yet'
 

@@ -5,10 +5,10 @@ import pytest
 import yaml
 
 from builder import checks, model
-from conftest import RUBRICS
+from conftest import LADDER, RUBRICS
 
 SYLLABUS = yaml.safe_load((RUBRICS / 'syllabus' / 'physics-11.yaml').read_text(encoding='utf-8'))
-LADDER = model.load_ladder()
+
 CONTENT = RUBRICS / 'content' / 'physics-11'
 SKILL_IDS = {s['id'] for s in SYLLABUS['skills']}
 
