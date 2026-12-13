@@ -102,6 +102,7 @@ verbs:
     - connect
     - justify
     - relate
+    - argue
   application:
     emerging:
     - follow
@@ -365,3 +366,4 @@ verbs:
     - prototype
     - specify
     - refine
+    - document

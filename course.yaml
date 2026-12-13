@@ -31,4 +31,5 @@ pdfs:
   - name: dit-stage5-outcome-rubrics
     title: "Design Innovation Technology Stage 5: Outcome Rubrics"
     syllabus: dit-5
-    topics: []        # add each sheet (content/dit-5/<section id>.yaml) as it is written
+    topics:           # each sheet (content/dit-5/<section id>.yaml) as it is written, in syllabus order
+      - content/dit-5/evl.yaml

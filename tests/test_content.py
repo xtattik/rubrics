@@ -15,6 +15,8 @@ LEVELS, ROWS = model.LEVELS, model.ROWS
 
 # Syllabus terms each sheet must use somewhere, so students meet the syllabus language. Filled in as each sheet is written.
 ANCHORS = {
+    'evl': ['specifications', 'criteria', 'design process', 'iterative', 'end-user testing', 'critique', 'existing design solutions',
+            'sustainable design', 'research'],
 }
 
 # Named materials, machines, software and brands: a bullet naming one stops fitting other projects.
