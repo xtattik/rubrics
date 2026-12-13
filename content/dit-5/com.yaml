@@ -1,0 +1,60 @@
+# DIT5-COM-01: communicates ideas, concepts, processes and solutions for design and production. Written to LANGUAGE-GUIDE.md.
+sheet: com
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name some ways designers communicate ideas, such as sketches, models and presentations.", covers: [idg-01]}
+      - {text: "I can recognise the parts of a design folio, such as research, ideas and evaluation.", covers: [idg-02]}
+      - {text: "I can name a digital tool I can use to share or present my work.", covers: [at-05]}
+    application:
+      - {text: "I can draw and label a simple view of my design, following an example.", covers: [idg-01]}
+      - {text: "I can annotate a sketch with one or two notes about my design, when shown how.", covers: [idg-02]}
+      - {text: "I can follow the role my teacher gives me in a group task.", covers: [ie-09]}
+  developing:
+    knowledge:
+      - {text: "I can describe different graphical communication techniques, such as freehand sketches, technical drawings and renderings, and what each is for.", covers: [idg-01]}
+      - {text: "I can describe what makes a good annotation: it explains a design decision, not just what is drawn.", covers: [idg-02]}
+      - {text: "I can outline how a pitch persuades an audience about a design idea.", covers: [ie-12]}
+    application:
+      - {text: "I can use two or three graphical communication techniques to show my ideas, with some help.", covers: [idg-01]}
+      - {text: "I can annotate my folio to record some of my design decisions.", covers: [idg-02]}
+      - {text: "I can write a short reflection on my design process, using a scaffold.", covers: [ev-05]}
+      - {text: "I can use a digital collaborative tool my teacher sets up to share files and tasks with my group.", covers: [at-07, ie-09]}
+  competent:
+    knowledge:
+      - {text: "I can explain the relationship between entrepreneurship and innovation in written texts.", covers: [ie-13]}
+      - {text: "I can explain how business plans and pitching ideas support innovation in design projects, and take part in these entrepreneurial activities.", covers: [ie-12]}
+      - {text: "I can explain a technology's impact on society and the environment, and critique it in written texts.", covers: [ut-04]}
+    application:
+      - {text: "I can use a range of graphical communication techniques, developing them as I go, to formulate and refine my ideas.", covers: [idg-01, idg-09]}
+      - {text: "I can annotate my design and production folio to record and explain my design decisions.", covers: [idg-02]}
+      - {text: "I can write texts that document, reflect on and evaluate my design process.", covers: [ev-05]}
+      - {text: "I can select and apply digital presentation, communication and collaborative tools, using collaborative practices such as teamwork and shared decision-making to develop solutions.", covers: [at-05, at-07, ie-09]}
+  proficient:
+    knowledge:
+      - {text: "I can justify which graphical communication technique best communicates a particular idea to a particular audience.", covers: [idg-01]}
+      - {text: "I can analyse how a technology's impact on society and the environment changes depending on who uses it and how.", covers: [ut-04]}
+      - {text: "I can analyse what made my team's shared decision-making work well or badly, using examples.", covers: [ie-09]}
+    application:
+      - {text: "I can annotate my folio so that each design decision is justified with evidence from research, testing or feedback.", covers: [idg-02]}
+      - {text: "I can pitch a design idea persuasively to an audience, and adjust my message after feedback.", covers: [ie-12]}
+      - {text: "I can write a structured reflection on my design process that uses evidence from my folio and justifies what I would change.", covers: [ev-05]}
+      - {text: "I can choose digital presentation and collaborative tools to suit my group's task, and justify my choices.", covers: [at-05, at-07]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how effectively a design was communicated to its audience, and propose improvements.", covers: [idg-01]}
+      - {text: "I can critique a technology in written texts, weighing its impact on society and the environment with evidence.", covers: [ut-04]}
+      - {text: "I can assess how communication and collaboration affected the outcome of a design project in an unfamiliar context.", covers: [ie-09]}
+    application:
+      - {text: "I can plan how to communicate an unfamiliar project to several audiences, choosing techniques and digital tools that suit each one.", covers: [idg-01, at-05]}
+      - {text: "I can manage shared decision-making in a group, resolving disagreements so the team reaches a design decision.", covers: [ie-09]}
+      - {text: "I can pitch an innovative design and its business plan to an unfamiliar audience, and respond to their questions with evidence.", covers: [ie-12]}
+  extending:
+    knowledge:
+      - {text: "I can explain technical drawing conventions and standards, and why industry relies on them.", covers: []}
+      - {text: "I can critique how design is presented in advertising and media, and argue where it persuades fairly or misleads.", covers: []}
+      - {text: "I can explain how designers adapt one design for clients, makers and investors, and why each needs different information.", covers: []}
+    application:
+      - {text: "I can document my design with working drawings to a recognised drawing standard.", covers: [idg-01]}
+      - {text: "I can specify a communication plan for a design team, including tools, file versions and decision records.", covers: [at-07, inv-03]}
+      - {text: "I can document a professional pitch with market evidence and financial figures, the way a start-up would for investors.", covers: [ie-12]}

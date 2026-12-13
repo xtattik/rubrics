@@ -1,0 +1,61 @@
+# DIT5-WOR-01 (topic 1 of 3): Designers and design practice. Written to LANGUAGE-GUIDE.md.
+# WOR is judged once, best fit across its three sheets: this sheet, Responsibilities, ethics and sustainability, and Innovation and enterprise.
+sheet: wor-practice
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name some purposes of design, such as solving a problem or meeting a need.", covers: [de-01]}
+      - {text: "I can name some design disciplines, such as product design, graphic design and architecture.", covers: [de-02]}
+      - {text: "I can recognise that Aboriginal and Torres Strait Islander designers work across many design disciplines.", covers: [dp-07]}
+    application:
+      - {text: "I can follow the steps of a design process my teacher sets out for a project.", covers: [dp-04]}
+      - {text: "I can list some design careers, with help.", covers: [dp-09]}
+      - {text: "I can identify the design discipline a product comes from, with help.", covers: [de-02]}
+  developing:
+    knowledge:
+      - {text: "I can describe the purposes of design, such as improving lives, solving problems and communicating ideas.", covers: [de-01]}
+      - {text: "I can describe the work of different design disciplines, including product design, architecture, interior design, graphic design and fashion design.", covers: [de-02]}
+      - {text: "I can describe the work of a past designer and a contemporary designer, and one impact each had on society.", covers: [dp-03]}
+      - {text: "I can describe some culturally specific features of work by Aboriginal and Torres Strait Islander designers, using sources my teacher provides.", covers: [dp-07]}
+    application:
+      - {text: "I can use a design process my teacher has shown me, with some help, and say which stage I am at.", covers: [dp-04]}
+      - {text: "I can outline the career opportunities and skills in one design discipline.", covers: [dp-09, ie-11]}
+      - {text: "I can give ideas and carry out my tasks in a group design activity, with some help.", covers: [dp-05]}
+  competent:
+    knowledge:
+      - {text: "I can explain the purposes of design, and how disciplines such as product design, architecture, interior design, graphic design and fashion design shape the nature of their design solutions.", covers: [de-01, de-02]}
+      - {text: "I can compare past and contemporary designers and explain the impact of their work on society and the environment.", covers: [dp-03]}
+      - {text: "I can explain culturally specific features of work by Aboriginal and Torres Strait Islander designers across a range of design disciplines, using sources approved by Community.", covers: [dp-07]}
+      - {text: "I can explain why interdisciplinary and collaborative practices are important when creating innovative and effective design solutions.", covers: [dp-05]}
+    application:
+      - {text: "I can compare the design processes used by designers, and apply a suitable one in my own project on my own.", covers: [dp-04]}
+      - {text: "I can identify career opportunities across a range of design disciplines, and the technical and enterprise skills that design industries require.", covers: [dp-09, ie-11]}
+      - {text: "I can use interdisciplinary thinking in my own project, drawing on ideas from more than one design discipline.", covers: [dp-05, de-02]}
+  proficient:
+    knowledge:
+      - {text: "I can analyse how a designer's discipline and context shaped the design processes they used.", covers: [dp-04, de-02]}
+      - {text: "I can justify which of two past and contemporary designs had the greater impact on society or the environment, using evidence.", covers: [dp-03]}
+      - {text: "I can analyse how interdisciplinary teams can produce more innovative design solutions than one discipline alone, with an example.", covers: [dp-05]}
+      - {text: "I can analyse how culturally specific features in the work of Aboriginal and Torres Strait Islander designers connect design to Country and Community.", covers: [dp-07]}
+    application:
+      - {text: "I can modify a designer's process to suit my own project, and justify each change.", covers: [dp-04]}
+      - {text: "I can justify which design career suits my strengths, linking it to the technical and enterprise skills it requires.", covers: [dp-09, ie-11]}
+      - {text: "I can plan how a team with different design skills would share a project, and justify each role.", covers: [dp-05]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how effectively a designer's work met the purposes of design, judging its impact on society and the environment.", covers: [de-01, dp-03]}
+      - {text: "I can assess how the work of Aboriginal and Torres Strait Islander designers is shaping contemporary design practice across disciplines.", covers: [dp-07]}
+      - {text: "I can critique the design processes used in an unfamiliar design discipline, and propose improvements.", covers: [dp-04]}
+    application:
+      - {text: "I can plan a design process for an unfamiliar project that draws on more than one design discipline.", covers: [dp-04, dp-05]}
+      - {text: "I can propose a pathway into a design career, evaluating the technical and enterprise skills I would need to build.", covers: [dp-09, ie-11]}
+      - {text: "I can evaluate how well my team's collaborative practices worked, and propose changes for the next project.", covers: [dp-05]}
+  extending:
+    knowledge:
+      - {text: "I can critique a design movement or philosophy, and argue how it changed design practice across disciplines.", covers: []}
+      - {text: "I can analyse how briefs, contracts and professional bodies shape the way designers work with clients.", covers: []}
+      - {text: "I can argue how the boundaries between design disciplines are changing, and what this means for future designers.", covers: [de-02]}
+    application:
+      - {text: "I can document my design process the way a professional practice would, including the client brief and design reviews.", covers: [dp-04]}
+      - {text: "I can specify the roles, skills and timeline for an interdisciplinary design team on a realistic project.", covers: [dp-05]}
+      - {text: "I can model a career pathway in design industries, including qualifications, portfolios and the enterprise skills employers seek.", covers: [dp-09, ie-11]}

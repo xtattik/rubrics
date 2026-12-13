@@ -1,0 +1,58 @@
+# DIT5-MAT-01: selects and justifies the use of materials based on their properties and suitability for purpose. Written to LANGUAGE-GUIDE.md.
+sheet: mat
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name some groups of materials, such as metals, polymers, textiles and composites.", covers: [pr-02]}
+      - {text: "I can recognise a property of a material, such as hard, flexible or waterproof.", covers: [pr-02]}
+      - {text: "I can recognise that some materials can be reused or recycled.", covers: [inv-08]}
+    application:
+      - {text: "I can select a material for a simple task from a few my teacher offers, with help.", covers: [pr-02]}
+      - {text: "I can sort materials by a property, such as hard or soft, with help.", covers: [pr-02]}
+      - {text: "I can follow instructions to reuse or recycle leftover material.", covers: [inv-08]}
+  developing:
+    knowledge:
+      - {text: "I can describe the properties and characteristics of materials, such as strength, flexibility, durability and appearance.", covers: [pr-02]}
+      - {text: "I can describe some sustainable materials strategies, such as reducing, reusing, repairing and recycling.", covers: [inv-08]}
+      - {text: "I can describe materials and Practices used by Aboriginal and Torres Strait Islander Peoples, using sources my teacher provides.", covers: [inv-01]}
+    application:
+      - {text: "I can test a material for one property, such as flexibility, and record the result.", covers: [pr-02]}
+      - {text: "I can select a material for my design and give a reason based on its properties.", covers: [pr-02]}
+      - {text: "I can gather information on where a material comes from and what happens to it at the end of its life.", covers: [inv-08]}
+  competent:
+    knowledge:
+      - {text: "I can explain sustainable materials and strategies, including circular economy, design for disassembly, life-cycle assessment, reducing, reusing, repairing, recycling, lightweighting and design for durability.", covers: [inv-08]}
+      - {text: "I can explain how materials, technologies and Practices used by Aboriginal and Torres Strait Islander Peoples inform Customary and contemporary design solutions.", covers: [inv-01]}
+      - {text: "I can explain how the properties and characteristics of a material decide its suitability for a purpose.", covers: [pr-02]}
+    application:
+      - {text: "I can select materials for my design, justifying each by its properties and characteristics, to produce a sustainable design solution.", covers: [pr-02]}
+      - {text: "I can compare sustainable materials for my project, and apply a related strategy such as design for disassembly or lightweighting.", covers: [inv-08, idg-04]}
+      - {text: "I can test materials for the properties my design needs, and use the results to judge their suitability.", covers: [pr-02]}
+      - {text: "I can apply what I learn from the materials and Practices of Aboriginal and Torres Strait Islander Peoples to my own design, with guidance from my teacher and approved sources.", covers: [inv-01]}
+  proficient:
+    knowledge:
+      - {text: "I can analyse how processing, such as cutting, bending, joining or finishing, changes a material's properties.", covers: [pr-02]}
+      - {text: "I can compare the life-cycle of two materials for the same purpose, and justify which is more sustainable.", covers: [inv-08]}
+      - {text: "I can analyse how Aboriginal and Torres Strait Islander Peoples' material Practices, past and continuing, show sustainable use of resources.", covers: [de-07, inv-01]}
+    application:
+      - {text: "I can justify my material choices by comparing several options against the properties, cost and sustainability my design needs.", covers: [pr-02]}
+      - {text: "I can modify my design so it uses less material or can be taken apart for repair or recycling, and justify the change.", covers: [inv-08, idg-04]}
+      - {text: "I can test the suitability of a material under the conditions my design will face, and change my choice when the results point to a better option.", covers: [pr-02]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the life-cycle impact of the materials in an unfamiliar product, from sourcing to disposal, and propose improvements.", covers: [inv-08]}
+      - {text: "I can assess how new and smart materials could change the design of a product.", covers: [pr-02]}
+      - {text: "I can evaluate how a circular economy approach would change the materials and design of a product.", covers: [inv-08]}
+    application:
+      - {text: "I can select materials for an unfamiliar design problem on my own, judging the trade-offs between properties, cost and sustainability.", covers: [pr-02]}
+      - {text: "I can plan a design for disassembly, so its materials can be separated and reused at the end of the product's life.", covers: [inv-08]}
+      - {text: "I can propose a material for an unfamiliar purpose, and test it to confirm its suitability.", covers: [pr-02]}
+  extending:
+    knowledge:
+      - {text: "I can explain material properties using measured values, such as tensile strength or density, and relate them to performance.", covers: []}
+      - {text: "I can analyse how a material's internal structure explains its properties.", covers: []}
+      - {text: "I can critique a life-cycle assessment, and explain how its assumptions change the result.", covers: [inv-08]}
+    application:
+      - {text: "I can quantify the material use and waste in my design, and use the figures to reduce both.", covers: [inv-08]}
+      - {text: "I can document my material choices with data from material property tables, the way an engineer would.", covers: [pr-02]}
+      - {text: "I can specify materials using standard grades or specifications, so a supplier could provide exactly what I need.", covers: [pr-02]}

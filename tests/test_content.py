@@ -15,6 +15,19 @@ LEVELS, ROWS = model.LEVELS, model.ROWS
 
 # Syllabus terms each sheet must use somewhere, so students meet the syllabus language. Filled in as each sheet is written.
 ANCHORS = {
+    'wor-practice': ['purposes of design', 'disciplines', 'design processes', 'collaborative', 'interdisciplinary', 'careers',
+                     'past and contemporary', 'Aboriginal and Torres Strait Islander designers'],
+    'wor-innovation': ['innovation', 'incremental', 'disruptive', 'radical', 'entrepreneurial', 'business planning', 'market analysis',
+                       'pitching'],
+    'usr': ['end users', 'needs', 'opportunities', 'design brief', 'universal design', 'safety by design', 'accessibility',
+            'inclusivity', 'factors affecting design'],
+    'com': ['graphical communication', 'annotate', 'folio', 'written texts', 'collaborative', 'digital', 'presentation', 'pitching'],
+    'dep': ['project management', 'modelling', 'prototypes', 'CAD', 'CAM', 'digital control', 'time', 'finance', 'resources'],
+    'mat': ['properties', 'characteristics', 'suitability', 'sustainable materials', 'life-cycle', 'circular economy',
+            'Aboriginal and Torres Strait Islander'],
+    'use': ['select', 'justify', 'tools', 'equipment', 'processes', 'resources'],
+    'ivt': ['emerging technologies', 'historic', 'contemporary', 'assistive', 'adaptive', 'artificial intelligence', 'preferred futures',
+            'sustainability', 'Aboriginal and Torres Strait Islander'],
     'evl': ['specifications', 'criteria', 'design process', 'iterative', 'end-user testing', 'critique', 'existing design solutions',
             'sustainable design', 'research'],
     'saf': ['risk', 'safe work practices', 'tools', 'equipment', 'regulations', 'standards', 'codes of practice', 'data', 'online'],
@@ -141,3 +154,15 @@ def test_hierarchy_of_controls_only_beyond_stage_5(path):
     sheet = load(path)
     early = [b.text for level in LEVELS[:-1] for row in ROWS for b in sheet.cells[(level, row)] if 'hierarchy of controls' in b.text.lower()]
     assert early == []
+
+
+def test_use_bullets_choose_or_justify():
+    """USE is about choosing: every Application bullet from Competent up says how the student selects or justifies."""
+    path = CONTENT / 'use.yaml'
+    if not path.exists():
+        pytest.skip('use.yaml not written yet')
+    sheet = load(path)
+    words = ('select', 'choose', 'justify', 'compare', 'match')
+    loose = [b.text for level in LEVELS[2:] for b in sheet.cells[(level, 'application')]
+             if not any(w in b.text.lower() for w in words)]
+    assert loose == []

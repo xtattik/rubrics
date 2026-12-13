@@ -1,0 +1,60 @@
+# DIT5-DEP-01: applies technical and practical skills for design and production. Written to LANGUAGE-GUIDE.md.
+sheet: dep
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise the difference between a sketch, a model and a prototype.", covers: [pr-01]}
+      - {text: "I can name CAD as software for drawing designs on a computer, and CAM as machines that make parts from a CAD file.", covers: [at-03, at-04]}
+      - {text: "I can recognise a digital control technology in a product, such as a sensor that turns on a light.", covers: [at-02]}
+    application:
+      - {text: "I can follow a timeline my teacher gives me to finish project tasks, with reminders.", covers: [inv-02]}
+      - {text: "I can follow step-by-step help to build a simple model of my idea.", covers: [idg-07]}
+      - {text: "I can use a CAD application to draw a simple shape, following a demonstration.", covers: [at-03]}
+  developing:
+    knowledge:
+      - {text: "I can describe what modelling and prototypes are for in design.", covers: [idg-07, pr-01]}
+      - {text: "I can describe how CAD and CAM work together to turn a design into a part.", covers: [at-03, at-04]}
+      - {text: "I can outline how a digital control technology works, from an input to a process to an output.", covers: [at-02]}
+    application:
+      - {text: "I can organise my project tasks on a simple timeline and track them, with some help.", covers: [inv-02]}
+      - {text: "I can construct a physical or digital model to explore one part of my design, with some help.", covers: [idg-07]}
+      - {text: "I can use CAD to draw and change a simple part, and prepare it for CAM with help.", covers: [at-03, at-04]}
+      - {text: "I can test a simple prototype and record what happens.", covers: [pr-01]}
+  competent:
+    knowledge:
+      - {text: "I can explain how digital control technologies create functioning design solutions, and evaluate how well one works.", covers: [at-02]}
+      - {text: "I can explain how project management strategies help manage time, finance and resources in design and production processes.", covers: [inv-02]}
+      - {text: "I can explain how physical and digital modelling explore functional elements and form.", covers: [idg-07]}
+    application:
+      - {text: "I can apply project management strategies to manage time, finance and resources in my design and production.", covers: [inv-02]}
+      - {text: "I can use physical or digital modelling to explore functional elements and form.", covers: [idg-07]}
+      - {text: "I can construct and test physical prototypes, digital prototypes, working models, simulations or mock-ups to refine my design ideas.", covers: [pr-01]}
+      - {text: "I can use CAD to conceptualise, visualise and refine ideas and solutions, and CAM technologies to create prototypes, parts, components or final products.", covers: [at-03, at-04]}
+  proficient:
+    knowledge:
+      - {text: "I can analyse test results from a prototype, and link each problem to a cause in the design.", covers: [pr-01]}
+      - {text: "I can compare digital control technologies for a task, and justify which would work best.", covers: [at-02]}
+      - {text: "I can justify where CAM gives better results than hand processes, and where it does not.", covers: [at-04]}
+    application:
+      - {text: "I can manage my project's time, finance and resources, and adjust my plan when tasks run late or over budget.", covers: [inv-02]}
+      - {text: "I can build prototypes accurate enough to test the function that matters, and improve them after each test.", covers: [pr-01]}
+      - {text: "I can use CAD features such as constraints, layers or assemblies to produce accurate files for CAM, with few errors.", covers: [at-03, at-04]}
+      - {text: "I can construct a working digital control system that makes my design respond to an input, and test it.", covers: [at-02]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the use of digital control technologies in an unfamiliar product, and propose improvements.", covers: [at-02]}
+      - {text: "I can assess which modelling or prototyping method gives the most useful evidence for an unfamiliar design problem.", covers: [idg-07, pr-01]}
+      - {text: "I can critique my project management, judging where time, finance or resources were used well or wasted.", covers: [inv-02]}
+    application:
+      - {text: "I can plan the project management of an unfamiliar project on my own, including a budget, timeline and resource list.", covers: [inv-02]}
+      - {text: "I can design a functioning solution that combines CAD, CAM and digital control, with parts that fit and work after only minor changes.", covers: [at-02, at-03, at-04]}
+      - {text: "I can judge the trade-offs between prototype quality, time and cost in an unfamiliar project, and justify how far I took each prototype.", covers: [pr-01]}
+  extending:
+    knowledge:
+      - {text: "I can explain how manufacturers control accuracy and quality in production, such as through tolerances and inspection.", covers: []}
+      - {text: "I can analyse how design for manufacture changes a design so it can be made efficiently at scale.", covers: []}
+      - {text: "I can explain how a microcontroller program reads sensors and controls outputs using logic and feedback.", covers: [at-02]}
+    application:
+      - {text: "I can model my design fully in CAD, with assemblies and working drawings, and validate it before making.", covers: [at-03]}
+      - {text: "I can document a project plan with a critical path, budget and risk register, the way industry does.", covers: [inv-02]}
+      - {text: "I can specify a production process for making my design in batches, including jigs or templates for accuracy.", covers: [at-04]}

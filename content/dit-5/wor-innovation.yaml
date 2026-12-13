@@ -1,0 +1,60 @@
+# DIT5-WOR-01 (topic 3 of 3): Innovation and enterprise. Written to LANGUAGE-GUIDE.md.
+# WOR is judged once, best fit across its three sheets: Designers and design practice, Responsibilities, ethics and sustainability, and this sheet.
+sheet: wor-innovation
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise an innovation as a new or improved idea, product or way of doing things.", covers: [ie-01]}
+      - {text: "I can name an example of an innovation that changed how people live.", covers: [ie-04]}
+      - {text: "I can recognise that designers need entrepreneurial skills, such as pitching an idea.", covers: [ie-10]}
+    application:
+      - {text: "I can sort examples of innovation into new products and improved products, with help.", covers: [ie-02]}
+      - {text: "I can identify who might buy or use a product, with help.", covers: [ie-10]}
+      - {text: "I can follow a template to record an innovation and what it improved.", covers: [ie-04]}
+  developing:
+    knowledge:
+      - {text: "I can describe the concept of innovation and give examples from design and technology.", covers: [ie-01]}
+      - {text: "I can describe incremental, disruptive and radical innovation, with an example of each.", covers: [ie-02]}
+      - {text: "I can describe how an innovation has affected society or the environment.", covers: [ie-04]}
+      - {text: "I can outline entrepreneurial skills, including business planning, market analysis, pitching and financial planning.", covers: [ie-10]}
+    application:
+      - {text: "I can identify whether real-world examples are incremental, disruptive or radical innovation, with some help.", covers: [ie-02]}
+      - {text: "I can gather information about who would use a product, as a simple market analysis.", covers: [ie-10]}
+      - {text: "I can collect examples of innovations in a design discipline and record their effect on resources.", covers: [ie-04]}
+  competent:
+    knowledge:
+      - {text: "I can explain the concept of innovation and its importance in the fields of design and technology.", covers: [ie-01]}
+      - {text: "I can describe and compare types of innovation in real-world contexts, including incremental, disruptive and radical innovation.", covers: [ie-02]}
+      - {text: "I can explain how identified examples of innovation impact on society, resource management and environmental conservation.", covers: [ie-04]}
+      - {text: "I can identify entrepreneurial skills, including business planning, market analysis, pitching, collaborating with industry and financial planning, and explain how designers use them.", covers: [ie-10]}
+    application:
+      - {text: "I can analyse an innovation in a real-world context and evaluate its impact on society, resource management and environmental conservation.", covers: [ie-04]}
+      - {text: "I can conduct a simple market analysis for my own design solution to identify who would use it and why.", covers: [ie-10]}
+      - {text: "I can apply entrepreneurial skills, such as business planning and financial planning, to an idea from my own project.", covers: [ie-10, ie-12]}
+  proficient:
+    knowledge:
+      - {text: "I can justify whether an innovation is incremental, disruptive or radical, using evidence of how it changed its market.", covers: [ie-02]}
+      - {text: "I can analyse how innovation and enterprise depend on each other in design industries.", covers: [ie-13]}
+      - {text: "I can analyse how the innovative practices of designers lead to commercial success or failure.", covers: [ie-03]}
+    application:
+      - {text: "I can use market analysis to justify which version of my design idea has the best chance of success.", covers: [ie-10]}
+      - {text: "I can plan a simple budget and business plan for my design solution, and justify my costings.", covers: [ie-10, ie-12]}
+      - {text: "I can modify my design idea to make it more innovative, and justify which type of innovation it now represents.", covers: [ie-02]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the impact of an unfamiliar innovation on society, resource management and environmental conservation, weighing benefits against harms.", covers: [ie-04]}
+      - {text: "I can assess how innovation, enterprise and emerging technologies affect design solutions for global preferred futures.", covers: [dp-08]}
+      - {text: "I can predict whether an emerging innovation will be disruptive, and argue my case with evidence.", covers: [ie-02]}
+    application:
+      - {text: "I can propose a business plan for an innovative design solution in an unfamiliar market, including market analysis and financial planning.", covers: [ie-10, ie-12]}
+      - {text: "I can evaluate how collaborating with industry could help develop my design, and plan how I would approach a partner.", covers: [ie-10]}
+      - {text: "I can judge the trade-offs between innovation and commercial risk in an unfamiliar project, and justify my choice.", covers: [ie-01]}
+  extending:
+    knowledge:
+      - {text: "I can analyse a model of how innovations spread, such as the diffusion of innovations, and relate it to a real product.", covers: []}
+      - {text: "I can critique how intellectual property, investment and regulation encourage or limit innovation.", covers: []}
+      - {text: "I can argue how a business model, not just a product, can be the innovation.", covers: []}
+    application:
+      - {text: "I can model the costs, pricing and break-even point for a product to test whether it is viable.", covers: [ie-10]}
+      - {text: "I can specify a business plan with market research data, the way a start-up would for investors.", covers: [ie-10]}
+      - {text: "I can document an innovation's impact using a recognised framework, such as a social or environmental impact measure.", covers: [ie-04]}
