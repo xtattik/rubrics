@@ -35,7 +35,7 @@ levels:
   proficient:
     knowledge:
       - {text: "I can explain motion in unfamiliar situations, such as lifts or connected objects, by linking the forces to the acceleration step by step.", covers: [fm-06, fm-09]}
-      - {text: "I can use F = ma and f = μN to predict what happens when one quantity changes.", covers: [fm-11]}
+      - {text: "I can use F = ma, f_k = μ_kN and f_s,max = μ_sN to predict what happens when one quantity changes.", covers: [fm-11]}
       - {text: "I can justify whether two forces are a third-law pair or balanced forces.", covers: [fm-08]}
     application:
       - {text: "I can rearrange before substituting and resolve forces into perpendicular components in unfamiliar problems.", covers: [fm-01, fm-07]}

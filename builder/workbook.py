@@ -24,7 +24,7 @@ def cell_text(bullets):
 
 
 def cell_height(bullets):
-    lines = sum(math.ceil((len(BULLET + b.text) + 0) / CHARS_PER_LINE) for b in bullets)
+    lines = sum(math.ceil(len(BULLET + b.text) / CHARS_PER_LINE) for b in bullets)
     return lines * LINE_POINTS + PAD_POINTS
 
 
@@ -158,7 +158,10 @@ def add_topic_sheet(wb, sheet, ladder, skill_titles):
 
 def build_workbook(definition, root, out_dir, log=print):
     root, out_dir = Path(root), Path(out_dir)
-    syllabus = yaml.safe_load((root / 'syllabus' / f"{definition['syllabus']}.yaml").read_text(encoding='utf-8'))
+    syllabus_path = root / 'syllabus' / f"{definition['syllabus']}.yaml"
+    if not syllabus_path.exists():
+        raise RubricError(f"no syllabus file called '{definition['syllabus']}' (looked for {syllabus_path})")
+    syllabus = yaml.safe_load(syllabus_path.read_text(encoding='utf-8'))
     ladder = model.load_ladder()
     skills = model.load_skills(root / definition['skills'], syllabus)
     topics = [model.load_sheet(root / path, syllabus) for path in definition['topics']]

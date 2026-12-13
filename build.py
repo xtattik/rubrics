@@ -27,12 +27,18 @@ def main(argv, root=ROOT):
         return 1
     try:
         definition = yaml.safe_load(definition_path.read_text(encoding='utf-8'))
+        if not isinstance(definition, dict):
+            print(f'could not build {argv[0]}: {definition_path.name} must be a mapping with title, syllabus, skills and topics', file=sys.stderr)
+            return 1
         path = workbook.build_workbook(definition, root, root / 'out', log=lambda m: print('warning:', m))
     except RubricError as error:
         print(error, file=sys.stderr)
         return 1
+    except PermissionError as error:
+        print(f'could not write the workbook for {argv[0]}: {error} (is it open in Excel? close it and try again)', file=sys.stderr)
+        return 1
     except (OSError, KeyError, yaml.YAMLError) as error:
-        print(f'could not build {argv[0]}: {error!r} (is the workbook open in Excel?)', file=sys.stderr)
+        print(f'could not build {argv[0]}: {error!r}', file=sys.stderr)
         return 1
     print(path)
     return 0

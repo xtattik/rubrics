@@ -36,7 +36,7 @@ levels:
       - {text: "I can solve problems for velocity in two dimensions and for acceleration, a = Δv/Δt, in one and two dimensions, showing formula, substitution and units.", covers: [qm-08, qm-10]}
   proficient:
     knowledge:
-      - {text: "I can use a round trip to justify why the average velocity can be zero when the average speed is not.", covers: [qm-06]}
+      - {text: "I can justify why vectors must be added with their directions, using an example where adding the sizes alone gives the wrong answer.", covers: [qm-01]}
       - {text: "I can justify how the direction of acceleration compared with velocity tells me whether an object speeds up, slows down or turns.", covers: [qm-10]}
       - {text: "I can link a head-to-tail diagram, components and algebra as three ways of finding the same resultant, and justify which to use for a problem.", covers: [qm-03, qm-04]}
     application:
@@ -48,16 +48,16 @@ levels:
     knowledge:
       - {text: "I can evaluate how an average value hides detail in a motion, and judge when an instantaneous value is needed.", covers: [qm-06]}
       - {text: "I can explain how motion in two dimensions splits into independent perpendicular motions, and propose when that gives the simplest solution to a complex problem.", covers: [qm-08]}
-      - {text: "I can distinguish precisely between a change in speed, a change in direction and a change in velocity, and show how each produces an acceleration.", covers: [qm-10]}
+      - {text: "I can distinguish precisely between a change in speed, a change in direction and a change in velocity, and show that a change in speed or in direction is a change in velocity, and so an acceleration.", covers: [qm-10]}
     application:
       - {text: "I can plan a solution path for an unfamiliar problem in two dimensions, choose axes that simplify it and check the answer against a sketch.", covers: []}
       - {text: "I can solve a problem with several changes of direction, such as a path with legs at different speeds, and justify each step.", covers: []}
-      - {text: "I can estimate the uncertainty in a calculated velocity or acceleration from the precision of the distance, time and angle measurements.", covers: []}
+      - {text: "I can judge how far a calculated velocity or acceleration can be trusted, by comparing it with the precision of my distance, time and angle measurements.", covers: []}
   extending:
     knowledge:
-      - {text: "I can derive velocity and acceleration as the first and second derivatives of position with respect to time.", covers: []}
+      - {text: "I can show how the first and second derivatives of position with respect to time define velocity and acceleration, and how integrating recovers position.", covers: []}
       - {text: "I can show how unit vectors and the dot product give the component of a vector along any direction.", covers: []}
-      - {text: "I can explain why distance is the path integral of speed while displacement depends only on the start and end points.", covers: []}
+      - {text: "I can explain why distance is the integral of speed over time, ∫|v| dt, while displacement depends only on the start and end points.", covers: []}
     application:
       - {text: "I can use calculus to find velocity and acceleration from a position function, and displacement from a velocity function.", covers: []}
       - {text: "I can model two-dimensional motion in a spreadsheet by stepping position and velocity through small time intervals.", covers: []}

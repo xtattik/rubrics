@@ -118,6 +118,7 @@ def test_the_real_front_file_is_complete():
     (lambda d: d['language']['knowledge'].pop(), 'knowledge ladder'),
     (lambda d: d['readme'].pop('paragraphs'), 'readme'),
     (lambda d: d['language'].pop('rules'), 'rules'),
+    (lambda d: d['language']['knowledge'].__setitem__(0, 'not a mapping'), 'knowledge ladder'),
 ])
 def test_a_broken_front_file_is_a_named_error(tmp_path, mutate, expected):
     data = deep(yaml.safe_load(FRONT.read_text(encoding='utf-8')))

@@ -67,7 +67,7 @@ skills:
     levels:
       emerging:
         knowledge:
-          - {text: "I can name the independent, dependent and controlled variables in a simple investigation.", covers: [ws2-01]}
+          - {text: "I can recall that the independent variable is what I change and the dependent variable is what I measure.", covers: [ws2-01]}
           - {text: "I can recall that measurements are repeated so that I can trust the results.", covers: [ws2-02]}
           - {text: "I can recognise safety symbols and state why we follow safety rules in the laboratory.", covers: [ws2-04]}
         application:
@@ -114,7 +114,7 @@ skills:
           - {text: "I can evaluate the ethical issues in a real scientific development and argue for a balanced position using evidence.", covers: [ws2-06]}
         application:
           - {text: "I can design an investigation for a complex problem with several variables, and justify how I will isolate each one.", covers: [ws2-01]}
-          - {text: "I can refine my plan before I start, using a pilot trial, a model or published data, so that error is reduced.", covers: [ws2-05]}
+          - {text: "I can refine my plan before I start, using a pilot trial, a model or published data, so that error is reduced.", covers: [ws2-02]}
           - {text: "I can design for ethical practice, for example informed consent, fair treatment of living things, safe disposal and honest reporting.", covers: [ws2-06]}
       extending:
         knowledge:
@@ -195,7 +195,7 @@ skills:
       emerging:
         knowledge:
           - {text: "I can name a table, a graph and a diagram as ways to show information.", covers: [ws4-03]}
-          - {text: "I can state the SI units for common quantities and recall a few prefixes, such as kilo and milli.", covers: [ws4-02]}
+          - {text: "I can state the SI units for common quantities, such as metre, second and kilogram.", covers: [ws4-02]}
           - {text: "I can recall that I must say where my information came from.", covers: [ws4-04]}
         application:
           - {text: "I can read a value from a simple table or graph.", covers: [ws4-01]}
@@ -271,7 +271,7 @@ skills:
           - {text: "I can describe a trend in a graph or table in words, such as “as one quantity rises, the other rises”.", covers: [ws5-01]}
           - {text: "I can define accuracy, precision, reliability and validity in simple terms.", covers: [ws5-04]}
           - {text: "I can identify an outlier and say that it might be a mistake or a real result.", covers: [ws5-05]}
-          - {text: "I can recognise the scale prefixes from femto to giga and the powers of ten that they stand for.", covers: [ws5-08]}
+          - {text: "I can recognise the scale prefixes from femto to peta and the powers of ten that they stand for.", covers: [ws5-08]}
         application:
           - {text: "I can calculate the mean and the range of repeated measurements.", covers: [ws5-03]}
           - {text: "I can describe the trend in a graph and state a simple conclusion.", covers: [ws5-01, ws5-05]}
@@ -279,12 +279,12 @@ skills:
           - {text: "I can use prefixes to convert between units, such as milli to the base unit.", covers: [ws5-08]}
       competent:
         knowledge:
-          - {text: "I can describe qualitative and quantitative relationships between variables, such as direct, inverse and proportional relationships.", covers: [ws5-01]}
+          - {text: "I can describe qualitative and quantitative relationships between variables, such as linear, directly proportional, inversely proportional and non-linear relationships.", covers: [ws5-01]}
           - {text: "I can explain patterns and trends in data, and suggest reasons for results that do not follow them.", covers: [ws5-02]}
           - {text: "I can explain the difference between random and systematic error and how each affects accuracy or precision.", covers: [ws5-03]}
           - {text: "I can explain what validity, reliability, accuracy and precision mean for a set of data and a conclusion.", covers: [ws5-04]}
         application:
-          - {text: "I can calculate percentage error, range and mean, and use percentage error to judge accuracy and the range to judge reliability.", covers: [ws5-03]}
+          - {text: "I can calculate percentage error, range, mean and standard deviation, and use percentage error to judge accuracy and the range and standard deviation to judge reliability.", covers: [ws5-03]}
           - {text: "I can interpret a graph, table or equation to make predictions and draw conclusions that match the evidence.", covers: [ws5-05]}
           - {text: "I can identify outliers and explain results that do not follow the trend.", covers: [ws5-02, ws5-05]}
           - {text: "I can express answers with appropriate significant figures and scale prefixes.", covers: [ws5-07, ws5-08]}
@@ -295,7 +295,7 @@ skills:
           - {text: "I can explain how percentage error shows how far a result is from an accepted value, while range and standard deviation show how spread out repeated results are.", covers: [ws5-03]}
           - {text: "I can justify the number of significant figures in an answer, based on the precision of the data that I used.", covers: [ws5-07]}
         application:
-          - {text: "I can calculate standard deviation and use it with the range to compare the spread of two data sets.", covers: [ws5-03]}
+          - {text: "I can compare the spread of two data sets using standard deviation and the range, and decide whether a difference between their means is meaningful.", covers: [ws5-03]}
           - {text: "I can analyse the gradient and intercept of a graph to describe a relationship and compare it with theory.", covers: [ws5-01]}
           - {text: "I can assess the accuracy, precision, validity and reliability of data and justify an improvement for each.", covers: [ws5-04, ws5-06]}
           - {text: "I can choose significant figures and prefixes that match the precision of the data, and avoid rounding until the end.", covers: [ws5-07, ws5-08]}
@@ -327,7 +327,7 @@ skills:
           - {text: "I can state that a model is a simplified way of showing an idea.", covers: [ws6-02]}
           - {text: "I can recall that scientists test ideas with new evidence.", covers: [ws6-04]}
         application:
-          - {text: "I can follow worked steps to solve a simple problem with a given equation.", covers: [ws6-02]}
+          - {text: "I can follow worked steps to solve a simple problem with a given equation, key or model.", covers: [ws6-02]}
           - {text: "I can use a simple model, such as a diagram, to answer a question.", covers: [ws6-02]}
           - {text: "I can follow a suggestion to change my method.", covers: [ws6-03]}
       developing:
@@ -335,10 +335,10 @@ skills:
           - {text: "I can describe how a scientific principle is used in a real-world application.", covers: [ws6-01]}
           - {text: "I can describe a model, such as a diagram or an equation, and what it shows.", covers: [ws6-02]}
           - {text: "I can identify a cause and its effect in a simple situation.", covers: [ws6-02]}
-          - {text: "I can outline how an investigation changes when new evidence is found.", covers: [ws6-03]}
+          - {text: "I can give an example of new evidence leading scientists to change an investigation.", covers: [ws6-03]}
         application:
           - {text: "I can identify the scientific principle needed for a simple problem.", covers: [ws6-01]}
-          - {text: "I can calculate the answer to a one-step problem by substituting into an equation and giving the unit.", covers: [ws6-02]}
+          - {text: "I can calculate or look up the answer to a one-step problem using an equation, key or table, and give the unit where there is one.", covers: [ws6-02]}
           - {text: "I can use a model to make a simple prediction.", covers: [ws6-02]}
           - {text: "I can suggest a change to my investigation when the results are not what I expected.", covers: [ws6-03]}
       competent:
@@ -400,7 +400,7 @@ skills:
           - {text: "I can identify the scientific terms, symbols and units needed for a topic.", covers: [ws7-03]}
           - {text: "I can give an example of when a diagram or graph communicates better than words.", covers: [ws7-02]}
         application:
-          - {text: "I can write a report or answer with a title, a method, results and a conclusion.", covers: [ws7-01]}
+          - {text: "I can write a report or answer with a title, a method, results and a conclusion.", covers: [ws7-02]}
           - {text: "I can label diagrams, graphs and tables clearly, with units.", covers: [ws7-03]}
           - {text: "I can use the scientific terms and symbols for a topic correctly in my writing.", covers: [ws7-03]}
           - {text: "I can present information to my class in a format that I am given.", covers: [ws7-02]}

@@ -1,6 +1,7 @@
 import math
 
 import pytest
+import yaml
 from openpyxl import load_workbook
 
 import build
@@ -223,3 +224,36 @@ def test_skills_in_the_wrong_order_or_twice_stop_the_build(tmp_path):
     twice = make_project(root, skills=[skill_sheet('skill-a'), skill_sheet('skill-a'), skill_sheet('skill-b', ('ws2-01',))])
     with pytest.raises(model.RubricError, match='more than once'):
         workbook.build_workbook(twice, root, out, log=lambda m: None)
+
+
+@pytest.mark.parametrize('content', ['', '- a', 'just words'])
+def test_a_workbook_definition_that_is_not_a_mapping_is_a_named_error(tmp_path, capsys, content):
+    (tmp_path / 'workbooks').mkdir()
+    (tmp_path / 'workbooks' / 'fx.yaml').write_text(content, encoding='utf-8')
+    assert build.main(['fx'], root=tmp_path) == 1
+    err = capsys.readouterr().err
+    assert 'fx' in err and 'Traceback' not in err and 'Excel' not in err
+
+
+def test_a_mistyped_syllabus_name_does_not_blame_excel(tmp_path, capsys):
+    root = tmp_path / 'proj'
+    definition = make_project(root)
+    definition['syllabus'] = 'no-such-syllabus'
+    (root / 'workbooks').mkdir()
+    write_yaml(root / 'workbooks' / 'fx.yaml', definition)
+    assert build.main(['fx'], root=root) == 1
+    err = capsys.readouterr().err
+    assert 'no-such-syllabus' in err and 'Excel' not in err
+
+
+def test_the_committed_workbook_matches_a_fresh_build(tmp_path):
+    from openpyxl import load_workbook
+    from conftest import RUBRICS
+    out = tmp_path / 'out'
+    path = workbook.build_workbook(yaml.safe_load((RUBRICS / 'workbooks' / 'physics-11.yaml').read_text(encoding='utf-8')), RUBRICS, out, log=lambda m: None)
+    fresh, committed = load_workbook(path), load_workbook(RUBRICS / 'out' / path.name)
+    assert fresh.sheetnames == committed.sheetnames
+    for name in fresh.sheetnames:
+        a = [[c.value for c in row] for row in fresh[name].iter_rows()]
+        b = [[c.value for c in row] for row in committed[name].iter_rows()]
+        assert a == b, f'{name} is out of date: run build.py physics-11 and commit the workbook'

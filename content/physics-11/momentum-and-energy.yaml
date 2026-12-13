@@ -10,7 +10,7 @@ levels:
       - {text: "I can state that momentum is mass times velocity and that it is a vector.", covers: [me-11]}
     application:
       - {text: "I can complete a kinetic energy or momentum calculation by substituting into a formula, with help.", covers: [me-05, me-11]}
-      - {text: "I can identify whether an object has more gravitational potential energy or more kinetic energy by looking at its height and its speed.", covers: [me-04]}
+      - {text: "I can identify which of two objects has more gravitational potential energy, or more kinetic energy, by comparing their heights or their speeds.", covers: [me-04]}
       - {text: "I can follow the steps to record the speeds of two objects before and after they collide.", covers: [me-14]}
   developing:
     knowledge:

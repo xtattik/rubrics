@@ -57,6 +57,13 @@ The words in the table above do not change between years. Year 11 content is con
 
 Extending describes work beyond the Stage 6 syllabus that is still within reach of a very able Year 11 or 12 student, at the level of first and second year university science. It is drawn from university-style practice: deriving a relationship rather than using it, calculus-based reasoning, numerical modelling (a spreadsheet or short program), uncertainty propagation, dimensional analysis, and critiquing a method. It is a goal, never a requirement.
 
+Two rules settle borderline cases (decided with Nathan, 2026-12-13):
+
+- **Difficulty beyond the course is Extending.** Anything that goes academically beyond what the Stage 6 course asks is Extending, even when the mathematics itself is only at high school level. Calculus in a school Mathematics course is mostly theoretical, so *applying* calculus to a physical situation counts as Extending from a Physics point of view.
+- **If the syllabus names it and the wording is not a Band 6 phrase, it is expected at Competent.** A skill the syllabus requires explicitly (for example calculating standard deviation) belongs at Competent (Band 4) unless the syllabus words it the way the Band 6 descriptor does.
+
+Examples stay generic so any teacher or school can use the rubric with their own examples, places and Nations. A bullet asks for "a documented example" or "an example from my local area", and never names one specific site, people or Country. Named examples live on the website pages, where they are checked against sources and, where possible, with community knowledge holders.
+
 ## 6. Where the wording comes from
 
 - The **official descriptors** supply the verb at each level (recalls, describes, applies, applies to unfamiliar situations, proposes solutions) and the Working scientifically moves (outlines, plans, evaluates risks, modifies, designs).
