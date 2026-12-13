@@ -1,0 +1,64 @@
+# Fundamentals of mechanics (PY-11-01): Quantities of motion. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: quantities-of-motion
+practicals: "No required practical in this section; the motion practicals are in Motion relationships."
+skills: [processing-data-and-information, analysing-data-and-information, problem-solving]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the quantities of motion, such as distance, displacement, time, speed, velocity and acceleration, and give the unit of each.", covers: []}
+      - {text: "I can state that a scalar has size only and a vector has size and direction.", covers: [qm-01]}
+      - {text: "I can recall that average speed is distance divided by time and that acceleration is how quickly velocity changes.", covers: []}
+    application:
+      - {text: "I can measure a distance and a time and calculate an average speed, with help.", covers: []}
+      - {text: "I can draw an arrow to show the size and direction of a displacement.", covers: [qm-02]}
+      - {text: "I can use words such as north, south, left, right, up and down to describe direction.", covers: []}
+  developing:
+    knowledge:
+      - {text: "I can describe the difference between distance and displacement, and between speed and velocity, using an example.", covers: [qm-01, qm-05]}
+      - {text: "I can classify each quantity of motion as a scalar or a vector.", covers: [qm-01]}
+      - {text: "I can identify the ways direction is given, such as compass directions, bearings, or positive and negative along a line.", covers: []}
+      - {text: "I can describe acceleration as a change in velocity in a given time, and say that it is a vector.", covers: [qm-10]}
+    application:
+      - {text: "I can calculate an average speed from distance and time, with the correct unit.", covers: [qm-09]}
+      - {text: "I can draw a vector diagram, with arrowheads and a scale, for a displacement, a velocity or an acceleration.", covers: [qm-02]}
+      - {text: "I can find the distance and the displacement for a journey in a straight line.", covers: [qm-05]}
+      - {text: "I can calculate an acceleration in one dimension from a change in velocity and a time.", covers: [qm-10]}
+  competent:
+    knowledge:
+      - {text: "I can explain why distance and speed are scalars while displacement and velocity are vectors, and why this matters when an object changes direction.", covers: [qm-01]}
+      - {text: "I can explain how average speed, instantaneous speed, average velocity and instantaneous velocity are measured and calculated.", covers: [qm-06]}
+      - {text: "I can explain how vectors are added head to tail and why subtracting a vector is the same as adding its opposite.", covers: [qm-03]}
+      - {text: "I can explain why a vector can be replaced by perpendicular components, and why the components can be treated separately.", covers: [qm-04]}
+    application:
+      - {text: "I can add and subtract vectors in two dimensions, using a scale diagram and using components.", covers: [qm-03]}
+      - {text: "I can resolve a vector into perpendicular components using trigonometry.", covers: [qm-04]}
+      - {text: "I can solve problems using v_av = Δs/Δt, and problems for total distance, displacement, speed and time, giving a direction with every vector answer.", covers: [qm-05, qm-07, qm-09]}
+      - {text: "I can solve problems for velocity in two dimensions and for acceleration, a = Δv/Δt, in one and two dimensions, showing formula, substitution and units.", covers: [qm-08, qm-10]}
+  proficient:
+    knowledge:
+      - {text: "I can use a round trip to justify why the average velocity can be zero when the average speed is not.", covers: [qm-06]}
+      - {text: "I can justify how the direction of acceleration compared with velocity tells me whether an object speeds up, slows down or turns.", covers: [qm-10]}
+      - {text: "I can link a head-to-tail diagram, components and algebra as three ways of finding the same resultant, and justify which to use for a problem.", covers: [qm-03, qm-04]}
+    application:
+      - {text: "I can rearrange a formula before substituting, and resolve vectors into components first, to solve multi-step problems in two dimensions.", covers: [qm-08]}
+      - {text: "I can determine a change in velocity, Δv = v − u, by vector subtraction when the direction changes, and then calculate the acceleration.", covers: [qm-10, qm-03]}
+      - {text: "I can analyse a journey with several legs to find total distance, total displacement, average speed and average velocity, and explain why they differ.", covers: [qm-05, qm-06]}
+      - {text: "I can choose the most efficient method, scale diagram, components or algebra, for a vector problem and justify my choice.", covers: []}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how an average value hides detail in a motion, and judge when an instantaneous value is needed.", covers: [qm-06]}
+      - {text: "I can explain how motion in two dimensions splits into independent perpendicular motions, and propose when that gives the simplest solution to a complex problem.", covers: [qm-08]}
+      - {text: "I can distinguish precisely between a change in speed, a change in direction and a change in velocity, and show how each produces an acceleration.", covers: [qm-10]}
+    application:
+      - {text: "I can plan a solution path for an unfamiliar problem in two dimensions, choose axes that simplify it and check the answer against a sketch.", covers: []}
+      - {text: "I can solve a problem with several changes of direction, such as a path with legs at different speeds, and justify each step.", covers: []}
+      - {text: "I can estimate the uncertainty in a calculated velocity or acceleration from the precision of the distance, time and angle measurements.", covers: []}
+  extending:
+    knowledge:
+      - {text: "I can derive velocity and acceleration as the first and second derivatives of position with respect to time.", covers: []}
+      - {text: "I can show how unit vectors and the dot product give the component of a vector along any direction.", covers: []}
+      - {text: "I can explain why distance is the path integral of speed while displacement depends only on the start and end points.", covers: []}
+    application:
+      - {text: "I can use calculus to find velocity and acceleration from a position function, and displacement from a velocity function.", covers: []}
+      - {text: "I can model two-dimensional motion in a spreadsheet by stepping position and velocity through small time intervals.", covers: []}
+      - {text: "I can quantify how uncertainties in distance, time and angle carry into a calculated velocity or acceleration.", covers: []}
