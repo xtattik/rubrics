@@ -114,3 +114,5 @@ The rubrics are shown on the site as well as in Excel (design: `SITE-DESIGN.md`)
 - The Excel workbook is still built separately with `rubrics/build.py`.
 
 **Subscripts.** In the YAML, write a subscript as `F_x`, `f_s,max`, `v_AB`. The site and PDFs show a real subscript. Excel cells are plain text, so there it stays `F_x` (the Read me sheet explains this). Put a space before anything that is not part of the subscript: `μ_s N`, not `μ_sN`.
+
+**Excel is optional (decided 2026-12-13).** The website pages and PDFs are the main outputs, and the YAML is the source. `rubrics/build_site.py` runs the same writing and coverage checks as the Excel build, so skipping Excel loses no checking. The Excel builder (`rubrics/build.py`) still works if a spreadsheet is wanted, but `out/Physics Year 11 Outcome Rubrics.xlsx` is no longer kept in step with the YAML and may be out of date. Excel also shows subscripts as plain `F_x`.

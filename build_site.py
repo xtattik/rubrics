@@ -16,7 +16,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from builder import model, pages, site  # noqa: E402
+from builder import checks, model, pages, site, workbook  # noqa: E402
 from builder.model import RubricError  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent
@@ -86,6 +86,24 @@ def print_pdf(html, pdf_path):
                         f'--print-to-pdf={pdf_path}', source.as_uri()], check=True, capture_output=True, timeout=180)
 
 
+def _validate(skills, skills_syllabus, skills_source, units, ladder, log):
+    """The same writing and coverage checks as the Excel build, so a bad bullet can never be published."""
+    problems = workbook._skill_set_problems(skills, skills_syllabus, skills_source)
+    for sheet in skills:
+        report = checks.check_sheet(sheet, skills_syllabus, ladder)
+        problems += report.errors
+        for warning in report.warnings:
+            log(f'warning: {warning}')
+    for unit, syllabus, sheets in units:
+        for sheet in sheets:
+            report = checks.check_sheet(sheet, syllabus, ladder)
+            problems += report.errors
+            for warning in report.warnings:
+                log(f'warning: {warning}')
+    if problems:
+        raise RubricError(f'{len(problems)} problem(s) found, nothing published:\n' + '\n'.join(problems))
+
+
 def build(root, docs, pdf, log):
     config = _load_config(root)
     ladder = model.load_ladder(root / 'ladder.yaml')
@@ -93,8 +111,14 @@ def build(root, docs, pdf, log):
     pdf_dir = docs / PDF_DIR
 
     skills_cfg = config['skills']
-    syllabus = _syllabus(root, skills_cfg['syllabus'])
-    skills = model.load_skills(root / skills_cfg['source'], syllabus)
+    skills_syllabus = _syllabus(root, skills_cfg['syllabus'])
+    skills = model.load_skills(root / skills_cfg['source'], skills_syllabus)
+    loaded = []
+    for unit in config['units']:
+        syllabus = _syllabus(root, unit['syllabus'])
+        loaded.append((unit, syllabus, [model.load_sheet(root / topic, syllabus) for topic in unit['topics']]))
+    _validate(skills, skills_syllabus, skills_cfg['source'], loaded, ladder, log)
+
     skills_pdf = pdf_dir / f"{skills_cfg['pdf']}.pdf"
     for entry in skills_cfg['pages']:
         path, text = _read_page(docs, entry['page'])
@@ -105,9 +129,7 @@ def build(root, docs, pdf, log):
         print_pdf(site.render_print_html(skills_cfg['title'], skills, ladder, pages.INTRO), skills_pdf)
         written.append(skills_pdf)
 
-    for unit in config['units']:
-        syllabus = _syllabus(root, unit['syllabus'])
-        sheets = [model.load_sheet(root / topic, syllabus) for topic in unit['topics']]
+    for unit, syllabus, sheets in loaded:
         unit_pdf = pdf_dir / f"{unit['pdf']}.pdf"
         path, text = _read_page(docs, unit['page'])
         md = site.render_sheets_markdown(sheets, ladder, pdf_href=_rel(unit_pdf, path.parent))

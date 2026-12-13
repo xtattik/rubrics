@@ -244,16 +244,3 @@ def test_a_mistyped_syllabus_name_does_not_blame_excel(tmp_path, capsys):
     assert build.main(['fx'], root=root) == 1
     err = capsys.readouterr().err
     assert 'no-such-syllabus' in err and 'Excel' not in err
-
-
-def test_the_committed_workbook_matches_a_fresh_build(tmp_path):
-    from openpyxl import load_workbook
-    from conftest import RUBRICS
-    out = tmp_path / 'out'
-    path = workbook.build_workbook(yaml.safe_load((RUBRICS / 'workbooks' / 'physics-11.yaml').read_text(encoding='utf-8')), RUBRICS, out, log=lambda m: None)
-    fresh, committed = load_workbook(path), load_workbook(RUBRICS / 'out' / path.name)
-    assert fresh.sheetnames == committed.sheetnames
-    for name in fresh.sheetnames:
-        a = [[c.value for c in row] for row in fresh[name].iter_rows()]
-        b = [[c.value for c in row] for row in committed[name].iter_rows()]
-        assert a == b, f'{name} is out of date: run build.py physics-11 and commit the workbook'

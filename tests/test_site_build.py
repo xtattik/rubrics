@@ -89,3 +89,25 @@ def test_the_published_blocks_match_the_yaml(tmp_path):
         real = ROOT / 'docs' / path.relative_to(docs)
         assert path.read_text(encoding='utf-8') == real.read_text(encoding='utf-8'), \
             f'{real} is out of date: run venv/Scripts/python.exe rubrics/build_site.py and commit'
+
+
+def test_a_bullet_that_breaks_the_writing_rules_stops_the_site_build_before_anything_is_written(project, capsys):
+    root, docs = project
+    sec = yaml.safe_load((root / 'content' / 'sec.yaml').read_text(encoding='utf-8'))
+    sec['levels']['competent']['knowledge'][1]['text'] = 'I can sometimes name a force'
+    (root / 'content' / 'sec.yaml').write_text(yaml.safe_dump(sec, allow_unicode=True), encoding='utf-8')
+    before = snapshot(docs)
+    assert build_site.main([], root=root, docs=docs, pdf=False) == 1
+    err = capsys.readouterr().err
+    assert 'sheet sec / competent / knowledge / bullet 2' in err and 'Traceback' not in err
+    assert snapshot(docs) == before
+
+
+def test_a_missing_skill_stops_the_site_build(project, capsys):
+    root, docs = project
+    ws = yaml.safe_load((root / 'content' / 'ws.yaml').read_text(encoding='utf-8'))
+    ws['skills'] = ws['skills'][:1]
+    (root / 'content' / 'ws.yaml').write_text(yaml.safe_dump(ws, allow_unicode=True), encoding='utf-8')
+    before = snapshot(docs)
+    assert build_site.main([], root=root, docs=docs, pdf=False) == 1
+    assert 'skill-b' in capsys.readouterr().err and snapshot(docs) == before
