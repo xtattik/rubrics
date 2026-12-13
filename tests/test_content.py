@@ -18,6 +18,8 @@ ANCHORS = {
     'evl': ['specifications', 'criteria', 'design process', 'iterative', 'end-user testing', 'critique', 'existing design solutions',
             'sustainable design', 'research'],
     'saf': ['risk', 'safe work practices', 'tools', 'equipment', 'regulations', 'standards', 'codes of practice', 'data', 'online'],
+    'wor-responsibilities': ['ICIP', 'intellectual property', 'copyright', 'sustainability', 'ethical', 'legislation', 'accessibility',
+                             'cultural', 'Aboriginal and Torres Strait Islander', 'responsibilities'],
 }
 
 # Named materials, machines, software and brands: a bullet naming one stops fitting other projects.

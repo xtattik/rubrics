@@ -1,0 +1,61 @@
+# DIT5-WOR-01 (topic 2 of 3): Responsibilities, ethics and sustainability. Written to LANGUAGE-GUIDE.md.
+# WOR is judged once, best fit across its three sheets: Designers and design practice, this sheet, and Innovation and enterprise.
+sheet: wor-responsibilities
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that designers have responsibilities to the people who use their designs and to the environment.", covers: [dp-06]}
+      - {text: "I can name one type of intellectual property, such as copyright or a trademark.", covers: [de-04]}
+      - {text: "I can recognise that there are protocols for using Aboriginal and Torres Strait Islander Cultural designs and Knowledges.", covers: [de-03]}
+    application:
+      - {text: "I can follow my teacher's instructions to record where I found an image or idea I used.", covers: [de-04]}
+      - {text: "I can identify one way my design could be more sustainable, such as using less material, with help.", covers: [de-06]}
+      - {text: "I can list some factors affecting my design, such as function, cost and appearance, with help.", covers: [dp-02]}
+  developing:
+    knowledge:
+      - {text: "I can describe the difference between copyright, patents, trademarks, registered designs and design rights.", covers: [de-04]}
+      - {text: "I can describe why sustainability matters in design, giving examples of waste, energy use and pollution.", covers: [de-06]}
+      - {text: "I can outline ICIP and why Aboriginal and Torres Strait Islander Communities control the use of their Cultural designs and Knowledges.", covers: [de-03]}
+      - {text: "I can describe some of the cultural, environmental, social and economic responsibilities of a designer.", covers: [dp-06]}
+    application:
+      - {text: "I can record the sources of images and ideas in my folio so other people's work is acknowledged.", covers: [de-04]}
+      - {text: "I can describe the factors affecting my design, such as function, aesthetics, accessibility, durability and cost, in my folio.", covers: [dp-02]}
+      - {text: "I can identify the ethical issues in a design brief, such as safety, accessibility and cultural sensitivity, with some help.", covers: [dp-01]}
+  competent:
+    knowledge:
+      - {text: "I can explain the ethical and legal considerations of intellectual property, including copyright, patents, trademarks, registered designs and design rights, and how they affect my own work.", covers: [de-04]}
+      - {text: "I can explain the importance of sustainability in design, including how Aboriginal and Torres Strait Islander Peoples' design solutions use resources sustainably.", covers: [de-06, de-07]}
+      - {text: "I can explain how industrial practices and workplace legislation have an impact on design and production.", covers: [de-05]}
+      - {text: "I can explain the cultural, environmental, social, economic and security responsibilities of a designer, and how they inform my own designs.", covers: [dp-06]}
+    application:
+      - {text: "I can apply protocols for designing with respect to Aboriginal and Torres Strait Islander Communities, practitioners and Knowledges, including ICIP, with guidance from my teacher.", covers: [de-03]}
+      - {text: "I can apply ethical perspectives when designing and producing, including sustainability, safety, accessibility, inclusivity, cultural sensitivity, IP and ICIP.", covers: [dp-01]}
+      - {text: "I can analyse the factors affecting design, such as function, aesthetics, accessibility, durability, safety, ergonomics, cost and trends, and consider their impact on my design solution.", covers: [dp-02, inv-06]}
+      - {text: "I can apply copyright and intellectual property rules in my folio and my design solution, acknowledging other people's work.", covers: [de-04]}
+  proficient:
+    knowledge:
+      - {text: "I can justify why ICIP protocols protect the Cultural rights of Aboriginal and Torres Strait Islander Peoples, and link them to the way I design.", covers: [de-03]}
+      - {text: "I can analyse how a designer's cultural, environmental, social and economic responsibilities can pull in different directions in one design.", covers: [dp-06]}
+      - {text: "I can analyse what sustainable use of resources in Aboriginal and Torres Strait Islander Peoples' design solutions can teach contemporary designers.", covers: [de-07]}
+    application:
+      - {text: "I can justify how the ethical perspectives I applied, such as accessibility and inclusivity, changed my design solution.", covers: [dp-01]}
+      - {text: "I can justify a ranking of the factors affecting my design by their importance for the end user, in my folio.", covers: [dp-02]}
+      - {text: "I can modify my design so it meets the legislation, regulations or codes of practice that apply, and record why.", covers: [de-05, idg-08]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how well a designer met their cultural, environmental, social, economic and security responsibilities in an unfamiliar design solution.", covers: [dp-06]}
+      - {text: "I can assess how intellectual property law both protects and limits innovation, and propose how a designer should respond.", covers: [de-04]}
+      - {text: "I can evaluate the ethical use of AI tools in design, including ownership, bias and acknowledging AI-generated work.", covers: [at-06]}
+    application:
+      - {text: "I can plan a project that consults appropriately with an Aboriginal or Torres Strait Islander Community from the start, following ICIP protocols.", covers: [de-03]}
+      - {text: "I can judge the trade-offs between competing responsibilities in my own design, such as cost against sustainability, and justify the balance I chose.", covers: [dp-06, dp-02]}
+      - {text: "I can evaluate my design solution against ethical perspectives in an unfamiliar context, and propose changes that make it more inclusive.", covers: [dp-01]}
+  extending:
+    knowledge:
+      - {text: "I can argue a position on a real ethical dilemma in design, such as planned obsolescence, using ethical frameworks and evidence.", covers: []}
+      - {text: "I can critique how intellectual property law treats Cultural Knowledges, and why ICIP needs protections beyond copyright.", covers: [de-03, de-04]}
+      - {text: "I can analyse how environmental legislation and extended producer responsibility shape what designers are allowed to make.", covers: [de-05]}
+    application:
+      - {text: "I can document how my design meets the relevant legislation and standards, the way a design firm would for a client.", covers: [de-05]}
+      - {text: "I can quantify the environmental impact of my design options, such as material use or energy, and use the figures in my decision.", covers: [de-06]}
+      - {text: "I can specify the ethical and cultural requirements for a design project as part of a professional brief.", covers: [dp-01]}
