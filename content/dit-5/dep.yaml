@@ -33,28 +33,28 @@ levels:
   proficient:
     knowledge:
       - {text: "I can analyse test results from a prototype, and link each problem to a cause in the design.", covers: [pr-01]}
-      - {text: "I can compare digital control technologies for a task, and justify which would work best.", covers: [at-02]}
-      - {text: "I can justify where CAM gives better results than hand processes, and where it does not.", covers: [at-04]}
+      - {text: "I can analyse why a digital control system behaves unexpectedly, and link it to its inputs, program or connections.", covers: [at-02]}
+      - {text: "I can analyse a faulty CAM output, and link the fault to my file or machine settings.", covers: [at-04]}
     application:
       - {text: "I can manage my project's time, finance and resources, and adjust my plan when tasks run late or over budget.", covers: [inv-02]}
       - {text: "I can build prototypes accurate enough to test the function that matters, and improve them after each test.", covers: [pr-01]}
-      - {text: "I can use CAD features such as constraints, layers or assemblies to produce accurate files for CAM, with few errors.", covers: [at-03, at-04]}
-      - {text: "I can construct a working digital control system that makes my design respond to an input, and test it.", covers: [at-02]}
+      - {text: "I can use CAD features such as constraints, layers or assemblies to produce accurate files for making, with few errors.", covers: [at-03, at-04]}
+      - {text: "I can construct and test a working digital control system that makes my design respond to an input, where my project uses one.", covers: [at-02]}
   mastery:
     knowledge:
       - {text: "I can evaluate the use of digital control technologies in an unfamiliar product, and propose improvements.", covers: [at-02]}
-      - {text: "I can assess which modelling or prototyping method gives the most useful evidence for an unfamiliar design problem.", covers: [idg-07, pr-01]}
+      - {text: "I can assess how accurately my models and prototypes predicted the final product's performance in an unfamiliar design problem.", covers: [idg-07, pr-01]}
       - {text: "I can critique my project management, judging where time, finance or resources were used well or wasted.", covers: [inv-02]}
     application:
       - {text: "I can plan the project management of an unfamiliar project on my own, including a budget, timeline and resource list.", covers: [inv-02]}
-      - {text: "I can design a functioning solution that combines CAD, CAM and digital control, with parts that fit and work after only minor changes.", covers: [at-02, at-03, at-04]}
+      - {text: "I can design a functioning solution that combines the digital technologies my project needs, such as CAD, CAM or digital control, so it works after only minor changes.", covers: [at-02, at-03, at-04]}
       - {text: "I can judge the trade-offs between prototype quality, time and cost in an unfamiliar project, and justify how far I took each prototype.", covers: [pr-01]}
   extending:
     knowledge:
       - {text: "I can explain how manufacturers control accuracy and quality in production, such as through tolerances and inspection.", covers: []}
       - {text: "I can analyse how design for manufacture changes a design so it can be made efficiently at scale.", covers: []}
-      - {text: "I can explain how a microcontroller program reads sensors and controls outputs using logic and feedback.", covers: [at-02]}
+      - {text: "I can analyse how closed-loop control and feedback keep a controlled system stable, using measured responses.", covers: [at-02]}
     application:
-      - {text: "I can model my design fully in CAD, with assemblies and working drawings, and validate it before making.", covers: [at-03]}
+      - {text: "I can model my design fully in CAD and simulate how it will perform, then validate the simulation against a prototype.", covers: [at-03]}
       - {text: "I can document a project plan with a critical path, budget and risk register, the way industry does.", covers: [inv-02]}
-      - {text: "I can specify a production process for making my design in batches, including jigs or templates for accuracy.", covers: [at-04]}
+      - {text: "I can validate my prototype with a structured test plan, recording measured performance against each criterion.", covers: [at-04]}

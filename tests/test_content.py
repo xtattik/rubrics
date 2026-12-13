@@ -166,3 +166,34 @@ def test_use_bullets_choose_or_justify():
     loose = [b.text for level in LEVELS[2:] for b in sheet.cells[(level, 'application')]
              if not any(w in b.text.lower() for w in words)]
     assert loose == []
+
+
+def _all_bullets():
+    for path in files():
+        sheet = load(path)
+        for level in LEVELS:
+            for row in ROWS:
+                for b in sheet.cells[(level, row)]:
+                    yield path.stem, level, row, b.text
+
+
+def test_cultural_knowledge_used_in_design_names_the_protocols():
+    """Guide §6: a student's own design draws on Aboriginal and Torres Strait Islander Knowledges only with ICIP protocols or permission."""
+    loose = [t for _, _, _, t in _all_bullets()
+             if 'Torres Strait Islander' in t and ('my own design' in t or 'my design' in t)
+             and not ('ICIP' in t or 'permission' in t)]
+    assert loose == []
+
+
+@pytest.mark.parametrize('phrase, home', [('adoption curve', None), ('diffusion of innovations', 'wor-innovation'),
+                                          ('investors', 'com'), ('jig', 'use'), ('hand processes', 'use')])
+def test_idea_lives_on_one_sheet(phrase, home):
+    """A Beyond Stage 5 idea, or a choosing idea, is written once (review: DEP/USE, COM/WOR, IVT/WOR duplicates)."""
+    sheets = {s for s, _, _, t in _all_bullets() if phrase in t}
+    assert sheets <= ({home} if home else set())
+
+
+def test_com_competent_application_pitches_and_plans():
+    """ie-12 is a doing point: Competent Application must develop a business plan and pitch."""
+    text = ' '.join(b.text for b in load(CONTENT / 'com.yaml').cells[('competent', 'application')]).lower()
+    assert 'business plan' in text and 'pitch' in text

@@ -23,7 +23,7 @@ levels:
       - {text: "I can give ideas and carry out my tasks in a group design activity, with some help.", covers: [dp-05]}
   competent:
     knowledge:
-      - {text: "I can explain the purposes of design, and how disciplines such as product design, architecture, interior design, graphic design and fashion design shape the nature of their design solutions.", covers: [de-01, de-02]}
+      - {text: "I can explain the purposes of design, and how disciplines such as product design, architecture, interior design, graphic design and fashion design shape the nature of their own design solutions.", covers: [de-01, de-02]}
       - {text: "I can compare past and contemporary designers and explain the impact of their work on society and the environment.", covers: [dp-03]}
       - {text: "I can explain culturally specific features of work by Aboriginal and Torres Strait Islander designers across a range of design disciplines, using sources approved by Community.", covers: [dp-07]}
       - {text: "I can explain why interdisciplinary and collaborative practices are important when creating innovative and effective design solutions.", covers: [dp-05]}
@@ -34,7 +34,7 @@ levels:
   proficient:
     knowledge:
       - {text: "I can analyse how a designer's discipline and context shaped the design processes they used.", covers: [dp-04, de-02]}
-      - {text: "I can justify which of two past and contemporary designs had the greater impact on society or the environment, using evidence.", covers: [dp-03]}
+      - {text: "I can justify whether one past or one contemporary design had the greater impact on society or the environment, using evidence.", covers: [dp-03]}
       - {text: "I can analyse how interdisciplinary teams can produce more innovative design solutions than one discipline alone, with an example.", covers: [dp-05]}
       - {text: "I can analyse how culturally specific features in the work of Aboriginal and Torres Strait Islander designers connect design to Country and Community.", covers: [dp-07]}
     application:
@@ -43,13 +43,13 @@ levels:
       - {text: "I can plan how a team with different design skills would share a project, and justify each role.", covers: [dp-05]}
   mastery:
     knowledge:
-      - {text: "I can evaluate how effectively a designer's work met the purposes of design, judging its impact on society and the environment.", covers: [de-01, dp-03]}
+      - {text: "I can evaluate how well different design disciplines serve the purposes of design in an unfamiliar field, weighing who benefits and who is left out.", covers: [de-01, dp-03]}
       - {text: "I can assess how the work of Aboriginal and Torres Strait Islander designers is shaping contemporary design practice across disciplines.", covers: [dp-07]}
       - {text: "I can critique the design processes used in an unfamiliar design discipline, and propose improvements.", covers: [dp-04]}
     application:
       - {text: "I can plan a design process for an unfamiliar project that draws on more than one design discipline.", covers: [dp-04, dp-05]}
       - {text: "I can propose a pathway into a design career, evaluating the technical and enterprise skills I would need to build.", covers: [dp-09, ie-11]}
-      - {text: "I can evaluate how well my team's collaborative practices worked, and propose changes for the next project.", covers: [dp-05]}
+      - {text: "I can evaluate how well collaborative practices worked when I designed with others, and propose changes for the next project.", covers: [dp-05]}
   extending:
     knowledge:
       - {text: "I can critique a design movement or philosophy, and argue how it changed design practice across disciplines.", covers: []}

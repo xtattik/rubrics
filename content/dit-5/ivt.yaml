@@ -35,7 +35,7 @@ levels:
     knowledge:
       - {text: "I can analyse how an emerging technology is changing the practice of designers in one design discipline.", covers: [ut-02]}
       - {text: "I can justify which assistive or adaptive technology best supports a particular person's needs.", covers: [ut-03]}
-      - {text: "I can analyse the accuracy and limits of an artificial intelligence tool's output, and link its errors to how the tool works.", covers: [at-06]}
+      - {text: "I can analyse why an artificial intelligence tool's output was wrong or biased, linking it to the information it was given or trained on.", covers: [at-06]}
     application:
       - {text: "I can judge when an artificial intelligence tool helps my design work and when it does not, and justify my choices in my folio.", covers: [at-06]}
       - {text: "I can compare technologies that promote sustainability for the same purpose, and justify which best supports a preferred future.", covers: [ut-05]}
@@ -43,7 +43,7 @@ levels:
   mastery:
     knowledge:
       - {text: "I can evaluate how emerging technologies may change design industries, society and the environment, and propose a preferred future.", covers: [dp-08]}
-      - {text: "I can assess how Aboriginal and Torres Strait Islander Peoples' technologies, past and continuing, offer sustainable approaches to current design problems.", covers: [ut-01]}
+      - {text: "I can assess how Aboriginal and Torres Strait Islander Peoples' technologies continue to develop, and how they can inform current design problems, using sources approved by Community.", covers: [ut-01]}
       - {text: "I can critique the claims made for a new technology, separating evidence from hype.", covers: [ut-02]}
     application:
       - {text: "I can plan how to use artificial intelligence tools ethically across an unfamiliar project, deciding where they help and where my own judgement must lead.", covers: [at-06]}
@@ -51,7 +51,7 @@ levels:
       - {text: "I can evaluate an assistive technology with its users in an unfamiliar context, and propose improvements.", covers: [ut-03]}
   extending:
     knowledge:
-      - {text: "I can explain how technologies spread through society, using an idea such as the technology adoption curve.", covers: []}
+      - {text: "I can analyse how standards and infrastructure decide which emerging technologies succeed.", covers: []}
       - {text: "I can critique how the regulation of artificial intelligence and other emerging technologies affects designers.", covers: []}
       - {text: "I can argue whether a technology is truly sustainable, using life-cycle evidence and rebound effects.", covers: []}
     application:

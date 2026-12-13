@@ -3,7 +3,7 @@ sheet: mat
 levels:
   emerging:
     knowledge:
-      - {text: "I can name some groups of materials, such as metals, polymers, textiles and composites.", covers: [pr-02]}
+      - {text: "I can recognise that Aboriginal and Torres Strait Islander Peoples have used, and continue to use, materials in Customary ways, and that protocols guide how we learn about them.", covers: [inv-01]}
       - {text: "I can recognise a property of a material, such as hard, flexible or waterproof.", covers: [pr-02]}
       - {text: "I can recognise that some materials can be reused or recycled.", covers: [inv-08]}
     application:
@@ -28,7 +28,7 @@ levels:
       - {text: "I can select materials for my design, justifying each by its properties and characteristics, to produce a sustainable design solution.", covers: [pr-02]}
       - {text: "I can compare sustainable materials for my project, and apply a related strategy such as design for disassembly or lightweighting.", covers: [inv-08, idg-04]}
       - {text: "I can test materials for the properties my design needs, and use the results to judge their suitability.", covers: [pr-02]}
-      - {text: "I can apply what I learn from the materials and Practices of Aboriginal and Torres Strait Islander Peoples to my own design, with guidance from my teacher and approved sources.", covers: [inv-01]}
+      - {text: "I can use what I learn about the materials and Practices of Aboriginal and Torres Strait Islander Peoples to inform my design, following ICIP protocols, guided by my teacher and approved sources.", covers: [inv-01]}
   proficient:
     knowledge:
       - {text: "I can analyse how processing, such as cutting, bending, joining or finishing, changes a material's properties.", covers: [pr-02]}
@@ -41,7 +41,7 @@ levels:
   mastery:
     knowledge:
       - {text: "I can evaluate the life-cycle impact of the materials in an unfamiliar product, from sourcing to disposal, and propose improvements.", covers: [inv-08]}
-      - {text: "I can assess how new and smart materials could change the design of a product.", covers: [pr-02]}
+      - {text: "I can assess how an unfamiliar material's properties could change a product's design, and propose a use for it.", covers: [pr-02]}
       - {text: "I can evaluate how a circular economy approach would change the materials and design of a product.", covers: [inv-08]}
     application:
       - {text: "I can select materials for an unfamiliar design problem on my own, judging the trade-offs between properties, cost and sustainability.", covers: [pr-02]}

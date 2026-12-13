@@ -23,13 +23,13 @@ levels:
   competent:
     knowledge:
       - {text: "I can explain the relationship between entrepreneurship and innovation in written texts.", covers: [ie-13]}
-      - {text: "I can explain how business plans and pitching ideas support innovation in design projects, and take part in these entrepreneurial activities.", covers: [ie-12]}
+      - {text: "I can explain how business plans and pitching ideas support innovation in design projects.", covers: [ie-12]}
       - {text: "I can explain a technology's impact on society and the environment, and critique it in written texts.", covers: [ut-04]}
     application:
-      - {text: "I can use a range of graphical communication techniques, developing them as I go, to formulate and refine my ideas.", covers: [idg-01, idg-09]}
-      - {text: "I can annotate my design and production folio to record and explain my design decisions.", covers: [idg-02]}
+      - {text: "I can use a range of graphical communication techniques to formulate and refine my ideas, and annotate my design and production folio to record my design decisions.", covers: [idg-01, idg-02, idg-09]}
       - {text: "I can write texts that document, reflect on and evaluate my design process.", covers: [ev-05]}
-      - {text: "I can select and apply digital presentation, communication and collaborative tools, using collaborative practices such as teamwork and shared decision-making to develop solutions.", covers: [at-05, at-07, ie-09]}
+      - {text: "I can select and apply digital presentation, communication and collaborative tools, using teamwork and shared decision-making to develop solutions.", covers: [at-05, at-07, ie-09]}
+      - {text: "I can pitch ideas and concepts that support innovation in my design project, backed by a business plan I have written.", covers: [ie-12]}
   proficient:
     knowledge:
       - {text: "I can justify which graphical communication technique best communicates a particular idea to a particular audience.", covers: [idg-01]}
@@ -47,7 +47,7 @@ levels:
       - {text: "I can assess how communication and collaboration affected the outcome of a design project in an unfamiliar context.", covers: [ie-09]}
     application:
       - {text: "I can plan how to communicate an unfamiliar project to several audiences, choosing techniques and digital tools that suit each one.", covers: [idg-01, at-05]}
-      - {text: "I can manage shared decision-making in a group, resolving disagreements so the team reaches a design decision.", covers: [ie-09]}
+      - {text: "I can manage shared decision-making when I work in a group, resolving disagreements so the team reaches a design decision.", covers: [ie-09]}
       - {text: "I can pitch an innovative design and its business plan to an unfamiliar audience, and respond to their questions with evidence.", covers: [ie-12]}
   extending:
     knowledge:

@@ -19,7 +19,7 @@ levels:
       - {text: "I can outline entrepreneurial skills, including business planning, market analysis, pitching and financial planning.", covers: [ie-10]}
     application:
       - {text: "I can identify whether real-world examples are incremental, disruptive or radical innovation, with some help.", covers: [ie-02]}
-      - {text: "I can gather information about who would use a product, as a simple market analysis.", covers: [ie-10]}
+      - {text: "I can list who might use a product and one thing each of them wants.", covers: [ie-10]}
       - {text: "I can collect examples of innovations in a design discipline and record their effect on resources.", covers: [ie-04]}
   competent:
     knowledge:
@@ -28,13 +28,13 @@ levels:
       - {text: "I can explain how identified examples of innovation impact on society, resource management and environmental conservation.", covers: [ie-04]}
       - {text: "I can identify entrepreneurial skills, including business planning, market analysis, pitching, collaborating with industry and financial planning, and explain how designers use them.", covers: [ie-10]}
     application:
-      - {text: "I can analyse an innovation in a real-world context and evaluate its impact on society, resource management and environmental conservation.", covers: [ie-04]}
+      - {text: "I can choose an innovation relevant to my project and record its impact on society, resource management and environmental conservation.", covers: [ie-04]}
       - {text: "I can conduct a simple market analysis for my own design solution to identify who would use it and why.", covers: [ie-10]}
       - {text: "I can apply entrepreneurial skills, such as business planning and financial planning, to an idea from my own project.", covers: [ie-10, ie-12]}
   proficient:
     knowledge:
       - {text: "I can justify whether an innovation is incremental, disruptive or radical, using evidence of how it changed its market.", covers: [ie-02]}
-      - {text: "I can analyse how innovation and enterprise depend on each other in design industries.", covers: [ie-13]}
+      - {text: "I can analyse how a business plan changed the design of an innovation, with an example.", covers: [ie-13]}
       - {text: "I can analyse how the innovative practices of designers lead to commercial success or failure.", covers: [ie-03]}
     application:
       - {text: "I can use market analysis to justify which version of my design idea has the best chance of success.", covers: [ie-10]}
@@ -52,9 +52,9 @@ levels:
   extending:
     knowledge:
       - {text: "I can analyse a model of how innovations spread, such as the diffusion of innovations, and relate it to a real product.", covers: []}
-      - {text: "I can critique how intellectual property, investment and regulation encourage or limit innovation.", covers: []}
+      - {text: "I can argue how patent length or open-licensing models change who benefits from an innovation.", covers: []}
       - {text: "I can argue how a business model, not just a product, can be the innovation.", covers: []}
     application:
       - {text: "I can model the costs, pricing and break-even point for a product to test whether it is viable.", covers: [ie-10]}
-      - {text: "I can specify a business plan with market research data, the way a start-up would for investors.", covers: [ie-10]}
+      - {text: "I can specify a business plan with market research data and financial forecasts, tested against feedback from potential customers.", covers: [ie-10]}
       - {text: "I can document an innovation's impact using a recognised framework, such as a social or environmental impact measure.", covers: [ie-04]}
