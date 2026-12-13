@@ -4,22 +4,18 @@ from pathlib import Path
 
 import yaml
 from openpyxl import Workbook
-from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
+from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.worksheet.properties import PageSetupProperties
 
-from builder import checks, model
+from builder import checks, front, model
+from builder.style import BORDER, DOT, INK, LEVEL_FILLS
 from builder.model import LEVELS, ROWS, RubricError
 
-LEVEL_FILLS = dict(zip(LEVELS, ['F2F2F2', 'DCEBF7', 'B9D8EE', '8FC1E3', '5FA5D3', 'D9C2EA']))
 ROW_LABELS = {'knowledge': 'Knowledge and understanding', 'application': 'Application'}
 LABEL_WIDTH, LEVEL_WIDTH = 22, 38
 CHARS_PER_LINE, LINE_POINTS, PAD_POINTS, MAX_HEIGHT = 42, 13.5, 8, 400
 MERGED_CHARS = 240
-INK = '1F1F1F'
-SIDE = Side(style='thin', color='A6A6A6')
-BORDER = Border(left=SIDE, right=SIDE, top=SIDE, bottom=SIDE)
 BULLET = '• '
-DOT = ' · '
 
 
 def cell_text(bullets):
@@ -150,6 +146,7 @@ def build_workbook(definition, root, out_dir, log=print):
     ladder = model.load_ladder()
     skills = model.load_skills(root / definition['skills'], syllabus)
     topics = [model.load_sheet(root / path, syllabus) for path in definition['topics']]
+    front_data = front.load_front(root / definition['front']) if definition.get('front') else None
     problems = []
     for sheet in skills + topics:
         problems.extend(_problems(sheet, syllabus, ladder, log))
@@ -158,6 +155,8 @@ def build_workbook(definition, root, out_dir, log=print):
     skill_titles = {s['id']: s['title'] for s in syllabus['skills']}
     wb = Workbook()
     wb.remove(wb.active)
+    if definition.get('front'):
+        front.add_front_sheets(wb, definition['title'], front_data, syllabus, ladder, skills, topics)
     add_skills_sheet(wb, skills, ladder)
     for sheet in topics:
         add_topic_sheet(wb, sheet, ladder, skill_titles)

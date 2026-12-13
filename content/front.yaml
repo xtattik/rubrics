@@ -1,0 +1,68 @@
+# Text for the three front sheets (Read me, Language guide, Outcomes).
+# The level names, grades and bands come from rubrics/ladder.yaml, and the outcomes from the syllabus file, so they cannot drift.
+
+readme:
+  paragraphs:
+    - heading: What these rubrics are for
+      text: >-
+        These rubrics describe what you can do across the whole course, not in one assignment. Teachers use them to see where a student is
+        and what to teach next. Students use them to check their own progress and to choose what to aim at next. Everyone reads from the same page.
+    - heading: How to use them to self-assess
+      text: >-
+        Open the sheet for your topic. Read across the Knowledge and understanding row, then the Application row, from left to right. Every
+        statement starts with "I can". The level where most of the statements are true for you is where you are now. Then read the column
+        to the right: those statements are your next steps. Choose one or two and aim at them in your next task. A tick on a rubric is not a mark.
+    - heading: The six levels
+      text: >-
+        Emerging (E), Developing (D), Competent (C), Proficient (B), Mastery (A) and Extending (A+). Competent is the middle of the rubric and
+        the standard we aim for with everyone; it matches HSC Band 4. Proficient matches Band 5 and Mastery matches Band 6. Emerging and Developing
+        match Bands 2 and 3. Extending describes work beyond Stage 6, at the level of first and second year university science. It is a goal, never
+        a requirement.
+    - heading: Working scientifically
+      text: >-
+        In Stage 6, Working scientifically skills carry 60% of the assessment and knowledge and understanding carries 40%. The Working scientifically
+        sheet is written once and applies to every topic, in both years, and in every Stage 6 science. Each topic sheet also lists its required
+        practicals and the skills it uses.
+    - heading: Year 11 and Year 12
+      text: >-
+        The same ladder is used in Year 11 and Year 12, so your targets read the same way when you move up. Year 11 content is a little easier, so a
+        Year 11 Mastery statement is about Year 11 ideas and a Year 12 one is about Year 12 ideas.
+    - heading: Where the wording comes from
+      text: >-
+        These are our own words, written to line up with the levels in NESA's course standards for each HSC band. They are not NESA's rubrics, and they
+        do not replace the syllabus or your teacher's judgement.
+
+levels:
+  emerging: limited knowledge; recalls limited knowledge; outlines investigations; gives simple descriptions of problems; communicates limited understanding
+  developing: basic knowledge; recalls; carries out processes to get data and identifies risks; processes and represents data; responds to problems; communicates basic understanding
+  competent: sound knowledge; applies knowledge to scenarios; designs and plans investigations and evaluates risks; processes, interprets and represents data in a range of formats; uses scientific processes on problems; communicates effectively with scientific terms
+  proficient: thorough knowledge; applies it to unfamiliar situations to explain; plans for accurate, reliable, valid data and mitigates risks; makes some modifications from new evidence; sees patterns and predicts; designs solutions to problems; communicates succinctly and logically
+  mastery: extensive knowledge; applies it to unfamiliar situations to explain and propose solutions to complex scenarios; makes effective modifications from new evidence; explains phenomena; designs solutions to complex problems using modelling; communicates succinctly, logically and consistently across contexts
+  extending: "first and second year university style: derives, quantifies uncertainty, models, critiques"
+
+language:
+  intro: >-
+    This is the one set of rules every rubric box follows, in Year 11 and Year 12 and in every subject. Band 1 has no column: a student below Emerging simply has
+    no tick yet. Competent is the middle of the rubric.
+  rules:
+    - 'Every statement is positive and starts "I can…". It says what you can do, so the column to the right reads as a goal, never a criticism.'
+    - 'Every statement can be seen in a piece of work: a diagram, a calculation, a sentence, a graph or a method.'
+    - 'Each statement holds one idea, in plain language, and is as long as it needs to be to be clear.'
+    - 'Each level takes what the level before can do and adds one clear step: more steps, less help, a harder or unfamiliar situation, or more justification.'
+    - 'There are two rows: Knowledge and understanding (what I know and can explain) and Application (what I can do with it: calculate, draw, graph, investigate, solve, communicate).'
+    - 'Each box has three or four statements, so you can check yourself on one page.'
+    - 'The words for each topic come from the syllabus, and every syllabus content point appears somewhere on its sheet.'
+  knowledge:
+    - {level: emerging, move: 'Recall isolated facts, terms, symbols and units', stems: 'I can name… state… recall… label…'}
+    - {level: developing, move: 'Describe ideas and identify which law, quantity or equation fits', stems: 'I can describe… identify… give an example of…'}
+    - {level: competent, move: 'Explain concepts and relationships with scientific terms; cause and effect in familiar situations', stems: 'I can explain… compare… classify…'}
+    - {level: proficient, move: 'Link and justify in unfamiliar situations; join equations to ideas; predict', stems: 'I can justify… link… predict… use evidence to…'}
+    - {level: mastery, move: 'Evaluate models and explanations, give their limits, and propose solutions in complex situations; separate similar ideas precisely', stems: 'I can evaluate… compare strengths and limits… propose…'}
+    - {level: extending, move: 'Derive from first principles, explain why a model works and where it fails, connect to university frameworks', stems: 'I can derive… show why… extend to…'}
+  application:
+    - {level: emerging, move: 'Follow steps with help; one simple diagram or substitution; outline an investigation', stems: 'I can follow… complete… outline…'}
+    - {level: developing, move: 'Routine one-step calculations with units; labelled diagrams; carry out a given method safely and record data', stems: 'I can calculate… draw… record… identify a risk…'}
+    - {level: competent, move: 'Multi-step problems with formula, substitution, answer, units and direction; plan a valid investigation and evaluate risks; graph and describe data', stems: 'I can solve… plan… graph… show my working…'}
+    - {level: proficient, move: 'Rearrange before substituting, resolve vectors, choose the method in unfamiliar problems; read gradients and intercepts; plan for reliable, valid data and improve a method from the results', stems: 'I can rearrange… analyse… justify an improvement…'}
+    - {level: mastery, move: 'Plan and carry out solutions to complex, multi-concept problems; judge reliability, separating random and systematic error; design solutions and models; communicate succinctly and consistently', stems: 'I can plan a solution path… evaluate reliability… design…'}
+    - {level: extending, move: 'Quantify and propagate uncertainty; use calculus, spreadsheets or code to model; design an extended investigation; critique a method like a journal reviewer', stems: 'I can quantify… model… design an extended investigation…'}
