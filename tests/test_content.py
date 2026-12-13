@@ -1,0 +1,107 @@
+"""Checks on the written DIT sheets that the generator doesn't make: no warnings, generic wording, the Competent anchor, real steps."""
+import re
+
+import pytest
+import yaml
+
+from builder import checks, course, model
+from conftest import COURSE
+
+DIT = course.load_course(COURSE)
+SYLLABUS = yaml.safe_load((COURSE / 'syllabus' / 'dit-5.yaml').read_text(encoding='utf-8'))
+SECTIONS = {s['id']: s for s in SYLLABUS['sections']}
+CONTENT = COURSE / 'content' / 'dit-5'
+LEVELS, ROWS = model.LEVELS, model.ROWS
+
+# Syllabus terms each sheet must use somewhere, so students meet the syllabus language. Filled in as each sheet is written.
+ANCHORS = {
+}
+
+# Named materials, machines, software and brands: a bullet naming one stops fitting other projects.
+NAMED = ['timber', 'wood', 'pine', 'plywood', 'MDF', 'acrylic', 'perspex', 'aluminium', 'steel', 'cardboard', 'foam', 'fabric',
+         'Arduino', 'micro:bit', 'Raspberry Pi', 'laser cutter', '3D printer', 'drop saw', 'bandsaw', 'lathe',
+         'Fusion', 'Tinkercad', 'SketchUp', 'Canva', 'ChatGPT']
+PHYSICS = ['HSC', 'Band', 'Working scientifically']
+
+
+def files():
+    return sorted(CONTENT.glob('*.yaml'))
+
+
+def load(path):
+    return model.load_sheet(path, SYLLABUS)
+
+
+def bullets(sheet):
+    return [(level, row, b) for level in LEVELS for row in ROWS for b in sheet.cells[(level, row)]]
+
+
+@pytest.mark.parametrize('path', files(), ids=lambda p: p.stem)
+def test_sheet_has_no_errors_or_warnings(path):
+    report = checks.check_sheet(load(path), SYLLABUS, DIT.ladder)
+    assert report.errors == [] and report.warnings == []
+
+
+@pytest.mark.parametrize('path', files(), ids=lambda p: p.stem)
+def test_sheet_id_matches_file_name(path):
+    assert load(path).id == path.stem
+
+
+@pytest.mark.parametrize('path', files(), ids=lambda p: p.stem)
+def test_no_named_materials_or_machines(path):
+    found = [(f'{level} / {row}', word) for level, row, b in bullets(load(path)) for word in NAMED
+             if re.search(rf'(?<![\w-]){re.escape(word)}(?![\w-])', b.text, re.I)]
+    assert found == []
+
+
+@pytest.mark.parametrize('path', files(), ids=lambda p: p.stem)
+def test_no_physics_wording(path):
+    text = path.read_text(encoding='utf-8')
+    assert [w for w in PHYSICS if re.search(rf'\b{w}\b', text)] == []
+
+
+@pytest.mark.parametrize('path', files(), ids=lambda p: p.stem)
+def test_every_home_point_appears_at_competent(path):
+    sheet = load(path)
+    at_competent = {c for row in ROWS for b in sheet.cells[('competent', row)] for c in b.covers}
+    missing = [p['id'] for p in SECTIONS[sheet.id]['points'] if p['id'] not in at_competent]
+    assert missing == []
+
+
+def _after_verb(text):
+    return ' '.join(text.lower().split()[3:])   # drop "I can <verb>"
+
+
+@pytest.mark.parametrize('path', files(), ids=lambda p: p.stem)
+def test_adjacent_levels_are_not_copies(path):
+    sheet = load(path)
+    copies = []
+    for row in ROWS:
+        for lower, upper in zip(LEVELS, LEVELS[1:]):
+            below = {_after_verb(b.text) for b in sheet.cells[(lower, row)]}
+            copies += [f'{upper} / {row}: {b.text}' for b in sheet.cells[(upper, row)] if _after_verb(b.text) in below]
+    assert copies == []
+
+
+def test_wor_sheets_share_no_bullets():
+    seen, shared = {}, []
+    for path in [p for p in files() if p.stem.startswith('wor-')]:
+        for _level, _row, b in bullets(load(path)):
+            key = ' '.join(b.text.lower().split())
+            if key in seen and seen[key] != path.stem:
+                shared.append(b.text)
+            seen[key] = path.stem
+    assert shared == []
+
+
+@pytest.mark.parametrize('path', files(), ids=lambda p: p.stem)
+def test_sheet_uses_the_syllabus_language(path):
+    text = ' '.join(b.text for _l, _r, b in bullets(load(path))).lower()
+    assert [a for a in ANCHORS.get(path.stem, []) if a.lower() not in text] == []
+
+
+def test_pdf_lists_every_written_sheet():
+    listed = DIT.pdfs[0]['topics']
+    order = [s['id'] for s in SYLLABUS['sections']]
+    written = [f'content/dit-5/{p.stem}.yaml' for p in sorted(files(), key=lambda p: order.index(p.stem))]
+    assert listed == written
