@@ -5,6 +5,11 @@
 name: Stage 6 Science
 ladder: ladder.yaml
 
+# Student-facing print settings: no grade letters after the level names (the Band captions stay);
+# each sheet shows its outcome code beside the title, for teachers.
+show_grades: false
+show_outcomes: true
+
 # The six levels. The caption shows under each level name on the site and in the PDFs.
 levels:
 - {key: emerging, name: Emerging, grade: E, caption: Band 2}
