@@ -126,3 +126,10 @@ The rubrics are shown on the site as well as in Excel (design: `SITE-DESIGN.md`)
 - `derive` is now a Competent Application verb in `ladder.yaml`: the Year 12 syllabus names derivations (escape velocity, orbital velocity, the law of periods, r = mv/(qB), q/m), and section 5 of the language guide puts what the syllabus names at Competent.
 - The deficit-word check treats "weak" as negative, so the weak nuclear force is written in quotes (“weak force”), which the check skips.
 - Pending sign-off: if band cutoffs move, only the `caption` values in `course.yaml` (and possibly where bullets sit) change; a switch to formal third-person wording is a text edit in `content/` plus a rebuild.
+
+## Year 11 Chemistry (added 14 December 2026)
+
+- `syllabus/chemistry-11.yaml`: `venv/Scripts/python.exe rubrics/tools/extract_syllabus.py --course chemistry`, from the Year 11 Chemistry site pages. The Working scientifically content is word for word the same as Physics (checked against NESA), so its skills are copied from `physics-11.yaml` with CH-11WS / CH-12WS codes.
+- 11 sheets in `content/chemistry-11/`, one per site page, written to the same guide; Band 5 and 6 language draws on `notes/hsc-chemistry-feedback-themes.md`.
+- New verbs in `ladder.yaml`: `balance` (Developing and Competent Application), `determine` and `manipulate` (Competent Application, because the syllabus names them).
+- Still to do: the shared Working scientifically sheet shows the Physics codes (PY-11WS / PY-12WS) on the Chemistry Working scientifically page too.

@@ -1,0 +1,59 @@
+# Quantitative chemistry (CH-11-02): Properties of gases. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: properties-of-gases
+practicals: "Use data to analyse the relationships between pressure, volume and temperature in a closed gas system (first-hand or secondary data)."
+skills: [questioning-and-predicting, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state that gas particles are far apart and move quickly in random directions.", covers: [pg-01]}
+      - {text: "I can recall that temperature in the gas laws is measured in kelvin.", covers: [pg-04, pg-05]}
+      - {text: "I can recognise that squashing a gas into a smaller volume raises its pressure.", covers: [pg-03]}
+    application:
+      - {text: "I can use T(K) = T(°C) + 273 to change a temperature into kelvin.", covers: [pg-04]}
+      - {text: "I can read pressure and volume values from a table or graph.", covers: [pg-03]}
+      - {text: "I can follow given steps to measure the volume of a trapped gas at different pressures.", covers: [pg-03]}
+  developing:
+    knowledge:
+      - {text: "I can describe the properties of ideal gases using the particle theory.", covers: [pg-01]}
+      - {text: "I can describe how pressure changes with volume at constant temperature, and with temperature at constant volume.", covers: [pg-03, pg-04]}
+      - {text: "I can describe how volume changes with temperature at constant pressure.", covers: [pg-05]}
+    application:
+      - {text: "I can calculate one quantity using PV = nRT in a one-step problem, with correct units.", covers: [pg-02]}
+      - {text: "I can plot a graph of pressure against volume from data.", covers: [pg-03]}
+      - {text: "I can record pressure, volume and temperature data in a table with units.", covers: [pg-03, pg-04, pg-05]}
+  competent:
+    knowledge:
+      - {text: "I can explain each gas relationship using particle theory, such as more frequent collisions with the walls when the volume is smaller.", covers: [pg-01, pg-03]}
+      - {text: "I can explain why temperatures must be in kelvin for the gas laws.", covers: [pg-04, pg-05]}
+      - {text: "I can explain what is meant by an ideal gas and standard temperature and pressure.", covers: [pg-01, pg-02]}
+    application:
+      - {text: "I can manipulate variables and solve problems using PV = nRT at STP, showing formula, substitution and units.", covers: [pg-02]}
+      - {text: "I can use data to analyse the relationship between pressure in kPa and volume in L at constant temperature.", covers: [pg-03]}
+      - {text: "I can use data to analyse the relationships between temperature in K and pressure, and temperature in K and volume, in a closed system.", covers: [pg-04, pg-05]}
+  proficient:
+    knowledge:
+      - {text: "I can predict how a gas responds when two variables change at once, and justify it with particle theory.", covers: [pg-01]}
+      - {text: "I can justify why a graph of volume against temperature extrapolates to zero volume at absolute zero.", covers: [pg-05]}
+      - {text: "I can link the gas laws to everyday events, such as a tyre's pressure rising on a hot day.", covers: [pg-04]}
+    application:
+      - {text: "I can solve real-world problems that combine stoichiometry with reacting masses, solutions and gases.", covers: [pg-06]}
+      - {text: "I can analyse P–V data by plotting P against 1/V and use the gradient to show the inverse relationship.", covers: [pg-03]}
+      - {text: "I can rearrange PV = nRT to find a molar mass or a density from gas data.", covers: [pg-02]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the ideal gas model and explain when real gases differ from it, such as at high pressure or low temperature.", covers: [pg-01]}
+      - {text: "I can propose and justify the conditions for storing a gas safely, using the gas laws.", covers: [pg-02, pg-04]}
+      - {text: "I can distinguish between the three gas relationships and explain which variable is held constant in each.", covers: [pg-03, pg-04, pg-05]}
+    application:
+      - {text: "I can solve a complex, multi-step real-world problem, such as the volume of gas from a reaction at a given temperature and pressure, by planning the solution path.", covers: [pg-06]}
+      - {text: "I can evaluate the reliability of gas law data, identify outliers and judge how well it fits the ideal model.", covers: [pg-03, pg-05]}
+      - {text: "I can communicate a gas law analysis succinctly, with graphs and correct units.", covers: [pg-04]}
+  extending:
+    knowledge:
+      - {text: "I can explain the van der Waals equation and what each correction term represents.", covers: []}
+      - {text: "I can derive the relationship between pressure and particle speed from the kinetic theory of gases.", covers: []}
+      - {text: "I can explain Dalton's law of partial pressures and use it for gas mixtures.", covers: []}
+    application:
+      - {text: "I can quantify how far a real gas departs from ideal behaviour using the van der Waals equation.", covers: []}
+      - {text: "I can model the distribution of particle speeds at different temperatures in a spreadsheet or program.", covers: []}
+      - {text: "I can design an extended investigation to estimate absolute zero from gas data.", covers: []}

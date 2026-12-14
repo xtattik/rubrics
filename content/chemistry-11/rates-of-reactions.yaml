@@ -1,0 +1,59 @@
+# Chemical reactions (CH-11-03): Rates of reactions. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: rates-of-reactions
+practicals: "Conduct a laboratory experiment to measure the effect of concentration, temperature, surface area or catalysts on the rate of a chemical reaction."
+skills: [questioning-and-predicting, planning-scientific-investigations, conducting-scientific-investigations, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state that particles must collide to react.", covers: [rr-01]}
+      - {text: "I can name concentration, temperature, surface area and catalysts as factors that change reaction rate.", covers: [rr-02]}
+      - {text: "I can recognise a faster reaction from observations, such as more bubbles each second.", covers: [rr-03]}
+    application:
+      - {text: "I can follow given steps to time a reaction safely.", covers: [rr-03]}
+      - {text: "I can record times or volumes of gas in a table with units.", covers: [rr-03]}
+      - {text: "I can read the time taken from a stopwatch or a data logger.", covers: [rr-03]}
+  developing:
+    knowledge:
+      - {text: "I can describe activation energy as the least energy particles need to react when they collide.", covers: [rr-01]}
+      - {text: "I can describe how each factor changes the rate of a reaction.", covers: [rr-02]}
+      - {text: "I can describe a catalyst as a substance that speeds up a reaction without being used up.", covers: [rr-02]}
+    application:
+      - {text: "I can carry out a given rate experiment, identify a risk and record results for several values of one factor.", covers: [rr-03]}
+      - {text: "I can plot a graph of my results, such as volume of gas against time.", covers: [rr-03]}
+      - {text: "I can calculate an average rate from a change in amount over a time.", covers: [rr-03]}
+  competent:
+    knowledge:
+      - {text: "I can explain the roles of activation energy, molecular orientation and the frequency of successful collisions in collision theory.", covers: [rr-01]}
+      - {text: "I can explain, using collision theory, how concentration, temperature, surface area and catalysts affect reaction rate.", covers: [rr-02]}
+      - {text: "I can explain why temperature increases both the frequency of collisions and the fraction with enough energy.", covers: [rr-01, rr-02]}
+    application:
+      - {text: "I can plan and conduct an experiment to measure the effect of one factor on rate, controlling variables and evaluating risks.", covers: [rr-03]}
+      - {text: "I can calculate the initial rate from the gradient of a graph of amount against time.", covers: [rr-03]}
+      - {text: "I can describe the trend in my results and link it to collision theory.", covers: [rr-02, rr-03]}
+  proficient:
+    knowledge:
+      - {text: "I can justify, cause then effect, how each factor changes the frequency of successful collisions.", covers: [rr-01, rr-02]}
+      - {text: "I can predict the effect of changing two factors at once on a reaction's rate, and justify it.", covers: [rr-02]}
+      - {text: "I can link the shape of a rate graph to what is happening to the particles as the reaction proceeds.", covers: [rr-01]}
+    application:
+      - {text: "I can analyse my results using tangents to compare initial rates, and explain inconsistencies in the data.", covers: [rr-03]}
+      - {text: "I can change my method when results show a problem, such as gas escaping, and justify the improvement.", covers: [rr-03]}
+      - {text: "I can apply collision theory to an unfamiliar situation, such as flour dust explosions, and explain the risk.", covers: [rr-02]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate collision theory as a model, explaining what it predicts well and what it leaves out.", covers: [rr-01]}
+      - {text: "I can propose conditions to control the rate of an industrial or everyday reaction, and justify each choice.", covers: [rr-02]}
+      - {text: "I can distinguish between the effect of temperature and the effect of a catalyst on the fraction of successful collisions.", covers: [rr-01, rr-02]}
+    application:
+      - {text: "I can evaluate the reliability and validity of my rate experiment, separating random and systematic error, and refine the method.", covers: [rr-03]}
+      - {text: "I can design an investigation to test a hypothesis about rate, and justify how it controls every other factor.", covers: [rr-03]}
+      - {text: "I can communicate my rate investigation succinctly, with graphs and a conclusion linked to collision theory.", covers: [rr-03]}
+  extending:
+    knowledge:
+      - {text: "I can explain rate laws and reaction orders, and how they are found by experiment.", covers: []}
+      - {text: "I can explain the Arrhenius equation and how it links rate to temperature and activation energy.", covers: []}
+      - {text: "I can explain the Maxwell–Boltzmann distribution and use it to show the effect of temperature.", covers: []}
+    application:
+      - {text: "I can analyse concentration–time data to find a reaction's order.", covers: []}
+      - {text: "I can quantify the activation energy of a reaction from rates at several temperatures.", covers: []}
+      - {text: "I can model the concentration of a reactant over time in a spreadsheet or program.", covers: []}

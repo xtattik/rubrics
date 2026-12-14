@@ -113,3 +113,38 @@ site:
         - content/physics-12/radioactivity.yaml
         - content/physics-12/nuclear-energy.yaml
         - content/physics-12/astrophysics.yaml
+
+    - name: Properties and structure of matter
+      subject: Chemistry
+      year: 11
+      syllabus: chemistry-11
+      page: chemistry/year-11/properties-and-structure-of-matter/index.md
+      pdf: chemistry-11-properties-and-structure-of-matter
+      topics:
+        - content/chemistry-11/separation-of-mixtures.yaml
+        - content/chemistry-11/atomic-structure.yaml
+        - content/chemistry-11/periodic-trends.yaml
+        - content/chemistry-11/chemical-bonding.yaml
+
+    - name: Quantitative chemistry
+      subject: Chemistry
+      year: 11
+      syllabus: chemistry-11
+      page: chemistry/year-11/quantitative-chemistry/index.md
+      pdf: chemistry-11-quantitative-chemistry
+      topics:
+        - content/chemistry-11/conservation-of-mass.yaml
+        - content/chemistry-11/mole-concept.yaml
+        - content/chemistry-11/measures-of-concentration.yaml
+        - content/chemistry-11/properties-of-gases.yaml
+
+    - name: Chemical reactions
+      subject: Chemistry
+      year: 11
+      syllabus: chemistry-11
+      page: chemistry/year-11/chemical-reactions/index.md
+      pdf: chemistry-11-chemical-reactions
+      topics:
+        - content/chemistry-11/classifying-reactions.yaml
+        - content/chemistry-11/rates-of-reactions.yaml
+        - content/chemistry-11/energy-changes.yaml

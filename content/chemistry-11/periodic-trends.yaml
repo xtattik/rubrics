@@ -1,0 +1,59 @@
+# Properties and structure of matter (CH-11-01): Patterns and trends in the periodic table. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: periodic-trends
+practicals: "Conduct a secondary-source investigation to collect, tabulate and plot data on atomic radii, ionic radii, first ionisation energy and electronegativity of elements."
+skills: [processing-data-and-information, analysing-data-and-information, questioning-and-predicting, communicating]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the periods, groups and the s, p and d blocks on a periodic table.", covers: [pt-01]}
+      - {text: "I can recognise that elements in the same group have similar properties.", covers: [pt-05]}
+      - {text: "I can state what atomic radius means.", covers: [pt-04]}
+    application:
+      - {text: "I can find an element's period and group on the periodic table.", covers: [pt-01]}
+      - {text: "I can record values of atomic radius or ionisation energy from a data source in a table.", covers: [pt-03]}
+      - {text: "I can read a value from a graph of a periodic property.", covers: [pt-03]}
+  developing:
+    knowledge:
+      - {text: "I can describe the difference between periods, groups and blocks in the periodic table.", covers: [pt-01]}
+      - {text: "I can describe the trends in atomic radius, first ionisation energy and electronegativity across a period and down a group.", covers: [pt-04]}
+      - {text: "I can identify the charge an ion of a main-group element is likely to have from its group.", covers: [pt-02]}
+    application:
+      - {text: "I can collect and tabulate data on atomic radii, ionic radii, first ionisation energy and electronegativity from secondary sources.", covers: [pt-03]}
+      - {text: "I can plot a graph of one property against atomic number.", covers: [pt-03]}
+      - {text: "I can use an electron configuration to identify the block an element belongs to.", covers: [pt-01]}
+  competent:
+    knowledge:
+      - {text: "I can explain the trends in atomic radii, ionic radii, first ionisation energy and electronegativity using nuclear charge, shielding and the number of shells.", covers: [pt-04]}
+      - {text: "I can distinguish between the periods, groups and blocks and explain how each relates to electron configuration.", covers: [pt-01]}
+      - {text: "I can predict the features of an atom, such as its size and reactivity, from its position in the periodic table.", covers: [pt-05]}
+    application:
+      - {text: "I can use the electron configuration and atomic number to find the charge of an ion.", covers: [pt-02]}
+      - {text: "I can conduct a secondary-source investigation to collect, tabulate and plot data on periodic properties, and reference my sources.", covers: [pt-03]}
+      - {text: "I can interpret my graphs to describe each trend and point out where it changes.", covers: [pt-04]}
+  proficient:
+    knowledge:
+      - {text: "I can justify why positive ions are smaller and negative ions larger than their atoms, linking the size to electrons and nuclear charge.", covers: [pt-02, pt-04]}
+      - {text: "I can predict and justify the properties of an unfamiliar element from its position and the trends around it.", covers: [pt-05]}
+      - {text: "I can link the trends in ionisation energy and electronegativity to how easily atoms form ions.", covers: [pt-04]}
+    application:
+      - {text: "I can interpret data to explain the trends, including the exceptions, such as the dip in ionisation energy between groups 2 and 13.", covers: [pt-04]}
+      - {text: "I can analyse my plotted data to identify outliers and inconsistencies and explain them.", covers: [pt-03]}
+      - {text: "I can determine the effective charge for ions of transition metals from their electron configurations.", covers: [pt-02]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how well the simple model of nuclear charge and shielding explains all the trends, and identify where it needs refinement.", covers: [pt-04]}
+      - {text: "I can propose the likely properties of an element few people have studied, and justify each prediction with more than one trend.", covers: [pt-05]}
+      - {text: "I can distinguish between electronegativity and ionisation energy, and explain why they follow similar trends.", covers: [pt-04]}
+    application:
+      - {text: "I can evaluate the reliability of my secondary-source data, comparing values from different sources and explaining differences.", covers: [pt-03]}
+      - {text: "I can solve a complex problem, such as identifying an unknown element from several property values, by planning the solution path.", covers: [pt-05]}
+      - {text: "I can communicate the periodic trends succinctly, using graphs and explanations together.", covers: [pt-04]}
+  extending:
+    knowledge:
+      - {text: "I can explain effective nuclear charge using Slater's rules.", covers: []}
+      - {text: "I can explain the lanthanide contraction and its effect on the sizes of heavier transition metals.", covers: []}
+      - {text: "I can explain successive ionisation energies and use them to deduce an element's group.", covers: []}
+    application:
+      - {text: "I can quantify effective nuclear charge with Slater's rules and compare it with trends in radius.", covers: []}
+      - {text: "I can model a periodic trend in a spreadsheet and test how well a simple equation fits it.", covers: []}
+      - {text: "I can analyse successive ionisation energy data to identify an unknown element.", covers: []}

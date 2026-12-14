@@ -1,0 +1,59 @@
+# Quantitative chemistry (CH-11-02): Conservation of mass. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: conservation-of-mass
+practicals: "Conduct a laboratory experiment to measure the mass and volume of gas produced in a chemical reaction; conduct a practical investigation to model the law of conservation of mass in a chemical reaction."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state the law of conservation of mass: mass is not created or destroyed in a chemical reaction.", covers: [cm-01]}
+      - {text: "I can recognise an open system and a closed system from a picture or description.", covers: [cm-03]}
+      - {text: "I can name the reactants and products in a word equation.", covers: [cm-01]}
+    application:
+      - {text: "I can follow given steps to measure the mass of a reaction vessel before and after a reaction.", covers: [cm-05]}
+      - {text: "I can read the volume of a gas from a gas syringe or measuring cylinder.", covers: [cm-02]}
+      - {text: "I can record masses in a table with units.", covers: [cm-05]}
+  developing:
+    knowledge:
+      - {text: "I can describe the features of open and closed systems, including whether matter and energy can enter or leave.", covers: [cm-03]}
+      - {text: "I can describe Aboriginal cooking with open coals and enclosed pit ovens as examples of open and closed systems.", covers: [cm-04]}
+      - {text: "I can describe why a balanced equation shows that atoms are rearranged, not created or destroyed.", covers: [cm-01]}
+    application:
+      - {text: "I can calculate the mass of gas lost from an open system from the masses before and after a reaction.", covers: [cm-06]}
+      - {text: "I can carry out a given experiment to collect a gas, identify a risk and record its mass and volume.", covers: [cm-02]}
+      - {text: "I can balance a simple chemical equation.", covers: [cm-01]}
+  competent:
+    knowledge:
+      - {text: "I can relate the law of conservation of mass to stoichiometry, explaining why mole ratios come from balanced equations.", covers: [cm-01]}
+      - {text: "I can explain Aboriginal cooking processes that used coals and enclosed pit ovens as examples of open and closed systems, including where mass and energy go.", covers: [cm-04]}
+      - {text: "I can explain why the mass of an open reaction vessel can change while mass is still conserved.", covers: [cm-03, cm-05]}
+    application:
+      - {text: "I can solve problems involving changes of mass in chemical reactions, showing working and units.", covers: [cm-06]}
+      - {text: "I can conduct an experiment to measure the mass and volume of gas produced in a reaction, evaluating risks.", covers: [cm-02]}
+      - {text: "I can conduct a practical investigation that models conservation of mass in a closed system, and compare the results with an open system.", covers: [cm-05]}
+  proficient:
+    knowledge:
+      - {text: "I can justify, using conservation of mass, a prediction of the mass change for a reaction in an open or closed system.", covers: [cm-01, cm-03]}
+      - {text: "I can link the mass of gas lost to the moles of gas produced, using the balanced equation.", covers: [cm-01, cm-06]}
+      - {text: "I can compare open and closed systems in an unfamiliar context, such as a sealed food package, and justify which applies.", covers: [cm-03]}
+    application:
+      - {text: "I can analyse my gas data to find the mass of one litre of the gas and compare it with an expected value.", covers: [cm-02]}
+      - {text: "I can solve multi-step mass-change problems, such as finding the mass of a reactant from the mass of gas lost.", covers: [cm-06]}
+      - {text: "I can analyse my conservation of mass results, explain any difference from zero change and justify an improvement.", covers: [cm-05]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how well a classroom experiment demonstrates conservation of mass, and judge what limits it.", covers: [cm-05]}
+      - {text: "I can evaluate an open or closed cooking method as a model of conservation of mass and energy, using documented examples.", covers: [cm-04]}
+      - {text: "I can propose a design for a closed system that captures every product of a reaction, and justify it.", covers: [cm-03]}
+    application:
+      - {text: "I can solve a complex, multi-step problem that combines mass change, gas volume and stoichiometry, by planning the solution path.", covers: [cm-06]}
+      - {text: "I can evaluate the reliability of my gas measurements, separating random and systematic error, and refine the method.", covers: [cm-02]}
+      - {text: "I can communicate the evidence for conservation of mass succinctly, using my data.", covers: [cm-05]}
+  extending:
+    knowledge:
+      - {text: "I can explain why mass is not exactly conserved in a reaction, using E = mc², and show the change is too small to measure.", covers: []}
+      - {text: "I can explain how Lavoisier's experiments established conservation of mass, and critique their method.", covers: []}
+      - {text: "I can explain how atom economy extends conservation of mass to judge how efficient a process is.", covers: []}
+    application:
+      - {text: "I can quantify the uncertainty in a measured mass change and judge whether it is consistent with zero.", covers: []}
+      - {text: "I can quantify the atom economy of a reaction and compare two routes to the same product.", covers: []}
+      - {text: "I can design an extended investigation to measure a gas's molar mass from its mass and volume.", covers: []}

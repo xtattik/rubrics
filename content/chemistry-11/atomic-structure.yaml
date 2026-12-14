@@ -1,0 +1,63 @@
+# Properties and structure of matter (CH-11-01): Atomic structure and electron configuration. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: atomic-structure
+practicals: "Conduct a laboratory experiment to determine the flame colours produced by heated metal ion solutions; conduct a secondary-source investigation to justify the use of a selected radioisotope in medicine, industry or environmental monitoring."
+skills: [conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information, communicating]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the proton, neutron and electron and state the charge of each.", covers: [as-02]}
+      - {text: "I can name alpha, beta and gamma radiation.", covers: [as-08]}
+      - {text: "I can recognise isotopes as atoms of the same element with different numbers of neutrons.", covers: [as-03]}
+    application:
+      - {text: "I can read the symbol, atomic number and mass number of an element from the periodic table.", covers: [as-01]}
+      - {text: "I can draw a simple model of an atom showing protons and neutrons in the nucleus and electrons around it.", covers: [as-01]}
+      - {text: "I can follow given steps to carry out a flame test safely and record the colour.", covers: [as-16]}
+  developing:
+    knowledge:
+      - {text: "I can describe how the mass of an atom is concentrated in the nucleus and how its charge is distributed.", covers: [as-02]}
+      - {text: "I can describe the mass and charge of alpha, beta and gamma radiation.", covers: [as-08]}
+      - {text: "I can identify naturally occurring radioisotopes that emit radiation and contribute to background radiation.", covers: [as-07]}
+      - {text: "I can describe a documented example of Aboriginal Knowledge of sickness Country and its link to radioactive material.", covers: [as-06]}
+    application:
+      - {text: "I can construct a model of an atom from its symbol, atomic number and mass number, showing every particle present.", covers: [as-01]}
+      - {text: "I can record the numbers of protons and neutrons in isotopes of an element in a table and point out how they differ.", covers: [as-03]}
+      - {text: "I can write electron configurations in spdf notation for atoms up to Z = 20.", covers: [as-14]}
+      - {text: "I can record flame test colours for several metal ion solutions in a table, identifying a risk.", covers: [as-16]}
+  competent:
+    knowledge:
+      - {text: "I can explain, with examples, why isotopes have similar chemical properties but different densities.", covers: [as-05]}
+      - {text: "I can compare the energy of electrons in energy levels, sublevels and orbitals, and relate an element's electron configuration to its position in the periodic table.", covers: [as-13, as-15]}
+      - {text: "I can explain flame test colours in terms of electrons absorbing energy and releasing it as light, and relate flame tests to emission spectroscopy.", covers: [as-17, as-18]}
+      - {text: "I can explain the contributions of selected scientists to our understanding of the atom.", covers: [as-12]}
+    application:
+      - {text: "I can calculate the relative atomic mass of an element from its isotopic composition, showing my working.", covers: [as-04]}
+      - {text: "I can apply spdf notation to describe the electron configurations of atoms and ions up to Z = 36.", covers: [as-14]}
+      - {text: "I can construct balanced nuclear equations for nuclear decay and nuclear fission.", covers: [as-09]}
+      - {text: "I can conduct a flame test experiment and use the colours to identify unknown metal ions.", covers: [as-16]}
+  proficient:
+    knowledge:
+      - {text: "I can explain how the emitted radiation type and half-life determine the use of natural and human-made radioisotopes.", covers: [as-10]}
+      - {text: "I can relate Aboriginal Knowledge of sickness Country to the presence of radioactive material, linking the knowledge to the type of radiation and its effects.", covers: [as-06]}
+      - {text: "I can justify why only some metal ions give a visible flame colour, linking the size of the energy change to the wavelength of light.", covers: [as-18]}
+    application:
+      - {text: "I can conduct a secondary-source investigation to justify the use of a selected radioisotope in medicine, industry or environmental monitoring.", covers: [as-11]}
+      - {text: "I can explain a use of emission spectroscopy to analyse mixtures in industry or medicine, including how it identifies the elements present.", covers: [as-19]}
+      - {text: "I can apply spdf notation to unfamiliar cases, such as transition metal ions, and justify the order the electrons are removed.", covers: [as-14]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how the work of different scientists built the model of the atom, and judge what evidence each contributed.", covers: [as-12]}
+      - {text: "I can evaluate the choice of a radioisotope for a task, weighing its half-life, radiation type and risks, and propose a better alternative where one exists.", covers: [as-10, as-11]}
+      - {text: "I can distinguish between the chemical and physical properties of isotopes and explain the reason at the level of subatomic particles.", covers: [as-05]}
+    application:
+      - {text: "I can solve complex problems on isotopes, such as finding the abundance of each isotope from a relative atomic mass, by planning the solution path.", covers: [as-04]}
+      - {text: "I can evaluate the reliability of flame tests for identifying ions in a mixture, and propose how emission spectroscopy overcomes their limits.", covers: [as-16, as-19]}
+      - {text: "I can communicate a justified recommendation for a radioisotope succinctly, judging the reliability of my sources.", covers: [as-11]}
+  extending:
+    knowledge:
+      - {text: "I can explain the shapes of s, p and d orbitals using quantum numbers.", covers: []}
+      - {text: "I can explain why chromium and copper have unexpected electron configurations.", covers: []}
+      - {text: "I can explain the band of stability and predict the decay mode of an isotope from its neutron-to-proton ratio.", covers: []}
+    application:
+      - {text: "I can quantify the activity remaining after a given time using N = N₀e^(−λt).", covers: []}
+      - {text: "I can use the Rydberg equation to calculate the wavelengths of lines in the hydrogen emission spectrum.", covers: []}
+      - {text: "I can analyse a mass spectrum to find the isotopic composition and relative atomic mass of an element.", covers: []}
