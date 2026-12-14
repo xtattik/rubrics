@@ -1,0 +1,61 @@
+# Advanced mechanics (PY-12-01): Orbital energy. Written to rubrics/LANGUAGE-GUIDE.md.
+# NESA lists these points at the end of Circular motion; the site gives them their own page, so they get their own sheet.
+sheet: orbital-energy
+practicals: "No practical is named in these content points. The Circular motion and Motion in gravitational fields investigations support this sheet."
+skills: [processing-data-and-information, analysing-data-and-information, problem-solving]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name kinetic energy and gravitational potential energy as the two kinds of mechanical energy of a satellite.", covers: [oe-05]}
+      - {text: "I can state that escape velocity is the launch speed needed to leave a planet's gravitational field.", covers: [oe-03]}
+      - {text: "I can recall that kinetic energy is K = ½mv².", covers: []}
+    application:
+      - {text: "I can use K = ½mv² to calculate the kinetic energy of a satellite, with help.", covers: [oe-06]}
+      - {text: "I can read values of kinetic and potential energy from a graph.", covers: [oe-02]}
+      - {text: "I can label where an object launched upwards has its greatest kinetic energy and its greatest potential energy.", covers: [oe-02]}
+  developing:
+    knowledge:
+      - {text: "I can describe how gravitational potential energy depends on the two masses and the distance from the planet's centre, using U = −GMm/r.", covers: [oe-01]}
+      - {text: "I can describe how kinetic energy changes to gravitational potential energy as an object rises.", covers: [oe-02]}
+      - {text: "I can identify the kinetic, potential and total energy of a satellite in orbit and which of them are negative.", covers: [oe-05]}
+    application:
+      - {text: "I can calculate the gravitational potential energy of an object at a given distance from a planet's centre using U = −GMm/r.", covers: [oe-01, oe-04]}
+      - {text: "I can calculate escape velocity using v_esc = √(2GM/r), with units.", covers: [oe-04]}
+      - {text: "I can sketch how U, K and total energy change with distance for an object launched upwards.", covers: [oe-02]}
+  competent:
+    knowledge:
+      - {text: "I can explain the factors that affect the gravitational potential energy of an object above a planet's surface using U = −GMm/r.", covers: [oe-01]}
+      - {text: "I can explain the relationships between gravitational potential energy, kinetic energy and total energy for a satellite using U + K = −GMm/(2r).", covers: [oe-05]}
+      - {text: "I can explain how moving a satellite to a higher circular orbit changes its potential, kinetic and total mechanical energy.", covers: [oe-07]}
+    application:
+      - {text: "I can derive v_esc = √(2GM/r) using the law of conservation of mechanical energy.", covers: [oe-03]}
+      - {text: "I can solve problems involving gravitational potential energy and escape velocity, showing formula, substitution and units.", covers: [oe-04]}
+      - {text: "I can solve problems involving the energy of satellites in orbit, such as the total energy of a satellite at a given radius.", covers: [oe-06]}
+      - {text: "I can analyse graphs of the changes in potential energy, kinetic energy and work done for an object launched vertically to escape a planet's field.", covers: [oe-02]}
+  proficient:
+    knowledge:
+      - {text: "I can justify why a satellite in a higher orbit moves more slowly yet has more total energy, linking U, K and r.", covers: [oe-05, oe-07]}
+      - {text: "I can predict how escape velocity changes for a different planet, and justify why it does not depend on the mass of the object launched.", covers: [oe-01, oe-03]}
+      - {text: "I can link the area under a force–distance graph to the work done and the change in gravitational potential energy.", covers: [oe-02]}
+    application:
+      - {text: "I can calculate the energy needed to move a satellite from one circular orbit to another, and rearrange before substituting.", covers: [oe-06, oe-07]}
+      - {text: "I can solve unfamiliar problems that combine escape velocity, orbital velocity and energy, choosing the equations I need.", covers: [oe-04, oe-06]}
+      - {text: "I can analyse an energy graph for an orbiting or launched object to find the energy needed to escape or to change orbit.", covers: [oe-02]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the escape velocity model, explaining what it ignores, such as air resistance and the planet's rotation, and how this affects real launches.", covers: [oe-03, oe-04]}
+      - {text: "I can propose and justify the energy changes needed for a satellite to move to a different orbit, including where the energy comes from.", covers: [oe-07]}
+      - {text: "I can distinguish between the energy needed to reach an orbit and the energy needed to stay in it.", covers: [oe-05, oe-06]}
+    application:
+      - {text: "I can solve a complex, multi-step problem, such as launching a satellite from a planet's surface into orbit, by planning the energy changes at each stage.", covers: [oe-04, oe-06]}
+      - {text: "I can construct and interpret a single graph of U, K and total energy against radius for orbiting satellites, and use it to explain orbit changes.", covers: [oe-05, oe-07]}
+      - {text: "I can test my solutions to orbital energy problems with limiting cases, such as r becoming very large.", covers: [oe-06]}
+  extending:
+    knowledge:
+      - {text: "I can derive U = −GMm/r by integrating the gravitational force from infinity to r.", covers: []}
+      - {text: "I can show that for an elliptical orbit the total energy depends only on the semi-major axis, E = −GMm/(2a).", covers: []}
+      - {text: "I can explain how the idea of escape velocity leads to the Schwarzschild radius of a black hole, and why general relativity is needed to describe it fully.", covers: []}
+    application:
+      - {text: "I can quantify the energy and velocity changes of a Hohmann transfer between two circular orbits.", covers: []}
+      - {text: "I can model a vertical launch in a spreadsheet or program, with g changing with height, and compare it with the energy method.", covers: []}
+      - {text: "I can model the effect of a planet's rotation on the launch speed needed to reach orbit, comparing a launch at the equator with one near a pole.", covers: []}

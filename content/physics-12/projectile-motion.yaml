@@ -1,0 +1,62 @@
+# Advanced mechanics (PY-12-01): Projectile motion. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: projectile-motion
+practicals: "Conduct a practical investigation to analyse the motion of a projectile."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state that a projectile is an object moving through the air with gravity as the only force acting on it.", covers: [pm-01]}
+      - {text: "I can name the time of flight, maximum height and range of a projectile on a diagram of its path.", covers: [pm-03]}
+      - {text: "I can recall that the acceleration due to gravity near Earth's surface is 9.8 m s⁻² downwards.", covers: [pm-01]}
+    application:
+      - {text: "I can draw the curved path of a projectile and mark where it is highest and where it lands.", covers: [pm-04]}
+      - {text: "I can follow given steps to launch a ball and measure how far it travels.", covers: [pm-06]}
+      - {text: "I can use v = u + at to find a vertical velocity, with help.", covers: [pm-03]}
+  developing:
+    knowledge:
+      - {text: "I can describe the horizontal motion of a projectile as constant velocity and its vertical motion as constant acceleration.", covers: [pm-01]}
+      - {text: "I can identify the horizontal and vertical components of the velocity of a projectile on a diagram.", covers: [pm-02]}
+      - {text: "I can describe how a projectile's vertical velocity is zero at its maximum height while its horizontal velocity is unchanged.", covers: [pm-04]}
+      - {text: "I can describe a documented example of a projectile used by Aboriginal and/or Torres Strait Islander Peoples, such as a thrown spear or boomerang, and what it was used for.", covers: [pm-05]}
+    application:
+      - {text: "I can calculate the horizontal and vertical components of a launch velocity using u cos θ and u sin θ.", covers: [pm-02]}
+      - {text: "I can calculate the time of flight of an object launched horizontally from a given height, with units.", covers: [pm-03]}
+      - {text: "I can carry out a given projectile experiment safely, identify a risk and record launch angle, height and range in a table.", covers: [pm-06]}
+  competent:
+    knowledge:
+      - {text: "I can explain why a projectile has a constant vertical acceleration and zero horizontal acceleration when gravity is the only force acting.", covers: [pm-01]}
+      - {text: "I can explain why the horizontal and vertical motions of a projectile are treated separately and are linked only by the time.", covers: [pm-01, pm-04]}
+      - {text: "I can explain how the launch angle, initial velocity and launch height affect the maximum height, time of flight and range.", covers: [pm-04]}
+      - {text: "I can explain the motion of a projectile used by Aboriginal and/or Torres Strait Islander Peoples, using its horizontal and vertical components.", covers: [pm-05]}
+    application:
+      - {text: "I can calculate the time of flight, maximum height, range and final velocity of a projectile using s = ut + ½at², v = u + at and v² = u² + 2as, showing formula, substitution, units and direction.", covers: [pm-03]}
+      - {text: "I can resolve the instantaneous velocity at any time into components and combine them to give the speed and direction.", covers: [pm-02, pm-03]}
+      - {text: "I can plan and conduct an investigation of projectile motion, controlling variables and evaluating risks.", covers: [pm-06]}
+      - {text: "I can plot range against launch angle from my data and describe the relationship.", covers: [pm-04, pm-06]}
+  proficient:
+    knowledge:
+      - {text: "I can predict how changing one launch condition, such as the launch height, changes the time of flight, range and final velocity, and justify each change.", covers: [pm-04]}
+      - {text: "I can justify why launch angles that add to 90° give the same range only when the launch and landing heights are equal.", covers: [pm-04]}
+      - {text: "I can link the features of a projectile used by Aboriginal and/or Torres Strait Islander Peoples, such as its launch speed and angle, to how far and how accurately it travels.", covers: [pm-05]}
+    application:
+      - {text: "I can rearrange the equations of motion before substituting to solve unfamiliar problems, such as a projectile launched at an angle from a cliff.", covers: [pm-03, pm-04]}
+      - {text: "I can analyse a projectile problem by choosing which component and which equation to use for each unknown, and justify the choice.", covers: [pm-04]}
+      - {text: "I can analyse my projectile data, compare it with the range I predicted, and justify an improvement to my method.", covers: [pm-06]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the model of a projectile that ignores air resistance, and explain how air resistance changes the path, the range and the best launch angle.", covers: [pm-01, pm-04]}
+      - {text: "I can evaluate how well the projectile model explains the motion of a projectile used by Aboriginal and/or Torres Strait Islander Peoples, and where spin or air resistance matter.", covers: [pm-05]}
+      - {text: "I can propose the launch conditions needed to reach a target, explaining the effect of each variable.", covers: [pm-04]}
+    application:
+      - {text: "I can solve a complex, multi-step projectile problem, such as clearing a wall and landing on a raised platform, by planning the solution path and checking that the answer is reasonable.", covers: [pm-04]}
+      - {text: "I can evaluate the reliability of my projectile results, separating random and systematic error, and refine the method.", covers: [pm-06]}
+      - {text: "I can design a way to measure the launch velocity of a projectile from its range and height, and justify the method.", covers: [pm-06]}
+  extending:
+    knowledge:
+      - {text: "I can derive the equation of the path of a projectile, y = x tan θ − gx²/(2u² cos²θ), and show that it is a parabola.", covers: []}
+      - {text: "I can derive the range equation R = u² sin 2θ / g and show why 45° gives the greatest range on level ground.", covers: []}
+      - {text: "I can explain how a drag force that depends on speed makes the path non-parabolic and lowers the best launch angle.", covers: []}
+    application:
+      - {text: "I can model projectile motion with air resistance in a spreadsheet or program using small time steps, and compare it with my data.", covers: []}
+      - {text: "I can quantify the uncertainty in a launch velocity calculated from a measured range and height.", covers: []}
+      - {text: "I can use calculus to find the maximum height and the time to reach it from the equations of motion.", covers: []}

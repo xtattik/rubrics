@@ -65,3 +65,15 @@ site:
         - content/physics-11/electrostatics.yaml
         - content/physics-11/electric-circuits.yaml
         - content/physics-11/magnetism.yaml
+
+    - name: Advanced mechanics
+      subject: Physics
+      year: 12
+      syllabus: physics-12
+      page: year12-physics/advanced-mechanics/index.md
+      pdf: physics-12-advanced-mechanics
+      topics:
+        - content/physics-12/projectile-motion.yaml
+        - content/physics-12/circular-motion.yaml
+        - content/physics-12/motion-in-gravitational-fields.yaml
+        - content/physics-12/orbital-energy.yaml

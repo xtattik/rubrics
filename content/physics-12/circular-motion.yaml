@@ -1,0 +1,64 @@
+# Advanced mechanics (PY-12-01): Circular motion. Written to rubrics/LANGUAGE-GUIDE.md.
+# The energy content points NESA lists at the end of Circular motion are on their own sheet: orbital-energy.yaml.
+sheet: circular-motion
+practicals: "Conduct a laboratory experiment of an object in uniform circular motion to analyse the relationships between mass, radius, instantaneous velocity and centripetal force."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise uniform circular motion as motion in a circle at a constant speed.", covers: [cm-01]}
+      - {text: "I can name the force that keeps an object moving in a circle in simple cases, such as the tension in a string or friction on a car's tyres.", covers: [cm-01, cm-08]}
+      - {text: "I can state that the period is the time for one revolution and the frequency is the number of revolutions each second.", covers: [cm-04]}
+    application:
+      - {text: "I can draw a circle with an arrow showing the direction of motion of an object at one point.", covers: [cm-03]}
+      - {text: "I can measure the time for ten revolutions of a whirling object and find the time for one.", covers: [cm-04, cm-10]}
+      - {text: "I can follow given steps to swing a mass on a string in a horizontal circle safely.", covers: [cm-10]}
+  developing:
+    knowledge:
+      - {text: "I can describe how the velocity of an object in uniform circular motion changes direction while its speed stays constant.", covers: [cm-02]}
+      - {text: "I can describe the direction of the centripetal force and centripetal acceleration as towards the centre of the circle.", covers: [cm-01, cm-03]}
+      - {text: "I can describe the path an object takes when the force keeping it in a circle is removed: a straight line along the tangent.", covers: [cm-06]}
+    application:
+      - {text: "I can calculate the period from the frequency, and the frequency from the period, with units.", covers: [cm-04]}
+      - {text: "I can calculate the speed of an object in circular motion using v = 2πr/T.", covers: [cm-05]}
+      - {text: "I can calculate a_c and F_c in a one-step problem using a_c = v²/r and F_c = mv²/r.", covers: [cm-07, cm-11]}
+      - {text: "I can carry out a given circular motion experiment, identify a risk and record the mass, radius and period in a table.", covers: [cm-10]}
+  competent:
+    knowledge:
+      - {text: "I can account for the forces that cause uniform circular motion in different situations, such as a car on a bend, a mass on a string and a satellite.", covers: [cm-01, cm-08, cm-09]}
+      - {text: "I can explain why a net force of constant size that stays perpendicular to the velocity changes the direction of motion but not the speed.", covers: [cm-02]}
+      - {text: "I can explain why v = 2πr/T, using the distance travelled in one period.", covers: [cm-05]}
+      - {text: "I can explain the motion of an object after the centripetal force is removed, using Newton's first law.", covers: [cm-06]}
+    application:
+      - {text: "I can draw vector diagrams showing the instantaneous velocity, the change in velocity, the force and the centripetal acceleration for uniform circular motion.", covers: [cm-03]}
+      - {text: "I can solve multi-step problems with v = 2πr/T, a_c = v²/r and F_c = mv²/r, showing formula, substitution and units.", covers: [cm-07, cm-11]}
+      - {text: "I can analyse the forces on a vehicle on a flat bend and calculate the friction needed for a given speed and radius.", covers: [cm-08]}
+      - {text: "I can plan and conduct an experiment on the relationships between mass, radius, velocity and centripetal force, controlling variables and evaluating risks.", covers: [cm-10]}
+  proficient:
+    knowledge:
+      - {text: "I can analyse how the speed, period, radius, centripetal force and acceleration are related, and predict the effect of changing one of them.", covers: [cm-07]}
+      - {text: "I can justify why the centripetal force is not an extra force but the net force supplied by tension, friction, gravity or a normal force.", covers: [cm-01]}
+      - {text: "I can link the relationship between period and frequency to the speed and the centripetal acceleration of an object.", covers: [cm-04, cm-07]}
+    application:
+      - {text: "I can analyse the forces on a mass on a string moving in a horizontal circle, resolve the tension into components and solve for the speed or the angle.", covers: [cm-09]}
+      - {text: "I can rearrange the circular motion equations before substituting to solve unfamiliar problems, such as the greatest speed of a car on a bend.", covers: [cm-08, cm-11]}
+      - {text: "I can analyse my data by graphing F_c against v² or 1/r, find the gradient and compare it with the value I expected.", covers: [cm-10]}
+      - {text: "I can change my method when results show a problem, such as the radius changing as the mass speeds up, and justify the improvement.", covers: [cm-10]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the model of uniform circular motion for a real situation, such as a car on a bend, and explain what changes when the speed is not constant.", covers: [cm-01, cm-08]}
+      - {text: "I can propose changes to a design, such as the radius of a bend or the speed limit, so that the friction needed stays within what the tyres can supply.", covers: [cm-08]}
+      - {text: "I can distinguish between the forces that act on an object in circular motion and the outward effect that a person on the object feels.", covers: [cm-01, cm-06]}
+    application:
+      - {text: "I can solve a complex, multi-step circular motion problem, such as a mass on a string at an angle, by planning the solution path and checking it against the physics.", covers: [cm-09, cm-11]}
+      - {text: "I can evaluate the reliability of my circular motion results, separating random and systematic error, and refine the method.", covers: [cm-10]}
+      - {text: "I can predict a new result from my data, such as the period for a new radius, then test it and explain where and why it differs.", covers: [cm-10]}
+  extending:
+    knowledge:
+      - {text: "I can derive a_c = v²/r from the change in the velocity vector over a small time interval.", covers: []}
+      - {text: "I can explain motion in a vertical circle, where the speed and the tension change around the loop.", covers: []}
+      - {text: "I can explain why a banked curve lets a vehicle turn with no friction at one speed, and derive tan θ = v²/(rg).", covers: []}
+    application:
+      - {text: "I can use angular velocity, ω = 2π/T, and write v = ωr and a_c = ω²r to solve problems.", covers: []}
+      - {text: "I can quantify the uncertainty in a centripetal force calculated from measured mass, radius and period.", covers: []}
+      - {text: "I can model non-uniform circular motion, such as a vertical loop, in a spreadsheet or program, and compare it with energy conservation.", covers: []}

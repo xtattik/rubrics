@@ -1,11 +1,13 @@
-"""Write rubrics/syllabus/physics-11.yaml, the content points the rubrics must cover.
+"""Write rubrics/syllabus/physics-11.yaml and physics-12.yaml, the content points the rubrics must cover.
 
     venv/Scripts/python.exe rubrics/tools/extract_syllabus.py --docx "<path to the NESA Physics syllabus .docx>"
+    venv/Scripts/python.exe rubrics/tools/extract_syllabus.py --year 12
 
-- The 11 topic sections come from the "Syllabus mapping" box on each Year 11 Physics page of the site
+- The topic sections come from the "Syllabus mapping" box on each Physics page of the site
   (NESA's wording, verbatim, formulas included), so the rubrics and the site can never disagree.
 - The 7 Working scientifically skills come from the NESA syllabus document (they are not on the site in this form).
-  Without --docx the skills already in the file are kept.
+  Without --docx the skills already in the file are kept. They are the same in both years (PY-11WS-0n / PY-12WS-0n),
+  so physics-12.yaml copies them from physics-11.yaml.
 """
 import argparse
 import re
@@ -17,9 +19,10 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent.parent
-OUT = ROOT / 'rubrics' / 'syllabus' / 'physics-11.yaml'
+SYLLABUS_DIR = ROOT / 'rubrics' / 'syllabus'
+OUT = SYLLABUS_DIR / 'physics-11.yaml'
 
-# id, point prefix, page under docs/
+# id, point prefix, page under docs/ (and, optionally, a sheet title when the page is only part of a NESA focus area)
 SECTIONS = [
     ('quantities-of-motion', 'qm', 'year11-physics/fundamentals-of-mechanics/quantities-of-motion.md'),
     ('motion-relationships', 'mr', 'year11-physics/fundamentals-of-mechanics/motion-relationships.md'),
@@ -33,12 +36,32 @@ SECTIONS = [
     ('electric-circuits', 'ec', 'year11-physics/electricity-and-magnetism/electric-circuits.md'),
     ('magnetism', 'em', 'year11-physics/electricity-and-magnetism/magnetism.md'),
 ]
-HEADER = re.compile(r'\*\*(PY-11-\d\d) — (.+?)\.\*\* Focus area: .+? — \*(.+?)\*\.')
+SECTIONS_12 = [
+    ('projectile-motion', 'pm', 'year12-physics/advanced-mechanics/projectile-motion.md'),
+    ('circular-motion', 'cm', 'year12-physics/advanced-mechanics/circular-motion.md'),
+    ('motion-in-gravitational-fields', 'gf', 'year12-physics/advanced-mechanics/motion-in-gravitational-fields.md'),
+    # NESA lists these points at the end of Circular motion; the site (and so the rubrics) give them their own page.
+    ('orbital-energy', 'oe', 'year12-physics/advanced-mechanics/orbital-energy.md', 'Orbital energy'),
+    ('charged-particles-in-fields', 'cp', 'year12-physics/electromagnetism/charged-particles-in-fields.md'),
+    ('motor-effect', 'mo', 'year12-physics/electromagnetism/motor-effect.md'),
+    ('electromagnetic-induction', 'ei', 'year12-physics/electromagnetism/electromagnetic-induction.md'),
+    ('applications-of-induction', 'ai', 'year12-physics/electromagnetism/applications-of-induction.md'),
+    ('electromagnetic-waves', 'ew', 'year12-physics/nature-of-light/electromagnetic-waves.md'),
+    ('wave-model-of-light', 'wl', 'year12-physics/nature-of-light/wave-model-of-light.md'),
+    ('quantum-model-of-light', 'ql', 'year12-physics/nature-of-light/quantum-model-of-light.md'),
+    ('special-relativity', 'sr', 'year12-physics/nature-of-light/special-relativity.md'),
+    ('modelling-the-atom', 'ma', 'year12-physics/matter-energy-and-the-cosmos/modelling-the-atom.md'),
+    ('radioactivity', 'ra', 'year12-physics/matter-energy-and-the-cosmos/radioactivity.md'),
+    ('nuclear-energy', 'ne', 'year12-physics/matter-energy-and-the-cosmos/nuclear-energy.md'),
+    ('astrophysics', 'ap', 'year12-physics/matter-energy-and-the-cosmos/astrophysics.md'),
+]
+YEARS = {11: SECTIONS, 12: SECTIONS_12}
+HEADER = re.compile(r'\*\*(PY-1[12]-\d\d) — (.+?)\.\*\* Focus area: .+? — \*(.+?)\*\.')
 
 
-def topics(root=ROOT):
+def topics(root=ROOT, year=11):
     sections = []
-    for section_id, prefix, page in SECTIONS:
+    for section_id, prefix, page, *title in YEARS[year]:
         lines = (Path(root) / 'docs' / page).read_text(encoding='utf-8').split('\n')
         start = next(i for i, line in enumerate(lines) if line.strip() == '??? note "Syllabus mapping"')
         header, points = None, []
@@ -52,7 +75,7 @@ def topics(root=ROOT):
         if header is None:
             raise SystemExit(f'{page}: no outcome line found in the Syllabus mapping box')
         sections.append({
-            'id': section_id, 'title': header[3], 'outcome': header[1], 'outcome_text': header[2], 'page': page,
+            'id': section_id, 'title': title[0] if title else header[3], 'outcome': header[1], 'outcome_text': header[2], 'page': page,
             'points': [{'id': f'{prefix}-{n:02d}', 'text': text} for n, text in enumerate(points, start=1)],
         })
     return sections
@@ -108,19 +131,24 @@ def skills(docx):
     return out
 
 
-def write(root=ROOT, docx=None):
+def write(root=ROOT, docx=None, year=11):
+    out = SYLLABUS_DIR / f'physics-{year}.yaml'
     old = yaml.safe_load(OUT.read_text(encoding='utf-8')) if OUT.exists() else {}
-    data = {'course': 'Physics', 'year': 11, 'sections': topics(root),
-            'skills': skills(docx) if docx else old.get('skills', [])}
+    if year == 11:
+        ws = skills(docx) if docx else old.get('skills', [])
+    else:
+        ws = old.get('skills', [])  # the Working scientifically skills are the same in both years
+    data = {'course': 'Physics', 'year': year, 'sections': topics(root, year), 'skills': ws}
     text = yaml.safe_dump(data, sort_keys=False, allow_unicode=True, width=10000)
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text('# Generated by rubrics/tools/extract_syllabus.py. Do not edit by hand.\n' + text, encoding='utf-8', newline='\n')
-    return OUT
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text('# Generated by rubrics/tools/extract_syllabus.py. Do not edit by hand.\n' + text, encoding='utf-8', newline='\n')
+    return out
 
 
 if __name__ == '__main__':
     sys.stdout.reconfigure(encoding='utf-8')
     parser = argparse.ArgumentParser()
     parser.add_argument('--docx', type=Path)
+    parser.add_argument('--year', type=int, choices=sorted(YEARS), default=11)
     args = parser.parse_args()
-    print(write(docx=args.docx))
+    print(write(docx=args.docx, year=args.year))
