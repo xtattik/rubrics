@@ -1,0 +1,59 @@
+# Nature of light (PY-12-03): Electromagnetic waves. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: electromagnetic-waves
+practicals: "Conduct a secondary-source investigation of the Hertz experiment (spark-gap oscillator and loop antenna); conduct a laboratory experiment to measure the speed of electromagnetic waves and assess the accuracy of the measured value."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the parts of the electromagnetic spectrum in order, from radio waves to gamma rays.", covers: [ew-01]}
+      - {text: "I can state that all electromagnetic waves travel at the same speed, c, in a vacuum.", covers: [ew-01]}
+      - {text: "I can recall that the speed of light in a vacuum is about 3.00 × 10⁸ m s⁻¹.", covers: [ew-01]}
+    application:
+      - {text: "I can follow given steps to measure the speed of an electromagnetic wave, such as with a microwave oven and chocolate.", covers: [ew-05]}
+      - {text: "I can record the measurements from the experiment in a table.", covers: [ew-05]}
+      - {text: "I can find a description of Hertz's experiment in a reliable source.", covers: [ew-04]}
+  developing:
+    knowledge:
+      - {text: "I can describe an electromagnetic wave as changing electric and magnetic fields at right angles to each other and to the direction of travel.", covers: [ew-02]}
+      - {text: "I can describe how an accelerating charge produces an electromagnetic wave.", covers: [ew-02]}
+      - {text: "I can outline what Hertz's spark-gap oscillator and loop antenna showed.", covers: [ew-04]}
+    application:
+      - {text: "I can calculate c from measured values using c = fλ, with units.", covers: [ew-05]}
+      - {text: "I can calculate the speed of light using c = 1/√(ε₀μ₀) from the given constants.", covers: [ew-03]}
+      - {text: "I can calculate the percentage error between my measured value of c and the accepted value.", covers: [ew-05]}
+  competent:
+    knowledge:
+      - {text: "I can explain how electromagnetic waves are produced by accelerating charges and propagated by changing electric and magnetic fields that sustain each other.", covers: [ew-02]}
+      - {text: "I can explain how Maxwell predicted the speed of light by relating the permittivity and permeability of free space, using c = 1/√(ε₀μ₀).", covers: [ew-03]}
+      - {text: "I can explain, using secondary sources, how Hertz's spark-gap oscillator and loop antenna verified the predicted speed of electromagnetic waves.", covers: [ew-04]}
+    application:
+      - {text: "I can plan and conduct a laboratory experiment to measure the speed of electromagnetic waves, evaluating risks.", covers: [ew-05]}
+      - {text: "I can assess the accuracy of my measured value of c by comparing it with the accepted value, using percentage error.", covers: [ew-05]}
+      - {text: "I can gather information about the Hertz experiment from a range of secondary sources and reference them correctly.", covers: [ew-04]}
+  proficient:
+    knowledge:
+      - {text: "I can discuss why Maxwell's prediction that light is an electromagnetic wave was significant, linking the calculated speed to measured values of the speed of light.", covers: [ew-03]}
+      - {text: "I can justify why Hertz's results supported Maxwell's theory, using how he measured the wavelength and frequency.", covers: [ew-04]}
+      - {text: "I can link the identical speed of all electromagnetic waves in a vacuum to them all being the same kind of wave with different frequencies.", covers: [ew-01, ew-02]}
+    application:
+      - {text: "I can analyse my results to find the main sources of error and justify an improvement to the method.", covers: [ew-05]}
+      - {text: "I can assess the reliability of my secondary sources on Hertz's experiment and justify which I used.", covers: [ew-04]}
+      - {text: "I can rearrange c = 1/√(ε₀μ₀) and c = fλ to solve unfamiliar problems.", covers: [ew-03]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how Maxwell's prediction and Hertz's experiment together show how a theory is tested and accepted.", covers: [ew-03, ew-04]}
+      - {text: "I can evaluate the accuracy of a method for measuring c and propose a better one.", covers: [ew-05]}
+      - {text: "I can distinguish between the speed of light in a vacuum and in a medium, and explain why only the vacuum speed is the constant c.", covers: [ew-01]}
+    application:
+      - {text: "I can evaluate the reliability of my measurement of c, separating random and systematic error, and refine the method.", covers: [ew-05]}
+      - {text: "I can design an experiment to measure c with a different method, and justify the expected accuracy.", covers: [ew-05]}
+      - {text: "I can communicate the story from Maxwell's prediction to Hertz's test succinctly, with evidence.", covers: [ew-03, ew-04]}
+  extending:
+    knowledge:
+      - {text: "I can explain how Maxwell's equations predict a wave equation for the electric and magnetic fields.", covers: []}
+      - {text: "I can explain why the constant speed of light in every frame led Einstein to special relativity.", covers: []}
+      - {text: "I can show that E/B = c for an electromagnetic wave.", covers: []}
+    application:
+      - {text: "I can quantify the uncertainty in my measurement of c and judge whether it agrees with the accepted value.", covers: []}
+      - {text: "I can model an electromagnetic wave's E and B fields in a spreadsheet or program as they travel.", covers: []}
+      - {text: "I can design an extended investigation of a historic measurement of c, such as Fizeau's, and estimate its accuracy.", covers: []}

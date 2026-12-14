@@ -118,3 +118,11 @@ The rubrics are shown on the site as well as in Excel (design: `SITE-DESIGN.md`)
 **Subscripts.** In the YAML, write a subscript as `F_x`, `f_s,max`, `v_AB`. The site and PDFs show a real subscript. Excel cells are plain text, so there it stays `F_x` (the Read me sheet explains this). Put a space before anything that is not part of the subscript: `μ_s N`, not `μ_sN`.
 
 **Excel is optional (decided 2026-12-13).** The website pages and PDFs are the main outputs, and the YAML is the source. `rubrics/build_site.py` runs the same writing and coverage checks as the Excel build, so skipping Excel loses no checking. The Excel builder (`rubrics/build.py`) still works if a spreadsheet is wanted, but `out/Physics Year 11 Outcome Rubrics.xlsx` is no longer kept in step with the YAML and may be out of date. Excel also shows subscripts as plain `F_x`.
+
+## Year 12 Physics (added 14 December 2026)
+
+- `syllabus/physics-12.yaml` comes from the Year 12 site pages' Syllabus mapping boxes: `venv/Scripts/python.exe rubrics/tools/extract_syllabus.py --year 12`. Its Working scientifically skills are copied from `physics-11.yaml` (the same skills, PY-11WS / PY-12WS), so the one Working scientifically rubric serves both years.
+- 16 sheets, one per site page, in `content/physics-12/`. Orbital energy has its own sheet although NESA lists those points at the end of Circular motion, because the site gives them their own page.
+- `derive` is now a Competent Application verb in `ladder.yaml`: the Year 12 syllabus names derivations (escape velocity, orbital velocity, the law of periods, r = mv/(qB), q/m), and section 5 of the language guide puts what the syllabus names at Competent.
+- The deficit-word check treats "weak" as negative, so the weak nuclear force is written in quotes (“weak force”), which the check skips.
+- Pending sign-off: if band cutoffs move, only the `caption` values in `course.yaml` (and possibly where bullets sit) change; a switch to formal third-person wording is a text edit in `content/` plus a rebuild.

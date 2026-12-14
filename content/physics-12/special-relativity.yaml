@@ -1,0 +1,60 @@
+# Nature of light (PY-12-03): Light and special relativity. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: special-relativity
+practicals: "No practical is named in these content points. The thought experiments and the secondary-source evidence (muon lifetime, atomic clocks) support this sheet."
+skills: [questioning-and-predicting, analysing-data-and-information, problem-solving, communicating]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise a frame of reference as the point of view from which motion is measured.", covers: [sr-01]}
+      - {text: "I can state that the speed of light in a vacuum is the same for every observer.", covers: [sr-02]}
+      - {text: "I can name time dilation and length contraction as effects of special relativity.", covers: [sr-05]}
+    application:
+      - {text: "I can draw a simple diagram of a light pulse in a moving vehicle as seen from inside it.", covers: [sr-04]}
+      - {text: "I can use t_v = t₀/√(1 − v²/c²) to find a dilated time, with help.", covers: [sr-06]}
+      - {text: "I can find an example of evidence for relativity, such as muons reaching the ground, in a reliable source.", covers: [sr-08]}
+  developing:
+    knowledge:
+      - {text: "I can describe the difference between inertial and non-inertial frames of reference, with an example of each.", covers: [sr-01]}
+      - {text: "I can outline Einstein's first and second postulates of special relativity.", covers: [sr-02]}
+      - {text: "I can describe time dilation as moving clocks running slow and length contraction as moving objects being shorter, as measured from outside.", covers: [sr-05]}
+    application:
+      - {text: "I can calculate a dilated time or a contracted length using t_v = t₀/√(1 − v²/c²) and l_v = l₀√(1 − v²/c²), with units.", covers: [sr-06]}
+      - {text: "I can identify the proper time and the proper length in a simple problem.", covers: [sr-06]}
+      - {text: "I can draw the path of the light pulse in a moving vehicle as seen by an observer inside and one outside.", covers: [sr-04]}
+  competent:
+    knowledge:
+      - {text: "I can compare inertial and non-inertial frames, and explain why the postulates apply only to inertial frames.", covers: [sr-01]}
+      - {text: "I can explain, applying Einstein's postulates to a thought experiment about two events at opposite ends of a fast-moving vehicle, why they are not simultaneous for both observers.", covers: [sr-03]}
+      - {text: "I can explain, applying Einstein's postulates to a light-clock thought experiment in a fast-moving vehicle, why the moving clock runs slow.", covers: [sr-04]}
+      - {text: "I can account for time dilation, length contraction and relativistic momentum as seen from an external frame of reference.", covers: [sr-05]}
+    application:
+      - {text: "I can solve quantitative problems involving t_v = t₀/√(1 − v²/c²), l_v = l₀√(1 − v²/c²) and p_v = mv/√(1 − v²/c²), showing formula, substitution and units.", covers: [sr-06]}
+      - {text: "I can choose the correct frame for each quantity in a problem and say which observer measures the proper time and proper length.", covers: [sr-06]}
+      - {text: "I can describe the muon and atomic clock evidence for relativity using data from secondary sources.", covers: [sr-08]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why an object with mass would need unlimited energy to reach the speed of light, using relativistic momentum, so its speed always stays below c.", covers: [sr-07]}
+      - {text: "I can analyse the evidence for relativity, including the muon lifetime and atomic clocks moving at different velocities, and link each to a prediction.", covers: [sr-08]}
+      - {text: "I can justify why simultaneity depends on the frame of reference, and link this to time dilation.", covers: [sr-03, sr-04]}
+    application:
+      - {text: "I can rearrange the relativity equations to solve unfamiliar problems, such as the speed needed for a given time dilation.", covers: [sr-06]}
+      - {text: "I can analyse muon data to show that it fits the prediction of time dilation from the Earth's frame and length contraction from the muon's frame.", covers: [sr-08]}
+      - {text: "I can analyse a graph of relativistic momentum against speed and explain its shape as v approaches c.", covers: [sr-07]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how strongly the muon and atomic clock evidence supports special relativity, and judge its limitations.", covers: [sr-08]}
+      - {text: "I can explain an apparent paradox, such as the twin paradox, using frames of reference and Einstein's postulates.", covers: [sr-01, sr-05]}
+      - {text: "I can propose a thought experiment of my own that shows one relativistic effect, and justify it with the postulates.", covers: [sr-03, sr-04]}
+    application:
+      - {text: "I can solve a complex, multi-step relativity problem, such as a journey to a star seen from both frames, by planning the solution path.", covers: [sr-06]}
+      - {text: "I can judge when relativistic effects must be included in a calculation and when they can be ignored, using the size of v/c.", covers: [sr-06]}
+      - {text: "I can communicate a relativistic explanation succinctly, naming the frame for every measurement.", covers: [sr-05]}
+  extending:
+    knowledge:
+      - {text: "I can derive the time dilation equation from the light-clock thought experiment using Pythagoras' theorem.", covers: []}
+      - {text: "I can explain the Lorentz transformation and how it leads to time dilation and length contraction.", covers: []}
+      - {text: "I can explain relativistic energy, E² = (pc)² + (mc²)², and how it reduces to E = mc² for an object at rest.", covers: []}
+    application:
+      - {text: "I can construct and interpret spacetime (Minkowski) diagrams for simple events.", covers: []}
+      - {text: "I can use the relativistic velocity addition formula to show that combined speeds never exceed c.", covers: []}
+      - {text: "I can quantify the time difference for an atomic clock on a plane or satellite, including both special and general relativity.", covers: []}

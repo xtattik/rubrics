@@ -1,0 +1,61 @@
+# Matter, energy and the cosmos (PY-12-04): Astrophysics. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: astrophysics
+practicals: "No practical is named in these content points. Spectroscope observations, H-R diagram data and secondary sources support this sheet."
+skills: [processing-data-and-information, analysing-data-and-information, problem-solving, communicating]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state that stars produce energy by nuclear fusion in their cores.", covers: [ap-05]}
+      - {text: "I can recognise that stars have different colours and that colour is linked to surface temperature.", covers: [ap-01, ap-04]}
+      - {text: "I can name the main sequence, red giants and white dwarfs as regions of an H-R diagram.", covers: [ap-04]}
+    application:
+      - {text: "I can label the axes and main regions of an H-R diagram.", covers: [ap-04]}
+      - {text: "I can read the luminosity and surface temperature of a star from an H-R diagram.", covers: [ap-04]}
+      - {text: "I can record the colours of bright stars I observe or see in images.", covers: [ap-01]}
+  developing:
+    knowledge:
+      - {text: "I can describe how a star's spectrum shows its surface temperature, chemical composition and translational velocity.", covers: [ap-01]}
+      - {text: "I can describe Payne-Gaposchkin's spectral analysis technique for finding the chemical composition of stars.", covers: [ap-02]}
+      - {text: "I can describe a documented example of Aboriginal Peoples' Knowledge of different star colours.", covers: [ap-08]}
+      - {text: "I can describe, using an H-R diagram, the evolutionary path of a star of one solar mass after it has completed hydrogen fusion.", covers: [ap-09]}
+    application:
+      - {text: "I can identify a star as main sequence, giant, supergiant or white dwarf using an H-R diagram.", covers: [ap-04]}
+      - {text: "I can identify a redshift or a blueshift by comparing the lines in a star's spectrum with a laboratory spectrum.", covers: [ap-01, ap-03]}
+      - {text: "I can identify the reactants and products on a diagram of the proton–proton chain.", covers: [ap-07]}
+  competent:
+    knowledge:
+      - {text: "I can explain the role of gravity and nuclear fusion in the formation of a main sequence star.", covers: [ap-05]}
+      - {text: "I can explain how a main sequence star's mass sets its position on an H-R diagram and how long it stays on the main sequence.", covers: [ap-06]}
+      - {text: "I can explain how measured spectra of galaxies provide evidence that the universe is expanding.", covers: [ap-03]}
+      - {text: "I can relate Aboriginal Peoples' Knowledge of different star colours to the type of nucleosynthesis in main sequence stars.", covers: [ap-08]}
+    application:
+      - {text: "I can analyse H-R diagrams to classify stars and determine their surface temperature, colour, luminosity and size.", covers: [ap-04]}
+      - {text: "I can analyse the proton–proton chain and the CNO cycle by interpreting diagrams of each.", covers: [ap-07]}
+      - {text: "I can analyse a star's spectrum to draw conclusions about its translational velocity, chemical composition and surface temperature.", covers: [ap-01]}
+  proficient:
+    knowledge:
+      - {text: "I can explain how changing gravity and the outward pressure from fusion allow successively heavier elements to be made in a star.", covers: [ap-10]}
+      - {text: "I can compare, using an H-R diagram, the evolution of a one solar mass star and a star of more than 3 solar masses after hydrogen fusion ends.", covers: [ap-09]}
+      - {text: "I can link a star's mass to its core temperature and to whether the proton–proton chain or the CNO cycle dominates, and justify the link.", covers: [ap-06, ap-07]}
+    application:
+      - {text: "I can analyse spectra of several galaxies to compare their redshifts and justify the conclusion that the universe is expanding.", covers: [ap-03]}
+      - {text: "I can use Wien's law and the H-R diagram together to determine an unfamiliar star's temperature and size, justifying each step.", covers: [ap-04]}
+      - {text: "I can analyse Payne-Gaposchkin's results to explain why they showed stars are mostly hydrogen and helium.", covers: [ap-02]}
+  mastery:
+    knowledge:
+      - {text: "I can explain, using binding energy per nucleon, why fusion in a star's core stops releasing energy once iron-group nuclei have formed.", covers: [ap-11]}
+      - {text: "I can explain how stars make nuclei up to iron by fusion, and how heavier nuclei are made by neutron-capture processes.", covers: [ap-12]}
+      - {text: "I can evaluate how spectra, H-R diagrams and nuclear physics together build the model of how stars evolve.", covers: [ap-09, ap-12]}
+    application:
+      - {text: "I can solve a complex, multi-step problem, such as predicting the life and death of a star of a given mass, by planning the solution path.", covers: [ap-06, ap-09]}
+      - {text: "I can evaluate the reliability of conclusions drawn from a star's spectrum, judging the limits of the data.", covers: [ap-01]}
+      - {text: "I can communicate the story of where the elements in my body were made succinctly, with evidence.", covers: [ap-12]}
+  extending:
+    knowledge:
+      - {text: "I can derive the mass–luminosity relationship for main sequence stars and use it to estimate their lifetimes.", covers: []}
+      - {text: "I can explain the s-process and r-process of neutron capture and where each happens.", covers: []}
+      - {text: "I can explain Hubble's law, v = H₀d, and how it gives an estimate of the age of the universe.", covers: []}
+    application:
+      - {text: "I can use the Stefan–Boltzmann law, L = 4πR²σT⁴, to find a star's radius from its luminosity and temperature.", covers: []}
+      - {text: "I can model a Hubble plot from galaxy data in a spreadsheet and quantify the uncertainty in H₀.", covers: []}
+      - {text: "I can analyse a real stellar spectrum to identify elements from their absorption lines.", covers: []}

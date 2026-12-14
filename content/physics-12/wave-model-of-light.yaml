@@ -1,0 +1,61 @@
+# Nature of light (PY-12-03): The wave model of light. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: wave-model-of-light
+practicals: "Conduct a laboratory experiment to produce and analyse interference patterns."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise an interference pattern as a pattern of bright and dark bands.", covers: [wl-01]}
+      - {text: "I can name diffraction, interference and polarisation as wave behaviours of light.", covers: [wl-11]}
+      - {text: "I can state that a polarising filter lets through only light vibrating in one plane.", covers: [wl-09]}
+    application:
+      - {text: "I can follow given steps to shine a laser through a double slit safely and draw the pattern I see.", covers: [wl-06]}
+      - {text: "I can measure the distance between bright bands on a screen.", covers: [wl-06]}
+      - {text: "I can use d sin θ = mλ to find a wavelength, with help.", covers: [wl-05]}
+  developing:
+    knowledge:
+      - {text: "I can describe how light spreads out through each slit (diffraction) and the waves overlap (interference) to make a pattern.", covers: [wl-01]}
+      - {text: "I can describe constructive interference as making bright bands and destructive interference as making dark bands.", covers: [wl-04]}
+      - {text: "I can describe the difference between linearly polarised and unpolarised light in terms of the plane of the electric field.", covers: [wl-08]}
+    application:
+      - {text: "I can calculate a wavelength, slit separation or angle using d sin θ = mλ in a one-step problem.", covers: [wl-05, wl-07]}
+      - {text: "I can calculate the intensity after a polariser using I = I_max cos²θ.", covers: [wl-10]}
+      - {text: "I can carry out a given interference experiment, identify a risk such as laser light in the eye, and record my measurements.", covers: [wl-06]}
+  competent:
+    knowledge:
+      - {text: "I can account for the diffraction and interference effects when monochromatic light passes through a double slit.", covers: [wl-01]}
+      - {text: "I can explain why small slit gaps are used in diffraction experiments with light.", covers: [wl-02]}
+      - {text: "I can explain the double-slit pattern in terms of constructive and destructive interference and the path difference.", covers: [wl-04]}
+      - {text: "I can explain how light becomes polarised when it passes through a filter.", covers: [wl-09]}
+    application:
+      - {text: "I can interpret the theoretical pattern and intensity graph for visible light passing through a double slit.", covers: [wl-03]}
+      - {text: "I can solve problems on interference from a double slit and a diffraction grating, showing formula, substitution and units.", covers: [wl-07]}
+      - {text: "I can solve problems involving polarised light using I = I_max cos²θ.", covers: [wl-10]}
+      - {text: "I can plan and conduct an experiment to produce and analyse interference patterns, evaluating risks.", covers: [wl-06]}
+  proficient:
+    knowledge:
+      - {text: "I can analyse the factors that affect an interference pattern from a double slit and a diffraction grating using d sin θ = mλ, and predict the effect of changing each.", covers: [wl-05]}
+      - {text: "I can compare the patterns from a double slit and a diffraction grating, and justify why a grating gives sharper, brighter maxima.", covers: [wl-03, wl-05]}
+      - {text: "I can justify why two polarisers at right angles block all light while a third at 45° between them lets some through.", covers: [wl-09, wl-10]}
+    application:
+      - {text: "I can rearrange before substituting to solve unfamiliar problems, such as finding the number of orders a grating produces.", covers: [wl-07]}
+      - {text: "I can analyse my data by graphing a suitable pair of variables, use the gradient to find the wavelength, and compare it with the accepted value.", covers: [wl-06]}
+      - {text: "I can change my method when results show a problem, such as maxima too close to measure, and justify the improvement.", covers: [wl-06]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the evidence supporting the wave model of light, including diffraction, interference and polarisation.", covers: [wl-11]}
+      - {text: "I can evaluate why polarisation shows that light is a transverse wave, which diffraction and interference alone do not show.", covers: [wl-11]}
+      - {text: "I can propose a set-up, such as a choice of grating and screen distance, to separate two close wavelengths, and justify it.", covers: [wl-05]}
+    application:
+      - {text: "I can solve a complex, multi-step problem, such as white light through a grating with overlapping orders, by planning the solution path.", covers: [wl-07]}
+      - {text: "I can evaluate the reliability of my interference results, separating random and systematic error, and refine the method.", covers: [wl-06]}
+      - {text: "I can communicate the case for the wave model of light succinctly, with diagrams and evidence.", covers: [wl-11]}
+  extending:
+    knowledge:
+      - {text: "I can derive d sin θ = mλ from the path difference between waves from two slits.", covers: []}
+      - {text: "I can explain how single-slit diffraction forms an envelope over the double-slit pattern, and why some orders are missing.", covers: []}
+      - {text: "I can explain Malus's law, I = I_max cos²θ, from the component of the electric field that passes through the filter.", covers: []}
+    application:
+      - {text: "I can model a double-slit intensity pattern in a spreadsheet or program by adding waves, and compare it with my photo of the pattern.", covers: []}
+      - {text: "I can quantify the uncertainty in a wavelength found from a diffraction grating.", covers: []}
+      - {text: "I can design an extended investigation of single-slit diffraction or thin-film interference.", covers: []}

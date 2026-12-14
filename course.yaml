@@ -77,3 +77,39 @@ site:
         - content/physics-12/circular-motion.yaml
         - content/physics-12/motion-in-gravitational-fields.yaml
         - content/physics-12/orbital-energy.yaml
+
+    - name: Electromagnetism
+      subject: Physics
+      year: 12
+      syllabus: physics-12
+      page: year12-physics/electromagnetism/index.md
+      pdf: physics-12-electromagnetism
+      topics:
+        - content/physics-12/charged-particles-in-fields.yaml
+        - content/physics-12/motor-effect.yaml
+        - content/physics-12/electromagnetic-induction.yaml
+        - content/physics-12/applications-of-induction.yaml
+
+    - name: Nature of light
+      subject: Physics
+      year: 12
+      syllabus: physics-12
+      page: year12-physics/nature-of-light/index.md
+      pdf: physics-12-nature-of-light
+      topics:
+        - content/physics-12/electromagnetic-waves.yaml
+        - content/physics-12/wave-model-of-light.yaml
+        - content/physics-12/quantum-model-of-light.yaml
+        - content/physics-12/special-relativity.yaml
+
+    - name: Matter, energy and the cosmos
+      subject: Physics
+      year: 12
+      syllabus: physics-12
+      page: year12-physics/matter-energy-and-the-cosmos/index.md
+      pdf: physics-12-matter-energy-and-the-cosmos
+      topics:
+        - content/physics-12/modelling-the-atom.yaml
+        - content/physics-12/radioactivity.yaml
+        - content/physics-12/nuclear-energy.yaml
+        - content/physics-12/astrophysics.yaml

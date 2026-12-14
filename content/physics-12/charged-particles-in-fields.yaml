@@ -1,0 +1,62 @@
+# Electromagnetism (PY-12-02): Charged particles in electric and magnetic fields. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: charged-particles-in-fields
+practicals: "No practical is named in these content points. Simulations of charged particles in fields, and the secondary-source work on mass spectrometers and electron guns, support this sheet."
+skills: [processing-data-and-information, analysing-data-and-information, problem-solving, communicating]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state that like charges repel and unlike charges attract, and that a positive charge is pushed along the direction of an electric field.", covers: [cp-01]}
+      - {text: "I can recognise that a moving charge produces a magnetic field and feels a force in a magnetic field.", covers: [cp-05, cp-06]}
+      - {text: "I can name a mass spectrometer and an electron gun as devices that use electric and magnetic fields.", covers: [cp-12]}
+    application:
+      - {text: "I can draw the electric field lines between two parallel plates, from positive to negative.", covers: [cp-01]}
+      - {text: "I can use E = V/d to find the field strength between two plates, with help.", covers: [cp-02]}
+      - {text: "I can follow a right-hand rule, with help, to find the direction of the force on a moving positive charge.", covers: [cp-07]}
+  developing:
+    knowledge:
+      - {text: "I can describe the direction of the force on a positive charge and on a negative charge in a uniform electric field.", covers: [cp-01]}
+      - {text: "I can identify the factors that affect the size of the magnetic field produced by a moving charge, such as its charge and speed.", covers: [cp-05]}
+      - {text: "I can describe the path of a charged particle in a uniform electric field as a parabola and in a uniform magnetic field as a circle.", covers: [cp-04, cp-10]}
+      - {text: "I can outline what the electric and magnetic fields do in a mass spectrometer and an electron gun.", covers: [cp-12]}
+    application:
+      - {text: "I can calculate the force on a charge in a uniform field using F = qE and E = V/d, with units.", covers: [cp-02]}
+      - {text: "I can calculate the work done on a charge accelerated through a potential difference using W = qV.", covers: [cp-03]}
+      - {text: "I can calculate the force on a charge moving at right angles to a magnetic field using F = qvB.", covers: [cp-08]}
+  competent:
+    knowledge:
+      - {text: "I can account for the force on a charged particle moving in a magnetic field, and explain why it is perpendicular to both the velocity and the field.", covers: [cp-06]}
+      - {text: "I can predict the direction of the force on a positive or negative particle moving in a magnetic field, and explain my reasoning.", covers: [cp-07]}
+      - {text: "I can explain the energy changes of a charged particle in a uniform electric field, linking W, ΔU and ΔK.", covers: [cp-03]}
+      - {text: "I can explain why a magnetic force does no work on a charged particle, so its speed stays constant.", covers: [cp-06, cp-10]}
+    application:
+      - {text: "I can analyse the motion of a charged particle in a uniform electric field using E = V/d, F = qE, W = qV = ΔK and the equations of motion.", covers: [cp-02, cp-03]}
+      - {text: "I can analyse the force on a charged particle using F = qv⊥B = qvB sin θ, showing formula, substitution, units and direction.", covers: [cp-08]}
+      - {text: "I can derive r = mv/(qB) by equating the centripetal force and the magnetic force.", covers: [cp-09]}
+      - {text: "I can solve problems involving the uniform circular motion of charged particles in uniform magnetic fields.", covers: [cp-10]}
+  proficient:
+    knowledge:
+      - {text: "I can compare the paths of masses in gravitational fields, satellites in orbit, charges in electric fields and charges in magnetic fields, and justify each similarity and difference with the forces involved.", covers: [cp-11]}
+      - {text: "I can predict how changing the mass, charge, speed or field strength changes the radius of a particle's circular path, and justify it with r = mv/(qB).", covers: [cp-09, cp-10]}
+      - {text: "I can link the functions of the fields in a mass spectrometer to how it separates particles by their mass.", covers: [cp-12]}
+    application:
+      - {text: "I can solve problems involving the trajectories of charged particles projected into uniform electric fields, treating the motion as a projectile with horizontal and vertical components.", covers: [cp-04]}
+      - {text: "I can rearrange the equations before substituting to solve unfamiliar problems, such as finding the speed a particle needs to follow a given radius.", covers: [cp-08, cp-10]}
+      - {text: "I can analyse a diagram of particle tracks in a magnetic field to determine the sign of each charge and compare their mass or speed.", covers: [cp-07, cp-10]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the models used for charged particles in fields, such as ignoring gravity, and judge when that is reasonable.", covers: [cp-11]}
+      - {text: "I can propose a combination of electric and magnetic fields, such as a velocity selector, to let only particles of one speed pass, and justify it.", covers: [cp-12]}
+      - {text: "I can distinguish between the energy changes of a charge in an electric field and in a magnetic field, and explain why they differ.", covers: [cp-03, cp-06]}
+    application:
+      - {text: "I can solve a complex, multi-step problem, such as a particle accelerated by an electric field and then deflected by a magnetic field, by planning the solution path.", covers: [cp-02, cp-10]}
+      - {text: "I can design a way to identify an unknown particle from its path in known fields, and justify the measurements I would need.", covers: [cp-10, cp-12]}
+      - {text: "I can communicate a comparison of all four kinds of path succinctly, using a table or annotated diagrams.", covers: [cp-11]}
+  extending:
+    knowledge:
+      - {text: "I can explain the Lorentz force, F = q(E + v × B), and use the vector cross product to find the direction of the force.", covers: []}
+      - {text: "I can explain the helical path of a charged particle whose velocity is not perpendicular to the magnetic field.", covers: []}
+      - {text: "I can show why the period of a particle's circle in a magnetic field does not depend on its speed, and connect this to the cyclotron.", covers: []}
+    application:
+      - {text: "I can model the path of a charged particle in combined electric and magnetic fields in a spreadsheet or program using small time steps.", covers: []}
+      - {text: "I can derive the cyclotron frequency and use it to find the energy of particles leaving a cyclotron of a given radius.", covers: []}
+      - {text: "I can quantify the uncertainty in a charge-to-mass ratio calculated from measured field strengths and radius.", covers: []}
