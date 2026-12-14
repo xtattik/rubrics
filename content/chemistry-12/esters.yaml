@@ -1,0 +1,59 @@
+# Organic chemistry (CH-12-03): Esters. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: esters
+practicals: "Conduct a scientific investigation to safely produce and purify an ester in the school laboratory using a condensation reaction."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, problem-solving]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise the ester functional group, –COO–, in a structure.", covers: [es-01]}
+      - {text: "I can state that an ester is made from an alcohol and a carboxylic acid.", covers: [es-06]}
+      - {text: "I can recall that many esters have fruity smells.", covers: [es-04]}
+    application:
+      - {text: "I can draw the structure of a simple ester such as ethyl ethanoate, with help.", covers: [es-01]}
+      - {text: "I can follow given steps to make an ester safely using reflux.", covers: [es-06]}
+      - {text: "I can label the condenser and flask in a reflux set-up.", covers: [es-06]}
+  developing:
+    knowledge:
+      - {text: "I can describe esterification as a condensation reaction that also forms water, using a catalyst.", covers: [es-06]}
+      - {text: "I can describe functional group isomers of carboxylic acids and esters.", covers: [es-03]}
+      - {text: "I can describe how esterification links monomers to make polyester polymers.", covers: [es-07]}
+    application:
+      - {text: "I can draw esters as molecular, condensed structural, expanded structural and skeletal formulas.", covers: [es-01]}
+      - {text: "I can name esters C1–C8 using IUPAC rules, identifying the alcohol and acid parts.", covers: [es-02]}
+      - {text: "I can carry out an esterification with reflux, identify the risks and record my observations.", covers: [es-06]}
+  competent:
+    knowledge:
+      - {text: "I can relate the boiling points of esters, alcohols and carboxylic acids to their structures.", covers: [es-04]}
+      - {text: "I can relate the combustibility of esters, alcohols and carboxylic acids to their physical properties.", covers: [es-05]}
+      - {text: "I can explain the role of esterification in condensation polymerisation to make polyesters.", covers: [es-07]}
+    application:
+      - {text: "I can construct representations of functional group isomers of carboxylic acids and esters C1–C8.", covers: [es-03]}
+      - {text: "I can conduct an investigation to safely produce and purify an ester, evaluating risks.", covers: [es-06]}
+      - {text: "I can solve problems on the production of esters to determine the amounts of reactants and products.", covers: [es-08]}
+  proficient:
+    knowledge:
+      - {text: "I can justify each step of making and purifying an ester, such as reflux, washing with sodium carbonate and distillation.", covers: [es-06]}
+      - {text: "I can predict the boiling point order of an ester, alcohol and carboxylic acid of similar mass, and justify it with intermolecular forces.", covers: [es-04]}
+      - {text: "I can examine a polyester structure to identify its monomers and the ester links.", covers: [es-07]}
+    application:
+      - {text: "I can construct flow charts for ester synthesis, including pathways with more than one step.", covers: [es-09]}
+      - {text: "I can solve multi-step problems, such as the percentage yield of an ester from given masses.", covers: [es-08]}
+      - {text: "I can analyse my ester preparation, explain a low yield and justify an improvement.", covers: [es-06]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the safety and efficiency of a school method for making esters and propose improvements.", covers: [es-06]}
+      - {text: "I can propose a multi-step pathway to make a given ester from simple starting materials, and justify the conditions.", covers: [es-09]}
+      - {text: "I can distinguish between addition and condensation polymerisation using polyesters and polyethylene as examples.", covers: [es-07]}
+    application:
+      - {text: "I can solve a complex, multi-step problem, such as a synthesis from an alkene to an ester with a yield at each step, by planning the solution path.", covers: [es-08, es-09]}
+      - {text: "I can evaluate the purity of my ester using evidence such as boiling point and smell, and refine the method.", covers: [es-06]}
+      - {text: "I can communicate a reaction pathway succinctly, as a flow chart with conditions and structures.", covers: [es-09]}
+  extending:
+    knowledge:
+      - {text: "I can explain the mechanism of acid-catalysed esterification.", covers: []}
+      - {text: "I can explain why esterification is an equilibrium and how removing water increases the yield.", covers: []}
+      - {text: "I can explain the hydrolysis of esters and its use in making soap.", covers: []}
+    application:
+      - {text: "I can quantify the equilibrium constant for an esterification from experimental data.", covers: []}
+      - {text: "I can design an extended investigation to compare ways of increasing ester yield.", covers: []}
+      - {text: "I can use spectroscopy data to confirm the structure of an ester I made.", covers: []}

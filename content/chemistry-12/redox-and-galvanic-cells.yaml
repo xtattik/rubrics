@@ -1,0 +1,59 @@
+# Applying chemical ideas (CH-12-04): Redox and galvanic cells. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: redox-and-galvanic-cells
+practicals: "Conduct a practical investigation to construct and compare the potential of different galvanic cells; a secondary-source investigation of redox and battery technology."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, analysing-data-and-information, communicating]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state that oxidation is loss of electrons and reduction is gain of electrons.", covers: [rg-01]}
+      - {text: "I can name the anode, cathode, electrolyte and salt bridge in a galvanic cell.", covers: [rg-04]}
+      - {text: "I can recognise a battery as one or more galvanic cells.", covers: [rg-06]}
+    application:
+      - {text: "I can follow given steps to set up a simple galvanic cell safely and read the voltmeter.", covers: [rg-04]}
+      - {text: "I can label a diagram of a galvanic cell.", covers: [rg-04]}
+      - {text: "I can find a half-equation in the table of standard reduction potentials.", covers: [rg-03]}
+  developing:
+    knowledge:
+      - {text: "I can describe redox reactions using the terms oxidant and reductant.", covers: [rg-01]}
+      - {text: "I can describe the direction of electron and ion flow in a galvanic cell.", covers: [rg-02]}
+      - {text: "I can describe how batteries have changed over time, such as from zinc–carbon to lithium-ion.", covers: [rg-06]}
+    application:
+      - {text: "I can write half-equations for the oxidation and reduction in a simple galvanic cell.", covers: [rg-02]}
+      - {text: "I can calculate a cell potential from two standard reduction potentials.", covers: [rg-03]}
+      - {text: "I can carry out an investigation measuring the potential of different galvanic cells, identify a risk and record the results.", covers: [rg-04]}
+  competent:
+    knowledge:
+      - {text: "I can explain how a galvanic cell produces electricity from a spontaneous redox reaction.", covers: [rg-02]}
+      - {text: "I can explain how standard reduction potentials predict whether a redox reaction is spontaneous.", covers: [rg-03]}
+      - {text: "I can identify the oxidant and reductant in an unfamiliar redox reaction and explain my reasoning with oxidation states.", covers: [rg-01]}
+    application:
+      - {text: "I can construct half-equations and balanced overall equations for redox reactions in galvanic cells.", covers: [rg-02]}
+      - {text: "I can use the table of standard reduction potentials to calculate cell potential and predict spontaneity.", covers: [rg-03]}
+      - {text: "I can conduct an investigation to construct galvanic cells and compare their potentials, evaluating risks.", covers: [rg-04]}
+  proficient:
+    knowledge:
+      - {text: "I can justify the choice of electrodes and electrolytes to give a larger cell potential.", covers: [rg-03, rg-05]}
+      - {text: "I can analyse how understanding of redox reactions has changed battery technology, using a secondary-source investigation.", covers: [rg-06]}
+      - {text: "I can predict what happens at each electrode of an unfamiliar cell, and justify it using reduction potentials.", covers: [rg-02]}
+    application:
+      - {text: "I can solve problems on standard reduction potentials and galvanic cells, including cells with non-metal half-cells.", covers: [rg-05]}
+      - {text: "I can analyse my measured cell potentials, compare them with standard values and explain the differences.", covers: [rg-04]}
+      - {text: "I can construct balanced equations for redox reactions in acidic solution from half-equations.", covers: [rg-02]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate different battery technologies for a given use, weighing voltage, energy, cost and environmental impact.", covers: [rg-06]}
+      - {text: "I can propose a galvanic cell for a required voltage from the table of reduction potentials, and justify it.", covers: [rg-05]}
+      - {text: "I can distinguish between the standard cell potential and the potential measured in practice, and explain why they differ.", covers: [rg-04]}
+    application:
+      - {text: "I can solve a complex, multi-step galvanic cell problem, such as predicting the reactions and potential of an unfamiliar cell, by planning the solution path.", covers: [rg-05]}
+      - {text: "I can evaluate the reliability of my cell potential results, separating random and systematic error, and refine the method.", covers: [rg-04]}
+      - {text: "I can communicate a recommendation for a battery technology succinctly, judging the reliability of my sources.", covers: [rg-06]}
+  extending:
+    knowledge:
+      - {text: "I can explain the Nernst equation and how concentration changes a cell's potential.", covers: []}
+      - {text: "I can explain the link between cell potential and Gibbs free energy, ΔG = −nFE.", covers: []}
+      - {text: "I can explain electrolysis as the reverse of a galvanic cell and how rechargeable batteries use it.", covers: []}
+    application:
+      - {text: "I can quantify a cell potential at non-standard concentrations using the Nernst equation.", covers: []}
+      - {text: "I can use Faraday's laws to quantify the mass deposited in electrolysis.", covers: []}
+      - {text: "I can design an extended investigation of how concentration affects cell potential.", covers: []}

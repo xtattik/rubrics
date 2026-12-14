@@ -1,0 +1,59 @@
+# Acid–base reactions (CH-12-02): Properties of acids and bases. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: properties-of-acids-and-bases
+practicals: "Prepare a natural indicator and compare it with universal indicator; compare the accuracy of digital pH probes and indicators for strong and weak acids and bases."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, analysing-data-and-information, communicating]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name common acids and bases, such as hydrochloric acid and sodium hydroxide.", covers: [ab-01]}
+      - {text: "I can state that acids have a pH below 7 and bases a pH above 7.", covers: [ab-02]}
+      - {text: "I can recall that an indicator changes colour with pH.", covers: [ab-03]}
+    application:
+      - {text: "I can follow given steps to make an indicator from a plant, such as red cabbage, safely.", covers: [ab-03]}
+      - {text: "I can read a pH value from a pH probe or a universal indicator chart.", covers: [ab-04]}
+      - {text: "I can record the colour of an indicator in several solutions in a table.", covers: [ab-03]}
+  developing:
+    knowledge:
+      - {text: "I can identify the common names and IUPAC names of inorganic acids and bases.", covers: [ab-01]}
+      - {text: "I can describe the chemical properties of common acids and bases, such as their reactions with metals, carbonates and each other.", covers: [ab-02]}
+      - {text: "I can describe the Arrhenius theory of acids and bases.", covers: [ab-05]}
+    application:
+      - {text: "I can write balanced equations for acids reacting with metals, carbonates and bases.", covers: [ab-02]}
+      - {text: "I can carry out an investigation comparing pH probes and indicators, identify a risk and record the results.", covers: [ab-04]}
+      - {text: "I can record the colours of my natural indicator beside universal indicator for several solutions.", covers: [ab-03]}
+  competent:
+    knowledge:
+      - {text: "I can explain how the limitations of Arrhenius's theory led to the Brønsted–Lowry theory.", covers: [ab-05]}
+      - {text: "I can explain the chemical properties of common inorganic acids and bases using balanced equations.", covers: [ab-02]}
+      - {text: "I can explain why indicators change colour over a pH range.", covers: [ab-03]}
+    application:
+      - {text: "I can conduct an experiment to prepare a natural indicator and compare its effectiveness with universal indicator for a range of acids and bases.", covers: [ab-03]}
+      - {text: "I can conduct an investigation to compare the accuracy of digital pH probes and indicators for strong and weak acids and bases.", covers: [ab-04]}
+      - {text: "I can use IUPAC nomenclature to name unfamiliar inorganic acids and bases and write their formulas.", covers: [ab-01]}
+  proficient:
+    knowledge:
+      - {text: "I can justify, with examples such as ammonia and reactions without water, why the Brønsted–Lowry theory explains more than the Arrhenius theory.", covers: [ab-05]}
+      - {text: "I can predict the products of an unfamiliar acid–base reaction and justify them with the properties of acids and bases.", covers: [ab-02]}
+      - {text: "I can link the accuracy of a pH probe or indicator to how it detects hydrogen ions.", covers: [ab-04]}
+    application:
+      - {text: "I can analyse my indicator and probe results to judge which method suits a given task, and justify the choice.", covers: [ab-03, ab-04]}
+      - {text: "I can calibrate a pH probe and justify why calibration improves accuracy.", covers: [ab-04]}
+      - {text: "I can analyse my natural indicator's colour changes to estimate the pH range where it changes.", covers: [ab-03]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the development of acid–base theories, judging how each answered the limitations of the last.", covers: [ab-05]}
+      - {text: "I can evaluate natural indicators against synthetic ones for a given use, weighing accuracy, cost and availability.", covers: [ab-03]}
+      - {text: "I can distinguish between the accuracy and the precision of pH measurements and explain what limits each method.", covers: [ab-04]}
+    application:
+      - {text: "I can design an investigation to test an indicator's useful pH range, and justify how it controls variables.", covers: [ab-03]}
+      - {text: "I can evaluate the reliability of my pH comparison, separating random and systematic error, and refine the method.", covers: [ab-04]}
+      - {text: "I can communicate a comparison of acid–base theories succinctly, using equations as evidence.", covers: [ab-05]}
+  extending:
+    knowledge:
+      - {text: "I can explain Lewis acid–base theory and give examples that the Brønsted–Lowry theory does not cover.", covers: []}
+      - {text: "I can explain how an indicator's colour change depends on its own K_a.", covers: []}
+      - {text: "I can explain how a glass electrode measures pH using a potential difference.", covers: []}
+    application:
+      - {text: "I can quantify an indicator's pK_a from absorbance data at different pH values.", covers: []}
+      - {text: "I can design an extended investigation comparing natural indicators from local plants.", covers: []}
+      - {text: "I can model an indicator's colour against pH in a spreadsheet from its K_a.", covers: []}

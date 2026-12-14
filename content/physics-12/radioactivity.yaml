@@ -26,7 +26,7 @@ levels:
     knowledge:
       - {text: "I can explain how the balance between the strong nuclear force and electrostatic repulsion affects the stability of a nucleus.", covers: [ra-03]}
       - {text: "I can compare the composition, charge, mass, ionising ability and penetration of alpha, beta and gamma radiation.", covers: [ra-05]}
-      - {text: "I can describe the role of the “weak force” in beta-minus decay and beta-plus transformation.", covers: [ra-08]}
+      - {text: "I can describe the role of the weak force in beta-minus decay and beta-plus transformation.", covers: [ra-08]}
       - {text: "I can explain how the properties of a radioisotope, such as its half-life and radiation type, make it suitable for a medical scan or an industrial use.", covers: [ra-15]}
     application:
       - {text: "I can use nuclear decay equations to describe reactions, including radioactive decay and transmutation.", covers: [ra-06]}

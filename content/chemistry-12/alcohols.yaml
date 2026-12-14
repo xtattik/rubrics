@@ -1,0 +1,60 @@
+# Organic chemistry (CH-12-03): Alcohols. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: alcohols
+practicals: "Measure the enthalpy of combustion of a variety of alcohols; demonstrate the reactivity of primary, secondary and tertiary alcohols; a secondary-source investigation of chain length, boiling point and solubility of primary alcohols."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise the hydroxyl group, –OH, in an alcohol.", covers: [al-01]}
+      - {text: "I can state that alcohols burn to release energy.", covers: [al-06]}
+      - {text: "I can name ethanol as an alcohol made from plants or crude oil.", covers: [al-16]}
+    application:
+      - {text: "I can draw the structural formula of methanol and ethanol.", covers: [al-01]}
+      - {text: "I can follow given steps to heat water with a spirit burner safely and record the temperature change.", covers: [al-09]}
+      - {text: "I can read boiling points of alcohols from a data table.", covers: [al-04]}
+  developing:
+    knowledge:
+      - {text: "I can describe primary, secondary and tertiary alcohols by the position of the –OH group.", covers: [al-02]}
+      - {text: "I can describe the reactants, products and conditions of complete and incomplete combustion.", covers: [al-06]}
+      - {text: "I can describe the oxidation of primary alcohols to aldehydes and of secondary alcohols to ketones.", covers: [al-11]}
+    application:
+      - {text: "I can draw alcohols as molecular, condensed structural, expanded structural and skeletal formulas.", covers: [al-01]}
+      - {text: "I can name primary, secondary and tertiary alcohols and their position isomers C1–C8 using IUPAC rules.", covers: [al-02, al-05]}
+      - {text: "I can construct balanced equations for the complete combustion of alcohols C1–C8.", covers: [al-07]}
+  competent:
+    knowledge:
+      - {text: "I can explain the properties of the homologous series of primary, secondary and tertiary alcohols using intermolecular and intramolecular bonding.", covers: [al-03]}
+      - {text: "I can compare complete and incomplete combustion reactions by reactants, products and conditions.", covers: [al-06]}
+      - {text: "I can account for the aldehyde and ketone products of the oxidation of alcohols.", covers: [al-11]}
+    application:
+      - {text: "I can construct equations, state conditions and predict products for the dehydration of alcohols and their substitution with HX.", covers: [al-10, al-12]}
+      - {text: "I can construct equations to show the production of alcohols from haloalkanes by substitution.", covers: [al-14]}
+      - {text: "I can conduct an experiment to measure the enthalpy of combustion of several alcohols, evaluating risks.", covers: [al-09]}
+      - {text: "I can solve reaction problems involving alcohols to determine the quantities of reactants and products.", covers: [al-15]}
+  proficient:
+    knowledge:
+      - {text: "I can analyse the relationship between chain length, boiling point and solubility in water for primary alcohols C1–C8, using hydrogen bonding and dispersion forces.", covers: [al-04]}
+      - {text: "I can analyse the relationship between enthalpy of combustion and chain length, linking it to the extra CH₂ group.", covers: [al-08]}
+      - {text: "I can predict and justify the results of oxidising primary, secondary and tertiary alcohols.", covers: [al-11, al-13]}
+    application:
+      - {text: "I can conduct an experiment to demonstrate the reactivity of primary, secondary and tertiary alcohols, and use the results to identify an unknown.", covers: [al-13]}
+      - {text: "I can analyse my enthalpy of combustion results, compare them with reference values and explain the difference.", covers: [al-08, al-09]}
+      - {text: "I can solve multi-step problems, such as the mass of alcohol burned to heat a given mass of water.", covers: [al-15]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the processes for producing ethanol from plants and from crude oil, weighing sustainability, cost and purity.", covers: [al-16]}
+      - {text: "I can propose a reaction pathway to make a given alcohol from an alkene or a haloalkane, and justify the conditions.", covers: [al-10, al-14]}
+      - {text: "I can distinguish between the boiling point trends of alcohols and alkanes of similar mass, and explain the cause.", covers: [al-03, al-04]}
+    application:
+      - {text: "I can evaluate the reliability of my calorimetry for alcohols, identifying heat loss and incomplete combustion as systematic errors, and refine the method.", covers: [al-09]}
+      - {text: "I can solve a complex, multi-step problem that combines combustion stoichiometry and enthalpy, by planning the solution path.", covers: [al-15]}
+      - {text: "I can communicate a justified judgement about biofuel and crude oil ethanol succinctly, using evidence.", covers: [al-16]}
+  extending:
+    knowledge:
+      - {text: "I can explain the mechanisms of acid-catalysed dehydration and nucleophilic substitution of alcohols.", covers: []}
+      - {text: "I can explain why tertiary alcohols resist oxidation, using the bonds that must break.", covers: []}
+      - {text: "I can explain fermentation yields and why distillation is needed above about 15% ethanol.", covers: []}
+    application:
+      - {text: "I can use Hess's law to quantify the enthalpy of combustion of an alcohol from bond energies or enthalpies of formation.", covers: []}
+      - {text: "I can design an extended investigation to improve calorimeter efficiency.", covers: []}
+      - {text: "I can model the energy per gram and per mole of alcohols in a spreadsheet and compare them as fuels.", covers: []}

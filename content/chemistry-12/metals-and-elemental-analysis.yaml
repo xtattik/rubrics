@@ -1,0 +1,60 @@
+# Applying chemical ideas (CH-12-04): Metal ores and elemental analysis. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: metals-and-elemental-analysis
+practicals: "No practical is named in these content points. Flame tests, AAS and gravimetric data sets, and secondary sources on extracting a base metal, support this sheet."
+skills: [processing-data-and-information, analysing-data-and-information, problem-solving, communicating]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state that an ore is a rock that contains enough metal to be worth extracting.", covers: [me-01]}
+      - {text: "I can name copper, lead and zinc as base metals.", covers: [me-01]}
+      - {text: "I can recall that flame tests identify some metal ions by colour.", covers: [me-05]}
+    application:
+      - {text: "I can label the steps of a simple flow chart for extracting a metal.", covers: [me-03]}
+      - {text: "I can read an absorbance value from an AAS calibration graph.", covers: [me-08]}
+      - {text: "I can record the mass of a dried precipitate with its unit.", covers: [me-08]}
+  developing:
+    knowledge:
+      - {text: "I can describe the features of a base metal ore, such as the mineral, the waste rock and the grade.", covers: [me-01]}
+      - {text: "I can describe atomic emission spectroscopy (AES) and compare it with a flame test.", covers: [me-05]}
+      - {text: "I can describe atomic absorption spectroscopy (AAS) as measuring light absorbed by atoms of one element.", covers: [me-07]}
+    application:
+      - {text: "I can write equations for steps in extracting a metal from its ore, such as reducing a metal oxide.", covers: [me-03]}
+      - {text: "I can calculate the concentration of a metal from an AAS calibration curve.", covers: [me-08]}
+      - {text: "I can calculate the mass of a metal from the mass of a precipitate in a gravimetric analysis.", covers: [me-08]}
+  competent:
+    knowledge:
+      - {text: "I can explain why the amount of metal in a base metal ore must be measured before it is mined.", covers: [me-02]}
+      - {text: "I can compare AES with flame tests for elemental analysis, explaining why AES is more reliable.", covers: [me-05]}
+      - {text: "I can relate AAS and AES to electron configuration and electron transitions.", covers: [me-06]}
+    application:
+      - {text: "I can construct a flow chart with chemical equations to show the extraction and processing of a metal from a base metal ore.", covers: [me-03]}
+      - {text: "I can solve problems using AAS and gravimetric data to analyse pollutants in water, showing my working.", covers: [me-08]}
+      - {text: "I can construct an AAS calibration curve from standard solutions and use it to find an unknown concentration.", covers: [me-07, me-08]}
+  proficient:
+    knowledge:
+      - {text: "I can discuss AAS as a quantitative method for elemental analysis, explaining why each element needs its own lamp.", covers: [me-07]}
+      - {text: "I can link the grade of an ore to the cost, energy and waste of extracting the metal.", covers: [me-02, me-04]}
+      - {text: "I can justify the need to quantify the amount of metal present in base metal ores, using cost and environmental reasons.", covers: [me-02]}
+      - {text: "I can explain why atoms of each element absorb and emit only certain wavelengths, linking this to electron energy levels.", covers: [me-06]}
+    application:
+      - {text: "I can solve multi-step problems that combine gravimetric data and stoichiometry, such as the percentage of a metal in an ore.", covers: [me-08]}
+      - {text: "I can analyse AAS data to decide whether a water sample meets a safety guideline, and justify the decision.", covers: [me-08]}
+      - {text: "I can analyse a flow chart for an unfamiliar metal and explain the chemistry of each step.", covers: [me-03]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the environmental, social and economic issues in the extraction and processing of a base metal.", covers: [me-04]}
+      - {text: "I can propose and justify the best analytical method, AAS, AES or gravimetric analysis, for a given sample.", covers: [me-05, me-07]}
+      - {text: "I can evaluate the accuracy and limits of AAS for measuring very low concentrations of pollutants.", covers: [me-07]}
+    application:
+      - {text: "I can solve a complex, multi-step analysis problem, such as tracing a pollutant from a mine site using AAS data from several points, by planning the solution path.", covers: [me-08]}
+      - {text: "I can evaluate the reliability of an AAS calibration and judge whether a result outside the standards can be trusted.", covers: [me-07, me-08]}
+      - {text: "I can communicate a balanced judgement about a mining proposal succinctly, using evidence.", covers: [me-04]}
+  extending:
+    knowledge:
+      - {text: "I can explain the Beer–Lambert law and why AAS calibration curves become non-linear at high concentration.", covers: []}
+      - {text: "I can explain how inductively coupled plasma techniques analyse many elements at once.", covers: []}
+      - {text: "I can explain hydrometallurgy and bioleaching as alternatives to smelting.", covers: []}
+    application:
+      - {text: "I can quantify the uncertainty in an AAS result from the scatter of the calibration curve.", covers: []}
+      - {text: "I can model the energy and waste of extracting a metal from ores of different grades in a spreadsheet.", covers: []}
+      - {text: "I can design an extended investigation to analyse a metal in a local water sample.", covers: []}

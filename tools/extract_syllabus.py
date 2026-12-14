@@ -2,7 +2,7 @@
 
     venv/Scripts/python.exe rubrics/tools/extract_syllabus.py --docx "<path to the NESA Physics syllabus .docx>"
     venv/Scripts/python.exe rubrics/tools/extract_syllabus.py --year 12
-    venv/Scripts/python.exe rubrics/tools/extract_syllabus.py --course chemistry
+    venv/Scripts/python.exe rubrics/tools/extract_syllabus.py --course chemistry [--year 12]
 
 - The topic sections come from the "Syllabus mapping" box on each Physics page of the site
   (NESA's wording, verbatim, formulas included), so the rubrics and the site can never disagree.
@@ -69,8 +69,27 @@ CHEMISTRY_11 = [
     ('rates-of-reactions', 'rr', 'chemistry/year-11/chemical-reactions/rates-of-reactions.md'),
     ('energy-changes', 'en', 'chemistry/year-11/chemical-reactions/energy-changes.md'),
 ]
-COURSES = {('physics', 11): SECTIONS, ('physics', 12): SECTIONS_12, ('chemistry', 11): CHEMISTRY_11}
-HEADER = re.compile(r'\*\*([A-Z]{2}-1[12]-\d\d) — (.+?)\.\*\* Focus area: .+? — \*(.+?)\*\.')
+# Several Year 12 Chemistry pages split one NESA focus area section, so they carry their own sheet title.
+CHEMISTRY_12 = [
+    ('dynamic-equilibrium', 'de', 'chemistry/year-12/equilibrium/dynamic-equilibrium.md'),
+    ('factors-affecting-equilibrium', 'fe', 'chemistry/year-12/equilibrium/factors-that-affect-equilibrium.md'),
+    ('equilibrium-constant', 'ek', 'chemistry/year-12/equilibrium/calculating-the-equilibrium-constant.md'),
+    ('solution-equilibria', 'se', 'chemistry/year-12/equilibrium/solution-equilibria.md'),
+    ('properties-of-acids-and-bases', 'ab', 'chemistry/year-12/acid-base-reactions/properties-of-acids-and-bases.md'),
+    ('bronsted-lowry-and-ph', 'bl', 'chemistry/year-12/acid-base-reactions/bronsted-lowry-and-ph.md', 'Brønsted–Lowry theory and pH'),
+    ('acid-strength-and-buffers', 'sb', 'chemistry/year-12/acid-base-reactions/acid-strength-and-buffers.md', 'Acid strength and buffers'),
+    ('quantitative-analysis', 'qa', 'chemistry/year-12/acid-base-reactions/quantitative-analysis.md'),
+    ('hydrocarbons', 'hc', 'chemistry/year-12/organic-chemistry/hydrocarbons.md'),
+    ('alcohols', 'al', 'chemistry/year-12/organic-chemistry/alcohols.md'),
+    ('organic-acids', 'oa', 'chemistry/year-12/organic-chemistry/organic-acids.md'),
+    ('esters', 'es', 'chemistry/year-12/organic-chemistry/esters.md'),
+    ('organic-spectroscopy', 'os', 'chemistry/year-12/applying-chemical-ideas/organic-spectroscopy.md', 'Spectroscopy of organic compounds'),
+    ('petroleum-and-polymers', 'pp', 'chemistry/year-12/applying-chemical-ideas/petroleum-and-polymers.md', 'Petroleum and polymers'),
+    ('metals-and-elemental-analysis', 'me', 'chemistry/year-12/applying-chemical-ideas/metals-and-elemental-analysis.md', 'Metal ores and elemental analysis'),
+    ('redox-and-galvanic-cells', 'rg', 'chemistry/year-12/applying-chemical-ideas/redox-and-galvanic-cells.md', 'Redox and galvanic cells'),
+]
+COURSES = {('physics', 11): SECTIONS, ('physics', 12): SECTIONS_12, ('chemistry', 11): CHEMISTRY_11, ('chemistry', 12): CHEMISTRY_12}
+HEADER = re.compile(r'\*\*([A-Z]{2}-1[12]-\d\d) — (.+?)\.\*\* Focus area: .+? — \*(.+?)\*(?: \([^)]*\))?\.')
 
 
 def topics(root=ROOT, year=11, course='physics'):

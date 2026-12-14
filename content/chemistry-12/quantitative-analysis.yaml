@@ -1,0 +1,59 @@
+# Acid–base reactions (CH-12-02): Quantitative analysis. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: quantitative-analysis
+practicals: "Prepare a primary standard solution; titrate a strong acid and a strong base; use back titration to find the concentration of an unknown substance; investigate acid–base techniques in household digital probes and instruments."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the equipment used in a titration: burette, pipette, conical flask and volumetric flask.", covers: [qa-03]}
+      - {text: "I can state that an indicator shows the endpoint of a titration.", covers: [qa-02]}
+      - {text: "I can recognise a primary standard as a substance used to make a solution of accurately known concentration.", covers: [qa-01]}
+    application:
+      - {text: "I can follow given steps to fill and read a burette safely.", covers: [qa-03]}
+      - {text: "I can record titre volumes in a table to two decimal places.", covers: [qa-03]}
+      - {text: "I can read the volume at the equivalence point from a titration curve.", covers: [qa-04]}
+  developing:
+    knowledge:
+      - {text: "I can describe the difference between the equivalence point and the endpoint of a titration.", covers: [qa-02]}
+      - {text: "I can describe the shape of a titration curve for a strong acid and a strong base.", covers: [qa-04]}
+      - {text: "I can describe how a back titration works in steps.", covers: [qa-06]}
+    application:
+      - {text: "I can carry out a titration to concordant titres, identifying a risk.", covers: [qa-03]}
+      - {text: "I can calculate the concentration of an acid or base from titration data in a one-step problem.", covers: [qa-05]}
+      - {text: "I can follow a given method to prepare a primary standard solution, recording each mass and volume.", covers: [qa-01]}
+  competent:
+    knowledge:
+      - {text: "I can discuss the relationship between the equivalence point and the endpoint, and how it decides the choice of indicator.", covers: [qa-02]}
+      - {text: "I can explain titration curves and conductivity graphs for monoprotic acids.", covers: [qa-04]}
+      - {text: "I can explain why a back titration uses a known excess of reagent, using limiting reagents.", covers: [qa-06]}
+    application:
+      - {text: "I can conduct an experiment to prepare a primary standard solution, evaluating risks.", covers: [qa-01]}
+      - {text: "I can conduct titrations to analyse the concentration of a strong acid and a strong base.", covers: [qa-03]}
+      - {text: "I can solve problems using titration curves and data to determine the concentration of strong and weak acids and bases.", covers: [qa-05]}
+  proficient:
+    knowledge:
+      - {text: "I can analyse titration curves for strong and weak acids to justify the choice of indicator.", covers: [qa-02, qa-04]}
+      - {text: "I can analyse a conductivity graph and explain the changes in gradient using the ions present.", covers: [qa-04]}
+      - {text: "I can analyse the acid–base techniques used in household digital probes and instruments, and link them to the chemistry.", covers: [qa-08]}
+    application:
+      - {text: "I can conduct a back titration to determine the concentration of an unknown substance.", covers: [qa-07]}
+      - {text: "I can solve multi-step back titration problems, identifying the limiting reagent at each step.", covers: [qa-06, qa-07]}
+      - {text: "I can analyse my titration results, judge their precision and justify an improvement.", covers: [qa-03]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate household digital probes against laboratory titration for accuracy and use.", covers: [qa-08]}
+      - {text: "I can propose a titration method for an unfamiliar sample, such as an antacid tablet, and justify each step.", covers: [qa-06, qa-07]}
+      - {text: "I can distinguish between systematic errors in titration, such as a poorly rinsed burette, and random errors, and explain their effect.", covers: [qa-03]}
+    application:
+      - {text: "I can solve a complex, multi-step titration problem, such as finding the percentage purity of a sample by back titration, by planning the solution path.", covers: [qa-05, qa-07]}
+      - {text: "I can evaluate the reliability of my titration and back titration results and refine the method.", covers: [qa-03, qa-07]}
+      - {text: "I can communicate a titration analysis succinctly, with uncertainties and correct significant figures.", covers: [qa-05]}
+  extending:
+    knowledge:
+      - {text: "I can explain the titration curve of a polyprotic acid and why it has more than one equivalence point.", covers: []}
+      - {text: "I can explain how a potentiometric titration finds the equivalence point without an indicator.", covers: []}
+      - {text: "I can explain why the pH at the half-equivalence point equals the pK_a.", covers: []}
+    application:
+      - {text: "I can propagate the uncertainties from the balance, pipette and burette to quantify the uncertainty in a concentration.", covers: []}
+      - {text: "I can model a titration curve for a weak acid in a spreadsheet.", covers: []}
+      - {text: "I can use the first derivative of pH data to find an equivalence point precisely.", covers: []}

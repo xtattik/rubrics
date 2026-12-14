@@ -124,7 +124,7 @@ The rubrics are shown on the site as well as in Excel (design: `SITE-DESIGN.md`)
 - `syllabus/physics-12.yaml` comes from the Year 12 site pages' Syllabus mapping boxes: `venv/Scripts/python.exe rubrics/tools/extract_syllabus.py --year 12`. Its Working scientifically skills are copied from `physics-11.yaml` (the same skills, PY-11WS / PY-12WS), so the one Working scientifically rubric serves both years.
 - 16 sheets, one per site page, in `content/physics-12/`. Orbital energy has its own sheet although NESA lists those points at the end of Circular motion, because the site gives them their own page.
 - `derive` is now a Competent Application verb in `ladder.yaml`: the Year 12 syllabus names derivations (escape velocity, orbital velocity, the law of periods, r = mv/(qB), q/m), and section 5 of the language guide puts what the syllabus names at Competent.
-- The deficit-word check treats "weak" as negative, so the weak nuclear force is written in quotes (“weak force”), which the check skips.
+- The deficit-word check treats "weak" as negative; `ladder.yaml` lists subject terms (weak force, weak acid...) that the check skips.
 - Pending sign-off: if band cutoffs move, only the `caption` values in `course.yaml` (and possibly where bullets sit) change; a switch to formal third-person wording is a text edit in `content/` plus a rebuild.
 
 ## Year 11 Chemistry (added 14 December 2026)
@@ -132,4 +132,11 @@ The rubrics are shown on the site as well as in Excel (design: `SITE-DESIGN.md`)
 - `syllabus/chemistry-11.yaml`: `venv/Scripts/python.exe rubrics/tools/extract_syllabus.py --course chemistry`, from the Year 11 Chemistry site pages. The Working scientifically content is word for word the same as Physics (checked against NESA), so its skills are copied from `physics-11.yaml` with CH-11WS / CH-12WS codes.
 - 11 sheets in `content/chemistry-11/`, one per site page, written to the same guide; Band 5 and 6 language draws on `notes/hsc-chemistry-feedback-themes.md`.
 - New verbs in `ladder.yaml`: `balance` (Developing and Competent Application), `determine` and `manipulate` (Competent Application, because the syllabus names them).
-- Still to do: the shared Working scientifically sheet shows the Physics codes (PY-11WS / PY-12WS) on the Chemistry Working scientifically page too.
+- Done 14 December 2026: the Chemistry Working scientifically page shows CH codes (see Year 12 Chemistry below).
+
+## Year 12 Chemistry (added 14 December 2026)
+
+- `syllabus/chemistry-12.yaml`: `extract_syllabus.py --course chemistry --year 12`. 16 sheets in `content/chemistry-12/`, one per site page. Six pages split one NESA focus area section (two in Acid–base reactions, four in Applying chemical ideas), so those sheets take the page's title.
+- Verbs added because Year 12 Chemistry points open with them: `use` and `discuss` (Competent Knowledge), `sketch` (Competent Application).
+- `ladder.yaml` `terms:` lists subject phrases (weak acid, weak force...) that the deficit-word check skips (needs Rubric_Generator from 14 December 2026).
+- The Chemistry Working scientifically page now has its own PDF, `working-scientifically-chemistry.pdf`, showing CH-11WS / CH-12WS codes: its `skills.pages` entry names `syllabus: chemistry-11` and its own `pdf`.

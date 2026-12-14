@@ -1,0 +1,60 @@
+# Equilibrium (CH-12-01): Solution equilibria. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: solution-equilibria
+practicals: "Laboratory experiments to construct solubility rules for selected cations and anions; an investigation applying solubility rules to identify 2 unknown ions; a secondary-source investigation of lead and phosphate monitoring."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state that ionic compounds separate into ions when they dissolve.", covers: [se-01]}
+      - {text: "I can recognise a precipitate as an insoluble solid formed in a solution.", covers: [se-08]}
+      - {text: "I can recognise K_sp as the solubility product constant.", covers: [se-06]}
+    application:
+      - {text: "I can follow given steps to mix pairs of solutions safely and record which ones form a precipitate.", covers: [se-02, se-03]}
+      - {text: "I can draw water molecules around an ion with help.", covers: [se-01]}
+      - {text: "I can read a solubility rule from a table.", covers: [se-04]}
+  developing:
+    knowledge:
+      - {text: "I can describe how water molecules attract and surround ions as an ionic compound dissolves.", covers: [se-01]}
+      - {text: "I can describe a saturated solution as an equilibrium between the solid and its ions.", covers: [se-06]}
+      - {text: "I can identify ions that form precipitates using a set of solubility rules.", covers: [se-05]}
+    application:
+      - {text: "I can carry out experiments to test which combinations of Ba²⁺, Ca²⁺, Ag⁺, Cu²⁺, Fe²⁺ and Fe³⁺ with the given anions form precipitates, and record the results in a grid.", covers: [se-02, se-03]}
+      - {text: "I can write the K_sp expression for a simple salt such as AgCl.", covers: [se-06]}
+      - {text: "I can calculate solubility in mol L⁻¹ from K_sp for a 1:1 salt.", covers: [se-07]}
+  competent:
+    knowledge:
+      - {text: "I can use diagrams to model how bonds break and form when an ionic compound dissolves in water.", covers: [se-01]}
+      - {text: "I can explain, by deriving them, the equilibrium expressions for saturated solutions in terms of K_sp.", covers: [se-06]}
+      - {text: "I can predict whether a precipitate forms by comparing the ionic product with the K_sp reference value.", covers: [se-08]}
+    application:
+      - {text: "I can construct a set of solubility rules for the given cations and anions from my experimental results.", covers: [se-02, se-03]}
+      - {text: "I can use secondary sources to assess the accuracy of my solubility rules.", covers: [se-04]}
+      - {text: "I can use K_sp values to determine solubility in g L⁻¹ and mol L⁻¹.", covers: [se-07]}
+      - {text: "I can conduct an investigation that applies solubility rules to identify 2 unknown ions in a solution.", covers: [se-05]}
+  proficient:
+    knowledge:
+      - {text: "I can justify a sequence of tests to identify unknown ions, linking each step to a solubility rule.", covers: [se-05]}
+      - {text: "I can explain the common ion effect on solubility using K_sp and Le Chatelier's principle.", covers: [se-09]}
+      - {text: "I can link the energy needed to break the lattice and the energy released by hydration to whether a compound dissolves.", covers: [se-01]}
+    application:
+      - {text: "I can solve problems using K_sp, solubility and equilibrium concentration data, including salts with 1:2 ratios.", covers: [se-09]}
+      - {text: "I can conduct a secondary-source investigation to analyse how solubility equilibria are used to monitor lead and phosphate ions in the environment.", covers: [se-10]}
+      - {text: "I can analyse differences between my solubility rules and secondary sources and explain their cause.", covers: [se-04]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how reliable precipitation methods are for monitoring lead and phosphate in the environment.", covers: [se-10]}
+      - {text: "I can propose a method to remove a toxic ion from waste water using precipitation, and justify it with K_sp.", covers: [se-08, se-09]}
+      - {text: "I can distinguish between solubility and the solubility product, and explain why the salt with the smaller K_sp is not always the less soluble.", covers: [se-07]}
+    application:
+      - {text: "I can solve a complex, multi-step problem, such as the concentration at which a precipitate first forms after mixing two solutions, by planning the solution path.", covers: [se-08, se-09]}
+      - {text: "I can design a flow chart of tests to identify any one of several unknown ions, and evaluate its reliability.", covers: [se-05]}
+      - {text: "I can communicate a monitoring method for an ion succinctly, with equations and calculations.", covers: [se-10]}
+  extending:
+    knowledge:
+      - {text: "I can explain dissolving using enthalpy and entropy changes together.", covers: []}
+      - {text: "I can explain complex ion formation and how it can make an insoluble salt dissolve.", covers: []}
+      - {text: "I can explain selective precipitation using the K_sp values of several salts.", covers: []}
+    application:
+      - {text: "I can quantify the solubility of a salt in a solution with a common ion.", covers: []}
+      - {text: "I can model a precipitation titration in a spreadsheet and find the endpoint.", covers: []}
+      - {text: "I can design an extended investigation to measure a K_sp value experimentally.", covers: []}

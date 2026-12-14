@@ -1,0 +1,59 @@
+# Applying chemical ideas (CH-12-04): Petroleum and polymers. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: petroleum-and-polymers
+practicals: "Conduct a secondary-source investigation to compare organic resins used by Aboriginal Peoples to modern polymer materials."
+skills: [processing-data-and-information, analysing-data-and-information, problem-solving, communicating]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state that petroleum is a mixture of hydrocarbons formed from ancient living things.", covers: [pp-01]}
+      - {text: "I can name common polymers, such as polyethylene and PVC, and a use of each.", covers: [pp-06]}
+      - {text: "I can recognise that Aboriginal Peoples have made and used organic resins.", covers: [pp-07]}
+    application:
+      - {text: "I can label the fractions on a diagram of a fractionating column.", covers: [pp-02]}
+      - {text: "I can draw the monomer for polyethylene.", covers: [pp-06]}
+      - {text: "I can find information about a product made from petroleum in a reliable source.", covers: [pp-03]}
+  developing:
+    knowledge:
+      - {text: "I can describe the composition and origin of petroleum.", covers: [pp-01]}
+      - {text: "I can describe how fractional distillation separates petroleum by boiling point.", covers: [pp-02]}
+      - {text: "I can describe the structure and properties of polyethylene, PVC, PTFE and polypropylene.", covers: [pp-06]}
+    application:
+      - {text: "I can draw a section of an addition polymer from its monomer.", covers: [pp-06]}
+      - {text: "I can identify a C–H or C=C peak in the infrared spectrum of a petroleum sample.", covers: [pp-04]}
+      - {text: "I can record the properties of an organic resin used by Aboriginal Peoples and of a modern polymer from secondary sources.", covers: [pp-07]}
+  competent:
+    knowledge:
+      - {text: "I can explain how fractional distillation refines petroleum and separates its components, using boiling points and chain length.", covers: [pp-02]}
+      - {text: "I can discuss the applications and environmental impacts of products from refining petroleum.", covers: [pp-03]}
+      - {text: "I can compare the formation, structure, properties and uses of polyethylene, PVC, PTFE and polypropylene.", covers: [pp-06]}
+    application:
+      - {text: "I can construct a flow chart showing how ethene is obtained from petroleum and used to make chloroethene.", covers: [pp-05]}
+      - {text: "I can analyse qualitative infrared data from petroleum samples to identify the types of compounds present.", covers: [pp-04]}
+      - {text: "I can conduct a secondary-source investigation to compare organic resins used by Aboriginal Peoples with modern polymer materials.", covers: [pp-07]}
+  proficient:
+    knowledge:
+      - {text: "I can justify the properties of each polymer, such as PTFE's non-stick surface, by linking them to its structure.", covers: [pp-06]}
+      - {text: "I can link the properties of organic resins used by Aboriginal Peoples to their structure and compare them with modern polymers.", covers: [pp-07]}
+      - {text: "I can predict which fraction an unfamiliar hydrocarbon will collect in, and justify the prediction.", covers: [pp-02]}
+    application:
+      - {text: "I can construct equations and diagrams for the formation of each polymer, and compare them.", covers: [pp-06]}
+      - {text: "I can analyse an infrared spectrum to tell apart samples from different petroleum fractions.", covers: [pp-04]}
+      - {text: "I can construct a flow chart with equations and conditions for each step from petroleum to PVC.", covers: [pp-05]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the environmental and health impacts of using ethene, chloroethene, PTFE and polypropylene, and their polymers.", covers: [pp-08]}
+      - {text: "I can propose a polymer for a given use and justify it against alternatives, including its impacts.", covers: [pp-06, pp-08]}
+      - {text: "I can evaluate how Aboriginal Peoples' knowledge of organic resins contributes to scientific knowledge of materials.", covers: [pp-07]}
+    application:
+      - {text: "I can evaluate the reliability of my secondary sources on polymer impacts and judge any bias.", covers: [pp-08]}
+      - {text: "I can solve a complex problem, such as calculating the mass of monomer needed for a polymer product with a given yield, by planning the solution path.", covers: [pp-05, pp-06]}
+      - {text: "I can communicate a balanced judgement about a petroleum product succinctly, using evidence.", covers: [pp-03]}
+  extending:
+    knowledge:
+      - {text: "I can explain cracking and reforming and why refineries need them.", covers: []}
+      - {text: "I can explain how chain length, branching and cross-linking control a polymer's properties.", covers: []}
+      - {text: "I can explain how biodegradable polymers are designed to break down.", covers: []}
+    application:
+      - {text: "I can quantify the average molar mass of a polymer from its degree of polymerisation.", covers: []}
+      - {text: "I can design an extended investigation comparing the properties of plastics.", covers: []}
+      - {text: "I can model the life-cycle carbon emissions of a polymer product in a spreadsheet.", covers: []}

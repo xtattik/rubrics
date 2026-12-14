@@ -1,0 +1,60 @@
+# Equilibrium (CH-12-01): Calculating the equilibrium constant. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: equilibrium-constant
+practicals: "Conduct a practical investigation to determine Keq of the iron(III) thiocyanate equilibrium system."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise K_eq as the symbol for the equilibrium constant.", covers: [ek-01]}
+      - {text: "I can state that a large K_eq means mostly products at equilibrium and a small K_eq means mostly reactants.", covers: [ek-02]}
+      - {text: "I can recall that square brackets mean concentration in mol L⁻¹.", covers: [ek-01]}
+    application:
+      - {text: "I can put given concentrations into a K_eq expression, with help.", covers: [ek-02]}
+      - {text: "I can follow given steps to make up iron(III) thiocyanate mixtures safely and record their colours.", covers: [ek-05]}
+      - {text: "I can identify the products and reactants to place in a K_eq expression.", covers: [ek-01]}
+  developing:
+    knowledge:
+      - {text: "I can describe how the K_eq expression is written from the balanced equation, using coefficients as powers.", covers: [ek-01]}
+      - {text: "I can describe the reaction quotient Q as the same expression as K_eq, using concentrations at any moment.", covers: [ek-03]}
+      - {text: "I can describe the effect of temperature on K_eq for an exothermic and an endothermic reaction using qualitative data.", covers: [ek-04]}
+    application:
+      - {text: "I can write K_eq expressions for homogeneous solution and gas equilibria.", covers: [ek-01]}
+      - {text: "I can calculate K_eq from given equilibrium concentrations, with the correct expression.", covers: [ek-02]}
+      - {text: "I can record absorbance or colour data for iron(III) thiocyanate mixtures in a table.", covers: [ek-05]}
+  competent:
+    knowledge:
+      - {text: "I can explain why only temperature changes the value of K_eq, using qualitative data.", covers: [ek-04]}
+      - {text: "I can compare Q with K_eq and explain which way a reaction will go to reach equilibrium.", covers: [ek-03]}
+      - {text: "I can explain the relationship between K_eq for a forward reaction and 1/K_eq for the reverse.", covers: [ek-06]}
+    application:
+      - {text: "I can determine equilibrium expressions for homogeneous solution and gas systems in terms of K_eq.", covers: [ek-01]}
+      - {text: "I can calculate K_eq and equilibrium concentrations using an ICE table, and use them to predict the direction of a reaction.", covers: [ek-02]}
+      - {text: "I can calculate Q and use it to decide whether a system is at equilibrium.", covers: [ek-03]}
+      - {text: "I can conduct a practical investigation to determine K_eq of the iron(III) thiocyanate system, evaluating risks.", covers: [ek-05]}
+  proficient:
+    knowledge:
+      - {text: "I can analyse the effect of temperature on K_eq and justify whether a reaction is exothermic or endothermic from data.", covers: [ek-04]}
+      - {text: "I can predict how the position of equilibrium and K_eq respond differently to a change in concentration and a change in temperature.", covers: [ek-04, ek-06]}
+      - {text: "I can justify why K_eq has no single unit, linking it to the form of the expression.", covers: [ek-01]}
+    application:
+      - {text: "I can solve equilibrium problems using K_eq, 1/K_eq and Q, rearranging before substituting.", covers: [ek-06]}
+      - {text: "I can analyse my iron(III) thiocyanate data, for example with a calibration curve, to determine K_eq and compare it with a reference value.", covers: [ek-05]}
+      - {text: "I can solve ICE table problems where I must find the change from one known equilibrium concentration.", covers: [ek-02]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how useful K_eq is for predicting yield in an industrial process, and judge its limits.", covers: [ek-02, ek-04]}
+      - {text: "I can propose and justify conditions to give a required Q to K_eq relationship in an unfamiliar system.", covers: [ek-03, ek-06]}
+      - {text: "I can distinguish between the rate of a reaction and the extent of a reaction as shown by K_eq.", covers: [ek-02]}
+    application:
+      - {text: "I can solve a complex, multi-step equilibrium problem, such as finding equilibrium concentrations from initial amounts and K_eq, by planning the solution path.", covers: [ek-02, ek-06]}
+      - {text: "I can evaluate the reliability of my K_eq result, separating random and systematic error, and refine the method.", covers: [ek-05]}
+      - {text: "I can communicate equilibrium calculations succinctly, with an ICE table and correct significant figures.", covers: [ek-02]}
+  extending:
+    knowledge:
+      - {text: "I can derive the relationship between K and the standard Gibbs free energy change, ΔG° = −RT ln K.", covers: []}
+      - {text: "I can explain the difference between Kc and Kp and convert between them.", covers: []}
+      - {text: "I can explain why a heterogeneous equilibrium leaves pure solids and liquids out of the expression.", covers: []}
+    application:
+      - {text: "I can use the quadratic formula to solve equilibrium problems where simple approximations are not accurate enough.", covers: []}
+      - {text: "I can quantify K at a new temperature using the van 't Hoff equation.", covers: []}
+      - {text: "I can model an equilibrium approach numerically in a spreadsheet and compare it with the ICE table result.", covers: []}

@@ -28,7 +28,8 @@ site:
     pdf: working-scientifically
     pages:                        # every subject's Working scientifically overview shows the same generic rubric
       - {page: physics-working-scientifically/index.md, subject: Physics}
-      - {page: chemistry-working-scientifically/index.md, subject: Chemistry}
+      - {page: chemistry-working-scientifically/index.md, subject: Chemistry,   # same rubric, Chemistry codes (CH-11WS / CH-12WS) in its own PDF
+         syllabus: chemistry-11, pdf: working-scientifically-chemistry}
 
   units:
     - name: Fundamentals of mechanics
@@ -148,3 +149,51 @@ site:
         - content/chemistry-11/classifying-reactions.yaml
         - content/chemistry-11/rates-of-reactions.yaml
         - content/chemistry-11/energy-changes.yaml
+
+    - name: Equilibrium
+      subject: Chemistry
+      year: 12
+      syllabus: chemistry-12
+      page: chemistry/year-12/equilibrium/index.md
+      pdf: chemistry-12-equilibrium
+      topics:
+        - content/chemistry-12/dynamic-equilibrium.yaml
+        - content/chemistry-12/factors-affecting-equilibrium.yaml
+        - content/chemistry-12/equilibrium-constant.yaml
+        - content/chemistry-12/solution-equilibria.yaml
+
+    - name: Acid–base reactions
+      subject: Chemistry
+      year: 12
+      syllabus: chemistry-12
+      page: chemistry/year-12/acid-base-reactions/index.md
+      pdf: chemistry-12-acid-base-reactions
+      topics:
+        - content/chemistry-12/properties-of-acids-and-bases.yaml
+        - content/chemistry-12/bronsted-lowry-and-ph.yaml
+        - content/chemistry-12/acid-strength-and-buffers.yaml
+        - content/chemistry-12/quantitative-analysis.yaml
+
+    - name: Organic chemistry
+      subject: Chemistry
+      year: 12
+      syllabus: chemistry-12
+      page: chemistry/year-12/organic-chemistry/index.md
+      pdf: chemistry-12-organic-chemistry
+      topics:
+        - content/chemistry-12/hydrocarbons.yaml
+        - content/chemistry-12/alcohols.yaml
+        - content/chemistry-12/organic-acids.yaml
+        - content/chemistry-12/esters.yaml
+
+    - name: Applying chemical ideas
+      subject: Chemistry
+      year: 12
+      syllabus: chemistry-12
+      page: chemistry/year-12/applying-chemical-ideas/index.md
+      pdf: chemistry-12-applying-chemical-ideas
+      topics:
+        - content/chemistry-12/organic-spectroscopy.yaml
+        - content/chemistry-12/petroleum-and-polymers.yaml
+        - content/chemistry-12/metals-and-elemental-analysis.yaml
+        - content/chemistry-12/redox-and-galvanic-cells.yaml
