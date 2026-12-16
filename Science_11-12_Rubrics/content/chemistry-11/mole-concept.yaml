@@ -1,0 +1,60 @@
+# Quantitative chemistry (CH-11-02): Mole concept. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: mole-concept
+practicals: "Conduct practical investigations to compare masses of equimolar amounts of pure substances and to demonstrate how chemicals react in simple whole-number molar ratios."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, problem-solving]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state that a mole is an amount of substance containing 6.022 × 10²³ particles.", covers: [mc-01]}
+      - {text: "I can recall that molar mass is measured in g mol⁻¹.", covers: [mc-03]}
+      - {text: "I can recognise that relative atomic masses are measured against carbon-12.", covers: [mc-02]}
+    application:
+      - {text: "I can find the relative atomic mass of an element on the periodic table.", covers: [mc-03]}
+      - {text: "I can follow given steps to weigh out one mole of a substance.", covers: [mc-04]}
+      - {text: "I can use n = m/MM to find moles from mass, with help.", covers: [mc-03]}
+  developing:
+    knowledge:
+      - {text: "I can relate the Avogadro constant to the mole as the number of particles in one mole.", covers: [mc-01]}
+      - {text: "I can describe relative atomic mass as a mass compared with one twelfth of a carbon-12 atom.", covers: [mc-02]}
+      - {text: "I can describe the mole ratio in a balanced equation as the ratio of the coefficients.", covers: [mc-05]}
+    application:
+      - {text: "I can calculate molar masses of compounds and solve one-step problems using n = m/MM, with units.", covers: [mc-03]}
+      - {text: "I can calculate the number of particles from moles using the Avogadro constant.", covers: [mc-01]}
+      - {text: "I can carry out an investigation comparing the masses of equimolar amounts of pure substances, and record the results.", covers: [mc-04]}
+  competent:
+    knowledge:
+      - {text: "I can explain why equimolar amounts of different substances have different masses but the same number of particles.", covers: [mc-04]}
+      - {text: "I can explain how mole ratios from a balanced equation let me predict the amounts of products.", covers: [mc-05]}
+      - {text: "I can explain what a limiting reagent is and why it decides the amount of product.", covers: [mc-07]}
+    application:
+      - {text: "I can solve problems using n = m/MM to determine moles, mass in grams and molar mass, showing formula, substitution and units.", covers: [mc-03]}
+      - {text: "I can determine the percentage composition by mass and the empirical formula of a compound.", covers: [mc-06]}
+      - {text: "I can solve problems involving limiting reagents.", covers: [mc-07]}
+      - {text: "I can conduct a practical investigation to demonstrate that chemicals react in simple whole-number molar ratios.", covers: [mc-05]}
+  proficient:
+    knowledge:
+      - {text: "I can justify each step in a stoichiometry calculation, linking masses to moles through the balanced equation.", covers: [mc-05, mc-08]}
+      - {text: "I can predict which reagent is limiting before calculating, and justify the prediction.", covers: [mc-07]}
+      - {text: "I can link an empirical formula to the molecular formula using the molar mass.", covers: [mc-06]}
+    application:
+      - {text: "I can solve real-world problems that combine stoichiometric principles with reacting masses.", covers: [mc-08]}
+      - {text: "I can analyse my molar ratio results accurately, find the experimental ratio and compare it with the balanced equation.", covers: [mc-05]}
+      - {text: "I can rearrange and combine formulas in unfamiliar problems, such as finding the formula of a hydrate from mass data.", covers: [mc-03, mc-06]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate why a measured yield differs from the theoretical yield, and propose how to bring them closer.", covers: [mc-08]}
+      - {text: "I can evaluate why carbon-12 was chosen as the standard for relative atomic mass.", covers: [mc-02]}
+      - {text: "I can distinguish between empirical, molecular and structural formulas and explain what each tells me.", covers: [mc-06]}
+    application:
+      - {text: "I can solve a complex, multi-step real-world problem, such as the mass of reactant needed for a required mass of product with an excess reagent, by planning the solution path.", covers: [mc-07, mc-08]}
+      - {text: "I can evaluate the accuracy of my molar ratio experiment, separating random and systematic error, and refine the method.", covers: [mc-05]}
+      - {text: "I can communicate a stoichiometry solution succinctly, with significant figures and units throughout.", covers: [mc-08]}
+  extending:
+    knowledge:
+      - {text: "I can explain how the Avogadro constant was redefined in 2019 and why the kilogram no longer depends on a physical object.", covers: []}
+      - {text: "I can explain how mass spectrometry and combustion analysis are used to find molecular formulas.", covers: []}
+      - {text: "I can explain percentage yield and atom economy as separate measures of a reaction's efficiency.", covers: []}
+    application:
+      - {text: "I can quantify the uncertainty in a calculated empirical formula from the uncertainties in my masses.", covers: []}
+      - {text: "I can use combustion analysis data to determine the empirical and molecular formula of an organic compound.", covers: []}
+      - {text: "I can model a multi-step synthesis in a spreadsheet to find the overall yield.", covers: []}

@@ -1,0 +1,60 @@
+# Chemical reactions (CH-11-03): Classifying chemical reactions. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: classifying-reactions
+practicals: "Laboratory experiments on synthesis, decomposition, combustion, neutralisation and precipitation reactions, metal displacement and the reactivity of metals; a secondary-source investigation of a chemical reaction in medicine or agriculture."
+skills: [questioning-and-predicting, planning-scientific-investigations, conducting-scientific-investigations, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name synthesis, decomposition, combustion, precipitation and neutralisation as types of reaction.", covers: [cr-01]}
+      - {text: "I can recognise a precipitate as a solid that forms when two solutions are mixed.", covers: [cr-04]}
+      - {text: "I can state that more reactive metals react more vigorously with water and acid.", covers: [cr-10]}
+    application:
+      - {text: "I can follow given steps to carry out a simple reaction safely and record what I observe.", covers: [cr-02]}
+      - {text: "I can complete a word equation for a simple reaction.", covers: [cr-01]}
+      - {text: "I can record observations of metals reacting with acid in a table.", covers: [cr-10]}
+  developing:
+    knowledge:
+      - {text: "I can describe the features of synthesis, decomposition, combustion, precipitation and neutralisation reactions, with an example of each.", covers: [cr-01]}
+      - {text: "I can describe oxidation as loss of electrons and reduction as gain of electrons.", covers: [cr-07]}
+      - {text: "I can describe the preparation of nardoo by Aboriginal and Torres Strait Islander Peoples, and identify it as removing toxicity.", covers: [cr-03]}
+    application:
+      - {text: "I can balance chemical equations for the main reaction types, including states.", covers: [cr-01]}
+      - {text: "I can carry out experiments to demonstrate synthesis, decomposition, combustion and neutralisation reactions, identifying risks.", covers: [cr-02]}
+      - {text: "I can carry out a metal displacement reaction and record the evidence that a reaction happened.", covers: [cr-06]}
+      - {text: "I can identify the precipitate in a reaction using solubility rules.", covers: [cr-05]}
+  competent:
+    knowledge:
+      - {text: "I can predict, using balanced equations, the products of synthesis, decomposition, combustion, precipitation and neutralisation reactions.", covers: [cr-01]}
+      - {text: "I can explain oxidation and reduction in terms of electron transfer and change in oxidation state, and relate them to metal displacement reactions.", covers: [cr-07, cr-08]}
+      - {text: "I can explain how removing toxicity in preparing nardoo by Aboriginal and Torres Strait Islander Peoples is an example of a decomposition reaction.", covers: [cr-03]}
+    application:
+      - {text: "I can construct full and net ionic equations for precipitation reactions, and predict the products using solubility rules in an experiment.", covers: [cr-04, cr-05]}
+      - {text: "I can predict the products of a metal displacement reaction using half-equations.", covers: [cr-09]}
+      - {text: "I can conduct experiments to compare the reactivity of metals with oxygen, water, dilute acid and other metal ions, and construct an activity series.", covers: [cr-10, cr-11]}
+  proficient:
+    knowledge:
+      - {text: "I can analyse the relationship between metal reactivity and ionisation energy, atomic radius and electronegativity.", covers: [cr-12]}
+      - {text: "I can justify the classification of an unfamiliar reaction, using evidence from the equation and observations.", covers: [cr-01]}
+      - {text: "I can predict whether a displacement reaction will happen from the activity series, and justify it with electron transfer.", covers: [cr-08, cr-09]}
+    application:
+      - {text: "I can compare my activity series with secondary sources and explain any differences.", covers: [cr-11]}
+      - {text: "I can analyse an unfamiliar redox reaction to identify the species oxidised and reduced, using oxidation states.", covers: [cr-07]}
+      - {text: "I can conduct a secondary-source investigation of a chemical reaction in medicine or agriculture and assess its impact.", covers: [cr-13]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the impact of a chemical reaction in medicine or agriculture, weighing benefits, risks and evidence.", covers: [cr-13]}
+      - {text: "I can evaluate how well ionisation energy, atomic radius and electronegativity together explain the activity series, including exceptions.", covers: [cr-12]}
+      - {text: "I can distinguish between full equations, ionic equations, net ionic equations and half-equations, and explain when to use each.", covers: [cr-04, cr-09]}
+    application:
+      - {text: "I can solve a complex problem, such as identifying unknown solutions from a set of precipitation results, by planning the solution path.", covers: [cr-05]}
+      - {text: "I can evaluate the reliability of my reactivity results, separating random and systematic error, and refine the method.", covers: [cr-10, cr-11]}
+      - {text: "I can communicate a justified judgement about a reaction's impact succinctly, judging the reliability of my sources.", covers: [cr-13]}
+  extending:
+    knowledge:
+      - {text: "I can explain standard electrode potentials and how they give the activity series a quantitative basis.", covers: []}
+      - {text: "I can explain why the solubility rules follow from the balance of lattice energy and hydration energy.", covers: []}
+      - {text: "I can explain redox reactions in organic and biological systems using oxidation states.", covers: []}
+    application:
+      - {text: "I can use standard electrode potentials to quantify the voltage of a galvanic cell.", covers: []}
+      - {text: "I can construct balanced equations for complex redox reactions in acidic solution using half-equations.", covers: []}
+      - {text: "I can design an extended investigation of a displacement reaction's rate or temperature change across several metals.", covers: []}

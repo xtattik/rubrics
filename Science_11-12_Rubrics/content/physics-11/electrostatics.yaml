@@ -1,0 +1,64 @@
+# Electricity and magnetism (PY-11-03): Electrostatics. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: electrostatics
+practicals: "No required practical in this section; the page includes an optional practical to charge objects by friction, conduction and induction and use the attractions and repulsions to identify the signs of the charges."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name friction, conduction and induction as ways that objects become charged.", covers: [es-02]}
+      - {text: "I can state that charging happens when electrons move from one object to another.", covers: [es-01]}
+      - {text: "I can recall that a lightning strike is a very large spark of static electricity.", covers: [es-04]}
+    application:
+      - {text: "I can follow instructions to charge objects by rubbing, and record what they attract or repel.", covers: [es-02]}
+      - {text: "I can draw arrows pointing away from a positive point charge and towards a negative point charge, with help.", covers: [es-03]}
+      - {text: "I can use a given equation, such as F = qE, to find an answer when I am told the steps.", covers: [es-07]}
+  developing:
+    knowledge:
+      - {text: "I can describe how electrons move from one object to another, leaving one object with a negative charge and the other with a positive charge.", covers: [es-01]}
+      - {text: "I can describe charging by friction, by conduction and by induction.", covers: [es-02]}
+      - {text: "I can describe the electric field around a point charge as pointing away from a positive charge and towards a negative charge, and getting weaker with distance.", covers: [es-03]}
+      - {text: "I can describe how static electricity builds up in a storm cloud before a lightning strike.", covers: [es-04]}
+    application:
+      - {text: "I can draw field lines around single point charges and between two point charges, with arrows pointing the correct way.", covers: [es-06]}
+      - {text: "I can draw field lines between two charged parallel plates.", covers: [es-09]}
+      - {text: "I can calculate the force on a charge in an electric field using F = qE, with the correct unit.", covers: [es-07]}
+      - {text: "I can calculate the electric field strength between parallel plates using E = V/d.", covers: [es-10]}
+  competent:
+    knowledge:
+      - {text: "I can explain how friction, conduction and induction leave objects charged, in terms of the movement of electrons.", covers: [es-01, es-02]}
+      - {text: "I can explain how charge separation in a storm cloud, and the opposite charge it induces on the ground, leads to a lightning strike.", covers: [es-04]}
+      - {text: "I can explain how the electric potential energy of a charge changes as it moves with or against the electric force.", covers: [es-12]}
+      - {text: "I can account for the energy transformations when a charge moves in a uniform electric field, such as electric potential energy becoming kinetic energy.", covers: [es-14]}
+    application:
+      - {text: "I can use E = q/(4πε_0 r²) and F = q_1 q_2/(4πε_0 r²) to show that the field and the force follow an inverse square law, and analyse the factors that affect them.", covers: [es-05, es-03, es-08]}
+      - {text: "I can interpret field line diagrams for point charges and parallel plates to describe the direction and relative strength of the field.", covers: [es-06, es-09]}
+      - {text: "I can solve problems on charged particles between parallel plates using F = qE, E = V/d, F = ma and W = ΔK.", covers: [es-07, es-10, es-11]}
+      - {text: "I can solve problems on potential energy and work in a uniform field using W = qV = qEd, V = ΔU/q and W = ΔK.", covers: [es-13, es-15, es-16]}
+  proficient:
+    knowledge:
+      - {text: "I can justify why conduction leaves an object with the same sign of charge as the charged object, while induction leaves the opposite sign, using the movement of electrons.", covers: [es-02]}
+      - {text: "I can analyse the field of two unequal charges, and locate where the net field is zero.", covers: [es-06, es-05]}
+      - {text: "I can justify why the field between parallel plates is uniform but the field around a point charge is not.", covers: [es-09]}
+      - {text: "I can explain why a negative charge gains potential energy where a positive charge would lose it, and link the sign of the work done by the field to ΔU.", covers: [es-12, es-15]}
+    application:
+      - {text: "I can rearrange F = q_1 q_2/(4πε_0 r²) and E = V/d to find an unknown charge, distance or voltage, and check that the answer is reasonable.", covers: [es-08, es-10]}
+      - {text: "I can analyse how the force and the field strength change when a charge, a distance, a plate voltage or a plate separation is doubled or halved, using proportional reasoning.", covers: [es-05, es-08, es-10]}
+      - {text: "I can solve the same problem with a force method (F = qE, F = ma) and an energy method (W = qV = ΔK), and check that they agree.", covers: [es-11, es-13]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the field line model, and say what it shows well and what it leaves out.", covers: [es-06]}
+      - {text: "I can predict how the net force on a charged object changes when an uncharged conductor is brought near it, and justify the prediction using induction.", covers: [es-02, es-08]}
+      - {text: "I can judge when the point charge equations are a good approximation for real charged objects, such as a small sphere compared with a long rod.", covers: [es-05]}
+    application:
+      - {text: "I can solve a complex problem, such as an electron accelerated through a uniform field in an electron gun, by combining F = qE, F = ma and kinematics to find the time taken and the final speed.", covers: [es-11]}
+      - {text: "I can evaluate the reliability of my charging investigation, such as the effect of humidity, and refine the method.", covers: []}
+      - {text: "I can design an investigation to compare how well different materials charge by friction, and justify the controls.", covers: []}
+  extending:
+    knowledge:
+      - {text: "I can explain how Gauss's law relates the electric flux through a closed surface to the charge inside it.", covers: []}
+      - {text: "I can explain electric potential, V = q/(4πε_0 r), and how it relates to the electric field through E = −dV/dr.", covers: []}
+      - {text: "I can explain why the excess charge on a conductor sits on its surface and why the field inside is zero.", covers: []}
+    application:
+      - {text: "I can use V = q/(4πε_0 r) to find the work done moving a charge between two distances from a point charge.", covers: []}
+      - {text: "I can model the path of a charged particle in a non-uniform field, such as near a point charge, in a spreadsheet and compare it with a prediction.", covers: []}
+      - {text: "I can estimate the charge on two hanging charged balloons from the angle between their threads, using Coulomb's law, and quantify the uncertainty.", covers: []}

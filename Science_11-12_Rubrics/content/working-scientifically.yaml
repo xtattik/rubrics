@@ -1,0 +1,445 @@
+# Working scientifically: one generic rubric for every Stage 6 science and both years.
+# Written to rubrics/LANGUAGE-GUIDE.md. Each bullet's `covers` tags the syllabus content points it addresses (see syllabus/physics-11.yaml).
+
+skills:
+  # ---------------------------------------------------------------- 1 Questioning and predicting (PY-11WS-01)
+  - skill: questioning-and-predicting
+    levels:
+      emerging:
+        knowledge:
+          - {text: "I can name the parts of a scientific investigation, such as the question, the prediction and the results.", covers: []}
+          - {text: "I can recognise a question that can be answered by making observations or measurements.", covers: [ws1-01]}
+          - {text: "I can state that a prediction says what I expect to happen and that a test shows whether it did.", covers: []}
+        application:
+          - {text: "I can use a simple observation to ask a question that begins with what, how or why.", covers: [ws1-01]}
+          - {text: "I can follow a given question and make a simple prediction about what will happen.", covers: []}
+          - {text: "I can point to the result that shows whether my prediction was right.", covers: []}
+      developing:
+        knowledge:
+          - {text: "I can describe the difference between a question, a hypothesis and a prediction.", covers: []}
+          - {text: "I can identify the observation or the scientific idea that a question or hypothesis comes from.", covers: [ws1-01]}
+          - {text: "I can give an example of a question that an investigation can test and one that needs a different kind of evidence.", covers: [ws1-02]}
+        application:
+          - {text: "I can write a question for an investigation from an observation I have made.", covers: [ws1-01]}
+          - {text: "I can state a prediction that names what I will change and what I will measure.", covers: []}
+          - {text: "I can record a result and say whether it matches my prediction.", covers: []}
+      competent:
+        knowledge:
+          - {text: "I can explain why a good hypothesis is testable, is based on scientific ideas and links two variables.", covers: [ws1-01]}
+          - {text: "I can explain how my observations, data and scientific knowledge lead to a question or hypothesis, using both primary and secondary data.", covers: [ws1-01]}
+          - {text: "I can compare two questions or hypotheses and explain which is more testable, using scientific knowledge.", covers: [ws1-02]}
+          - {text: "I can explain why new evidence can mean a question or hypothesis needs to change.", covers: [ws1-03]}
+        application:
+          - {text: "I can write a testable question and a hypothesis from my observations, my scientific knowledge and, where needed, secondary sources.", covers: [ws1-01]}
+          - {text: "I can write a prediction in the form “if … then … because …” that names the independent and dependent variables.", covers: []}
+          - {text: "I can check my hypothesis against scientific knowledge and improve it before I begin.", covers: [ws1-02]}
+          - {text: "I can change my question or hypothesis when new observations or evidence are found.", covers: [ws1-03]}
+      proficient:
+        knowledge:
+          - {text: "I can justify a hypothesis by linking it to a scientific idea and to a pattern in data I have seen.", covers: [ws1-01]}
+          - {text: "I can predict what the results should look like if my hypothesis is correct, and what they should look like if it is not.", covers: []}
+          - {text: "I can justify how a question or hypothesis should change when the evidence does not match my prediction.", covers: [ws1-03]}
+        application:
+          - {text: "I can write a precise, testable hypothesis with a quantitative prediction, using both primary and secondary data.", covers: [ws1-01]}
+          - {text: "I can evaluate my hypotheses against scientific knowledge and judge which are worth testing first.", covers: [ws1-02]}
+          - {text: "I can modify my question or hypothesis to reflect new evidence and explain what I changed and why.", covers: [ws1-03]}
+      mastery:
+        knowledge:
+          - {text: "I can evaluate a question or hypothesis against scientific knowledge, and say whether it is valid, too broad or too narrow.", covers: [ws1-02]}
+          - {text: "I can evaluate competing hypotheses and describe the evidence that would separate them.", covers: []}
+          - {text: "I can propose a modified hypothesis that fits new evidence and can be tested in a further investigation.", covers: [ws1-03]}
+        application:
+          - {text: "I can develop a linked sequence of questions and hypotheses that build on each other as the evidence grows.", covers: []}
+          - {text: "I can refine my hypothesis when some results do not fit, and show that it now explains all of my data.", covers: []}
+          - {text: "I can design a prediction from a model that I can test with the equipment and time that I have.", covers: []}
+      extending:
+        knowledge:
+          - {text: "I can show how to write a hypothesis so that it is falsifiable, and what result would count against it.", covers: []}
+          - {text: "I can explain the difference between a null and an alternative hypothesis and how a statistical test uses them.", covers: []}
+          - {text: "I can connect a hypothesis to a theoretical model, and show how the model gives a quantitative prediction that can be tested.", covers: []}
+        application:
+          - {text: "I can formulate a hypothesis as a mathematical model and test it against data using a statistical test.", covers: []}
+          - {text: "I can write a null and an alternative hypothesis and state the result that would lead me to reject the null.", covers: []}
+          - {text: "I can critique a published hypothesis by identifying its assumptions and the further evidence it needs.", covers: []}
+
+  # ---------------------------------------------------------------- 2 Planning scientific investigations (PY-11WS-02)
+  - skill: planning-scientific-investigations
+    levels:
+      emerging:
+        knowledge:
+          - {text: "I can recall that the independent variable is what I change and the dependent variable is what I measure.", covers: [ws2-01]}
+          - {text: "I can recall that measurements are repeated so that I can trust the results.", covers: [ws2-02]}
+          - {text: "I can recognise safety symbols and state why we follow safety rules in the laboratory.", covers: [ws2-04]}
+        application:
+          - {text: "I can follow a given plan and name the equipment that I need.", covers: [ws2-05]}
+          - {text: "I can put the steps of a simple method in order.", covers: []}
+          - {text: "I can wear the right protective equipment for a task.", covers: []}
+          - {text: "I can outline what I will change and what I will measure.", covers: [ws2-01]}
+      developing:
+        knowledge:
+          - {text: "I can describe each type of variable and why a fair test keeps the other variables the same.", covers: [ws2-01]}
+          - {text: "I can identify a hazard in an investigation and describe what could go wrong.", covers: [ws2-04]}
+          - {text: "I can outline why a secondary source, such as a textbook or a website, may be more or less trustworthy.", covers: [ws2-03]}
+          - {text: "I can give an example of a question in science that raises an ethical issue.", covers: [ws2-06]}
+        application:
+          - {text: "I can identify the independent variable, the dependent variable and the variables that I keep the same in a planned investigation.", covers: [ws2-01]}
+          - {text: "I can select equipment from a list and say what each piece is used to measure.", covers: [ws2-05]}
+          - {text: "I can identify the hazards in a given method and state how to reduce each risk.", covers: [ws2-04]}
+          - {text: "I can write a method with clear steps that another student could follow.", covers: []}
+      competent:
+        knowledge:
+          - {text: "I can explain why variables are identified as independent, dependent or controlled, and what an experimental control is for.", covers: [ws2-01]}
+          - {text: "I can explain how repeating trials, using a suitable range and measuring carefully give reliable primary data.", covers: [ws2-02]}
+          - {text: "I can explain how to judge a secondary source, for example by its author, its date, its evidence and whether other sources agree.", covers: [ws2-03]}
+          - {text: "I can explain how a risk is rated from how likely the harm is and how serious it would be.", covers: [ws2-04]}
+        application:
+          - {text: "I can plan a valid investigation that names the independent, dependent and controlled variables and includes a control where one is needed.", covers: [ws2-01]}
+          - {text: "I can select materials and technologies that measure the dependent variable with suitable precision, and choose a sensible range and number of trials.", covers: [ws2-05, ws2-02]}
+          - {text: "I can assess the hazards in my plan and write a risk assessment with a control measure for each risk.", covers: [ws2-04]}
+          - {text: "I can assess a secondary source against clear criteria before I use it to plan.", covers: [ws2-03]}
+      proficient:
+        knowledge:
+          - {text: "I can justify my choice of variables and controls by explaining how each one affects whether the investigation is valid.", covers: [ws2-01]}
+          - {text: "I can link the way I collect data, the size of the sample and the number of trials to how accurate and reliable the data will be.", covers: [ws2-02]}
+          - {text: "I can discuss ethical issues in how scientific knowledge is developed and used, such as consent, animal welfare, privacy, safety and who benefits.", covers: [ws2-06]}
+        application:
+          - {text: "I can design an investigation that gives accurate, reliable and valid data, and explain how each part of the design contributes.", covers: [ws2-02, ws2-01]}
+          - {text: "I can justify my choice of materials and technologies, including sensors and data loggers, by comparing precision, range and suitability.", covers: [ws2-05]}
+          - {text: "I can mitigate risks by changing the design as well as by listing safety equipment, and re-assess the risk after the change.", covers: [ws2-04]}
+          - {text: "I can use reliable secondary data to set a sensible range and expected values for my investigation.", covers: [ws2-03]}
+      mastery:
+        knowledge:
+          - {text: "I can evaluate whether a design will give valid data, and explain how a flaw in the design would affect the conclusion.", covers: [ws2-01, ws2-02]}
+          - {text: "I can assess how much weight to give a secondary source or data set by comparing its method, sample and possible bias with other sources.", covers: [ws2-03]}
+          - {text: "I can evaluate the ethical issues in a real scientific development and argue for a balanced position using evidence.", covers: [ws2-06]}
+        application:
+          - {text: "I can design an investigation for a complex problem with several variables, and justify how I will isolate each one.", covers: [ws2-01]}
+          - {text: "I can refine my plan before I start, using a pilot trial, a model or published data, so that error is reduced.", covers: [ws2-02]}
+          - {text: "I can design for ethical practice, for example informed consent, fair treatment of living things, safe disposal and honest reporting.", covers: [ws2-06]}
+      extending:
+        knowledge:
+          - {text: "I can show how sampling method, sample size and blinding reduce bias and increase the chance of detecting a real effect.", covers: []}
+          - {text: "I can critique the design of a published study, including its controls, confounding variables and any conflicts of interest.", covers: []}
+          - {text: "I can explain how ethics approval, pre-registration and data sharing support trustworthy research.", covers: []}
+        application:
+          - {text: "I can design an experiment using randomised or factorial methods and estimate how many trials I need.", covers: []}
+          - {text: "I can plan how uncertainty will be measured and carried through the calculations before I collect any data.", covers: []}
+          - {text: "I can write a research protocol to the standard of a university laboratory report or an ethics application.", covers: []}
+
+  # ---------------------------------------------------------------- 3 Conducting scientific investigations (PY-11WS-03)
+  - skill: conducting-scientific-investigations
+    levels:
+      emerging:
+        knowledge:
+          - {text: "I can name common laboratory equipment and state what each piece is used for.", covers: [ws3-02]}
+          - {text: "I can state the safety rules for my laboratory.", covers: [ws3-01]}
+          - {text: "I can recall that results must be recorded as I measure them.", covers: [ws3-03]}
+        application:
+          - {text: "I can follow safety rules and wear protective equipment.", covers: [ws3-01]}
+          - {text: "I can use common equipment with guidance.", covers: [ws3-02]}
+          - {text: "I can record each measurement as I take it.", covers: [ws3-03]}
+          - {text: "I can find information on a topic in a book or website that I am given.", covers: [ws3-04]}
+      developing:
+        knowledge:
+          - {text: "I can describe how to use common equipment correctly, such as reading a scale at eye level.", covers: [ws3-02, ws3-03]}
+          - {text: "I can identify the hazards in a task and the protective equipment needed.", covers: [ws3-01]}
+          - {text: "I can outline where secondary information can be found, such as books, databases and websites.", covers: [ws3-04]}
+        application:
+          - {text: "I can set up equipment and use it correctly to follow a given method safely.", covers: [ws3-01, ws3-02]}
+          - {text: "I can measure and record data in a table with headings and units.", covers: [ws3-03]}
+          - {text: "I can collect information from one or two secondary sources.", covers: [ws3-04]}
+          - {text: "I can clean up and dispose of materials as instructed.", covers: []}
+      competent:
+        knowledge:
+          - {text: "I can explain why safe work practices matter and how they protect people and results.", covers: [ws3-01]}
+          - {text: "I can explain how to set up and use equipment so that measurements are accurate.", covers: [ws3-02, ws3-03]}
+          - {text: "I can explain why data should be recorded systematically, in an organised table with units.", covers: [ws3-03]}
+          - {text: "I can compare secondary sources and explain which are suitable for my purpose.", covers: [ws3-04]}
+        application:
+          - {text: "I can apply safe work practices and manage the risks that I identified while I carry out an investigation.", covers: [ws3-01]}
+          - {text: "I can construct and manipulate the equipment that I planned to use, and adjust it so that it works as intended.", covers: [ws3-02]}
+          - {text: "I can use equipment appropriately and systematically, repeating trials, to collect and record data, observations and findings.", covers: [ws3-03]}
+          - {text: "I can gather data and information from a range of secondary sources and record where each came from.", covers: [ws3-04]}
+      proficient:
+        knowledge:
+          - {text: "I can justify the safe work practices and risk controls that I use for the particular hazards in a task.", covers: [ws3-01]}
+          - {text: "I can link the way an instrument works to the way I use it, such as zeroing or calibrating, to explain how that improves accuracy.", covers: [ws3-02]}
+          - {text: "I can predict where errors will arise as I collect data and explain how to limit them.", covers: [ws3-03]}
+        application:
+          - {text: "I can respond to an unexpected hazard or problem safely, and adjust my method.", covers: [ws3-01]}
+          - {text: "I can calibrate equipment and correct for problems such as zero error to improve accuracy.", covers: [ws3-02]}
+          - {text: "I can record data in an organised way so that someone else could repeat my work and check the results.", covers: [ws3-03]}
+          - {text: "I can select the most relevant secondary data and information and compare it with my own results.", covers: [ws3-04]}
+      mastery:
+        knowledge:
+          - {text: "I can evaluate whether my procedure was safe and effective and propose changes for next time.", covers: [ws3-01]}
+          - {text: "I can evaluate how well a technology, such as a sensor or software, suits the data that I need to collect.", covers: [ws3-02, ws3-03]}
+          - {text: "I can assess the quality of secondary data, including how it was collected, before I rely on it.", covers: [ws3-04]}
+        application:
+          - {text: "I can modify my method as I work to improve the quality of the data, noting each change and the reason for it.", covers: []}
+          - {text: "I can combine data from primary and secondary sources to build a stronger body of evidence.", covers: [ws3-04]}
+          - {text: "I can manage a longer, more complex procedure that uses several technologies safely and efficiently.", covers: []}
+      extending:
+        knowledge:
+          - {text: "I can explain how an instrument's precision, resolution, calibration and drift set the uncertainty in a reading.", covers: []}
+          - {text: "I can connect my safe work practices to formal systems such as risk registers and standard operating procedures.", covers: []}
+          - {text: "I can explain how automated data collection and logging software support reproducible research.", covers: []}
+        application:
+          - {text: "I can calibrate an instrument against a standard and record its uncertainty, resolution and sources of error.", covers: []}
+          - {text: "I can use data-logging software or code to collect, store and check data automatically.", covers: []}
+          - {text: "I can write a laboratory notebook to a standard that lets a reader reproduce my work.", covers: []}
+
+  # ---------------------------------------------------------------- 4 Processing data and information (PY-11WS-04)
+  - skill: processing-data-and-information
+    levels:
+      emerging:
+        knowledge:
+          - {text: "I can name a table, a graph and a diagram as ways to show information.", covers: [ws4-03]}
+          - {text: "I can state the SI units for common quantities, such as metre, second and kilogram.", covers: [ws4-02]}
+          - {text: "I can recall that I must say where my information came from.", covers: [ws4-04]}
+        application:
+          - {text: "I can read a value from a simple table or graph.", covers: [ws4-01]}
+          - {text: "I can complete a table or a bar graph with help.", covers: [ws4-03]}
+          - {text: "I can copy the unit with each number that I write.", covers: [ws4-02]}
+          - {text: "I can list the book or website that I used.", covers: [ws4-04]}
+      developing:
+        knowledge:
+          - {text: "I can identify the difference between qualitative and quantitative information.", covers: [ws4-01]}
+          - {text: "I can describe how to convert between units, such as centimetres to metres.", covers: [ws4-02]}
+          - {text: "I can describe which type of graph, table or diagram suits a type of data.", covers: [ws4-03]}
+          - {text: "I can describe an example of Cultural Knowledges and observations of Aboriginal and Torres Strait Islander Peoples.", covers: [ws4-05]}
+        application:
+          - {text: "I can select the data that I need from a text, table or graph.", covers: [ws4-01]}
+          - {text: "I can convert between common units and calculate a mean from repeated trials.", covers: [ws4-02]}
+          - {text: "I can plot a labelled graph and draw a simple diagram or table to show data.", covers: [ws4-03]}
+          - {text: "I can write the title and author of each source that I use.", covers: [ws4-04]}
+      competent:
+        knowledge:
+          - {text: "I can explain why different forms of information, such as graphs, tables, diagrams and flow charts, suit different purposes.", covers: [ws4-01, ws4-03]}
+          - {text: "I can explain the steps in a unit conversion and why units must be consistent.", covers: [ws4-02]}
+          - {text: "I can explain why sources are acknowledged and how an accepted referencing style is set out.", covers: [ws4-04]}
+          - {text: "I can explain, using an example, how the Cultural Knowledges and observations of Aboriginal and Torres Strait Islander Peoples have contributed to the development of scientific knowledge.", covers: [ws4-05]}
+        application:
+          - {text: "I can select qualitative and quantitative information from texts, diagrams, flow charts, tables, databases, graphs and multimedia.", covers: [ws4-01]}
+          - {text: "I can apply quantitative processes, such as unit conversions, means, rates and percentages, to data.", covers: [ws4-02]}
+          - {text: "I can choose and use a suitable representation, such as a graph, key, model, diagram, table or spreadsheet, to organise data and information.", covers: [ws4-03]}
+          - {text: "I can extract data from several sources and acknowledge each one using an accepted referencing style.", covers: [ws4-04]}
+      proficient:
+        knowledge:
+          - {text: "I can justify my choice of representation for a set of data, based on the relationship that I want to show.", covers: [ws4-03]}
+          - {text: "I can link each quantitative process, such as averaging or finding a rate, to what it tells me about the data.", covers: [ws4-02]}
+          - {text: "I can examine how Cultural Knowledges and long-term observations of Aboriginal and Torres Strait Islander Peoples add to scientific knowledge, and why they should be acknowledged and used with permission.", covers: [ws4-05]}
+        application:
+          - {text: "I can combine information from different formats, such as a table and a diagram, to answer a problem.", covers: [ws4-01]}
+          - {text: "I can process data with multi-step calculations, converting units first, avoiding early rounding and checking that the answer is reasonable.", covers: [ws4-02]}
+          - {text: "I can construct graphs with correct axes, scales, units, plotted points and a best-fit line, and use a spreadsheet to process larger sets of data.", covers: [ws4-03]}
+          - {text: "I can organise my references so that every source in my work can be traced back.", covers: [ws4-04]}
+      mastery:
+        knowledge:
+          - {text: "I can evaluate how well a representation shows or hides features of the data, such as scale, averaging or outliers.", covers: [ws4-03]}
+          - {text: "I can assess the credibility and bias of sources from different media before I use their data.", covers: [ws4-04]}
+          - {text: "I can discuss how Cultural Knowledges and observations and other scientific approaches can be used together, with respect for the knowledge holders and Country.", covers: [ws4-05]}
+        application:
+          - {text: "I can select representations that reveal patterns in complex or large data sets, and revise them when they hide something.", covers: [ws4-03]}
+          - {text: "I can design a spreadsheet or table that processes data efficiently, with formulas that I can check.", covers: [ws4-02]}
+          - {text: "I can extract and reconcile data from sources with different formats, units or levels of detail, and note the differences.", covers: [ws4-01, ws4-04]}
+      extending:
+        knowledge:
+          - {text: "I can explain how errors and significant figures carry through each processing step, and how dimensional analysis checks a result.", covers: []}
+          - {text: "I can explain how databases, spreadsheets and code process large data sets reproducibly.", covers: []}
+          - {text: "I can relate referencing and data management to research standards, such as citing data sets and recording where data came from.", covers: []}
+        application:
+          - {text: "I can use software or code to process, transform and visualise large data sets reproducibly.", covers: []}
+          - {text: "I can use logarithmic, linearised or normalised representations to reveal a relationship in data.", covers: []}
+          - {text: "I can manage references and data sources with reference-management or version-control tools.", covers: []}
+
+  # ---------------------------------------------------------------- 5 Analysing data and information (PY-11WS-05)
+  - skill: analysing-data-and-information
+    levels:
+      emerging:
+        knowledge:
+          - {text: "I can recall that a mean is the average of repeated measurements and that range is the difference between the highest and lowest.", covers: [ws5-03]}
+          - {text: "I can recognise a result that is very different from the others.", covers: [ws5-05]}
+          - {text: "I can state common prefixes, such as kilo, milli and micro, and what they mean.", covers: [ws5-08]}
+        application:
+          - {text: "I can read values and a simple trend from a graph or table.", covers: [ws5-01]}
+          - {text: "I can complete a mean calculation from repeated measurements, with help.", covers: [ws5-03]}
+          - {text: "I can point to the highest and lowest value in a set of measurements.", covers: []}
+          - {text: "I can point to a result that does not fit the pattern.", covers: [ws5-05]}
+      developing:
+        knowledge:
+          - {text: "I can describe a trend in a graph or table in words, such as “as one quantity rises, the other rises”.", covers: [ws5-01]}
+          - {text: "I can define accuracy, precision, reliability and validity in simple terms.", covers: [ws5-04]}
+          - {text: "I can identify an outlier and say that it might be a mistake or a real result.", covers: [ws5-05]}
+          - {text: "I can recognise the scale prefixes from femto to peta and the powers of ten that they stand for.", covers: [ws5-08]}
+        application:
+          - {text: "I can calculate the mean and the range of repeated measurements.", covers: [ws5-03]}
+          - {text: "I can describe the trend in a graph and state a simple conclusion.", covers: [ws5-01, ws5-05]}
+          - {text: "I can round an answer to a stated number of significant figures.", covers: [ws5-07]}
+          - {text: "I can use prefixes to convert between units, such as milli to the base unit.", covers: [ws5-08]}
+      competent:
+        knowledge:
+          - {text: "I can describe qualitative and quantitative relationships between variables, such as linear, directly proportional, inversely proportional and non-linear relationships.", covers: [ws5-01]}
+          - {text: "I can explain patterns and trends in data, and suggest reasons for results that do not follow them.", covers: [ws5-02]}
+          - {text: "I can explain the difference between random and systematic error and how each affects accuracy or precision.", covers: [ws5-03]}
+          - {text: "I can explain what validity, reliability, accuracy and precision mean for a set of data and a conclusion.", covers: [ws5-04]}
+        application:
+          - {text: "I can calculate percentage error, range, mean and standard deviation, and use percentage error to judge accuracy and the range and standard deviation to judge reliability.", covers: [ws5-03]}
+          - {text: "I can interpret a graph, table or equation to make predictions and draw conclusions that match the evidence.", covers: [ws5-05]}
+          - {text: "I can identify outliers and explain results that do not follow the trend.", covers: [ws5-02, ws5-05]}
+          - {text: "I can express answers with appropriate significant figures and scale prefixes.", covers: [ws5-07, ws5-08]}
+      proficient:
+        knowledge:
+          - {text: "I can link a pattern in the data to the scientific idea that explains it, and predict what should happen outside the range that I collected.", covers: [ws5-02, ws5-05]}
+          - {text: "I can justify a conclusion by pointing to the evidence and to the limits of the data.", covers: [ws5-05]}
+          - {text: "I can explain how percentage error shows how far a result is from an accepted value, while range and standard deviation show how spread out repeated results are.", covers: [ws5-03]}
+          - {text: "I can justify the number of significant figures in an answer, based on the precision of the data that I used.", covers: [ws5-07]}
+        application:
+          - {text: "I can compare the spread of two data sets using standard deviation and the range, and decide whether a difference between their means is meaningful.", covers: [ws5-03]}
+          - {text: "I can analyse the gradient and intercept of a graph to describe a relationship and compare it with theory.", covers: [ws5-01]}
+          - {text: "I can assess the accuracy, precision, validity and reliability of data and justify an improvement for each.", covers: [ws5-04, ws5-06]}
+          - {text: "I can choose significant figures and prefixes that match the precision of the data, and avoid rounding until the end.", covers: [ws5-07, ws5-08]}
+      mastery:
+        knowledge:
+          - {text: "I can evaluate whether data are valid, reliable, accurate and precise, and how far a conclusion can be trusted.", covers: [ws5-04]}
+          - {text: "I can evaluate an unexpected result and judge whether it points to an error or to a new idea.", covers: [ws5-02]}
+          - {text: "I can propose improvements and further investigations that would strengthen a conclusion.", covers: [ws5-06]}
+        application:
+          - {text: "I can analyse a complex or large data set, including inconsistent data, to explain the results and draw a conclusion supported by calculations.", covers: [ws5-05]}
+          - {text: "I can evaluate the effect of each source of error on the final result and propose a better design.", covers: [ws5-03, ws5-06]}
+          - {text: "I can critique my own conclusion and propose a further investigation that tests the edge of what the data show.", covers: [ws5-06]}
+      extending:
+        knowledge:
+          - {text: "I can explain how standard deviation and standard error describe the spread and the reliability of a mean, and how they change with sample size.", covers: []}
+          - {text: "I can show how a least-squares fit gives a best-fit line, and what the uncertainty in its gradient means.", covers: []}
+          - {text: "I can explain what a statistical test says about whether a difference is likely to be due to chance.", covers: []}
+        application:
+          - {text: "I can quantify the uncertainty in a calculated result by propagating the uncertainties through the equation.", covers: []}
+          - {text: "I can fit a model to data with software and give the fitted values with their uncertainties.", covers: []}
+          - {text: "I can test a hypothesis with a statistical test and state the result, including the p-value, in context.", covers: []}
+
+  # ---------------------------------------------------------------- 6 Problem-solving (PY-11WS-06)
+  - skill: problem-solving
+    levels:
+      emerging:
+        knowledge:
+          - {text: "I can name a scientific idea that is used in an everyday situation.", covers: [ws6-01]}
+          - {text: "I can state that a model is a simplified way of showing an idea.", covers: [ws6-02]}
+          - {text: "I can recall that scientists test ideas with new evidence.", covers: [ws6-04]}
+        application:
+          - {text: "I can follow worked steps to solve a simple problem with a given equation, key or model.", covers: [ws6-02]}
+          - {text: "I can use a simple model, such as a diagram, to answer a question.", covers: [ws6-02]}
+          - {text: "I can follow a suggestion to change my method.", covers: [ws6-03]}
+      developing:
+        knowledge:
+          - {text: "I can describe how a scientific principle is used in a real-world application.", covers: [ws6-01]}
+          - {text: "I can describe a model, such as a diagram or an equation, and what it shows.", covers: [ws6-02]}
+          - {text: "I can identify a cause and its effect in a simple situation.", covers: [ws6-02]}
+          - {text: "I can give an example of new evidence leading scientists to change an investigation.", covers: [ws6-03]}
+        application:
+          - {text: "I can identify the scientific principle needed for a simple problem.", covers: [ws6-01]}
+          - {text: "I can calculate or look up the answer to a one-step problem using an equation, key or table, and give the unit where there is one.", covers: [ws6-02]}
+          - {text: "I can use a model to make a simple prediction.", covers: [ws6-02]}
+          - {text: "I can suggest a change to my investigation when the results are not what I expected.", covers: [ws6-03]}
+      competent:
+        knowledge:
+          - {text: "I can explain how scientific principles apply to a real-world problem.", covers: [ws6-01]}
+          - {text: "I can explain how a model, including an equation, is used to predict outcomes and explain phenomena.", covers: [ws6-02]}
+          - {text: "I can explain, using an example from the history of science, why scientific knowledge can be questioned and tested.", covers: [ws6-04]}
+          - {text: "I can explain how I would change an investigation when new evidence is found.", covers: [ws6-03]}
+        application:
+          - {text: "I can apply scientific principles to a real-world application or problem and set out my steps clearly.", covers: [ws6-01]}
+          - {text: "I can use modelling and cause-and-effect relationships, including mathematical models, to make predictions, explain phenomena and solve problems.", covers: [ws6-02]}
+          - {text: "I can change my investigation in response to new evidence and say what I changed.", covers: [ws6-03]}
+          - {text: "I can test a prediction from a model against evidence and say whether the model is supported.", covers: [ws6-04]}
+      proficient:
+        knowledge:
+          - {text: "I can link cause and effect in an unfamiliar problem and use the link to predict an outcome.", covers: [ws6-02]}
+          - {text: "I can justify why a model suits a problem, including the assumptions that I make.", covers: [ws6-02]}
+          - {text: "I can justify why current scientific knowledge is both contestable and testable, using evidence from an example.", covers: [ws6-04]}
+        application:
+          - {text: "I can select and apply the right principles to an unfamiliar problem, and plan the order of my working.", covers: [ws6-01]}
+          - {text: "I can design a model, such as a spreadsheet or graph, to make predictions and check them against data.", covers: [ws6-02]}
+          - {text: "I can evaluate my investigation against new evidence and modify it, explaining why each change matters.", covers: [ws6-03]}
+      mastery:
+        knowledge:
+          - {text: "I can evaluate the strengths and limits of a model and the effect of its assumptions on a prediction.", covers: [ws6-02]}
+          - {text: "I can propose how scientific principles can solve a complex, open-ended problem, weighing up costs, benefits and risks.", covers: [ws6-01]}
+          - {text: "I can evaluate how new evidence should change an investigation or a scientific explanation.", covers: [ws6-03]}
+        application:
+          - {text: "I can solve a complex, multi-step problem by breaking it into parts, choosing a model for each part, and checking that the final answer is reasonable.", covers: [ws6-01]}
+          - {text: "I can design a solution to a real-world problem using modelling, and judge it against criteria such as cost, safety and effectiveness.", covers: [ws6-02]}
+          - {text: "I can refine the model and my investigation as evidence builds, and explain how each change makes the prediction more reliable.", covers: [ws6-03]}
+      extending:
+        knowledge:
+          - {text: "I can show how a model is built from first principles and where its assumptions break down.", covers: []}
+          - {text: "I can relate the idea of contestable knowledge to falsifiability and to shifts in how scientists see a whole field.", covers: []}
+          - {text: "I can evaluate a scientific controversy using the evidence, the methods and the arguments on each side.", covers: []}
+        application:
+          - {text: "I can build a computational model, in a spreadsheet or code, that simulates a system and test it against data.", covers: []}
+          - {text: "I can use dimensional analysis and limiting cases to check a model before I rely on it.", covers: []}
+          - {text: "I can propose and design a further inquiry that tests a contested idea.", covers: []}
+
+  # ---------------------------------------------------------------- 7 Communicating (PY-11WS-07)
+  - skill: communicating
+    levels:
+      emerging:
+        knowledge:
+          - {text: "I can name common ways that scientists share results, such as reports, graphs and talks.", covers: [ws7-02]}
+          - {text: "I can recall the scientific terms and symbols that I have been taught.", covers: [ws7-03]}
+          - {text: "I can state that scientists check each other's work.", covers: [ws7-01]}
+        application:
+          - {text: "I can draw labelled diagrams and write short sentences about what I did and found.", covers: [ws7-02]}
+          - {text: "I can use the scientific words and symbols that I have been taught.", covers: [ws7-03]}
+          - {text: "I can follow a template, such as a report or table, to share my results.", covers: []}
+          - {text: "I can give a short spoken or written answer to a question.", covers: [ws7-04]}
+      developing:
+        knowledge:
+          - {text: "I can describe what a scientific argument is: a claim supported by evidence.", covers: [ws7-01]}
+          - {text: "I can describe how peer review checks scientific work.", covers: [ws7-01]}
+          - {text: "I can identify the scientific terms, symbols and units needed for a topic.", covers: [ws7-03]}
+          - {text: "I can give an example of when a diagram or graph communicates better than words.", covers: [ws7-02]}
+        application:
+          - {text: "I can write a report or answer with a title, a method, results and a conclusion.", covers: [ws7-02]}
+          - {text: "I can label diagrams, graphs and tables clearly, with units.", covers: [ws7-03]}
+          - {text: "I can use the scientific terms and symbols for a topic correctly in my writing.", covers: [ws7-03]}
+          - {text: "I can present information to my class in a format that I am given.", covers: [ws7-02]}
+      competent:
+        knowledge:
+          - {text: "I can explain how a claim, evidence and reasoning make an evidence-based argument.", covers: [ws7-01]}
+          - {text: "I can explain the role of peer review in evaluating scientific practices, solutions and conclusions.", covers: [ws7-01]}
+          - {text: "I can explain why scientific notation, language and nomenclature must be used precisely.", covers: [ws7-03]}
+          - {text: "I can explain how my audience and purpose change what I say and how I say it.", covers: [ws7-04]}
+        application:
+          - {text: "I can construct an argument that states a claim and supports it with evidence from my investigation or other sources.", covers: [ws7-01]}
+          - {text: "I can select and use suitable digital, visual, written or oral media, such as graphs, diagrams, a poster, a spreadsheet or a talk, to convey my argument.", covers: [ws7-02]}
+          - {text: "I can apply scientific notation, language and nomenclature correctly, including symbols, units and formulas.", covers: [ws7-03]}
+          - {text: "I can use evidence and correct terminology to suit a specific audience and purpose.", covers: [ws7-04]}
+      proficient:
+        knowledge:
+          - {text: "I can justify the medium that I choose, digital, visual, written or oral, for an audience and purpose.", covers: [ws7-02]}
+          - {text: "I can link my evidence to my claim with reasoning, so that my argument follows step by step.", covers: [ws7-01]}
+          - {text: "I can analyse a scientific argument or source and identify the strengths and the gaps in its evidence.", covers: [ws7-01]}
+        application:
+          - {text: "I can construct a logical argument in which every claim is backed by evidence and linked to the scientific idea.", covers: [ws7-01]}
+          - {text: "I can use peer feedback to improve my work, and give feedback to others using the criteria.", covers: [ws7-01]}
+          - {text: "I can communicate succinctly and logically, with annotated diagrams and graphs that carry the key evidence.", covers: [ws7-03]}
+          - {text: "I can adjust my language, level of detail and media for different audiences, such as a peer, a younger student or a community member.", covers: [ws7-04]}
+      mastery:
+        knowledge:
+          - {text: "I can evaluate the strength of arguments, including evidence from peer-reviewed and other sources, and judge which is more convincing.", covers: [ws7-01]}
+          - {text: "I can evaluate how well different media and the needs of an audience match my message.", covers: [ws7-02, ws7-04]}
+          - {text: "I can propose improvements to a piece of scientific communication, including my own, after peer feedback.", covers: [ws7-01]}
+        application:
+          - {text: "I can communicate complex ideas succinctly, logically and consistently across written, visual and oral forms.", covers: [ws7-03]}
+          - {text: "I can construct and defend an argument against a counter-claim, using evidence and responding to peer review.", covers: [ws7-01]}
+          - {text: "I can design a communication, such as a poster, video or article, that suits a specific audience and purpose and uses media to make the evidence clear.", covers: [ws7-02, ws7-04]}
+      extending:
+        knowledge:
+          - {text: "I can explain how journal peer review, reproducibility and citation help science to correct itself.", covers: []}
+          - {text: "I can relate the structure of a scientific paper, abstract, methods, results and discussion, to how an argument is built.", covers: []}
+          - {text: "I can critique how a scientific claim is reported, for example in the news, against the original evidence.", covers: []}
+        application:
+          - {text: "I can write a short scientific paper in the style of a journal, with a concise abstract, a reproducible method and referenced discussion.", covers: []}
+          - {text: "I can present and defend my work to an expert audience and respond to questions with evidence.", covers: []}
+          - {text: "I can write a peer review of a report that gives specific, evidence-based and constructive feedback.", covers: []}

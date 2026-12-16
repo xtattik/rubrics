@@ -1,0 +1,59 @@
+# Acid–base reactions (CH-12-02): Brønsted–Lowry theory and pH. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: bronsted-lowry-and-ph
+practicals: "Conduct a practical investigation to compare the pH of a strong acid and a strong base in a variety of concentrations."
+skills: [conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information, problem-solving]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state that a Brønsted–Lowry acid donates a proton and a base accepts a proton.", covers: [bl-01]}
+      - {text: "I can recall that pH is a measure of the hydrogen ion concentration.", covers: [bl-04]}
+      - {text: "I can recognise that a lower pH means a higher hydrogen ion concentration.", covers: [bl-04]}
+    application:
+      - {text: "I can follow given steps to measure the pH of acid and base solutions safely.", covers: [bl-03]}
+      - {text: "I can use a calculator to find pH from [H⁺] with help.", covers: [bl-05]}
+      - {text: "I can record pH values for different concentrations in a table.", covers: [bl-03]}
+  developing:
+    knowledge:
+      - {text: "I can identify the conjugate acid–base pairs in a simple Brønsted–Lowry reaction.", covers: [bl-01]}
+      - {text: "I can describe monoprotic, diprotic and triprotic acids by the number of protons each can donate.", covers: [bl-02]}
+      - {text: "I can describe the relationship between K_w, [H⁺] and [OH⁻] in a solution.", covers: [bl-07]}
+    application:
+      - {text: "I can calculate pH from [H⁺] and [H⁺] from pH.", covers: [bl-05]}
+      - {text: "I can calculate a diluted concentration using C₁V₁ = C₂V₂.", covers: [bl-06]}
+      - {text: "I can carry out an investigation comparing the pH of a strong acid and a strong base at several concentrations, identifying a risk.", covers: [bl-03]}
+  competent:
+    knowledge:
+      - {text: "I can use Brønsted–Lowry theory to recognise conjugate acid–base pairs and amphiprotic substances.", covers: [bl-01]}
+      - {text: "I can use Brønsted–Lowry theory and balanced equations to explain the difference between monoprotic, diprotic and triprotic acids.", covers: [bl-02]}
+      - {text: "I can explain the logarithmic relationship between pH and [H⁺], including that a tenfold dilution changes pH by 1.", covers: [bl-04]}
+    application:
+      - {text: "I can calculate pH, pOH, [H⁺] and [OH⁻] of solutions, using K_w where needed.", covers: [bl-05, bl-07]}
+      - {text: "I can solve dilution problems using C₁V₁ = C₂V₂ and pH = −log₁₀[H₃O⁺].", covers: [bl-06]}
+      - {text: "I can conduct an investigation comparing the pH of a strong acid and a strong base at different concentrations, and graph the results.", covers: [bl-03]}
+  proficient:
+    knowledge:
+      - {text: "I can analyse the relationship between pH and [H⁺], and predict the pH after an unfamiliar change in concentration.", covers: [bl-04]}
+      - {text: "I can justify why an amphiprotic substance acts as an acid in one reaction and a base in another, using equations.", covers: [bl-01]}
+      - {text: "I can link the change in K_w with temperature to why neutral water is not always pH 7.", covers: [bl-07]}
+    application:
+      - {text: "I can calculate the pH of the solution formed when an acid and a base are mixed, identifying the reactant in excess.", covers: [bl-08]}
+      - {text: "I can analyse my pH and concentration data, graph pH against log concentration and compare the gradient with theory.", covers: [bl-03, bl-04]}
+      - {text: "I can solve multi-step pH problems that combine dilution and mixing.", covers: [bl-06, bl-08]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the pH scale as a model, explaining its limits for very concentrated solutions.", covers: [bl-04]}
+      - {text: "I can distinguish between the concentration and the strength of an acid and explain why both affect pH.", covers: [bl-04]}
+      - {text: "I can propose the volume of a base needed to bring a solution to a required pH, and justify the method.", covers: [bl-08]}
+    application:
+      - {text: "I can solve a complex, multi-step pH problem, such as mixing a diprotic acid with a base, by planning the solution path.", covers: [bl-02, bl-08]}
+      - {text: "I can evaluate the reliability of my pH measurements, separating random and systematic error, and refine the method.", covers: [bl-03]}
+      - {text: "I can communicate pH calculations succinctly, with correct significant figures for logarithms.", covers: [bl-05]}
+  extending:
+    knowledge:
+      - {text: "I can explain why the pH of a very dilute strong acid must include the water's own ionisation.", covers: []}
+      - {text: "I can explain activity and why measured pH differs from the calculated value in concentrated solutions.", covers: []}
+      - {text: "I can derive the relationship pH + pOH = pK_w from K_w.", covers: []}
+    application:
+      - {text: "I can quantify the pH of a very dilute acid by solving for both sources of H⁺.", covers: []}
+      - {text: "I can model pH against volume for mixing acids and bases in a spreadsheet.", covers: []}
+      - {text: "I can quantify the uncertainty in a pH value from the uncertainty in a concentration.", covers: []}

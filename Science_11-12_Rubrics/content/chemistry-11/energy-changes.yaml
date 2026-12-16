@@ -1,0 +1,59 @@
+# Chemical reactions (CH-11-03): Energy changes. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: energy-changes
+practicals: "Practical investigations to measure the energy changes in endothermic and exothermic reactions and the temperature changes of substances with different heat capacities; calorimetry to calculate ΔH; a secondary-source investigation of catalysts in an industrial process."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state that exothermic reactions release heat and endothermic reactions absorb heat.", covers: [en-01]}
+      - {text: "I can recognise an energy profile diagram and label the reactants and products.", covers: [en-04]}
+      - {text: "I can recall that a catalyst speeds up a reaction.", covers: [en-09]}
+    application:
+      - {text: "I can follow given steps to measure the temperature change of a reaction safely.", covers: [en-02]}
+      - {text: "I can record starting and final temperatures in a table.", covers: [en-02]}
+      - {text: "I can use q = mcΔT to find heat energy, with help.", covers: [en-06]}
+  developing:
+    knowledge:
+      - {text: "I can describe the energy changes of endothermic and exothermic reactions, including the temperature change of the surroundings.", covers: [en-01]}
+      - {text: "I can describe how breaking bonds absorbs energy and forming bonds releases energy.", covers: [en-03]}
+      - {text: "I can describe specific heat capacity as the energy needed to raise 1 g of a substance by 1 °C.", covers: [en-05]}
+    application:
+      - {text: "I can calculate heat energy, mass, specific heat capacity or temperature change using q = mcΔT, with units.", covers: [en-06]}
+      - {text: "I can carry out an experiment to measure energy changes in endothermic and exothermic reactions, identifying a risk.", covers: [en-02]}
+      - {text: "I can sketch energy profile diagrams for an exothermic and an endothermic reaction, showing the activation energy.", covers: [en-04]}
+  competent:
+    knowledge:
+      - {text: "I can relate heat energy changes to total bond energy changes and to the law of conservation of energy.", covers: [en-03]}
+      - {text: "I can interpret energy profile diagrams in terms of chemical potential energy and bond breaking and formation.", covers: [en-04]}
+      - {text: "I can explain how a catalyst provides an alternative pathway with lower activation energy, using an energy profile diagram.", covers: [en-09]}
+    application:
+      - {text: "I can solve problems on enthalpy change using ΔH = −q/n, showing formula, substitution, units and sign.", covers: [en-07]}
+      - {text: "I can conduct a calorimetry experiment to calculate ΔH for endothermic and exothermic reactions.", covers: [en-08]}
+      - {text: "I can conduct an experiment to measure and compare temperature changes in substances with different heat capacities.", covers: [en-05]}
+  proficient:
+    knowledge:
+      - {text: "I can justify the sign of ΔH for a reaction using bond energies and the temperature change.", covers: [en-03, en-07]}
+      - {text: "I can analyse the effect of catalysts on activation energy in endothermic and exothermic reactions, and justify why ΔH stays the same.", covers: [en-09]}
+      - {text: "I can predict which substance will show the larger temperature change for the same energy input, and justify it with heat capacity.", covers: [en-05]}
+    application:
+      - {text: "I can assess the accuracy of my calorimetry result by comparing it with secondary-source data, and discuss the reasons for the difference.", covers: [en-08]}
+      - {text: "I can rearrange q = mcΔT and ΔH = −q/n to solve multi-step problems, such as the mass of fuel needed to heat water.", covers: [en-06, en-07]}
+      - {text: "I can conduct a secondary-source investigation of the economic advantages of a catalyst in an industrial process.", covers: [en-10]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the economic and environmental advantages of using a catalyst in an industrial process, using evidence.", covers: [en-10]}
+      - {text: "I can evaluate the assumptions of simple calorimetry, such as no heat loss, and judge their effect on ΔH.", covers: [en-08]}
+      - {text: "I can distinguish between the energy change of a reaction and its activation energy, and explain why only one depends on the pathway.", covers: [en-04, en-09]}
+    application:
+      - {text: "I can solve a complex, multi-step problem that combines stoichiometry and enthalpy, such as the energy released by burning a given mass of fuel, by planning the solution path.", covers: [en-07]}
+      - {text: "I can evaluate the reliability of my calorimetry results, separating random and systematic error, and refine the method.", covers: [en-08]}
+      - {text: "I can communicate the energy story of a reaction succinctly, using an energy profile diagram and calculations.", covers: [en-04]}
+  extending:
+    knowledge:
+      - {text: "I can explain Hess's law and use enthalpy cycles to find enthalpy changes that are hard to measure.", covers: []}
+      - {text: "I can explain entropy and Gibbs free energy, and why some endothermic reactions are spontaneous.", covers: []}
+      - {text: "I can explain why average bond energies give only approximate values of ΔH.", covers: []}
+    application:
+      - {text: "I can construct an enthalpy cycle to quantify ΔH from enthalpies of formation or combustion.", covers: []}
+      - {text: "I can quantify the uncertainty in a calorimetry result and compare it with the difference from the accepted value.", covers: []}
+      - {text: "I can model the heat loss in a calorimetry experiment by extrapolating a temperature–time graph.", covers: []}

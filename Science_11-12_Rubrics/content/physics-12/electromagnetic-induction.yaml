@@ -1,0 +1,60 @@
+# Electromagnetism (PY-12-02): Electromagnetic induction. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: electromagnetic-induction
+practicals: "Conduct a scientific investigation to examine the factors affecting electromagnetic induction in a solenoid."
+skills: [questioning-and-predicting, planning-scientific-investigations, conducting-scientific-investigations, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state that moving a magnet into or out of a coil can produce a current.", covers: [ei-03]}
+      - {text: "I can recall that magnetic flux is measured in webers.", covers: [ei-01]}
+      - {text: "I can recognise that a changing magnetic field can make currents flow in a metal plate.", covers: [ei-07]}
+    application:
+      - {text: "I can follow given steps to push a magnet into a solenoid and record the meter reading.", covers: [ei-09]}
+      - {text: "I can draw field lines passing through a loop of wire.", covers: [ei-01]}
+      - {text: "I can use Φ = BA to find the flux through a loop at right angles to a field, with help.", covers: [ei-02]}
+  developing:
+    knowledge:
+      - {text: "I can describe magnetic flux as the measure of the total magnetic field passing through a given area.", covers: [ei-01]}
+      - {text: "I can describe how the emf depends on the number of turns and on how quickly the flux changes.", covers: [ei-04]}
+      - {text: "I can describe eddy currents as loops of current induced in a conductor by a changing magnetic flux.", covers: [ei-07]}
+    application:
+      - {text: "I can calculate magnetic flux using Φ = BA cos θ, identifying θ as the angle between the field and the normal to the loop.", covers: [ei-02]}
+      - {text: "I can calculate the size of an induced emf using |ε| = N|ΔΦ/Δt| in a one-step problem, with units.", covers: [ei-03, ei-06]}
+      - {text: "I can carry out a given induction investigation with a solenoid, identify a risk and record the emf for different numbers of turns or magnet speeds.", covers: [ei-09]}
+  competent:
+    knowledge:
+      - {text: "I can explain the relationship between the induced emf and the rate of change of magnetic flux, using Faraday's law.", covers: [ei-03]}
+      - {text: "I can explain how the direction of an induced current opposes the change that caused it, and why this follows from the conservation of energy.", covers: [ei-05]}
+      - {text: "I can account for the production of eddy currents in conductive materials and describe one of their effects.", covers: [ei-07]}
+      - {text: "I can explain the effects of electromagnetic induction in a straight conductor, a metal plate and a solenoid when the flux through them changes.", covers: [ei-08]}
+    application:
+      - {text: "I can analyse how flux depends on the field strength, the area and the angle using Φ = BA cos θ.", covers: [ei-02]}
+      - {text: "I can solve problems involving emf using |ε| = N|ΔΦ/Δt| and the conservation of energy, showing formula, substitution and units.", covers: [ei-06]}
+      - {text: "I can plan and conduct an investigation of the factors affecting induction in a solenoid, controlling variables and evaluating risks.", covers: [ei-09]}
+  proficient:
+    knowledge:
+      - {text: "I can analyse how the number of turns and the rate of change of flux affect the size of the emf, and predict the effect of changing both.", covers: [ei-04]}
+      - {text: "I can justify the direction of an induced current in an unfamiliar situation, such as a magnet falling through a coil, using the conservation of energy.", covers: [ei-05, ei-08]}
+      - {text: "I can link the force opposing a moving conductor to the energy converted into electrical energy and heat.", covers: [ei-05, ei-06]}
+    application:
+      - {text: "I can rearrange Faraday's law before substituting to solve multi-step problems, such as a loop rotated or pulled out of a field.", covers: [ei-02, ei-06]}
+      - {text: "I can analyse a graph of flux against time to find the size and sign of the emf at different times.", covers: [ei-03]}
+      - {text: "I can analyse my induction data, graph emf against the number of turns or the speed, and justify an improvement to my method.", covers: [ei-09]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate an explanation of induction, such as a metal plate slowing as it swings through a field, using flux change, eddy currents and energy.", covers: [ei-07, ei-08]}
+      - {text: "I can propose ways to reduce unwanted eddy currents in a device, or increase useful ones, and justify each.", covers: [ei-07]}
+      - {text: "I can argue, using Lenz's law, why a device in which the induced current helped the change would break the conservation of energy.", covers: [ei-05]}
+    application:
+      - {text: "I can solve a complex, multi-step problem that combines induction with motion or circuits, by planning the solution path and checking the answer against energy conservation.", covers: [ei-06]}
+      - {text: "I can evaluate the reliability of my induction results, separating random and systematic error, and refine the method.", covers: [ei-09]}
+      - {text: "I can predict the graph of emf against time for a magnet falling through a coil, and justify the shape and the sizes of the two peaks.", covers: [ei-03, ei-08]}
+  extending:
+    knowledge:
+      - {text: "I can derive ε = Blv for a rod moving in a magnetic field from the force on the charges in the rod.", covers: []}
+      - {text: "I can explain self-inductance and why a coil resists a change in its own current.", covers: []}
+      - {text: "I can show Faraday's law as ε = −N dΦ/dt and explain what the negative sign represents.", covers: []}
+    application:
+      - {text: "I can use calculus to find the emf from a rotating loop, ε = NBAω sin ωt.", covers: []}
+      - {text: "I can model the motion of a magnet falling through a conducting tube in a spreadsheet or program and compare it with data.", covers: []}
+      - {text: "I can quantify the uncertainty in an emf predicted from measured field, area and time.", covers: []}

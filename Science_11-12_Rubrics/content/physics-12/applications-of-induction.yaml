@@ -1,0 +1,61 @@
+# Electromagnetism (PY-12-02): Applications of electromagnetic induction. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: applications-of-induction
+practicals: "No practical is named in these content points. Transformer, generator and back emf demonstrations support this sheet."
+skills: [conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information, problem-solving]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name a step-up and a step-down transformer and give a use of each.", covers: [ai-01]}
+      - {text: "I can state that a motor changes electrical energy into kinetic energy and a generator changes kinetic energy into electrical energy.", covers: [ai-09]}
+      - {text: "I can recognise electromagnetic braking in an everyday example, such as a train or a roller coaster.", covers: [ai-08]}
+    application:
+      - {text: "I can label the primary coil, secondary coil and iron core on a diagram of a transformer.", covers: [ai-01]}
+      - {text: "I can use Vp/Vs = Np/Ns to find a missing voltage, with help.", covers: [ai-03]}
+      - {text: "I can label the coil, magnets, brushes and slip rings on a diagram of a simple AC generator.", covers: [ai-12]}
+  developing:
+    knowledge:
+      - {text: "I can describe how a step-up transformer has more turns on the secondary coil and a step-down transformer has fewer.", covers: [ai-01]}
+      - {text: "I can describe back emf as the emf induced in a spinning motor coil, which opposes the supply.", covers: [ai-10]}
+      - {text: "I can outline the structure and function of the parts of simple AC and DC generators, including rotor coils, stator magnets, brushes, slip rings and split-ring commutators.", covers: [ai-12]}
+      - {text: "I can outline the differences between a motor and a generator in terms of energy transformation.", covers: [ai-09]}
+    application:
+      - {text: "I can calculate a voltage or a number of turns using Vp/Vs = Np/Ns, with units.", covers: [ai-03]}
+      - {text: "I can calculate power using P = VI.", covers: [ai-04]}
+      - {text: "I can sketch the output of an AC generator and a DC generator over one rotation.", covers: [ai-13]}
+  competent:
+    knowledge:
+      - {text: "I can relate the structure of step-up and step-down transformers to their functions, and explain why the primary coil needs an AC input to induce an AC output.", covers: [ai-01, ai-02]}
+      - {text: "I can explain why real transformers give out less power than ideal ones, in terms of incomplete flux linkage, eddy currents and resistive heating.", covers: [ai-05]}
+      - {text: "I can explain the production of back emf in a simple DC motor and how it affects the current and the speed.", covers: [ai-10, ai-11]}
+      - {text: "I can explain how a force opposing motion is generated during electromagnetic braking.", covers: [ai-08]}
+    application:
+      - {text: "I can analyse the relationships between the voltages and turns of step-up and step-down transformers using Vp/Vs = Np/Ns.", covers: [ai-03]}
+      - {text: "I can solve problems on ideal transformers using P = VI, the conservation of energy and VpIp = VsIs, showing my working.", covers: [ai-04]}
+      - {text: "I can interpret graphs of output against time to explain the variations in current produced by AC and DC generators.", covers: [ai-13]}
+  proficient:
+    knowledge:
+      - {text: "I can explain how the components of an AC induction motor are designed to support its function and operation.", covers: [ai-06]}
+      - {text: "I can explain how a torque is produced on the rotor of a brushless DC motor, and compare it with a brushed motor.", covers: [ai-07]}
+      - {text: "I can predict how the current in a DC motor changes when it starts, speeds up or has a heavy load, and justify it with back emf.", covers: [ai-11]}
+    application:
+      - {text: "I can rearrange the transformer equations to solve multi-step problems, such as the current in power lines after a step-up transformer.", covers: [ai-04]}
+      - {text: "I can analyse why electricity is transmitted at high voltage, calculating the power lost in the lines using P = I²R.", covers: [ai-04, ai-05]}
+      - {text: "I can analyse data from a real transformer to find its efficiency and justify which loss is the main cause.", covers: [ai-05]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the design of a transformer, motor or generator, judging how each part reduces energy losses.", covers: [ai-05, ai-06]}
+      - {text: "I can propose and justify the choice of an AC induction motor, a brushless DC motor or a brushed DC motor for a given use.", covers: [ai-06, ai-07]}
+      - {text: "I can evaluate electromagnetic braking against friction braking for a given use, using energy and force.", covers: [ai-08]}
+    application:
+      - {text: "I can solve a complex, multi-step problem, such as a power station, transmission line and step-down transformer system, by planning the solution path.", covers: [ai-04]}
+      - {text: "I can model the effect of back emf on a motor's current from start-up to full speed, and explain the shape of my graph.", covers: [ai-11]}
+      - {text: "I can design a way to test how efficient a transformer is, and judge the reliability of the results.", covers: [ai-05]}
+  extending:
+    knowledge:
+      - {text: "I can explain the rotating magnetic field produced by three-phase AC and how it drives an induction motor.", covers: []}
+      - {text: "I can explain why the current in a motor's coils is I = (V − ε_back)/R and what this means for a motor that stalls.", covers: []}
+      - {text: "I can explain why an AC induction motor's rotor must turn slightly slower than its rotating field (slip).", covers: []}
+    application:
+      - {text: "I can derive the emf of a rotating generator coil, ε = NBAω sin ωt, and find its peak and RMS values.", covers: []}
+      - {text: "I can model the power losses in a transmission network in a spreadsheet for different voltages, and justify the best choice.", covers: []}
+      - {text: "I can quantify the efficiency of a real transformer, with uncertainties, from measured voltages and currents.", covers: []}

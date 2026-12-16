@@ -1,0 +1,62 @@
+# Matter, energy and the cosmos (PY-12-04): Nuclear energy. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: nuclear-energy
+practicals: "No practical is named in these content points. Secondary sources on the discovery of fission, reactor design and PET scans, and data on binding energy, support this sheet."
+skills: [processing-data-and-information, analysing-data-and-information, problem-solving, communicating]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state that fission is a large nucleus splitting and fusion is small nuclei joining.", covers: [ne-04, ne-07]}
+      - {text: "I can recall E = mc² and identify it as Einstein's mass–energy equivalence from the special theory of relativity.", covers: [ne-01]}
+      - {text: "I can name a positron as the antiparticle of the electron.", covers: [ne-17]}
+    application:
+      - {text: "I can label the fuel, control rods, moderator and coolant on a diagram of a fission reactor.", covers: [ne-06]}
+      - {text: "I can use E = mc² to find the energy equivalent of a mass, with help.", covers: [ne-21]}
+      - {text: "I can read the binding energy per nucleon of an element from a graph.", covers: [ne-15]}
+  developing:
+    knowledge:
+      - {text: "I can describe the processes of nuclear fission and nuclear fusion.", covers: [ne-04, ne-07]}
+      - {text: "I can describe the properties of a positron, including its mass and charge.", covers: [ne-17]}
+      - {text: "I can describe mass defect as the difference between the mass of the separate nucleons and the mass of the nucleus.", covers: [ne-12, ne-13]}
+      - {text: "I can outline the contribution of selected scientists, such as Lise Meitner and Otto Hahn, to the discovery of nuclear fission.", covers: [ne-08]}
+    application:
+      - {text: "I can calculate the energy equivalent of a mass defect using E = mc², converting to MeV where needed.", covers: [ne-13, ne-21]}
+      - {text: "I can complete nuclear equations for the fission of a large nucleus and the fusion of small nuclei, balancing mass and atomic numbers.", covers: [ne-09]}
+      - {text: "I can calculate a mass defect using Δm = m_i − m_f.", covers: [ne-13]}
+  competent:
+    knowledge:
+      - {text: "I can account for the laws of conservation of mass and of energy being replaced by the law of conservation of mass–energy.", covers: [ne-02]}
+      - {text: "I can explain the relationship between the mass defect and the energy released in a nuclear reaction using E = mc².", covers: [ne-03]}
+      - {text: "I can compare controlled and uncontrolled chain reactions, and explain the structure and function of the fuel, control rods, moderator and coolant in a reactor.", covers: [ne-05, ne-06]}
+      - {text: "I can explain nuclear binding energy and why fusion needs high temperatures and pressures.", covers: [ne-10, ne-12]}
+    application:
+      - {text: "I can use nuclear equations to describe the fusion of small nuclei and the fission of large nuclei.", covers: [ne-09]}
+      - {text: "I can solve problems on mass defect and binding energy using Δm = m_i − m_f, Δm = m_nucleons − m_nucleus and E = mc², showing my working.", covers: [ne-13]}
+      - {text: "I can compare the energy released by nuclear reactions with fossil fuels and conventional explosives, per kilogram of fuel.", covers: [ne-11]}
+  proficient:
+    knowledge:
+      - {text: "I can analyse a graph of binding energy per nucleon against atomic number and apply it to explain the iron limit.", covers: [ne-15]}
+      - {text: "I can explain the net release of energy in fission and fusion reactions, using the binding energy per nucleon of the reactants and products.", covers: [ne-16]}
+      - {text: "I can compare the proton-neutron ratio and binding energy as ways of judging nuclear stability, and distinguish what each tells me.", covers: [ne-14]}
+      - {text: "I can discuss positron–electron annihilation and explain how conservation of mass–energy applies to it.", covers: [ne-18, ne-19]}
+    application:
+      - {text: "I can solve problems using mass defect and E = mc² for nuclear decay, fission, fusion and positron–electron annihilation, including the energy of each photon.", covers: [ne-21]}
+      - {text: "I can rearrange before substituting to solve multi-step problems, such as the mass of fuel used by a reactor of a given power in a year.", covers: [ne-13, ne-21]}
+      - {text: "I can explain how a PET scan uses positron–electron annihilation, and justify why the two photons travel in opposite directions.", covers: [ne-20]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the design of a fission reactor, judging how each component keeps the chain reaction controlled and safe.", covers: [ne-05, ne-06]}
+      - {text: "I can evaluate the challenges of fusion as an energy source using the conditions it needs, and propose what would make it practical.", covers: [ne-10, ne-11]}
+      - {text: "I can argue, using binding energy per nucleon, why both fission of heavy nuclei and fusion of light nuclei release energy.", covers: [ne-15, ne-16]}
+    application:
+      - {text: "I can solve a complex, multi-step problem, such as the energy released in a fission reaction and the number of reactions per second in a power station, by planning the solution path.", covers: [ne-21]}
+      - {text: "I can analyse data on nuclear masses to predict which reactions release energy, and justify each prediction.", covers: [ne-13, ne-16]}
+      - {text: "I can communicate a comparison of nuclear and fossil fuel energy sources succinctly, using calculations as evidence.", covers: [ne-11]}
+  extending:
+    knowledge:
+      - {text: "I can explain the semi-empirical mass formula and how its terms account for the shape of the binding energy curve.", covers: []}
+      - {text: "I can explain how quantum tunnelling lets fusion happen in the Sun at lower temperatures than classical physics predicts.", covers: []}
+      - {text: "I can explain neutron moderation using elastic collisions and conservation of momentum.", covers: []}
+    application:
+      - {text: "I can model a chain reaction in a spreadsheet or program with different multiplication factors.", covers: []}
+      - {text: "I can quantify the energy and momentum of annihilation photons when the electron and positron are moving.", covers: []}
+      - {text: "I can estimate the Coulomb barrier for fusing two nuclei and the temperature it suggests.", covers: []}

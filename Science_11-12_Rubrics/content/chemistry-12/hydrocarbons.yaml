@@ -1,0 +1,60 @@
+# Organic chemistry (CH-12-03): Hydrocarbons. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: hydrocarbons
+practicals: "Conduct a laboratory experiment to compare the chemical properties of alkanes and alkenes; secondary-source investigations of boiling point and chain length, and of the uses of methane and ethene."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name alkanes, alkenes and alkynes as families of hydrocarbons.", covers: [hc-04]}
+      - {text: "I can recognise single, double and triple carbon–carbon bonds in structures.", covers: [hc-04]}
+      - {text: "I can recall that hydrocarbons are flammable and some are toxic.", covers: [hc-06]}
+    application:
+      - {text: "I can draw the expanded structural formula of a simple alkane such as methane or ethane.", covers: [hc-01]}
+      - {text: "I can follow given steps to test an alkane and an alkene with bromine water safely, and record the result.", covers: [hc-07]}
+      - {text: "I can read boiling points of hydrocarbons from a data table.", covers: [hc-09]}
+  developing:
+    knowledge:
+      - {text: "I can describe a homologous series and why alkanes, alkenes and alkynes form different series.", covers: [hc-04]}
+      - {text: "I can describe chain, position and geometric isomers with an example of each.", covers: [hc-03, hc-05]}
+      - {text: "I can describe the health and safety risks of handling and disposing of gaseous and liquid hydrocarbons.", covers: [hc-06]}
+    application:
+      - {text: "I can draw hydrocarbons as molecular, condensed structural, expanded structural and skeletal formulas.", covers: [hc-01]}
+      - {text: "I can name straight chain and branched chain hydrocarbons C1–C8, and haloalkanes, using IUPAC rules.", covers: [hc-02, hc-10]}
+      - {text: "I can carry out an experiment comparing alkanes and alkenes, identify a risk and record my observations.", covers: [hc-07]}
+  competent:
+    knowledge:
+      - {text: "I can explain why alkanes, alkenes and alkynes belong to different homologous series.", covers: [hc-04]}
+      - {text: "I can relate intermolecular forces to the shapes, bonding and polarity of hydrocarbon molecules.", covers: [hc-08]}
+      - {text: "I can explain the reactivity differences between alkanes and alkenes in addition and substitution reactions.", covers: [hc-13]}
+    application:
+      - {text: "I can construct and model chain isomers of alkanes, and position and geometric isomers of alkenes and alkynes C1–C8, and compare their shapes.", covers: [hc-03, hc-05]}
+      - {text: "I can construct equations and models for the addition reactions of alkenes with hydrogen, halogens, HX and water, and the substitution of alkanes with halogens.", covers: [hc-11, hc-12]}
+      - {text: "I can conduct an experiment to compare the chemical properties of alkanes and alkenes, evaluating risks.", covers: [hc-07]}
+      - {text: "I can solve reaction problems involving hydrocarbons to determine the quantities of reactants and products.", covers: [hc-15]}
+  proficient:
+    knowledge:
+      - {text: "I can analyse the relationship between boiling point and chain length of straight chain hydrocarbons C1–C8, using dispersion forces.", covers: [hc-09]}
+      - {text: "I can justify the uses of methane and ethene from their physical and chemical properties.", covers: [hc-14]}
+      - {text: "I can predict the products of addition to an unsymmetrical alkene and justify why there are two possible products.", covers: [hc-11]}
+    application:
+      - {text: "I can assess the risks of handling and disposing of hydrocarbons in a given task and justify the control measures.", covers: [hc-06]}
+      - {text: "I can analyse boiling point data from secondary sources, plot it against chain length and explain the trend and any branching effects.", covers: [hc-09]}
+      - {text: "I can solve multi-step hydrocarbon problems, such as combustion with a limiting reagent.", covers: [hc-15]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the uses of methane and ethene, weighing their benefits against their environmental impacts.", covers: [hc-14]}
+      - {text: "I can distinguish between structural isomers and geometric isomers and explain why only some alkenes have cis and trans forms.", covers: [hc-05]}
+      - {text: "I can propose a synthesis of a given haloalkane from an alkane or alkene, and justify the better route.", covers: [hc-11, hc-12]}
+    application:
+      - {text: "I can solve a complex problem, such as identifying an unknown hydrocarbon from reaction and mass data, by planning the solution path.", covers: [hc-15]}
+      - {text: "I can evaluate the reliability of my alkane and alkene test results, and refine the method.", covers: [hc-07]}
+      - {text: "I can communicate structures and reactions succinctly, using correct IUPAC names and structures.", covers: [hc-02]}
+  extending:
+    knowledge:
+      - {text: "I can explain the mechanism of electrophilic addition to an alkene using curly arrows.", covers: []}
+      - {text: "I can explain the free-radical mechanism for the substitution of an alkane by a halogen.", covers: []}
+      - {text: "I can explain Markovnikov's rule using the stability of carbocations.", covers: []}
+    application:
+      - {text: "I can use molecular modelling software to compare the energies of isomers.", covers: []}
+      - {text: "I can design an extended investigation comparing the reactivity of several alkenes.", covers: []}
+      - {text: "I can model the boiling points of alkanes against chain length and test a fitted equation.", covers: []}

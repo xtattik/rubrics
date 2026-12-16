@@ -1,0 +1,62 @@
+# Matter, energy and the cosmos (PY-12-04): Radioactivity. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: radioactivity
+practicals: "Conduct a practical investigation to model the process of the radioactive decay of an isotope and analyse its half-life."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name alpha, beta and gamma radiation.", covers: [ra-04]}
+      - {text: "I can state that the mass number is the number of protons plus neutrons in a nucleus.", covers: [ra-01]}
+      - {text: "I can recall that half-life is the time for half of the nuclei in a sample to decay.", covers: [ra-09]}
+    application:
+      - {text: "I can follow given steps to model radioactive decay, such as with dice or coins, and record the number left after each throw.", covers: [ra-13]}
+      - {text: "I can read the half-life from a decay graph.", covers: [ra-10]}
+      - {text: "I can find a use of a radioisotope in medicine from a reliable source.", covers: [ra-15]}
+  developing:
+    knowledge:
+      - {text: "I can describe the processes of alpha, beta and gamma decay.", covers: [ra-04]}
+      - {text: "I can describe the range and effect of the strong nuclear force on nucleons.", covers: [ra-02]}
+      - {text: "I can describe the concept of half-life as it relates to a radioisotope.", covers: [ra-09]}
+      - {text: "I can outline the contribution of selected scientists, such as Marie Curie, to radio-medicine.", covers: [ra-14]}
+    application:
+      - {text: "I can calculate, from the mass number and atomic number of an isotope, its numbers of protons, neutrons and electrons.", covers: [ra-01]}
+      - {text: "I can complete simple nuclear decay equations for alpha and beta decay, balancing the mass and atomic numbers.", covers: [ra-06]}
+      - {text: "I can plot a decay graph from my model data and record the half-life.", covers: [ra-10, ra-13]}
+  competent:
+    knowledge:
+      - {text: "I can explain how the balance between the strong nuclear force and electrostatic repulsion affects the stability of a nucleus.", covers: [ra-03]}
+      - {text: "I can compare the composition, charge, mass, ionising ability and penetration of alpha, beta and gamma radiation.", covers: [ra-05]}
+      - {text: "I can describe the role of the weak force in beta-minus decay and beta-plus transformation.", covers: [ra-08]}
+      - {text: "I can explain how the properties of a radioisotope, such as its half-life and radiation type, make it suitable for a medical scan or an industrial use.", covers: [ra-15]}
+    application:
+      - {text: "I can use nuclear decay equations to describe reactions, including radioactive decay and transmutation.", covers: [ra-06]}
+      - {text: "I can apply the conservation of mass, energy and charge to nuclear reactions, transmutation and radioactive decay.", covers: [ra-07]}
+      - {text: "I can solve problems on radioactive decay using λ = ln 2 / T½, showing formula, substitution and units.", covers: [ra-11, ra-12]}
+      - {text: "I can conduct a practical investigation to model radioactive decay and determine the half-life from my graph.", covers: [ra-13]}
+  proficient:
+    knowledge:
+      - {text: "I can relate the decay constant to the half-life, and justify why a larger decay constant means a shorter half-life.", covers: [ra-11]}
+      - {text: "I can predict the type of decay an unstable nucleus will undergo from its neutron-to-proton ratio, and justify the prediction.", covers: [ra-03, ra-04]}
+      - {text: "I can justify the choice of a radioisotope for a given medical or industrial use, linking its half-life and radiation type to safety and function.", covers: [ra-15]}
+    application:
+      - {text: "I can interpret graphs of radioactive decay to determine the changing amounts of radioisotopes over time, including after several half-lives.", covers: [ra-10]}
+      - {text: "I can solve multi-step decay problems, such as finding the time for an activity to fall to a given fraction, using N = N₀e^(−λt).", covers: [ra-12]}
+      - {text: "I can analyse my decay model results, compare the half-life with the theoretical value and justify an improvement to the model.", covers: [ra-13]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how well a dice or coin model represents radioactive decay, and judge where it differs from a real isotope.", covers: [ra-13]}
+      - {text: "I can propose a radioisotope for a new medical or industrial task and justify it against alternatives.", covers: [ra-15]}
+      - {text: "I can evaluate the contributions of different scientists to radio-medicine and how each built on earlier evidence.", covers: [ra-14]}
+    application:
+      - {text: "I can solve a complex, multi-step problem, such as a decay series or dating a sample, by planning the solution path.", covers: [ra-06, ra-12]}
+      - {text: "I can evaluate the reliability of my half-life results, separating random and systematic error, and refine the method.", covers: [ra-13]}
+      - {text: "I can analyse a graph of ln N against time to find the decay constant from the gradient and justify the method.", covers: [ra-10, ra-11]}
+  extending:
+    knowledge:
+      - {text: "I can derive N = N₀e^(−λt) from the rate of decay, dN/dt = −λN.", covers: []}
+      - {text: "I can explain beta decay at the quark level, using Feynman diagrams with W bosons.", covers: []}
+      - {text: "I can explain why the random decay of single nuclei gives a predictable half-life for a large sample.", covers: []}
+    application:
+      - {text: "I can model radioactive decay with random numbers in a spreadsheet or program and compare it with the exponential law.", covers: []}
+      - {text: "I can quantify the uncertainty in a half-life measured from counts, using the Poisson spread of the count.", covers: []}
+      - {text: "I can model a parent–daughter decay chain and find when the daughter's amount is greatest.", covers: []}

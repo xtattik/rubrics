@@ -1,0 +1,60 @@
+# Acid–base reactions (CH-12-02): Acid strength and buffers. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: acid-strength-and-buffers
+practicals: "Compare the pH of a variety of acids and bases of the same concentration; determine the Ka of a weak acid; prepare a buffer and demonstrate its properties; a secondary-source investigation of the role of buffers in a natural system."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise hydrochloric acid as a strong acid and ethanoic acid as a weak acid.", covers: [sb-02]}
+      - {text: "I can state that a buffer resists changes in pH.", covers: [sb-08]}
+      - {text: "I can recall that K_a is the acid dissociation constant.", covers: [sb-05]}
+    application:
+      - {text: "I can follow given steps to measure the pH of several acids and bases of the same concentration safely.", covers: [sb-01]}
+      - {text: "I can record the pH change when acid is added to water and to a buffer.", covers: [sb-09]}
+      - {text: "I can find a natural system that uses a buffer, such as blood, in a reliable source.", covers: [sb-10]}
+  developing:
+    knowledge:
+      - {text: "I can describe a strong acid as fully ionised in water and a weak acid as partly ionised.", covers: [sb-02]}
+      - {text: "I can describe a buffer as a mixture of a weak acid and its conjugate base, or a weak base and its conjugate acid.", covers: [sb-08]}
+      - {text: "I can describe the role of a buffer in a natural system, such as carbonic acid and hydrogen carbonate in blood.", covers: [sb-10]}
+    application:
+      - {text: "I can write ionic equations for the ionisation of acids and bases in water.", covers: [sb-03]}
+      - {text: "I can calculate pK_a from K_a and K_a from pK_a.", covers: [sb-05]}
+      - {text: "I can carry out an investigation comparing the pH of acids and bases of the same concentration, identifying a risk.", covers: [sb-01]}
+  competent:
+    knowledge:
+      - {text: "I can use models and equilibrium principles to explain the difference between strong and weak acids, including polyprotic acids.", covers: [sb-02]}
+      - {text: "I can use ionic equations to explain ionisation and dissociation in water, conjugate acid–base pairs and the amphiprotic nature of some salts.", covers: [sb-03]}
+      - {text: "I can discuss how buffers work in equilibrium systems, using Le Chatelier's principle.", covers: [sb-08]}
+    application:
+      - {text: "I can use balanced equations to predict whether the salt from a neutralisation reaction is acidic, basic or neutral.", covers: [sb-04]}
+      - {text: "I can calculate and apply K_a, K_b, pK_a and pK_b to compare the strengths of acids and bases.", covers: [sb-05]}
+      - {text: "I can conduct an experiment to determine the K_a of a weak acid, evaluating risks.", covers: [sb-06]}
+      - {text: "I can conduct an investigation to prepare a buffer and demonstrate its properties.", covers: [sb-09]}
+  proficient:
+    knowledge:
+      - {text: "I can justify the acidic or basic nature of an unfamiliar salt by linking its ions to their conjugate acids and bases.", covers: [sb-04]}
+      - {text: "I can analyse the role of a buffer in a natural system, linking each equilibrium shift to the change it opposes.", covers: [sb-08, sb-10]}
+      - {text: "I can explain why the pH of a weak acid is higher than that of a strong acid at the same concentration, using K_a.", covers: [sb-01, sb-02]}
+    application:
+      - {text: "I can solve problems that relate K_a, K_b and K_w.", covers: [sb-07]}
+      - {text: "I can analyse my K_a data and compare my value with a reference value.", covers: [sb-06]}
+      - {text: "I can analyse my buffer results to compare the pH changes with and without the buffer.", covers: [sb-09]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how well a buffer works when large amounts of acid or base are added, and explain its capacity.", covers: [sb-08]}
+      - {text: "I can propose a buffer for a required pH, choosing a weak acid with a suitable pK_a, and justify it.", covers: [sb-05, sb-08]}
+      - {text: "I can distinguish between the strength and the concentration of acids and bases using K_a and pH.", covers: [sb-02, sb-05]}
+    application:
+      - {text: "I can solve a complex, multi-step problem, such as the pH of a weak acid solution from its K_a, by planning the solution path.", covers: [sb-05, sb-07]}
+      - {text: "I can evaluate the reliability of my K_a result, separating random and systematic error, and refine the method.", covers: [sb-06]}
+      - {text: "I can communicate the role of buffers in a natural system succinctly, with equations and evidence.", covers: [sb-10]}
+  extending:
+    knowledge:
+      - {text: "I can derive the Henderson–Hasselbalch equation from the K_a expression.", covers: []}
+      - {text: "I can explain the successive K_a values of a polyprotic acid and which one sets the pH.", covers: []}
+      - {text: "I can explain why ocean acidification depends on the carbonate buffer system.", covers: []}
+    application:
+      - {text: "I can use the Henderson–Hasselbalch equation to design a buffer of a given pH.", covers: []}
+      - {text: "I can quantify the buffer capacity of my buffer from titration data.", covers: []}
+      - {text: "I can model the pH of a buffer as acid is added in a spreadsheet.", covers: []}

@@ -1,0 +1,63 @@
+# Fundamentals of mechanics (PY-11-01): Motion relationships. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: motion-relationships
+practicals: "Conduct a laboratory experiment to compare 2 methods of graphically determining a value for acceleration due to gravity and assess the accuracy and reliability of the results."
+skills: [conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the three motion graphs: displacement–time, velocity–time and acceleration–time.", covers: [mr-01]}
+      - {text: "I can state that uniform acceleration means the velocity changes by the same amount every second.", covers: [mr-04]}
+      - {text: "I can recall that, when air resistance is small, objects fall with the same acceleration due to gravity, about 9.8 m s⁻² downwards.", covers: [mr-05]}
+    application:
+      - {text: "I can read a displacement or velocity value from a motion graph.", covers: [mr-02]}
+      - {text: "I can complete a graph by marking points from a table of time and displacement, with help.", covers: [mr-01]}
+      - {text: "I can follow the steps to time an object falling or rolling a measured distance.", covers: [mr-05]}
+  developing:
+    knowledge:
+      - {text: "I can describe how a displacement–time graph looks for an object at rest, moving at constant velocity and accelerating.", covers: [mr-02]}
+      - {text: "I can name the symbols s, u, v, a and t and identify which equation of motion contains the quantities I am given and the one I want.", covers: [mr-04]}
+      - {text: "I can describe relative velocity as the velocity of one object as seen from another.", covers: [mr-06]}
+    application:
+      - {text: "I can plot a displacement, velocity or acceleration graph from data, with labelled axes and units.", covers: [mr-01]}
+      - {text: "I can calculate the gradient of a straight line on a motion graph.", covers: [mr-02]}
+      - {text: "I can substitute into v = u + at to find a final velocity or a time.", covers: [mr-04]}
+      - {text: "I can carry out a given experiment to find the acceleration due to gravity and record my results in a table.", covers: [mr-05]}
+  competent:
+    knowledge:
+      - {text: "I can explain how velocity is the gradient of a displacement–time graph, acceleration is the gradient of a velocity–time graph, and displacement is the area under a velocity–time graph.", covers: [mr-02, mr-03]}
+      - {text: "I can explain how each graph changes between constant velocity, constant acceleration and changing acceleration, and why a tangent gives an instantaneous value.", covers: [mr-02]}
+      - {text: "I can explain what uniformly accelerated motion means, and when the equations of motion apply.", covers: [mr-04]}
+      - {text: "I can explain why relative velocity is found by vector subtraction, v_AB = v_A − v_B.", covers: [mr-06]}
+    application:
+      - {text: "I can use data to construct displacement–time, velocity–time and acceleration–time graphs, with suitable scales and a best-fit line.", covers: [mr-01]}
+      - {text: "I can analyse motion graphs to describe displacement, velocity and acceleration, and to find the relationships between s, u, v, a and t.", covers: [mr-02, mr-03]}
+      - {text: "I can solve one-dimensional problems using s = ut + ½at², v = u + at and v² = u² + 2as, showing formula, substitution, units and direction.", covers: [mr-04]}
+      - {text: "I can conduct an experiment to compare two graphical methods of finding the acceleration due to gravity, and compare each result with the accepted value.", covers: [mr-05]}
+  proficient:
+    knowledge:
+      - {text: "I can link a motion graph, a motion diagram and an equation as three descriptions of the same motion, and predict how the others change when one does.", covers: [mr-03]}
+      - {text: "I can link the equations of motion to the velocity–time graph: the gradient gives v = u + at and the area gives s.", covers: [mr-03, mr-04]}
+      - {text: "I can explain how relative velocity depends on the reference frame, and use it to predict what each observer sees.", covers: [mr-06]}
+    application:
+      - {text: "I can rearrange an equation of motion before substituting, and choose the equation that links the quantities I know to the one I want.", covers: [mr-04]}
+      - {text: "I can determine acceleration or displacement from the gradient or the area of a graph, using a triangle on the best-fit line, and compare it with theory.", covers: [mr-02, mr-03]}
+      - {text: "I can assess the accuracy and reliability of my value of g, using percentage error and the spread of my repeated results.", covers: [mr-05]}
+      - {text: "I can solve two-dimensional relative velocity problems using v_AB = v_A − v_B, with a vector diagram and components.", covers: [mr-06]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the assumptions behind the equations of motion, such as constant acceleration and negligible air resistance, and say how a real motion differs.", covers: [mr-04]}
+      - {text: "I can evaluate two graphical methods of finding g and judge which is more accurate and which is more reliable.", covers: [mr-05]}
+      - {text: "I can explain relative motion in two dimensions, such as a boat in a river current, and propose which reference frame makes a problem simplest.", covers: [mr-06]}
+    application:
+      - {text: "I can solve a multi-stage motion problem by splitting it into stages and linking the final velocity of one stage to the start of the next.", covers: []}
+      - {text: "I can improve my experiment to find g by identifying the main random and systematic errors and changing the method to reduce them.", covers: [mr-05]}
+      - {text: "I can solve a complex relative velocity problem, such as a boat crossing a river or a plane in a crosswind, and check the answer against a sketch.", covers: [mr-06]}
+  extending:
+    knowledge:
+      - {text: "I can derive the equations of motion for constant acceleration by integrating a = constant.", covers: []}
+      - {text: "I can explain why the gradient and area relationships on motion graphs follow from the derivative and the integral.", covers: []}
+      - {text: "I can relate relative velocity to the Galilean transformation between reference frames.", covers: []}
+    application:
+      - {text: "I can use calculus to find displacement and velocity when acceleration changes with time.", covers: []}
+      - {text: "I can fit a model to my experimental data in software and give g with its uncertainty.", covers: []}
+      - {text: "I can model motion with air resistance in a spreadsheet by stepping through small time intervals, and compare it with data.", covers: []}

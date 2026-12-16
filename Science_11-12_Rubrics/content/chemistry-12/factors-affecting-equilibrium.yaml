@@ -1,0 +1,59 @@
+# Equilibrium (CH-12-01): Factors that affect equilibrium. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: factors-affecting-equilibrium
+practicals: "Practical investigations of temperature, concentration, pressure and volume changes on systems at equilibrium; a secondary-source investigation of reaction conditions in the economical production of an industrial chemical."
+skills: [questioning-and-predicting, planning-scientific-investigations, conducting-scientific-investigations, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state that changing temperature, concentration or pressure can shift an equilibrium.", covers: [fe-01]}
+      - {text: "I can name Le Chatelier's principle.", covers: [fe-01]}
+      - {text: "I can recognise a colour change as evidence of an equilibrium shift.", covers: [fe-02]}
+    application:
+      - {text: "I can follow given steps to heat and cool an equilibrium mixture, such as cobalt chloride, and record the colour.", covers: [fe-02]}
+      - {text: "I can follow given steps to change the pressure on a gas equilibrium, such as NO₂ and N₂O₄ in a syringe, and record what I see.", covers: [fe-05]}
+      - {text: "I can identify the forward and reverse directions in an equation.", covers: [fe-01]}
+  developing:
+    knowledge:
+      - {text: "I can describe Le Chatelier's principle as a system partly opposing a change made to it.", covers: [fe-01]}
+      - {text: "I can describe how adding a reactant or removing a product shifts an equilibrium.", covers: [fe-01]}
+      - {text: "I can identify an industrial process that uses equilibrium, such as the Haber process.", covers: [fe-08]}
+    application:
+      - {text: "I can carry out an investigation of temperature and concentration changes on an equilibrium, identify a risk and record my observations in a table.", covers: [fe-02]}
+      - {text: "I can identify whether a reaction is exothermic or endothermic from how it responds to temperature.", covers: [fe-02]}
+      - {text: "I can add up the moles of gas on each side of an equation to predict the effect of pressure.", covers: [fe-04]}
+  competent:
+    knowledge:
+      - {text: "I can use Le Chatelier's principle to predict the effects of temperature, concentration, volume and pressure changes on an equilibrium, naming the direction of the shift.", covers: [fe-01]}
+      - {text: "I can explain, with collision theory and qualitative data, the effects of concentration and temperature changes on an equilibrium.", covers: [fe-03]}
+      - {text: "I can explain, with collision theory and qualitative data, the effect of pressure changes on a gaseous equilibrium.", covers: [fe-04]}
+    application:
+      - {text: "I can conduct an investigation to analyse the effects of temperature and concentration changes on an equilibrium, evaluating risks.", covers: [fe-02]}
+      - {text: "I can conduct an investigation to analyse pressure and volume changes in a gaseous equilibrium, and explain the colour changes.", covers: [fe-05]}
+      - {text: "I can sketch and interpret concentration–time graphs that show a disturbance and a new equilibrium.", covers: [fe-01]}
+  proficient:
+    knowledge:
+      - {text: "I can justify the methods with temperature, concentration and pressure used to increase yield in an equilibrium.", covers: [fe-07]}
+      - {text: "I can use Le Chatelier's principle and collision theory together to address a real-world application, such as blood oxygen at altitude.", covers: [fe-06]}
+      - {text: "I can predict the effect of adding an inert gas or a catalyst to an equilibrium, and justify it.", covers: [fe-01, fe-04]}
+    application:
+      - {text: "I can analyse concentration–time graphs to identify what change was made and when, and justify my answer.", covers: [fe-01]}
+      - {text: "I can conduct a secondary-source investigation to analyse how reaction conditions are chosen for the economical production of an industrial chemical.", covers: [fe-08]}
+      - {text: "I can analyse my investigation results and justify an improvement to the method.", covers: [fe-02, fe-05]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the compromise conditions in an industrial process, weighing yield, rate, cost and safety.", covers: [fe-07, fe-08]}
+      - {text: "I can propose conditions to maximise the yield of an unfamiliar equilibrium, and justify each one.", covers: [fe-06, fe-07]}
+      - {text: "I can distinguish between Le Chatelier's principle and collision theory, and explain when each gives the better explanation.", covers: [fe-03, fe-04]}
+    application:
+      - {text: "I can solve a complex problem, such as explaining a series of changes on one graph, by planning the solution path.", covers: [fe-01]}
+      - {text: "I can evaluate the reliability of my equilibrium shift observations and refine the method.", covers: [fe-02, fe-05]}
+      - {text: "I can communicate a justified recommendation for industrial reaction conditions succinctly, using evidence.", covers: [fe-08]}
+  extending:
+    knowledge:
+      - {text: "I can explain why only temperature changes the value of K, using the van 't Hoff equation.", covers: []}
+      - {text: "I can explain Le Chatelier's principle in terms of Q and K rather than as a rule.", covers: []}
+      - {text: "I can explain how equilibrium partial pressures and Kp describe gas equilibria.", covers: []}
+    application:
+      - {text: "I can quantify the change in a gas equilibrium after a pressure change using K and an ICE table.", covers: []}
+      - {text: "I can model an industrial equilibrium in a spreadsheet to find the yield at different temperatures and pressures.", covers: []}
+      - {text: "I can design an extended investigation to measure the effect of temperature on an equilibrium quantitatively.", covers: []}

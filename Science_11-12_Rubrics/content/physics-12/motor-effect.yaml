@@ -1,0 +1,61 @@
+# Electromagnetism (PY-12-02): The motor effect and electric motors. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: motor-effect
+practicals: "Conduct a laboratory experiment to demonstrate the motor effect."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, analysing-data-and-information, communicating]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state that a current-carrying wire in a magnetic field can feel a force.", covers: [mo-01]}
+      - {text: "I can name the main parts of a simple DC motor, such as the coil, magnets, brushes and commutator.", covers: [mo-09]}
+      - {text: "I can recall that torque is a turning effect of a force.", covers: [mo-06]}
+    application:
+      - {text: "I can follow given steps to set up a motor effect demonstration safely and describe what moves.", covers: [mo-04]}
+      - {text: "I can use a right-hand rule, with help, to find the direction of the force on a current-carrying wire.", covers: [mo-02]}
+      - {text: "I can label the parts of a simple motor on a diagram.", covers: [mo-09]}
+  developing:
+    knowledge:
+      - {text: "I can describe the factors that change the force on a current-carrying conductor: length, current, field strength and angle.", covers: [mo-03]}
+      - {text: "I can describe how a larger force or a longer lever arm gives a larger torque.", covers: [mo-06]}
+      - {text: "I can describe the job of the split-ring commutator in a DC motor and the slip rings in an AC motor.", covers: [mo-09]}
+    application:
+      - {text: "I can identify the direction of the force on a current-carrying conductor in a uniform magnetic field, using a right-hand rule on my own.", covers: [mo-02]}
+      - {text: "I can calculate the force on a conductor at right angles to a field using F = lIB, with units.", covers: [mo-05]}
+      - {text: "I can calculate torque using τ = rF sin θ in a one-step problem.", covers: [mo-06]}
+      - {text: "I can carry out a motor effect experiment, identify a risk, and record what happens when I reverse the current or the field.", covers: [mo-04]}
+  competent:
+    knowledge:
+      - {text: "I can explain, using the interaction between the wire's magnetic field and the external field, why a current-carrying conductor feels a force.", covers: [mo-01]}
+      - {text: "I can explain how the force on a conductor changes with its length, the current, the field strength and the angle between the conductor and the field.", covers: [mo-03]}
+      - {text: "I can explain the factors that affect the torque on a current-carrying loop using τ = nIA⊥B = nIAB sin θ.", covers: [mo-07]}
+      - {text: "I can explain the structure and function of the parts of simple DC and AC motors, including rotor coils, field magnets, brushes, split-ring commutators and slip rings.", covers: [mo-09]}
+    application:
+      - {text: "I can solve problems on the motor effect using F = lI⊥B and F = lIB sin θ, showing formula, substitution, units and direction.", covers: [mo-05]}
+      - {text: "I can solve problems involving the torque on a conducting loop in a magnetic field.", covers: [mo-08]}
+      - {text: "I can conduct an experiment to demonstrate the motor effect, controlling variables and evaluating risks.", covers: [mo-04]}
+  proficient:
+    knowledge:
+      - {text: "I can analyse factors that can increase the torque in a brushed electric motor, and justify which change gives the greatest increase.", covers: [mo-10]}
+      - {text: "I can justify why the torque on a loop changes as it rotates, and link this to the role of the commutator.", covers: [mo-07, mo-09]}
+      - {text: "I can analyse how the angle between the conductor and the field affects the force, and predict the result for an unfamiliar arrangement.", covers: [mo-03]}
+    application:
+      - {text: "I can rearrange before substituting to solve unfamiliar motor effect and torque problems, such as finding the current needed for a given torque.", covers: [mo-05, mo-08]}
+      - {text: "I can analyse the torque on a loop at different angles and sketch a graph of torque against angle for one rotation.", covers: [mo-07, mo-08]}
+      - {text: "I can analyse my motor effect results and justify an improvement to the method.", covers: [mo-04]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the design of a DC motor and an AC motor for a given use, using their components and how they produce torque.", covers: [mo-09, mo-10]}
+      - {text: "I can propose changes to a motor to increase its torque without changing the supply, and justify each change.", covers: [mo-10]}
+      - {text: "I can distinguish between the force on a single conductor and the torque on a loop, and explain when each is the useful quantity.", covers: [mo-06, mo-07]}
+    application:
+      - {text: "I can solve a complex, multi-step problem, such as a current balance or a loop at an angle in a field, by planning the solution path.", covers: [mo-05, mo-08]}
+      - {text: "I can design an investigation to measure how the force on a conductor depends on one factor, and evaluate its reliability.", covers: [mo-03, mo-04]}
+      - {text: "I can communicate how a motor works succinctly, using a labelled diagram and correct terms.", covers: [mo-09]}
+  extending:
+    knowledge:
+      - {text: "I can show the force on a conductor as F = I l × B and use the cross product to find its direction.", covers: []}
+      - {text: "I can derive τ = nIAB sin θ from the forces on the sides of a rectangular loop.", covers: []}
+      - {text: "I can explain the magnetic dipole moment of a loop and how it behaves like a compass needle in a field.", covers: []}
+    application:
+      - {text: "I can model the speed of a motor over time in a spreadsheet or program, including friction and the load.", covers: []}
+      - {text: "I can design an extended investigation of how a motor's torque changes with speed.", covers: []}
+      - {text: "I can quantify the uncertainty in a magnetic field strength found with a current balance.", covers: []}

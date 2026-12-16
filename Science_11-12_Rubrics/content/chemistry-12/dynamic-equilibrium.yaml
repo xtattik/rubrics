@@ -1,0 +1,59 @@
+# Equilibrium (CH-12-01): Dynamic equilibrium. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: dynamic-equilibrium
+practicals: "Conduct a laboratory experiment to demonstrate the reversibility of a chemical reaction; conduct a practical investigation to model a dynamic equilibrium system."
+skills: [questioning-and-predicting, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise a reversible reaction from the ⇌ symbol in an equation.", covers: [de-03]}
+      - {text: "I can state that at equilibrium the forward and reverse reactions are still happening.", covers: [de-01]}
+      - {text: "I can name an open system and a closed system.", covers: [de-05]}
+    application:
+      - {text: "I can follow given steps to carry out a reversible reaction safely, such as heating and cooling hydrated copper(II) sulfate, and record what I see.", covers: [de-03]}
+      - {text: "I can follow given steps to run a model of equilibrium, such as transferring water between two cylinders, and record the volumes.", covers: [de-04]}
+      - {text: "I can label the reactants and products in a reversible equation.", covers: [de-03]}
+  developing:
+    knowledge:
+      - {text: "I can describe dynamic equilibrium as the forward and reverse reactions happening at equal rates.", covers: [de-01]}
+      - {text: "I can describe the macroscopic properties that stay constant at equilibrium, such as colour, pressure and concentration.", covers: [de-02]}
+      - {text: "I can describe why equilibrium can only be reached in a closed system.", covers: [de-05]}
+    application:
+      - {text: "I can carry out an experiment that shows a reaction going forwards and then in reverse, identify a risk and record my observations.", covers: [de-03]}
+      - {text: "I can plot the results of an equilibrium model and identify when the amounts stop changing.", covers: [de-04]}
+      - {text: "I can sketch graphs of concentration against time for a reaction reaching equilibrium.", covers: [de-01]}
+  competent:
+    knowledge:
+      - {text: "I can account for the characteristics of a dynamic equilibrium system using collision theory, including equal forward and reverse rates.", covers: [de-01]}
+      - {text: "I can explain why macroscopic properties remain constant at equilibrium while particles keep reacting.", covers: [de-02]}
+      - {text: "I can discuss the impact of a closed system on dynamic equilibrium, compared with an open system.", covers: [de-05]}
+    application:
+      - {text: "I can conduct an experiment to demonstrate the reversibility of a chemical reaction, evaluating risks.", covers: [de-03]}
+      - {text: "I can conduct a practical investigation to model a dynamic equilibrium and graph the results.", covers: [de-04]}
+      - {text: "I can interpret concentration–time and rate–time graphs to identify when equilibrium is reached.", covers: [de-01, de-02]}
+  proficient:
+    knowledge:
+      - {text: "I can justify, using rates and collisions, why an equilibrium can be reached from either the reactants or the products.", covers: [de-01]}
+      - {text: "I can link the constant macroscopic properties to equal forward and reverse rates, using an unfamiliar example.", covers: [de-02]}
+      - {text: "I can predict what happens to a system when it is changed from closed to open, such as a soft drink bottle being opened, and justify it.", covers: [de-05]}
+    application:
+      - {text: "I can analyse my model data and explain how it shows equal forward and reverse rates.", covers: [de-04]}
+      - {text: "I can analyse graphs of rate against time to compare forward and reverse rates before and at equilibrium.", covers: [de-01]}
+      - {text: "I can justify an improvement to my equilibrium model so it represents the system more closely.", covers: [de-04]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how well a physical model represents dynamic equilibrium, judging what it shows and what it leaves out.", covers: [de-04]}
+      - {text: "I can distinguish between static and dynamic equilibrium, and explain the evidence that chemical equilibrium is dynamic, such as isotope labelling.", covers: [de-01]}
+      - {text: "I can evaluate whether a real-world system, such as the ocean and the atmosphere, behaves as a closed system at equilibrium.", covers: [de-05]}
+    application:
+      - {text: "I can design an experiment to show that a reaction is reversible and at dynamic equilibrium, and justify each step.", covers: [de-03]}
+      - {text: "I can evaluate the reliability of my equilibrium model results, separating random and systematic error.", covers: [de-04]}
+      - {text: "I can communicate the features of dynamic equilibrium succinctly, using particle diagrams and graphs.", covers: [de-02]}
+  extending:
+    knowledge:
+      - {text: "I can explain dynamic equilibrium using Gibbs free energy, ΔG = 0 at equilibrium.", covers: []}
+      - {text: "I can show that equal forward and reverse rate laws lead to the equilibrium constant expression.", covers: []}
+      - {text: "I can explain how isotope tracers have been used to prove that equilibrium is dynamic.", covers: []}
+    application:
+      - {text: "I can model a reversible reaction in a spreadsheet or program using rate constants, and show it reaching equilibrium.", covers: []}
+      - {text: "I can design an extended investigation to measure how fast a system reaches equilibrium at different temperatures.", covers: []}
+      - {text: "I can quantify the uncertainty in the equilibrium values from my model.", covers: []}

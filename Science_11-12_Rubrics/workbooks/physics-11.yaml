@@ -1,0 +1,11 @@
+# The Physics Year 11 outcome rubrics workbook (pilot: Working scientifically + the five Fundamentals of mechanics sheets).
+title: Physics Year 11 Outcome Rubrics
+syllabus: physics-11
+front: content/front.yaml
+skills: content/working-scientifically.yaml
+topics:
+  - content/physics-11/quantities-of-motion.yaml
+  - content/physics-11/motion-relationships.yaml
+  - content/physics-11/forces-and-motion.yaml
+  - content/physics-11/motion-on-inclined-planes.yaml
+  - content/physics-11/momentum-and-energy.yaml

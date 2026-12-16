@@ -1,0 +1,59 @@
+# Quantitative chemistry (CH-11-02): Measures of concentration. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: measures-of-concentration
+practicals: "Conduct a laboratory experiment to prepare a primary standard solution and perform a dilution with a calculated concentration."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state that concentration is the amount of solute in a given volume of solution.", covers: [mm-01]}
+      - {text: "I can name the solute, solvent and solution in an example.", covers: [mm-01]}
+      - {text: "I can recognise the units mol L⁻¹, g L⁻¹ and ppm as measures of concentration.", covers: [mm-01]}
+    application:
+      - {text: "I can follow given steps to make a solution using a volumetric flask safely.", covers: [mm-05]}
+      - {text: "I can read a volume from a pipette, burette or volumetric flask.", covers: [mm-05]}
+      - {text: "I can use C = n/V to find a concentration, with help.", covers: [mm-02]}
+  developing:
+    knowledge:
+      - {text: "I can outline the uses of mol L⁻¹, g L⁻¹, mg L⁻¹, % (w/w), % (w/v), % (v/v), ppm and ppb.", covers: [mm-01]}
+      - {text: "I can describe what happens to the concentration and the moles of solute when a solution is diluted.", covers: [mm-04]}
+      - {text: "I can describe Aboriginal and Torres Strait Islander Peoples' methods of infusion, roasting, pounding and leaching to extract chemicals from plants.", covers: [mm-06]}
+    application:
+      - {text: "I can calculate molar concentration, moles or volume using C = n/V in a one-step problem, with units.", covers: [mm-02]}
+      - {text: "I can calculate a concentration in g L⁻¹ or ppm from a mass and a volume.", covers: [mm-03]}
+      - {text: "I can calculate a diluted concentration using C₁V₁ = C₂V₂.", covers: [mm-04]}
+  competent:
+    knowledge:
+      - {text: "I can explain which concentration unit suits a given use, such as ppm for pollutants and mol L⁻¹ for reactions.", covers: [mm-01]}
+      - {text: "I can explain why a primary standard must be pure, stable and have a known formula.", covers: [mm-05]}
+      - {text: "I can explain how Aboriginal and Torres Strait Islander Peoples' methods of infusion, roasting, pounding and leaching control the rate of chemical delivery.", covers: [mm-06]}
+    application:
+      - {text: "I can manipulate variables and solve problems using C = n/V and C₁V₁ = C₂V₂, showing formula, substitution and units.", covers: [mm-02, mm-04]}
+      - {text: "I can calculate with mol L⁻¹, g L⁻¹, mg L⁻¹, % (w/w), % (w/v), % (v/v), ppm and ppb, and convert between them.", covers: [mm-03]}
+      - {text: "I can conduct an experiment to prepare a primary standard solution and dilute it to a calculated concentration, evaluating risks.", covers: [mm-05]}
+  proficient:
+    knowledge:
+      - {text: "I can discuss Aboriginal and Torres Strait Islander Peoples' extraction methods, linking each to solubility, surface area or temperature and their effect on the rate of chemical delivery.", covers: [mm-06]}
+      - {text: "I can justify the equipment and technique I use for each step of making a standard solution, linking each choice to accuracy.", covers: [mm-05]}
+      - {text: "I can predict how an error, such as overshooting the mark, changes a calculated concentration, and justify the direction of the change.", covers: [mm-05]}
+    application:
+      - {text: "I can solve real-world problems that combine stoichiometry with reacting masses and solutions.", covers: [mm-07]}
+      - {text: "I can rearrange before substituting to solve multi-step problems, such as a serial dilution.", covers: [mm-04]}
+      - {text: "I can analyse my standard solution results and justify an improvement to the method.", covers: [mm-05]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate which concentration measure is the best way to report a result for a given audience, such as a water quality report.", covers: [mm-01, mm-03]}
+      - {text: "I can evaluate traditional extraction methods and modern methods for the same purpose, using the chemistry of each.", covers: [mm-06]}
+      - {text: "I can distinguish between the uncertainty of each piece of glassware and explain how they combine in a final concentration.", covers: [mm-05]}
+    application:
+      - {text: "I can solve a complex, multi-step real-world problem with solutions, such as the mass of a pollutant in a river from ppm data, by planning the solution path.", covers: [mm-07]}
+      - {text: "I can evaluate the reliability of my standard solution and dilution, separating random and systematic error, and refine the method.", covers: [mm-05]}
+      - {text: "I can communicate concentration results succinctly, with appropriate units and significant figures.", covers: [mm-03]}
+  extending:
+    knowledge:
+      - {text: "I can explain molality and when it is preferred over molarity.", covers: []}
+      - {text: "I can explain how a spectrophotometer measures concentration using the Beer–Lambert law.", covers: []}
+      - {text: "I can explain why activity rather than concentration describes very concentrated solutions.", covers: []}
+    application:
+      - {text: "I can propagate the uncertainties of a balance, pipette and volumetric flask to quantify the uncertainty in a concentration.", covers: []}
+      - {text: "I can construct a calibration curve from standard solutions and use it to find an unknown concentration.", covers: []}
+      - {text: "I can model a serial dilution in a spreadsheet and design one for a required concentration.", covers: []}

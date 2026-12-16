@@ -1,0 +1,64 @@
+# Matter, energy and the cosmos (PY-12-04): Modelling the atom. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: modelling-the-atom
+practicals: "No practical is named in these content points. Cathode-ray tube demonstrations, spectroscope observations of emission spectra and secondary sources on the historical experiments support this sheet."
+skills: [questioning-and-predicting, processing-data-and-information, analysing-data-and-information, communicating]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the plum pudding, nuclear and stationary energy level models of the atom in the order they were proposed.", covers: [ma-06, ma-07, ma-08]}
+      - {text: "I can state that cathode rays are streams of electrons.", covers: [ma-01]}
+      - {text: "I can name protons and neutrons as baryons made of quarks, and the electron as a lepton.", covers: [ma-21, ma-22]}
+    application:
+      - {text: "I can label the cathode, anode and screen on a diagram of a cathode-ray tube.", covers: [ma-01]}
+      - {text: "I can record what I see when a magnet is brought near a cathode-ray tube.", covers: [ma-02]}
+      - {text: "I can draw an energy level diagram with an arrow showing an electron moving between two levels.", covers: [ma-14]}
+  developing:
+    knowledge:
+      - {text: "I can describe what happens in a low-pressure tube when a cathode ray meets a Maltese cross, a paddle wheel, an electric field and a magnetic field.", covers: [ma-02]}
+      - {text: "I can describe the gold foil experiment and its main observations.", covers: [ma-07]}
+      - {text: "I can describe how an element's line emission and absorption spectra are produced by electrons moving between energy levels.", covers: [ma-12]}
+      - {text: "I can describe baryons in terms of quark combinations, and the strong force that holds the quarks together.", covers: [ma-21]}
+    application:
+      - {text: "I can calculate the energy, frequency and wavelength of an emitted photon using E = hf and c = fλ.", covers: [ma-16]}
+      - {text: "I can calculate the de Broglie wavelength of a moving particle using λ = h/(mv).", covers: [ma-18]}
+      - {text: "I can identify, on an energy level diagram, the transitions that absorb energy and those that emit it.", covers: [ma-14]}
+  competent:
+    knowledge:
+      - {text: "I can account for the origin of cathode rays and explain how the observations show they are particles with mass and charge.", covers: [ma-01, ma-03]}
+      - {text: "I can explain how Thomson first determined the charge-to-mass ratio of the electron.", covers: [ma-04]}
+      - {text: "I can explain how the gold foil observations led to the nuclear model, and how the nuclear model's limitations led to the stationary energy level model.", covers: [ma-07, ma-08]}
+      - {text: "I can explain why the difference between the predicted and measured mass of a nucleus led to the prediction of neutrons.", covers: [ma-10]}
+    application:
+      - {text: "I can derive q/m = E/(rB²) for an electron in a cathode-ray tube with perpendicular electric and magnetic fields.", covers: [ma-05]}
+      - {text: "I can interpret energy level diagrams and solve problems on electron transitions using E = hf, c = fλ and 1/λ = R(1/n_f² − 1/n_i²).", covers: [ma-14, ma-16]}
+      - {text: "I can use an energy level diagram to show how the conservation of energy applies to an electron moving between energy levels.", covers: [ma-15]}
+      - {text: "I can describe atomic structure in terms of quarks and leptons, using a diagram of an atom down to its quarks.", covers: [ma-22]}
+  proficient:
+    knowledge:
+      - {text: "I can justify, using evidence, why the plum pudding model was accepted and why the gold foil results replaced it.", covers: [ma-06, ma-07]}
+      - {text: "I can explain how the stationary energy level model combines classical and quantum physics to address the limitations of the nuclear model.", covers: [ma-09]}
+      - {text: "I can explain how standing waves represent electrons in stationary energy levels, and why electron diffraction is evidence that electrons behave as waves.", covers: [ma-17, ma-19]}
+      - {text: "I can justify why the stationary energy level model needed to be replaced, using its limitations, such as atoms with more than one electron.", covers: [ma-13]}
+    application:
+      - {text: "I can analyse how the conservation of energy and momentum were applied in Chadwick's experiments to determine the existence and properties of the neutron.", covers: [ma-11]}
+      - {text: "I can rearrange before substituting to solve multi-step problems, such as the wavelength of a photon from a given transition in hydrogen.", covers: [ma-16]}
+      - {text: "I can use λ = h/(mv) to compare the wave properties of an electron and an everyday object, and justify why only one shows diffraction.", covers: [ma-18]}
+  mastery:
+    knowledge:
+      - {text: "I can explain how the proposal of electrons as waves in atoms addresses a limitation of the stationary energy level model.", covers: [ma-20]}
+      - {text: "I can analyse how experimental evidence has led to refinements in models of the atom, from Thomson to the quark model.", covers: [ma-24]}
+      - {text: "I can explain how particle accelerators and collision experiments are used to discover and study quarks, leptons and force-carrying bosons.", covers: [ma-23]}
+      - {text: "I can evaluate the strengths and limitations of each model of the atom and judge what evidence each explains.", covers: [ma-08, ma-13, ma-24]}
+    application:
+      - {text: "I can solve a complex, multi-step problem, such as using spectral data to build an energy level diagram, by planning the solution path.", covers: [ma-14, ma-16]}
+      - {text: "I can analyse historical data, such as Thomson's or Chadwick's, and judge how strongly it supports the conclusion drawn.", covers: [ma-04, ma-11]}
+      - {text: "I can communicate the development of the atomic model succinctly, linking each change to the evidence that caused it.", covers: [ma-24]}
+  extending:
+    knowledge:
+      - {text: "I can derive the Bohr energy levels of hydrogen, Eₙ = −13.6/n² eV, from quantised angular momentum.", covers: []}
+      - {text: "I can explain how the Schrödinger model replaces orbits with probability clouds and why it describes atoms more fully.", covers: []}
+      - {text: "I can explain the Standard Model, including the force-carrying bosons and the Higgs boson.", covers: []}
+    application:
+      - {text: "I can model the hydrogen spectrum in a spreadsheet or program and compare it with measured lines.", covers: []}
+      - {text: "I can quantify the uncertainty in a value of e/m found from measured fields and radius.", covers: []}
+      - {text: "I can analyse a particle collision using conservation laws to identify an unknown particle.", covers: []}

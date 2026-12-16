@@ -1,0 +1,59 @@
+# Properties and structure of matter (CH-11-01): Separation of mixtures. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: separation-of-mixtures
+practicals: "Conduct a laboratory experiment to determine the percentage composition of a mixture by mass."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name common separation techniques, such as filtration, evaporation, distillation and chromatography.", covers: [sm-01]}
+      - {text: "I can recognise a mixture as homogeneous or heterogeneous from a description or picture.", covers: [sm-01]}
+      - {text: "I can state that the parts of a mixture keep their own properties.", covers: [sm-01]}
+    application:
+      - {text: "I can follow given steps to separate a simple mixture, such as sand and salt, safely.", covers: [sm-03]}
+      - {text: "I can measure the mass of a sample with a balance and record it with its unit.", covers: [sm-03]}
+      - {text: "I can label the equipment in a diagram of filtration or distillation.", covers: [sm-01]}
+  developing:
+    knowledge:
+      - {text: "I can describe the physical property each separation technique uses, such as particle size for filtration or boiling point for distillation.", covers: [sm-01]}
+      - {text: "I can describe the difference between homogeneous and heterogeneous mixtures, with an example of each.", covers: [sm-01]}
+      - {text: "I can describe Aboriginal methods of separating mixtures, such as extracting dyes from plants and filtering with woven baskets.", covers: [sm-02]}
+    application:
+      - {text: "I can calculate the percentage by mass of one component of a mixture from my measurements.", covers: [sm-03]}
+      - {text: "I can carry out a given separation, identify a risk and record the masses before and after in a table.", covers: [sm-03]}
+      - {text: "I can draw a labelled diagram of the set-up for a separation technique.", covers: [sm-01]}
+  competent:
+    knowledge:
+      - {text: "I can explain, using the physical characteristics of the components in homogeneous and heterogeneous mixtures, how they can be separated.", covers: [sm-01]}
+      - {text: "I can explain which property of the components Aboriginal methods of separating mixtures make use of, such as solubility for extracting dyes and particle size for basket filtration.", covers: [sm-02]}
+      - {text: "I can compare two techniques for the same mixture and explain which suits it better.", covers: [sm-01]}
+    application:
+      - {text: "I can plan and conduct an experiment to find the percentage composition of a mixture by mass, evaluating risks.", covers: [sm-03]}
+      - {text: "I can choose a sequence of separation steps for a mixture of three components and justify the order.", covers: [sm-01]}
+      - {text: "I can process my results, showing working and units, and present them in a table.", covers: [sm-03]}
+  proficient:
+    knowledge:
+      - {text: "I can justify a separation method for an unfamiliar mixture by linking each step to a difference in the components' properties.", covers: [sm-01]}
+      - {text: "I can discuss Aboriginal methods of separating mixtures, linking each to the scientific principle it uses and its purpose.", covers: [sm-02]}
+      - {text: "I can predict how incomplete separation or loss of a component would change a calculated percentage composition.", covers: [sm-03]}
+    application:
+      - {text: "I can analyse my percentage composition results, identify sources of error and justify an improvement to the method.", covers: [sm-03]}
+      - {text: "I can design a method to separate a mixture where two components share a property, such as two soluble salts.", covers: [sm-01]}
+      - {text: "I can calculate the percentage error of my result against a known composition.", covers: [sm-03]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the effectiveness of different separation methods for a complex mixture, such as one from industry, and propose the best sequence.", covers: [sm-01]}
+      - {text: "I can evaluate how Aboriginal methods of separating mixtures contribute to scientific knowledge, using documented examples.", covers: [sm-02]}
+      - {text: "I can distinguish between the accuracy and the precision of my composition results and explain what limits each.", covers: [sm-03]}
+    application:
+      - {text: "I can evaluate the reliability of my results, separating random and systematic error, and refine the method.", covers: [sm-03]}
+      - {text: "I can design and justify a separation for a multi-component mixture, predicting the purity of each product.", covers: [sm-01]}
+      - {text: "I can communicate my method and results succinctly so another student could repeat them.", covers: [sm-03]}
+  extending:
+    knowledge:
+      - {text: "I can explain fractional distillation using vapour pressure and Raoult's law.", covers: []}
+      - {text: "I can explain how partition between two phases drives chromatography and solvent extraction.", covers: []}
+      - {text: "I can explain why some mixtures form azeotropes that simple distillation leaves at a fixed composition.", covers: []}
+    application:
+      - {text: "I can use peak areas from a gas chromatogram to quantify the composition of a mixture.", covers: []}
+      - {text: "I can quantify the uncertainty in a percentage composition from the uncertainties in my mass readings.", covers: []}
+      - {text: "I can design an extended investigation comparing two separation methods for yield and purity.", covers: []}

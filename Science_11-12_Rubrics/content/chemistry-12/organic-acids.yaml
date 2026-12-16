@@ -1,0 +1,59 @@
+# Organic chemistry (CH-12-03): Organic acids. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: organic-acids
+practicals: "Conduct a laboratory experiment to identify the presence of a carboxylic acid; a secondary-source investigation of chain length, boiling point and solubility of carboxylic acids."
+skills: [conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information, problem-solving]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise the carboxyl group, –COOH, in an organic acid.", covers: [oa-01]}
+      - {text: "I can name ethanoic acid as the acid in vinegar.", covers: [oa-02]}
+      - {text: "I can state that carboxylic acids are weak acids.", covers: [oa-05]}
+    application:
+      - {text: "I can draw the structural formula of methanoic acid and ethanoic acid.", covers: [oa-01]}
+      - {text: "I can follow given steps to test a solution with sodium carbonate safely and record whether it fizzes.", covers: [oa-05]}
+      - {text: "I can read boiling points of carboxylic acids from a data table.", covers: [oa-03]}
+  developing:
+    knowledge:
+      - {text: "I can outline how carboxylic acids are produced by oxidising primary alcohols.", covers: [oa-04]}
+      - {text: "I can describe how chain length affects the boiling point and solubility of carboxylic acids.", covers: [oa-03]}
+      - {text: "I can describe the hydrogen bonding between carboxylic acid molecules.", covers: [oa-06]}
+    application:
+      - {text: "I can draw organic acids as molecular, condensed structural, expanded structural and skeletal formulas.", covers: [oa-01]}
+      - {text: "I can name organic acids C1–C8 using IUPAC rules.", covers: [oa-02]}
+      - {text: "I can carry out a test for a carboxylic acid, identify a risk and record the evidence.", covers: [oa-05]}
+  competent:
+    knowledge:
+      - {text: "I can explain the effect of intermolecular forces on the boiling points and solubility of alkanes, alcohols and carboxylic acids.", covers: [oa-06]}
+      - {text: "I can outline the oxidation of a primary alcohol to a carboxylic acid, with the conditions and an equation.", covers: [oa-04]}
+      - {text: "I can explain why the boiling point rises and the solubility falls as the carbon chain gets longer.", covers: [oa-03]}
+    application:
+      - {text: "I can construct representations of organic acids C1–C8 from their IUPAC names, and name them from structures.", covers: [oa-02]}
+      - {text: "I can conduct an experiment to identify the presence of a carboxylic acid, evaluating risks.", covers: [oa-05]}
+      - {text: "I can apply stoichiometric calculations to find the quantities of reactants and products in reactions of carboxylic acids.", covers: [oa-07]}
+  proficient:
+    knowledge:
+      - {text: "I can analyse the effect of intermolecular forces on the boiling point and solubility trends of alkanes, alcohols and carboxylic acids, using data.", covers: [oa-06]}
+      - {text: "I can justify why a carboxylic acid boils at a higher temperature than an alcohol of similar mass.", covers: [oa-06]}
+      - {text: "I can predict the products of an unfamiliar carboxylic acid reacting with a base or carbonate, and justify them.", covers: [oa-07]}
+    application:
+      - {text: "I can conduct a secondary-source investigation to analyse the relationship between chain length, boiling point and solubility of carboxylic acids C1–C8.", covers: [oa-03]}
+      - {text: "I can solve multi-step stoichiometry problems, such as titrating vinegar to find its ethanoic acid content.", covers: [oa-07]}
+      - {text: "I can analyse my test results to distinguish a carboxylic acid from an alcohol, and justify the conclusion.", covers: [oa-05]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the evidence that hydrogen bonding, not only molecular mass, controls the trends across alkanes, alcohols and carboxylic acids.", covers: [oa-06]}
+      - {text: "I can propose a way to make a given carboxylic acid from an alkene, and justify each step.", covers: [oa-04]}
+      - {text: "I can distinguish between the acidity of carboxylic acids and alcohols and explain the cause.", covers: [oa-05]}
+    application:
+      - {text: "I can solve a complex, multi-step problem, such as identifying an unknown acid from titration and mass data, by planning the solution path.", covers: [oa-07]}
+      - {text: "I can evaluate the reliability of secondary-source boiling point and solubility data, comparing sources.", covers: [oa-03]}
+      - {text: "I can communicate a structure–property comparison succinctly, using correct names and diagrams.", covers: [oa-06]}
+  extending:
+    knowledge:
+      - {text: "I can explain why carboxylic acids form dimers in non-polar solvents and the gas phase.", covers: []}
+      - {text: "I can explain how resonance in the carboxylate ion makes carboxylic acids more acidic than alcohols.", covers: []}
+      - {text: "I can explain how electron-withdrawing groups change the K_a of a carboxylic acid.", covers: []}
+    application:
+      - {text: "I can quantify the pK_a of a carboxylic acid from a titration curve.", covers: []}
+      - {text: "I can design an extended investigation comparing the K_a of several carboxylic acids.", covers: []}
+      - {text: "I can model the trend in solubility of carboxylic acids against chain length.", covers: []}

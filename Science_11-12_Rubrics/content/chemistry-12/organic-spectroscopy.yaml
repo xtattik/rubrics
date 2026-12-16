@@ -1,0 +1,59 @@
+# Applying chemical ideas (CH-12-04): Spectroscopy of organic compounds. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: organic-spectroscopy
+practicals: "No practical is named in these content points. Spectral data sets and secondary sources on a selected scientist's work support this sheet."
+skills: [processing-data-and-information, analysing-data-and-information, problem-solving, communicating]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name mass spectrometry, infrared spectroscopy and NMR as ways of finding the structure of a compound.", covers: [os-07]}
+      - {text: "I can recognise the molecular ion peak in a mass spectrum.", covers: [os-01]}
+      - {text: "I can recognise the broad O–H peak in an infrared spectrum.", covers: [os-03]}
+    application:
+      - {text: "I can read the m/z value of the tallest peak from a mass spectrum.", covers: [os-01]}
+      - {text: "I can record the number of peaks in a ¹³C NMR spectrum.", covers: [os-05]}
+      - {text: "I can use an infrared data table to look up a peak, with help.", covers: [os-03]}
+  developing:
+    knowledge:
+      - {text: "I can describe how infrared spectroscopy identifies functional groups in simple organic compounds.", covers: [os-03]}
+      - {text: "I can describe what the number of peaks and the chemical shift show in a ¹³C NMR spectrum.", covers: [os-05]}
+      - {text: "I can describe what the chemical shift, peak area and splitting show in a ¹H NMR spectrum.", covers: [os-06]}
+    application:
+      - {text: "I can identify the molar mass and common fragments of a simple compound from its mass spectrum.", covers: [os-01]}
+      - {text: "I can identify the functional groups in a compound from its infrared spectrum using a data table.", covers: [os-03]}
+      - {text: "I can use chemical shift data to identify the carbon environments in a ¹³C NMR spectrum.", covers: [os-05]}
+  competent:
+    knowledge:
+      - {text: "I can explain how mass spectrometry data are used to find the structure of simple organic compounds.", covers: [os-01]}
+      - {text: "I can explain how splitting patterns follow the n + 1 rule in ¹H NMR.", covers: [os-06]}
+      - {text: "I can discuss the scientific evidence a selected scientist used to confirm the structure of a medicinal or agricultural chemical.", covers: [os-04]}
+    application:
+      - {text: "I can analyse the structure of a simple organic compound using mass spectrometry data.", covers: [os-01]}
+      - {text: "I can use splitting patterns, relative peak areas and chemical shifts to interpret ¹H NMR spectra.", covers: [os-06]}
+      - {text: "I can interpret mass spectrometry data to monitor pollutants in environmental samples, qualitatively and quantitatively.", covers: [os-02]}
+  proficient:
+    knowledge:
+      - {text: "I can justify a proposed structure by linking each feature of each spectrum to part of the molecule.", covers: [os-07]}
+      - {text: "I can predict the ¹H and ¹³C NMR spectra of a given structure, and justify the number and splitting of the peaks.", covers: [os-05, os-06]}
+      - {text: "I can link the evidence a selected scientist used to how it confirmed a structure, and explain why more than one technique was needed.", covers: [os-04]}
+    application:
+      - {text: "I can interpret mass, infrared, ¹H NMR and ¹³C NMR data together to deduce the structure of a simple organic compound.", covers: [os-07]}
+      - {text: "I can calculate the concentration of a pollutant from mass spectrometry data with a calibration curve.", covers: [os-02]}
+      - {text: "I can analyse NMR spectra to tell isomers apart.", covers: [os-05, os-06]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate which spectroscopic techniques are best for identifying a given compound, and justify the combination.", covers: [os-07]}
+      - {text: "I can evaluate the scientific evidence a selected scientist used to confirm a structure, judging how conclusive it was.", covers: [os-04]}
+      - {text: "I can evaluate how reliably mass spectrometry monitors pollutants at very low concentrations.", covers: [os-02]}
+    application:
+      - {text: "I can solve a complex structure problem with an unfamiliar compound, using all four types of spectra and checking the structure against each.", covers: [os-07]}
+      - {text: "I can propose a spectroscopic method to tell apart two compounds that have the same molecular formula.", covers: [os-03, os-06]}
+      - {text: "I can communicate a structure determination succinctly, linking each conclusion to its spectral evidence.", covers: [os-07]}
+  extending:
+    knowledge:
+      - {text: "I can explain the physics of NMR, including nuclear spin and the effect of the magnetic field.", covers: []}
+      - {text: "I can explain why infrared absorption depends on bond strength and the mass of the atoms, using a spring model.", covers: []}
+      - {text: "I can explain how two-dimensional NMR shows which atoms are connected.", covers: []}
+    application:
+      - {text: "I can use high-resolution mass spectrometry to find a molecular formula from an exact mass.", covers: []}
+      - {text: "I can use isotope peaks, such as M+2 for chlorine and bromine, to identify halogens in a compound.", covers: []}
+      - {text: "I can analyse complex splitting patterns where neighbouring protons are not equivalent.", covers: []}

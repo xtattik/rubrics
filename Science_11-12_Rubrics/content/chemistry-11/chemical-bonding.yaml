@@ -1,0 +1,63 @@
+# Properties and structure of matter (CH-11-01): Chemical bonding. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: chemical-bonding
+practicals: "Conduct a practical investigation to determine the bonding type present in a variety of substances based on their properties; secondary-source investigations of group 1 and group 2 chlorides and of carbon allotropes."
+skills: [planning-scientific-investigations, conducting-scientific-investigations, analysing-data-and-information, communicating]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the three types of bonding: ionic, covalent and metallic.", covers: [cb-15]}
+      - {text: "I can recognise that metals form positive ions and non-metals form negative ions.", covers: [cb-06]}
+      - {text: "I can name the intermolecular forces: dispersion forces, dipole–dipole forces and hydrogen bonding.", covers: [cb-13]}
+    application:
+      - {text: "I can name simple ionic compounds, such as sodium chloride, using IUPAC rules with help.", covers: [cb-01]}
+      - {text: "I can draw an electron dot diagram for a simple molecule such as H₂ or HCl.", covers: [cb-10]}
+      - {text: "I can follow given steps to test the conductivity and solubility of a substance safely and record the result.", covers: [cb-17]}
+  developing:
+    knowledge:
+      - {text: "I can describe metallic bonding as positive ions in a sea of delocalised electrons held by electrostatic attraction.", covers: [cb-02]}
+      - {text: "I can describe how ions are arranged in an ionic lattice.", covers: [cb-07]}
+      - {text: "I can describe a covalent bond as a shared pair of electrons, and identify discrete molecules and covalent networks.", covers: [cb-09]}
+      - {text: "I can identify the ion an element forms from its position in the periodic table.", covers: [cb-06]}
+    application:
+      - {text: "I can name inorganic substances and write their formulas using IUPAC nomenclature, including those with polyatomic ions.", covers: [cb-01]}
+      - {text: "I can construct electron dot diagrams for discrete molecules and simple polyatomic ions.", covers: [cb-10]}
+      - {text: "I can use a model, such as a ball-and-spring or a drawing, to show the features of metallic bonding and a metal lattice.", covers: [cb-03]}
+      - {text: "I can record the melting point, conductivity and hardness of several substances in a table.", covers: [cb-17]}
+  competent:
+    knowledge:
+      - {text: "I can explain metallic bonding in terms of electrostatic attraction and analyse how it gives metals their melting points, boiling points and electrical conductivity.", covers: [cb-02, cb-04]}
+      - {text: "I can explain the role of electronegativity in deciding whether a bond is ionic or covalent, and relate electronegativity difference to bond polarity.", covers: [cb-05, cb-11]}
+      - {text: "I can relate dispersion, dipole–dipole and hydrogen bonding to intermolecular forces, and explain the expected physical properties of a substance from its bonding.", covers: [cb-13, cb-16]}
+      - {text: "I can interpret representations to explain how covalent bonds form in discrete molecules and covalent networks.", covers: [cb-09]}
+    application:
+      - {text: "I can predict the shape and polarity of a covalent molecule using its electron dot structure, VSEPR theory and electronegativity.", covers: [cb-12]}
+      - {text: "I can use diagrams to show the intermolecular forces between molecules, labelling the partial charges.", covers: [cb-14]}
+      - {text: "I can conduct a practical investigation to determine the bonding type in a range of substances from their properties.", covers: [cb-17]}
+  proficient:
+    knowledge:
+      - {text: "I can explain the relative strengths of intermolecular forces, ionic bonds, covalent bonds and metallic bonds, using examples.", covers: [cb-15]}
+      - {text: "I can explain the trends in melting points within and between group 1 and group 2 chlorides from a secondary-source investigation.", covers: [cb-08]}
+      - {text: "I can explain the differences in melting point, conductivity and hardness of carbon allotropes, using their structures.", covers: [cb-19]}
+      - {text: "I can justify why molecules with polar bonds can be non-polar overall, using their shape.", covers: [cb-12]}
+    application:
+      - {text: "I can analyse the properties of an unfamiliar substance to identify its bonding type and justify the choice with evidence.", covers: [cb-16, cb-17]}
+      - {text: "I can predict which of two substances has the higher boiling point, and justify it with the types and strengths of intermolecular forces.", covers: [cb-13, cb-15]}
+      - {text: "I can analyse my bonding investigation results and justify an improvement to the method.", covers: [cb-17]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how models are used to show the key features of ionic, covalent and metallic compounds, including what each model leaves out.", covers: [cb-18]}
+      - {text: "I can evaluate the idea of bonding as a continuum from ionic to covalent, using electronegativity difference.", covers: [cb-05, cb-11]}
+      - {text: "I can propose a substance with a required set of properties, such as a hard insulator, and justify it with bonding and structure.", covers: [cb-16]}
+    application:
+      - {text: "I can solve a complex problem, such as ranking several substances by boiling point, by combining shape, polarity and intermolecular forces.", covers: [cb-12, cb-15]}
+      - {text: "I can evaluate the reliability of my bonding results, separating random and systematic error, and refine the method.", covers: [cb-17]}
+      - {text: "I can communicate a structure–property argument succinctly, using correct terms and labelled diagrams.", covers: [cb-14, cb-16]}
+  extending:
+    knowledge:
+      - {text: "I can explain covalent bonding using overlapping orbitals, sigma and pi bonds and hybridisation.", covers: []}
+      - {text: "I can explain lattice energy and how a Born–Haber cycle is used to find it.", covers: []}
+      - {text: "I can explain band theory and how it accounts for conductors, semiconductors and insulators.", covers: []}
+    application:
+      - {text: "I can model molecular shapes and dipole moments with molecular modelling software and compare them with VSEPR predictions.", covers: []}
+      - {text: "I can construct a Born–Haber cycle to quantify a lattice energy.", covers: []}
+      - {text: "I can design an extended investigation linking intermolecular forces to boiling points in a homologous series.", covers: []}

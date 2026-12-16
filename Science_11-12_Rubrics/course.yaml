@@ -1,0 +1,199 @@
+# The Stage 6 science rubrics as a course for Marking_Tools/Rubric_Generator.
+# Build with rubrics/build_site.py (website + PDFs) or rubrics/build.py <workbook> (Excel); both call the generator.
+# To add a unit: add an entry under site: units with the topic files for its sheets, then run build_site.py.
+
+name: Stage 6 Science
+ladder: ladder.yaml
+
+# Student-facing print settings: no grade letters after the level names (the Band captions stay);
+# each sheet shows its outcome code beside the title, for teachers.
+show_grades: false
+show_outcomes: true
+
+# The six levels. The caption shows under each level name on the site and in the PDFs.
+levels:
+- {key: emerging, name: Emerging, grade: E, caption: Band 2}
+- {key: developing, name: Developing, grade: D, caption: Band 3}
+- {key: competent, name: Competent, grade: C, caption: Band 4}
+- {key: proficient, name: Proficient, grade: B, caption: Band 5}
+- {key: mastery, name: Mastery, grade: A, caption: Band 6}
+- {key: extending, name: Extending, grade: A+, caption: Beyond Stage 6}
+
+site:
+  docs: ../docs
+  skills:
+    title: Working scientifically
+    source: content/working-scientifically.yaml
+    syllabus: physics-11          # the skill content points live in this syllabus file
+    pdf: working-scientifically
+    pages:                        # every subject's Working scientifically overview shows the same generic rubric
+      - {page: physics-working-scientifically/index.md, subject: Physics}
+      - {page: chemistry-working-scientifically/index.md, subject: Chemistry,   # same rubric, Chemistry codes (CH-11WS / CH-12WS) in its own PDF
+         syllabus: chemistry-11, pdf: working-scientifically-chemistry}
+
+  units:
+    - name: Fundamentals of mechanics
+      subject: Physics
+      year: 11
+      syllabus: physics-11
+      page: year11-physics/fundamentals-of-mechanics/index.md
+      pdf: physics-11-fundamentals-of-mechanics
+      topics:
+        - content/physics-11/quantities-of-motion.yaml
+        - content/physics-11/motion-relationships.yaml
+        - content/physics-11/forces-and-motion.yaml
+        - content/physics-11/motion-on-inclined-planes.yaml
+        - content/physics-11/momentum-and-energy.yaml
+
+    - name: Waves
+      subject: Physics
+      year: 11
+      syllabus: physics-11
+      page: year11-physics/waves/index.md
+      pdf: physics-11-waves
+      topics:
+        - content/physics-11/wave-properties.yaml
+        - content/physics-11/light-and-sound.yaml
+        - content/physics-11/wave-behaviours.yaml
+
+    - name: Electricity and magnetism
+      subject: Physics
+      year: 11
+      syllabus: physics-11
+      page: year11-physics/electricity-and-magnetism/index.md
+      pdf: physics-11-electricity-and-magnetism
+      topics:
+        - content/physics-11/electrostatics.yaml
+        - content/physics-11/electric-circuits.yaml
+        - content/physics-11/magnetism.yaml
+
+    - name: Advanced mechanics
+      subject: Physics
+      year: 12
+      syllabus: physics-12
+      page: year12-physics/advanced-mechanics/index.md
+      pdf: physics-12-advanced-mechanics
+      topics:
+        - content/physics-12/projectile-motion.yaml
+        - content/physics-12/circular-motion.yaml
+        - content/physics-12/motion-in-gravitational-fields.yaml
+        - content/physics-12/orbital-energy.yaml
+
+    - name: Electromagnetism
+      subject: Physics
+      year: 12
+      syllabus: physics-12
+      page: year12-physics/electromagnetism/index.md
+      pdf: physics-12-electromagnetism
+      topics:
+        - content/physics-12/charged-particles-in-fields.yaml
+        - content/physics-12/motor-effect.yaml
+        - content/physics-12/electromagnetic-induction.yaml
+        - content/physics-12/applications-of-induction.yaml
+
+    - name: Nature of light
+      subject: Physics
+      year: 12
+      syllabus: physics-12
+      page: year12-physics/nature-of-light/index.md
+      pdf: physics-12-nature-of-light
+      topics:
+        - content/physics-12/electromagnetic-waves.yaml
+        - content/physics-12/wave-model-of-light.yaml
+        - content/physics-12/quantum-model-of-light.yaml
+        - content/physics-12/special-relativity.yaml
+
+    - name: Matter, energy and the cosmos
+      subject: Physics
+      year: 12
+      syllabus: physics-12
+      page: year12-physics/matter-energy-and-the-cosmos/index.md
+      pdf: physics-12-matter-energy-and-the-cosmos
+      topics:
+        - content/physics-12/modelling-the-atom.yaml
+        - content/physics-12/radioactivity.yaml
+        - content/physics-12/nuclear-energy.yaml
+        - content/physics-12/astrophysics.yaml
+
+    - name: Properties and structure of matter
+      subject: Chemistry
+      year: 11
+      syllabus: chemistry-11
+      page: chemistry/year-11/properties-and-structure-of-matter/index.md
+      pdf: chemistry-11-properties-and-structure-of-matter
+      topics:
+        - content/chemistry-11/separation-of-mixtures.yaml
+        - content/chemistry-11/atomic-structure.yaml
+        - content/chemistry-11/periodic-trends.yaml
+        - content/chemistry-11/chemical-bonding.yaml
+
+    - name: Quantitative chemistry
+      subject: Chemistry
+      year: 11
+      syllabus: chemistry-11
+      page: chemistry/year-11/quantitative-chemistry/index.md
+      pdf: chemistry-11-quantitative-chemistry
+      topics:
+        - content/chemistry-11/conservation-of-mass.yaml
+        - content/chemistry-11/mole-concept.yaml
+        - content/chemistry-11/measures-of-concentration.yaml
+        - content/chemistry-11/properties-of-gases.yaml
+
+    - name: Chemical reactions
+      subject: Chemistry
+      year: 11
+      syllabus: chemistry-11
+      page: chemistry/year-11/chemical-reactions/index.md
+      pdf: chemistry-11-chemical-reactions
+      topics:
+        - content/chemistry-11/classifying-reactions.yaml
+        - content/chemistry-11/rates-of-reactions.yaml
+        - content/chemistry-11/energy-changes.yaml
+
+    - name: Equilibrium
+      subject: Chemistry
+      year: 12
+      syllabus: chemistry-12
+      page: chemistry/year-12/equilibrium/index.md
+      pdf: chemistry-12-equilibrium
+      topics:
+        - content/chemistry-12/dynamic-equilibrium.yaml
+        - content/chemistry-12/factors-affecting-equilibrium.yaml
+        - content/chemistry-12/equilibrium-constant.yaml
+        - content/chemistry-12/solution-equilibria.yaml
+
+    - name: Acid–base reactions
+      subject: Chemistry
+      year: 12
+      syllabus: chemistry-12
+      page: chemistry/year-12/acid-base-reactions/index.md
+      pdf: chemistry-12-acid-base-reactions
+      topics:
+        - content/chemistry-12/properties-of-acids-and-bases.yaml
+        - content/chemistry-12/bronsted-lowry-and-ph.yaml
+        - content/chemistry-12/acid-strength-and-buffers.yaml
+        - content/chemistry-12/quantitative-analysis.yaml
+
+    - name: Organic chemistry
+      subject: Chemistry
+      year: 12
+      syllabus: chemistry-12
+      page: chemistry/year-12/organic-chemistry/index.md
+      pdf: chemistry-12-organic-chemistry
+      topics:
+        - content/chemistry-12/hydrocarbons.yaml
+        - content/chemistry-12/alcohols.yaml
+        - content/chemistry-12/organic-acids.yaml
+        - content/chemistry-12/esters.yaml
+
+    - name: Applying chemical ideas
+      subject: Chemistry
+      year: 12
+      syllabus: chemistry-12
+      page: chemistry/year-12/applying-chemical-ideas/index.md
+      pdf: chemistry-12-applying-chemical-ideas
+      topics:
+        - content/chemistry-12/organic-spectroscopy.yaml
+        - content/chemistry-12/petroleum-and-polymers.yaml
+        - content/chemistry-12/metals-and-elemental-analysis.yaml
+        - content/chemistry-12/redox-and-galvanic-cells.yaml

@@ -1,0 +1,63 @@
+# Advanced mechanics (PY-12-01): Motion in gravitational fields. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: motion-in-gravitational-fields
+practicals: "Conduct a secondary-source investigation to describe the uses of low Earth orbit satellites and geostationary satellites and relate these to their orbital features."
+skills: [conducting-scientific-investigations, processing-data-and-information, analysing-data-and-information, communicating]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state that every mass attracts every other mass with a gravitational force.", covers: [gf-01]}
+      - {text: "I can recall that weight is the force of gravity on a mass, F_w = mg, and that g is about 9.8 N kg⁻¹ at Earth's surface.", covers: [gf-01, gf-02]}
+      - {text: "I can name a low Earth orbit satellite and a geostationary satellite and give a use of each.", covers: [gf-11]}
+    application:
+      - {text: "I can draw field lines pointing towards the centre of a planet to show its gravitational field.", covers: [gf-04]}
+      - {text: "I can use F_w = mg to find the weight of an object, with help.", covers: [gf-01]}
+      - {text: "I can follow given steps to find information about a satellite's orbit from a reliable source.", covers: [gf-11]}
+  developing:
+    knowledge:
+      - {text: "I can describe how the force of gravity depends on the two masses and on the distance between their centres.", covers: [gf-01]}
+      - {text: "I can describe how a planet's gravitational field strength depends on its mass and on the distance from its centre.", covers: [gf-02]}
+      - {text: "I can describe Kepler's law of ellipses and law of equal areas in my own words.", covers: [gf-07]}
+      - {text: "I can describe the orbital features of low Earth orbit and geostationary satellites, such as their height and period.", covers: [gf-11]}
+    application:
+      - {text: "I can calculate the gravitational force between two masses using F = GMm/r², with units.", covers: [gf-01, gf-03]}
+      - {text: "I can calculate the gravitational field strength at a planet's surface using g = GM/r².", covers: [gf-02, gf-03]}
+      - {text: "I can record information from at least two secondary sources about the uses of satellites in different orbits.", covers: [gf-11]}
+  competent:
+    knowledge:
+      - {text: "I can explain how changing the masses or the distance changes the force of gravity, using F = GMm/r² as an inverse square law.", covers: [gf-01]}
+      - {text: "I can explain why a planet's radial gravitational field is close to uniform near its surface.", covers: [gf-04]}
+      - {text: "I can account for treating the orbits of satellites and planets as circular, and explain what provides the centripetal force.", covers: [gf-05]}
+      - {text: "I can explain why gravitational potential energy is taken to be zero at an infinite distance, and why this makes it negative everywhere closer to the planet.", covers: [gf-12, gf-13]}
+    application:
+      - {text: "I can solve problems involving the law of universal gravitation and the field strength at any point in a field, showing formula, substitution and units.", covers: [gf-03]}
+      - {text: "I can derive the orbital velocity v_orb = √(GM/r) and the law of periods r³/T² = GM/(4π²) by setting the gravitational force equal to the centripetal force.", covers: [gf-06, gf-08]}
+      - {text: "I can apply the law of ellipses and the law of equal areas to explain where an orbiting body moves fastest and slowest.", covers: [gf-07]}
+      - {text: "I can conduct a secondary-source investigation of low Earth orbit and geostationary satellites and relate each use to its orbital features.", covers: [gf-11]}
+  proficient:
+    knowledge:
+      - {text: "I can analyse the relationships between acceleration, radius, mass, orbital velocity and period of an orbiting body, and predict how each changes when the radius changes.", covers: [gf-10]}
+      - {text: "I can justify why a geostationary satellite must orbit at one particular radius above the equator, using the law of periods.", covers: [gf-10, gf-11]}
+      - {text: "I can discuss the zero-at-infinity convention for gravitational potential energy and link it to the work done to move a mass out of the field.", covers: [gf-12]}
+    application:
+      - {text: "I can compare the motion of two satellites orbiting the same central mass using r³/T² = GM/(4π²), and rearrange before substituting.", covers: [gf-09]}
+      - {text: "I can solve unfamiliar problems that combine a_c = v²/r, v = 2πr/T, v_orb = √(GM/r) and r³/T² = GM/(4π²), choosing the equations I need.", covers: [gf-10]}
+      - {text: "I can determine the mass of a planet or star from the period and radius of something that orbits it.", covers: [gf-08, gf-10]}
+      - {text: "I can assess the reliability of my secondary sources on satellites and justify which data I used.", covers: [gf-11]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the circular orbit model, and explain when an elliptical orbit must be used instead and what the laws of ellipses and equal areas add.", covers: [gf-05, gf-07]}
+      - {text: "I can evaluate the uniform field approximation, and judge for a given height whether g = GM/r² must be used instead of 9.8 N kg⁻¹.", covers: [gf-04]}
+      - {text: "I can propose an orbit for a satellite with a given purpose, such as imaging or communications, and justify its radius and period.", covers: [gf-11]}
+    application:
+      - {text: "I can solve a complex, multi-step problem, such as the field strength between two bodies or the radius of a satellite with a given period around another planet, by planning the solution path.", covers: [gf-03, gf-10]}
+      - {text: "I can analyse orbital data for several moons or planets by graphing r³ against T², and use the gradient to find the central mass.", covers: [gf-08, gf-10]}
+      - {text: "I can communicate the case for using a low Earth orbit or a geostationary satellite for a given task succinctly, using evidence from my investigation.", covers: [gf-11]}
+  extending:
+    knowledge:
+      - {text: "I can derive Kepler's law of equal areas from the conservation of angular momentum.", covers: []}
+      - {text: "I can show, using calculus, that the field inside a uniform spherical shell is zero and outside it acts as if all the mass is at the centre.", covers: []}
+      - {text: "I can explain how the orbit of two bodies around their common centre of mass changes the law of periods.", covers: []}
+    application:
+      - {text: "I can model an elliptical orbit in a spreadsheet or program using Newton's law of gravitation and small time steps, and test it against Kepler's laws.", covers: []}
+      - {text: "I can derive the field strength g(r) inside a uniform planet and graph it from the centre to beyond the surface.", covers: []}
+      - {text: "I can quantify the uncertainty in a planet's mass calculated from measured orbital radii and periods.", covers: []}

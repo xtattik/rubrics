@@ -1,0 +1,62 @@
+# Nature of light (PY-12-03): The quantum model of light. Written to rubrics/LANGUAGE-GUIDE.md.
+sheet: quantum-model-of-light
+practicals: "Conduct a secondary-source investigation to explain how the internal photoelectric effect is used in photovoltaics (solar cells) and one other real-world application."
+skills: [processing-data-and-information, analysing-data-and-information, problem-solving, communicating]
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state that light can be thought of as a stream of particles called photons.", covers: [ql-01]}
+      - {text: "I can recall that hotter objects glow with a colour that changes from red towards white and blue.", covers: [ql-04]}
+      - {text: "I can state that the photoelectric effect is light knocking electrons out of a metal.", covers: [ql-12]}
+    application:
+      - {text: "I can use E = hf to find the energy of a photon, with help.", covers: [ql-10]}
+      - {text: "I can read the peak wavelength from a black-body curve.", covers: [ql-06]}
+      - {text: "I can find a use of solar cells in a reliable source.", covers: [ql-17]}
+  developing:
+    knowledge:
+      - {text: "I can describe how the particles in a hotter object have a greater spread of kinetic energies and a higher average.", covers: [ql-03]}
+      - {text: "I can describe a black body as a perfect absorber and emitter of radiation, using a model such as a cavity with a small hole.", covers: [ql-05]}
+      - {text: "I can describe how photon energy increases with frequency and decreases with wavelength.", covers: [ql-01, ql-02]}
+      - {text: "I can identify the work function as the least energy needed to free an electron from a metal.", covers: [ql-13]}
+    application:
+      - {text: "I can calculate the energy, frequency or wavelength of a photon using E = hf and c = fλ, with units.", covers: [ql-02, ql-10]}
+      - {text: "I can calculate the peak wavelength or temperature of a black body using λ_max = b/T.", covers: [ql-07]}
+      - {text: "I can calculate the maximum kinetic energy of a photoelectron using K_max = hf − φ in a one-step problem.", covers: [ql-15]}
+  competent:
+    knowledge:
+      - {text: "I can explain the particle model of light in terms of photons with discrete energy and frequency.", covers: [ql-01]}
+      - {text: "I can explain why black bodies emit radiation that depends on their temperature, and why theoretical black bodies are perfect absorbers and emitters.", covers: [ql-04, ql-05]}
+      - {text: "I can account for the photoelectric effect in metals, and relate the conservation of energy to K_max = hf − φ.", covers: [ql-12, ql-13]}
+      - {text: "I can explain, using quantum theory, how the frequency and intensity of light affect the energy and the number of photons.", covers: [ql-11]}
+    application:
+      - {text: "I can analyse black-body curves for objects at different temperatures, comparing their peak wavelengths and total intensity.", covers: [ql-06]}
+      - {text: "I can solve problems on the photoelectric effect using K_max = hf − φ and K_max = qV₀, showing formula, substitution and units.", covers: [ql-15]}
+      - {text: "I can conduct a secondary-source investigation to explain how the internal photoelectric effect is used in solar cells and one other application.", covers: [ql-17]}
+  proficient:
+    knowledge:
+      - {text: "I can compare black-body curves with the classical prediction and explain why the mismatch showed a theory must match experimental observations.", covers: [ql-08]}
+      - {text: "I can explain how Planck's proposal of quantised energy, E = hf, resolved the difference between the classical prediction and the measured black-body curves.", covers: [ql-09]}
+      - {text: "I can analyse the relationships between photon energy, frequency, speed of light and wavelength, and predict the effect of changing one.", covers: [ql-02]}
+      - {text: "I can analyse how changing the frequency and the intensity of light changes the photocurrent and K_max, and justify each with photons.", covers: [ql-11]}
+    application:
+      - {text: "I can analyse data from photoelectric experiments, using K_max = hf − φ and K_max = qV₀, to explain the relationships shown.", covers: [ql-14]}
+      - {text: "I can analyse graphs of K_max against frequency for different metals to find the threshold frequency, the work function and Planck's constant.", covers: [ql-16]}
+      - {text: "I can rearrange before substituting to solve multi-step problems, such as finding the stopping voltage for light of a given wavelength.", covers: [ql-15]}
+  mastery:
+    knowledge:
+      - {text: "I can explain how observations of the photoelectric effect, and the data, can validate predictions about the quantum nature of light.", covers: [ql-18]}
+      - {text: "I can evaluate the wave and photon models against the threshold frequency and the instant emission of photoelectrons, and judge which model explains them.", covers: [ql-18]}
+      - {text: "I can evaluate how the wave and quantum models of light each explain some observations, and argue why both are needed.", covers: [ql-08, ql-18]}
+    application:
+      - {text: "I can solve a complex, multi-step problem, such as one combining black-body radiation, photon energy and the photoelectric effect, by planning the solution path.", covers: [ql-07, ql-15]}
+      - {text: "I can evaluate a set of photoelectric data for reliability, identify outliers and judge how well it supports the quantum model.", covers: [ql-14, ql-16]}
+      - {text: "I can communicate how solar cells use the internal photoelectric effect succinctly, judging the reliability of my sources.", covers: [ql-17]}
+  extending:
+    knowledge:
+      - {text: "I can explain Planck's law for black-body radiation and show that it leads to Wien's law and the Stefan–Boltzmann law.", covers: []}
+      - {text: "I can explain the Compton effect and how it shows that photons carry momentum, p = h/λ.", covers: []}
+      - {text: "I can explain wave–particle duality using the result of single photons building up an interference pattern.", covers: []}
+    application:
+      - {text: "I can model black-body curves at several temperatures in a spreadsheet or program using Planck's law.", covers: []}
+      - {text: "I can quantify the uncertainty in a value of Planck's constant found from photoelectric data, using the gradient's range.", covers: []}
+      - {text: "I can quantify the change in wavelength in Compton scattering for a given angle.", covers: []}
