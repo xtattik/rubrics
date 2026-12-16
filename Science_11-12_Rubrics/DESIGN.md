@@ -1,5 +1,7 @@
 # Stage 6 outcome rubrics: design
 
+> **Moved 16 December 2026.** These rubrics used to live in `senior_science_website/rubrics/`. They now live in the private `rubrics` repo as `Science_11-12_Rubrics/` (history kept). `build_site.py` still writes the rubric blocks and PDFs into the senior science website, which it finds next to this repo (`C:\Code Projects\Senior_Science_Site` or `senior_science_website`) or in `SENIOR_SITE`. After a build, commit the changed pages and PDFs in the site repo. Paths below that say `rubrics/` mean this folder.
+
 Date: 13 December 2026. Status: **approved by Nathan, 13 December 2026** (with one change: no hard 25-word limit; see sections 2 and 7).
 
 Items marked **(proposed)** are my choices, not yet discussed. Everything else was decided in conversation with Nathan on 13 December 2026.
@@ -107,21 +109,21 @@ The YAML layout, the exact colours and column widths, the print set-up, the word
 
 The rubrics are shown on the site as well as in Excel (design: `SITE-DESIGN.md`). Both come from the same YAML.
 
-- Rebuild after changing any bullet: `venv/Scripts/python.exe rubrics/build_site.py` (add `--no-pdf` to skip the PDFs; the PDFs need Chrome or Edge). Then commit the changed pages and the PDFs in `docs/downloads/rubrics/`.
+- Rebuild after changing any bullet: `python Science_11-12_Rubrics/build_site.py` (add `--no-pdf` to skip the PDFs; the PDFs need Chrome or Edge). Then commit the changed pages and the PDFs in `docs/downloads/rubrics/`.
 - Each unit home page, each subject's Working scientifically overview and the resources page get a block between `<!-- rubrics: managed by rubrics/build_site.py -->` and `<!-- /rubrics -->`. Never edit inside the markers: it is rewritten on every build. Sub-topic pages get one managed "Rubrics for this unit" line at the end of their Syllabus mapping box.
-- To add a unit, add an entry under `site: units:` in `rubrics/course.yaml` (name, subject, year, syllabus, page, pdf and its topic files). To show the skills rubric on another subject's Working scientifically page, add it under `skills.pages`.
+- To add a unit, add an entry under `site: units:` in `course.yaml` (name, subject, year, syllabus, page, pdf and its topic files). To show the skills rubric on another subject's Working scientifically page, add it under `skills.pages`.
 - A test (`test_the_published_blocks_match_the_yaml`) fails if the site pages are out of date with the YAML.
-- The Excel workbook is still built separately with `rubrics/build.py`.
+- The Excel workbook is still built separately with `build.py`.
 
 **Where the code lives (moved 2026-12-14).** The rubric code is now shared with other courses in `Marking_Tools/Rubric_Generator` (see `DIT_Rubrics/DESIGN.md`). This folder keeps only the course: `course.yaml` (level labels and the site settings that used to be `site.yaml`), `ladder.yaml` (verbs only), `syllabus/`, `content/` and the content tests. `build_site.py` and `build.py` are thin wrappers that find the generator in `Marking_Tools/Rubric_Generator` next to this repo; set `RUBRIC_GENERATOR` to its folder if it lives elsewhere. The tests need it too.
 
 **Subscripts.** In the YAML, write a subscript as `F_x`, `f_s,max`, `v_AB`. The site and PDFs show a real subscript. Excel cells are plain text, so there it stays `F_x` (the Read me sheet explains this). Put a space before anything that is not part of the subscript: `μ_s N`, not `μ_sN`.
 
-**Excel is optional (decided 2026-12-13).** The website pages and PDFs are the main outputs, and the YAML is the source. `rubrics/build_site.py` runs the same writing and coverage checks as the Excel build, so skipping Excel loses no checking. The Excel builder (`rubrics/build.py`) still works if a spreadsheet is wanted, but `out/Physics Year 11 Outcome Rubrics.xlsx` is no longer kept in step with the YAML and may be out of date. Excel also shows subscripts as plain `F_x`.
+**Excel is optional (decided 2026-12-13).** The website pages and PDFs are the main outputs, and the YAML is the source. `build_site.py` runs the same writing and coverage checks as the Excel build, so skipping Excel loses no checking. The Excel builder (`build.py`) still works if a spreadsheet is wanted, but `out/Physics Year 11 Outcome Rubrics.xlsx` is no longer kept in step with the YAML and may be out of date. Excel also shows subscripts as plain `F_x`.
 
 ## Year 12 Physics (added 14 December 2026)
 
-- `syllabus/physics-12.yaml` comes from the Year 12 site pages' Syllabus mapping boxes: `venv/Scripts/python.exe rubrics/tools/extract_syllabus.py --year 12`. Its Working scientifically skills are copied from `physics-11.yaml` (the same skills, PY-11WS / PY-12WS), so the one Working scientifically rubric serves both years.
+- `syllabus/physics-12.yaml` comes from the Year 12 site pages' Syllabus mapping boxes: `python Science_11-12_Rubrics/tools/extract_syllabus.py --year 12`. Its Working scientifically skills are copied from `physics-11.yaml` (the same skills, PY-11WS / PY-12WS), so the one Working scientifically rubric serves both years.
 - 16 sheets, one per site page, in `content/physics-12/`. Orbital energy has its own sheet although NESA lists those points at the end of Circular motion, because the site gives them their own page.
 - `derive` is now a Competent Application verb in `ladder.yaml`: the Year 12 syllabus names derivations (escape velocity, orbital velocity, the law of periods, r = mv/(qB), q/m), and section 5 of the language guide puts what the syllabus names at Competent.
 - The deficit-word check treats "weak" as negative; `ladder.yaml` lists subject terms (weak force, weak acid...) that the check skips.
@@ -129,7 +131,7 @@ The rubrics are shown on the site as well as in Excel (design: `SITE-DESIGN.md`)
 
 ## Year 11 Chemistry (added 14 December 2026)
 
-- `syllabus/chemistry-11.yaml`: `venv/Scripts/python.exe rubrics/tools/extract_syllabus.py --course chemistry`, from the Year 11 Chemistry site pages. The Working scientifically content is word for word the same as Physics (checked against NESA), so its skills are copied from `physics-11.yaml` with CH-11WS / CH-12WS codes.
+- `syllabus/chemistry-11.yaml`: `python Science_11-12_Rubrics/tools/extract_syllabus.py --course chemistry`, from the Year 11 Chemistry site pages. The Working scientifically content is word for word the same as Physics (checked against NESA), so its skills are copied from `physics-11.yaml` with CH-11WS / CH-12WS codes.
 - 11 sheets in `content/chemistry-11/`, one per site page, written to the same guide; Band 5 and 6 language draws on `notes/hsc-chemistry-feedback-themes.md`.
 - New verbs in `ladder.yaml`: `balance` (Developing and Competent Application), `determine` and `manipulate` (Competent Application, because the syllabus names them).
 - Done 14 December 2026: the Chemistry Working scientifically page shows CH codes (see Year 12 Chemistry below).

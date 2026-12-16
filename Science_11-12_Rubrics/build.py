@@ -1,8 +1,8 @@
 """Build a rubric workbook (the code lives in Marking_Tools/Rubric_Generator).
 
-    venv/Scripts/python.exe rubrics/build.py physics-11
+    python Science_11-12_Rubrics/build.py physics-11
 
-Reads rubrics/workbooks/<name>.yaml, checks every sheet, prints warnings, and writes rubrics/out/<title>.xlsx.
+Reads workbooks/<name>.yaml, checks every sheet, prints warnings, and writes out/<title>.xlsx.
 """
 import sys
 from pathlib import Path
