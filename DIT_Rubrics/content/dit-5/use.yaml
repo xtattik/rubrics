@@ -1,0 +1,59 @@
+# DIT5-USE-01: selects and justifies the use of materials, tools, equipment and processes to make products. Written to LANGUAGE-GUIDE.md.
+# USE is about choosing well; DEP is about doing skilfully; SAF is about doing safely.
+sheet: use
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name common tools and what they are used for.", covers: [pr-03]}
+      - {text: "I can recognise the workshop equipment we use, and the process each does, such as cutting or joining.", covers: [pr-03]}
+      - {text: "I can identify the resources I need for a simple task, with help.", covers: [pr-03]}
+    application:
+      - {text: "I can use a tool for a simple process, following a demonstration.", covers: [pr-03]}
+      - {text: "I can collect the tools and resources on a list my teacher gives me.", covers: [pr-03]}
+      - {text: "I can follow the steps of a process, such as marking out and cutting, with step-by-step help.", covers: [pr-03]}
+  developing:
+    knowledge:
+      - {text: "I can describe the tools, equipment and processes for common tasks, such as cutting, shaping, joining and finishing.", covers: [pr-03]}
+      - {text: "I can describe the difference between hand tools, power tools and digital fabrication equipment.", covers: [pr-03, at-04]}
+      - {text: "I can outline the order of processes needed to make a simple part.", covers: [pr-03]}
+    application:
+      - {text: "I can select tools and equipment for a familiar task, with some help.", covers: [pr-03]}
+      - {text: "I can use tools and workshop equipment to carry out a familiar process to a reasonable standard.", covers: [pr-03]}
+      - {text: "I can organise the resources I need before a practical lesson.", covers: [pr-03]}
+  competent:
+    knowledge:
+      - {text: "I can explain why particular tools, equipment and processes suit particular materials and tasks.", covers: [pr-03, pr-02]}
+      - {text: "I can compare processes that do the same job, such as different ways of joining, and explain when each suits.", covers: [pr-03]}
+      - {text: "I can explain how Customary tools and processes of Aboriginal and Torres Strait Islander Peoples suit their materials and purposes, using approved sources.", covers: [inv-01]}
+    application:
+      - {text: "I can select and use tools, workshop equipment and resources to produce my design solution accurately.", covers: [pr-03]}
+      - {text: "I can choose the processes for making my design and their order, and carry them out on my own.", covers: [pr-03]}
+      - {text: "I can select digital fabrication equipment, such as CAM, when it suits a part better than hand processes.", covers: [at-04, pr-03]}
+      - {text: "I can match the methods I use, such as joining, printing or assembling, to the materials and purpose of my design.", covers: [pr-03, pr-02]}
+  proficient:
+    knowledge:
+      - {text: "I can justify the choice of tools, equipment and processes for a product, using its materials, accuracy and quantity.", covers: [pr-03]}
+      - {text: "I can analyse why a process gave an unexpected result, and link it to the tool, setting or technique.", covers: [pr-03]}
+      - {text: "I can compare the cost, time and quality of different processes for making the same part.", covers: [pr-03]}
+    application:
+      - {text: "I can select tools, equipment and processes for a new task, and justify my choices in my folio.", covers: [pr-03]}
+      - {text: "I can choose and adjust tool settings or techniques to improve accuracy and finish.", covers: [pr-03]}
+      - {text: "I can compare trials made with different processes, such as test cuts, test prints or samples, and select the best for my final product.", covers: [pr-03]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the tools, equipment and processes used to make an unfamiliar product, and propose better alternatives.", covers: [pr-03]}
+      - {text: "I can assess how a change of material or quantity would change the best tools and processes.", covers: [pr-03, pr-02]}
+      - {text: "I can critique how well digital and traditional processes work together in a product.", covers: [at-04]}
+    application:
+      - {text: "I can plan the production of an unfamiliar project on my own, selecting every tool, process and resource and justifying the sequence.", covers: [pr-03]}
+      - {text: "I can judge the trade-offs between quality, time and cost when I choose processes in an unfamiliar project.", covers: [pr-03]}
+      - {text: "I can select a tool or process I have not used before, learn to use it safely, and justify how it improved my product.", covers: [pr-03, at-01]}
+  extending:
+    knowledge:
+      - {text: "I can explain how industry chooses production processes for one-off, batch and mass production.", covers: []}
+      - {text: "I can analyse how jigs, fixtures and templates improve accuracy and repeatability.", covers: []}
+      - {text: "I can analyse how automation changes the choice of production processes in industry.", covers: []}
+    application:
+      - {text: "I can specify a production plan with the cycle time and cost per item for each process, and justify it with a trial run.", covers: [pr-03]}
+      - {text: "I can model a jig or template so a part can be made accurately more than once, and justify how it improves accuracy.", covers: [pr-03]}
+      - {text: "I can quantify the cost per item of making my product by hand and by digital fabrication, and justify the method for a batch.", covers: [at-04]}

@@ -1,0 +1,59 @@
+# DIT5-USR-01: assesses the needs of end users to support innovative design solutions. Written to LANGUAGE-GUIDE.md.
+sheet: usr
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that end users are the people who will use a design solution.", covers: [inv-04]}
+      - {text: "I can name a need that a design solution could meet.", covers: [inv-04]}
+      - {text: "I can recognise a design that helps people with different needs, such as a ramp or a large-grip handle.", covers: [ie-05]}
+    application:
+      - {text: "I can follow a template to write a simple design brief, with step-by-step help.", covers: [inv-05]}
+      - {text: "I can record what an end user tells me they need, after asking them a question, with help.", covers: [inv-04]}
+      - {text: "I can sort a list of needs into must-haves and nice-to-haves, with help.", covers: [inv-04]}
+  developing:
+    knowledge:
+      - {text: "I can describe the needs of different end users, including people of different abilities, ages and cultures.", covers: [inv-04]}
+      - {text: "I can describe innovative design solutions that improve accessibility, participation and inclusivity, with examples.", covers: [ie-05]}
+      - {text: "I can outline universal design and safety by design principles.", covers: [ie-06]}
+      - {text: "I can describe the parts of a design brief: the problem, the end user and the constraints.", covers: [inv-05]}
+    application:
+      - {text: "I can write a design brief for a familiar problem, with some help.", covers: [inv-05]}
+      - {text: "I can gather information about an end user's needs using a simple survey or interview.", covers: [inv-04, inv-07]}
+      - {text: "I can identify the factors affecting design in a design brief, such as function, safety and cost.", covers: [inv-06]}
+  competent:
+    knowledge:
+      - {text: "I can describe innovative design solutions that improve accessibility, participation and inclusivity for diverse populations, and explain how they do it.", covers: [ie-05]}
+      - {text: "I can explain universal design principles and safety by design principles, and how a design brief can use them to improve accessibility and safety.", covers: [ie-06]}
+      - {text: "I can explain how factors affecting design, including function, aesthetics, sustainability, cultural considerations, accessibility, durability, safety, ergonomics, quality, cost and location, shape a design brief.", covers: [inv-06]}
+    application:
+      - {text: "I can identify and evaluate needs and opportunities for design solutions and innovation, using evidence from end users.", covers: [inv-04]}
+      - {text: "I can construct design briefs in response to identified problems, needs or opportunities, considering universal design or safety by design principles.", covers: [inv-05, ie-06]}
+      - {text: "I can consider the factors affecting design when analysing a design brief, and record their impact on my design.", covers: [inv-06]}
+      - {text: "I can apply innovative design processes and approaches to identify opportunities for innovation in my own projects.", covers: [ie-07]}
+  proficient:
+    knowledge:
+      - {text: "I can analyse how well an existing design solution meets the needs of diverse end users, and link the gaps to opportunities.", covers: [inv-04, ie-05]}
+      - {text: "I can justify which universal design principles matter most for a particular group of end users.", covers: [ie-06]}
+      - {text: "I can analyse how factors affecting design pull against each other in a design brief, such as cost against durability.", covers: [inv-06]}
+    application:
+      - {text: "I can modify my design brief after testing with end users, and justify each change.", covers: [inv-05, ev-02]}
+      - {text: "I can use several methods, such as observation, interviews and empathy maps, to gather end users' needs, and justify which evidence I trust.", covers: [inv-04, inv-07]}
+      - {text: "I can justify how my design brief improves accessibility and inclusivity for diverse end users.", covers: [ie-06, ie-05]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how assistive and adaptive technologies and universal design support participation for end users in an unfamiliar context.", covers: [ut-03, ie-05]}
+      - {text: "I can assess the needs of competing groups of end users, and propose how one design can serve them.", covers: [inv-04]}
+      - {text: "I can critique a design brief written by someone else, and propose improvements to its accessibility and safety.", covers: [ie-06]}
+    application:
+      - {text: "I can plan research with end users for an unfamiliar problem, choosing methods that respect their privacy and culture.", covers: [inv-04, dp-01]}
+      - {text: "I can construct a design brief for an unfamiliar problem that identifies a real opportunity for innovation.", covers: [inv-05, ie-07]}
+      - {text: "I can judge the trade-offs between the needs of different end users in an unfamiliar project, and justify the balance I chose.", covers: [inv-06]}
+  extending:
+    knowledge:
+      - {text: "I can critique user-centred design and co-design methods, and explain when each gives the best evidence of end users' needs.", covers: []}
+      - {text: "I can analyse a published accessibility standard or guideline, and relate it to a design solution.", covers: []}
+      - {text: "I can argue how designing for the most excluded end users can produce better designs for everyone.", covers: [ie-05]}
+    application:
+      - {text: "I can specify a design brief with measurable success criteria agreed with an end user or client.", covers: [inv-05, inv-10]}
+      - {text: "I can document end user research the way a design team would, with personas, journey maps and evidence.", covers: [inv-04]}
+      - {text: "I can validate my design brief by co-designing with end users, and record how their input changed it.", covers: [inv-05]}

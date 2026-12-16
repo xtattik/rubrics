@@ -1,0 +1,62 @@
+# DIT5-EVL-01: develops and evaluates innovative design solutions using quality principles and design processes. Written to LANGUAGE-GUIDE.md.
+sheet: evl
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the main stages of a design process, such as researching, generating ideas, making and evaluating.", covers: [dp-04]}
+      - {text: "I can recognise a specification as a statement of what a design solution must do.", covers: [inv-10]}
+      - {text: "I can give an example of an existing design solution that solves a similar problem to mine.", covers: [inv-09]}
+    application:
+      - {text: "I can sketch a design idea, with step-by-step help.", covers: [idg-03]}
+      - {text: "I can follow a checklist to record whether my design solution works.", covers: [ev-03]}
+      - {text: "I can use one creative thinking strategy, such as brainstorming, when my teacher leads it.", covers: [idg-03]}
+  developing:
+    knowledge:
+      - {text: "I can describe how research and existing design solutions give me ideas for my own project.", covers: [inv-07, inv-09]}
+      - {text: "I can describe the specifications for a design solution, such as function, size, cost and user needs.", covers: [inv-10]}
+      - {text: "I can outline some sustainable design strategies, such as using less material or designing for repair.", covers: [idg-04]}
+      - {text: "I can describe the stages of the design process I am using and what happens at each one.", covers: [ev-04, dp-04]}
+    application:
+      - {text: "I can generate several design ideas using sketching and a creative thinking strategy, with some help.", covers: [idg-03]}
+      - {text: "I can record research findings in my folio and note which ones I used in my design.", covers: [inv-07]}
+      - {text: "I can check my design ideas and my finished design solution against a list of specifications, saying which ones they meet.", covers: [idg-05, ev-03]}
+      - {text: "I can collect feedback from a user about my design solution and record what they said.", covers: [ev-02]}
+  competent:
+    knowledge:
+      - {text: "I can explain how research, the evaluation of existing design solutions and the innovative practices of designers inform my design decisions and idea generation.", covers: [inv-07, inv-09, ie-03]}
+      - {text: "I can explain how quality principles, such as fitness for purpose, reliability and value, guide my design decisions and the criteria I evaluate against.", covers: []}
+      - {text: "I can explain how sustainable design strategies minimise the negative effects of a design solution across its life.", covers: [idg-04]}
+      - {text: "I can explain how effectively the design process I used worked, stage by stage.", covers: [ev-04]}
+    application:
+      - {text: "I can conduct research and develop specifications for my design solution that guide idea generation and provide criteria for evaluation.", covers: [inv-07, inv-10]}
+      - {text: "I can generate a range of innovative design ideas using sketching, creative thinking and innovative design methods, then identify the most appropriate idea against my specifications.", covers: [idg-03, ie-08, idg-05]}
+      - {text: "I can critique my ideas to identify improvements, apply sustainable design strategies, and refine my selected idea through iterative sketching, modelling and simulating.", covers: [idg-06, idg-04, idg-09]}
+      - {text: "I can apply ongoing evaluation as I design, modifying my plans when needed, and use end-user testing to evaluate and justify the effectiveness of my design solution against its criteria.", covers: [ev-01, ev-02, ev-03]}
+  proficient:
+    knowledge:
+      - {text: "I can justify my design decisions using evidence from my research and from evaluating existing design solutions.", covers: [inv-07, inv-09]}
+      - {text: "I can analyse which specifications matter most for the end user, and justify the criteria I use to evaluate my design solution.", covers: [inv-10, ev-03]}
+      - {text: "I can analyse the strengths and weaknesses of the design process I used, and link each to the quality of my design solution.", covers: [ev-04]}
+    application:
+      - {text: "I can refine my design through several iterations, justifying each change with evidence from critique, modelling or testing.", covers: [idg-09, idg-06]}
+      - {text: "I can justify my choice of the most appropriate idea by comparing my ideas against my specifications, giving more weight to the ones that matter most.", covers: [idg-05]}
+      - {text: "I can modify my plans in response to ongoing evaluation and end-user testing, and justify how each change improves my design solution.", covers: [ev-01, ev-02]}
+      - {text: "I can apply sustainable design strategies in my own design, and justify how each one reduces its negative effects.", covers: [idg-04]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate innovative design methods and technologies, and judge which would best inform a design solution in an unfamiliar context.", covers: [ie-08]}
+      - {text: "I can assess the trade-offs between competing specifications in an unfamiliar project, such as cost, sustainability and function, and propose the best balance for the end user.", covers: [inv-10]}
+      - {text: "I can critique the design process I used, and propose how I would change it for a different kind of project.", covers: [ev-04]}
+    application:
+      - {text: "I can plan my own design process for an unfamiliar project, choosing research, idea generation and evaluation methods that suit it.", covers: [ie-03, inv-07]}
+      - {text: "I can design and run my own suitability and end-user testing, and evaluate my design solution against every specification with evidence.", covers: [ev-02, ev-03]}
+      - {text: "I can evaluate the balance I chose between competing specifications through end-user testing in an unfamiliar project, and refine my design from the evidence.", covers: [ev-02]}
+  extending:
+    knowledge:
+      - {text: "I can argue how quality principles, such as fitness for purpose, reliability and value, should shape a design solution from the brief to the finished product.", covers: []}
+      - {text: "I can critique a design methodology, such as a user-centred or systems approach, and explain where it works and where it falls short.", covers: []}
+      - {text: "I can model the life-cycle impact of two design options to argue which is more sustainable.", covers: [idg-04]}
+    application:
+      - {text: "I can specify my design solution with measurable performance criteria and acceptable limits, and validate it against them.", covers: [inv-10]}
+      - {text: "I can document my evaluation to a published standard or regulation, recording test methods and results the way industry does.", covers: [ev-03]}
+      - {text: "I can quantify the cost, time and materials of my design options, and use the figures to justify my final decision.", covers: [idg-05]}

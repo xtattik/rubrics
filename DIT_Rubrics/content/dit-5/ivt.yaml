@@ -1,0 +1,60 @@
+# DIT5-IVT-01: explains the influence of current and emerging technologies on the practice of designers. Written to LANGUAGE-GUIDE.md.
+# AI bullets are about critique and ethical use, never "use AI to do it".
+sheet: ivt
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name some current and emerging technologies used in design, such as digital fabrication or artificial intelligence.", covers: [ut-02]}
+      - {text: "I can recognise an assistive technology, such as a hearing aid or a screen reader.", covers: [ut-03]}
+      - {text: "I can recognise that technologies change over time, from historic to contemporary.", covers: [ut-02]}
+    application:
+      - {text: "I can follow my teacher's rules for using artificial intelligence tools in design work.", covers: [at-06]}
+      - {text: "I can sort technologies into historic, contemporary and emerging, with help.", covers: [ut-02]}
+      - {text: "I can identify a technology that helps the environment, such as solar power, with help.", covers: [ut-05]}
+  developing:
+    knowledge:
+      - {text: "I can describe how a technology used in design has changed from historic to contemporary versions.", covers: [ut-02]}
+      - {text: "I can describe how assistive and adaptive technologies help people with diverse needs take part in daily life.", covers: [ut-03]}
+      - {text: "I can describe Aboriginal and Torres Strait Islander Peoples' technologies, using sources my teacher provides.", covers: [ut-01]}
+      - {text: "I can outline what artificial intelligence tools do well in design, and where their output needs checking.", covers: [at-06]}
+    application:
+      - {text: "I can use an artificial intelligence tool for a task my teacher allows, and record that I used it.", covers: [at-06]}
+      - {text: "I can gather information about an emerging technology and one impact it has on industry, society or the environment.", covers: [ut-02]}
+      - {text: "I can identify technologies that promote sustainability in a product I use.", covers: [ut-05]}
+  competent:
+    knowledge:
+      - {text: "I can explain the impact of historic, contemporary and emerging technologies in design and production on industry, society and the environment.", covers: [ut-02]}
+      - {text: "I can explain how assistive and adaptive technologies support participation and inclusion for individuals with diverse needs.", covers: [ut-03]}
+      - {text: "I can explain how Aboriginal and Torres Strait Islander Peoples' technologies can inform design innovation, using sources approved by Community.", covers: [ut-01]}
+      - {text: "I can explain the impact of innovation, enterprise and emerging technologies on design solutions for global preferred futures.", covers: [dp-08]}
+    application:
+      - {text: "I can critique artificial intelligence tools and use them ethically to support design activities, acknowledging where and how I used them.", covers: [at-06]}
+      - {text: "I can evaluate the impact of technologies that promote sustainability for preferred futures.", covers: [ut-05]}
+      - {text: "I can analyse an emerging technology and evaluate its impact on industry, society and the environment.", covers: [ut-02, dp-08]}
+  proficient:
+    knowledge:
+      - {text: "I can analyse how an emerging technology is changing the practice of designers in one design discipline.", covers: [ut-02]}
+      - {text: "I can justify which assistive or adaptive technology best supports a particular person's needs.", covers: [ut-03]}
+      - {text: "I can analyse why an artificial intelligence tool's output was wrong or biased, linking it to the information it was given or trained on.", covers: [at-06]}
+    application:
+      - {text: "I can judge when an artificial intelligence tool helps my design work and when it does not, and justify my choices in my folio.", covers: [at-06]}
+      - {text: "I can compare technologies that promote sustainability for the same purpose, and justify which best supports a preferred future.", covers: [ut-05]}
+      - {text: "I can apply an assistive or adaptive technology idea in my own design to improve inclusion, and justify how it helps.", covers: [ut-03]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how emerging technologies may change design industries, society and the environment, and propose a preferred future.", covers: [dp-08]}
+      - {text: "I can assess how Aboriginal and Torres Strait Islander Peoples' technologies continue to develop, and how they can inform current design problems, using sources approved by Community.", covers: [ut-01]}
+      - {text: "I can critique the claims made for a new technology, separating evidence from hype.", covers: [ut-02]}
+    application:
+      - {text: "I can plan how to use artificial intelligence tools ethically across an unfamiliar project, deciding where they help and where my own judgement must lead.", covers: [at-06]}
+      - {text: "I can propose a design for a preferred future that uses an emerging technology, and evaluate its likely impacts.", covers: [dp-08, ut-05]}
+      - {text: "I can evaluate an assistive technology with its users in an unfamiliar context, and propose improvements.", covers: [ut-03]}
+  extending:
+    knowledge:
+      - {text: "I can analyse how standards and infrastructure decide which emerging technologies succeed.", covers: []}
+      - {text: "I can critique how the regulation of artificial intelligence and other emerging technologies affects designers.", covers: []}
+      - {text: "I can argue whether a technology is truly sustainable, using life-cycle evidence and rebound effects.", covers: []}
+    application:
+      - {text: "I can document my use of artificial intelligence the way a professional practice would, including prompts, sources and accuracy checks.", covers: [at-06]}
+      - {text: "I can model a future scenario for a design industry, using trends in emerging technologies as evidence.", covers: [dp-08]}
+      - {text: "I can validate an assistive design with its intended users, recording measured improvements in participation.", covers: [ut-03]}
