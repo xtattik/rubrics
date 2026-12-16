@@ -10,7 +10,7 @@ Once final versions are on the school servers this repo can be archived or delet
 | `Science_11-12_Rubrics/` | Stage 6 Physics and Chemistry, Years 11 and 12 (moved from `senior_science_website/rubrics`, history kept) |
 | `DIT_Rubrics/` | Design and Innovation Technology Stage 5 rubrics (history kept from its old local repo) |
 
-Each course folder is built with `marking-tools/Rubric_Generator`. Built PDFs are kept in each `out/` folder.
+Each course folder is built with `marking-tools/Rubric_Generator`. Built PDFs are kept in each `out/` folder (Stage 6 PDFs go straight into the senior science website).
 
 `Science_11-12_Rubrics/build_site.py` writes the Stage 6 rubric blocks and PDFs into the senior science website,
 so keep that repo cloned next to this one (`C:\Code Projects\Senior_Science_Site`), or set `SENIOR_SITE` to it.
