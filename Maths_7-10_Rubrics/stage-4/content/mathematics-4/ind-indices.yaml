@@ -1,0 +1,59 @@
+# MA4-IND-C-01 Indices. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: ind-indices
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that 2³ means 2 × 2 × 2.", covers: [ind-03]}
+      - {text: "I can recognise square numbers up to 100.", covers: [ind-08]}
+      - {text: "I can name a prime number as one with exactly 2 factors.", covers: [ind-06]}
+    application:
+      - {text: "I can evaluate a simple power, such as 5², with help.", covers: [ind-03]}
+      - {text: "I can find the square root of a square number, such as √49.", covers: [ind-07, ind-08]}
+      - {text: "I can tell if a number divides by 2, 5 or 10.", covers: [ind-05]}
+  developing:
+    knowledge:
+      - {text: "I can describe the base and the index (power or exponent) of a number in index form.", covers: [ind-01]}
+      - {text: "I can describe the link between squaring and square roots, such as 6² = 36 and √36 = 6.", covers: [ind-08]}
+      - {text: "I can state that any non-zero number to the power of zero equals 1.", covers: [ind-15]}
+    application:
+      - {text: "I can write a repeated product in index form and evaluate it, including powers of 10.", covers: [ind-02, ind-03]}
+      - {text: "I can use divisibility tests for 2, 3, 4, 5, 6 and 10.", covers: [ind-05]}
+      - {text: "I can write a number as a product of prime factors using a factor tree.", covers: [ind-06]}
+      - {text: "I can use the √ and ∛ keys on a calculator.", covers: [ind-07]}
+  competent:
+    knowledge:
+      - {text: "I can describe numbers in index form using base, power, index and exponent, and use the notations √ and ∛.", covers: [ind-01, ind-07]}
+      - {text: "I can describe the relationship between squares and square roots, and cubes and cube roots, and identify exact and approximate roots.", covers: [ind-08, ind-11]}
+      - {text: "I can establish the multiplication, division and power of a power index laws, and the meaning of the zero index, using expanded form.", covers: [ind-13, ind-15]}
+    application:
+      - {text: "I can represent numbers in index notation and expanded form, and evaluate them, including powers of 10.", covers: [ind-02, ind-03]}
+      - {text: "I can apply divisibility tests and write a whole number as a product of its prime factors using index notation.", covers: [ind-05, ind-06]}
+      - {text: "I can verify with examples that √(ab) = √a × √b and (ab)² = a²b², and estimate roots of non-square and non-cube numbers, then check on a calculator.", covers: [ind-09, ind-10, ind-14]}
+      - {text: "I can apply the order of operations to expressions with indices, squares, cubes and roots, and apply index laws to simplify and evaluate expressions.", covers: [ind-04, ind-12, ind-16]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why each index law works by writing the powers in expanded form.", covers: [ind-13]}
+      - {text: "I can explain why a⁰ = 1 using the division law, such as 5³ ÷ 5³.", covers: [ind-15]}
+      - {text: "I can explain why some square roots are exact and others are approximate.", covers: [ind-11]}
+    application:
+      - {text: "I can use prime factorisation to find the highest common factor and lowest common multiple of 2 numbers.", covers: [ind-06]}
+      - {text: "I can simplify expressions that need several index laws, such as (2³ × 2⁵) ÷ 2⁴.", covers: [ind-16]}
+      - {text: "I can estimate a root between 2 consecutive whole numbers without a calculator, such as √50 between 7 and 8.", covers: [ind-10]}
+  mastery:
+    knowledge:
+      - {text: "I can justify whether a statement about indices is true or false, such as 2³ + 2³ = 2⁶.", covers: [ind-13, ind-16]}
+      - {text: "I can evaluate a classmate's use of the order of operations with powers and roots, and correct any errors.", covers: [ind-04, ind-12]}
+      - {text: "I can generalise a divisibility test and justify why it works.", covers: [ind-05]}
+    application:
+      - {text: "I can use prime factorisation to decide whether a number is a perfect square or cube, and find its root.", covers: [ind-06, ind-08]}
+      - {text: "I can solve unfamiliar problems with powers, such as the number of cells after repeated doubling.", covers: [ind-03]}
+      - {text: "I can use the index laws to compare very large numbers written as powers without evaluating them.", covers: [ind-16]}
+  extending:
+    knowledge:
+      - {text: "I can explain negative indices, such as 2⁻³ = 1/2³.", covers: []}
+      - {text: "I can explain the index laws for pronumeral bases.", covers: []}
+      - {text: "I can explain scientific notation using powers of 10.", covers: []}
+    application:
+      - {text: "I can simplify expressions with negative and zero indices and pronumeral bases.", covers: []}
+      - {text: "I can write very large and very small numbers in scientific notation and calculate with them.", covers: []}
+      - {text: "I can simplify and calculate with surds, such as √12 + √27.", covers: []}

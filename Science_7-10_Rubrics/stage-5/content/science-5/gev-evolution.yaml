@@ -1,0 +1,57 @@
+# SC5-GEV-01 Genetics and evolutionary change: Evolution and natural selection. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: gev-evolution
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that living things have changed over a very long time.", covers: [gev-14]}
+      - {text: "I can recognise that fossils show organisms that lived in the past.", covers: [gev-14]}
+      - {text: "I can name an extinct Australian megafauna animal, such as Diprotodon.", covers: [gev-15]}
+    application:
+      - {text: "I can identify a feature that helps an animal survive, with help.", covers: [gev-13]}
+      - {text: "I can put pictures of fossils in order from oldest to youngest, using a timeline.", covers: [gev-14]}
+      - {text: "I can name Charles Darwin as a scientist who developed the theory of evolution.", covers: [gev-16]}
+  developing:
+    knowledge:
+      - {text: "I can describe natural selection: variation, competition, survival of the best suited and passing on of traits.", covers: [gev-13]}
+      - {text: "I can describe how fossils give evidence that organisms have changed over time.", covers: [gev-14]}
+      - {text: "I can describe how Darwin and Wallace developed the theory of evolution.", covers: [gev-16]}
+    application:
+      - {text: "I can model natural selection in a simulation and record the results.", covers: [gev-13]}
+      - {text: "I can describe what an Aboriginal and/or Torres Strait Islander artwork shows about megafauna, using sources my teacher provides.", covers: [gev-15]}
+      - {text: "I can read a geological timeline to describe when major groups appeared.", covers: [gev-14]}
+  competent:
+    knowledge:
+      - {text: "I can explain how natural selection and isolation can lead to changes within and between species.", covers: [gev-13]}
+      - {text: "I can discuss how scientists developed and refined the theory of evolution, and explain why understanding the origins of species is important.", covers: [gev-16]}
+      - {text: "I can identify and discuss Aboriginal and/or Torres Strait Islander Peoples' artwork that shows changes in plants and animals, including megafauna.", covers: [gev-15]}
+    application:
+      - {text: "I can investigate, using evidence such as fossils, how the complexity and diversity of organisms have changed over geological time.", covers: [gev-14]}
+      - {text: "I can use a model to show how isolation can lead to a new species.", covers: [gev-13]}
+      - {text: "I can explain the results of a natural selection simulation.", covers: [gev-13]}
+  proficient:
+    knowledge:
+      - {text: "I can link variation caused by mutations to the raw material of natural selection.", covers: [gev-13]}
+      - {text: "I can explain how several lines of evidence, such as fossils, comparative anatomy and DNA, support evolution.", covers: [gev-14]}
+      - {text: "I can explain how new evidence, such as genetics, refined Darwin's theory.", covers: [gev-16]}
+    application:
+      - {text: "I can apply natural selection to explain a familiar example, such as antibiotic resistance.", covers: [gev-13]}
+      - {text: "I can analyse a fossil sequence to justify a claim about how a group changed.", covers: [gev-14]}
+      - {text: "I can relate Aboriginal and/or Torres Strait Islander artworks to fossil and dating evidence about megafauna.", covers: [gev-15]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the strength of different types of evidence for evolution.", covers: [gev-14]}
+      - {text: "I can apply natural selection and isolation to explain an unfamiliar case, such as island species.", covers: [gev-13]}
+      - {text: "I can assess how Aboriginal and/or Torres Strait Islander Knowledges add to scientific understanding of past environments.", covers: [gev-15]}
+    application:
+      - {text: "I can design a simulation of natural selection and evaluate how well it models the real process.", covers: [gev-13]}
+      - {text: "I can analyse unfamiliar data on a changing population and propose an evolutionary explanation.", covers: [gev-13]}
+      - {text: "I can construct an evidence-based argument about the causes of megafauna extinction.", covers: [gev-15]}
+  extending:
+    knowledge:
+      - {text: "I can explain how comparing DNA sequences shows how closely species are related.", covers: [gev-14]}
+      - {text: "I can explain genetic drift and how it differs from natural selection.", covers: []}
+      - {text: "I can explain radiometric dating and how it gives the age of fossils.", covers: []}
+    application:
+      - {text: "I can build a cladogram from a table of features or DNA differences.", covers: []}
+      - {text: "I can calculate changes in allele frequency in a population over generations.", covers: []}
+      - {text: "I can use half-life data to date a fossil.", covers: []}

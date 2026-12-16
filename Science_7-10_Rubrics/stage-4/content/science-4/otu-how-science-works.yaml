@@ -1,0 +1,61 @@
+# SC4-OTU-01 Observing the Universe: How scientists observe and measure (nature and practice of science). Written to ../../../LANGUAGE-GUIDE.md.
+sheet: otu-how-science-works
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that science builds knowledge by observing, testing and thinking about results.", covers: [otu-01]}
+      - {text: "I can name the branches of science: biology, chemistry, physics and geology.", covers: [otu-02]}
+      - {text: "I can recognise that scientists often work in teams and use each other's work.", covers: [otu-03]}
+    application:
+      - {text: "I can use a measuring device, such as a ruler, thermometer or balance, with help.", covers: [otu-06]}
+      - {text: "I can follow step-by-step instructions to carry out an investigation safely.", covers: [otu-10]}
+      - {text: "I can record an observation in a table my teacher gives me.", covers: [otu-12]}
+  developing:
+    knowledge:
+      - {text: "I can describe what each branch of science studies, with an example of each.", covers: [otu-02]}
+      - {text: "I can describe the difference between an observation and an inference.", covers: [otu-08]}
+      - {text: "I can outline the steps scientists use to investigate, such as questioning, planning, conducting, processing and communicating.", covers: [otu-05]}
+      - {text: "I can describe the difference between a systematic observation and a controlled experiment.", covers: [otu-09]}
+    application:
+      - {text: "I can read analog and digital measuring devices and record the value with its unit.", covers: [otu-06]}
+      - {text: "I can identify the independent and dependent variables in an investigation I follow.", covers: [otu-10]}
+      - {text: "I can make a series of observations over time and record them in a table.", covers: [otu-11]}
+      - {text: "I can draw a simple graph from my results with help.", covers: [otu-12]}
+  competent:
+    knowledge:
+      - {text: "I can discuss how the purpose of science is to build knowledge of the world and the Universe through observation, experimentation and analysis.", covers: [otu-01]}
+      - {text: "I can explain how scientific knowledge is shared between branches, and give an example of interdisciplinary or transdisciplinary science.", covers: [otu-02]}
+      - {text: "I can explain why scientific research is usually collaborative and builds on the work of others.", covers: [otu-03]}
+      - {text: "I can explain that scientific theories and laws are based on repeated experiments and observations, and how they describe or predict natural phenomena.", covers: [otu-04, otu-05]}
+    application:
+      - {text: "I can use analog and digital measuring devices and compare their range, sensitivity and accuracy.", covers: [otu-06]}
+      - {text: "I can compare the accuracy and reliability of observations made with my senses and with measuring equipment.", covers: [otu-07]}
+      - {text: "I can use observations to make an inference and a testable prediction, and choose whether a systematic observation or a controlled experiment would test it.", covers: [otu-08, otu-09]}
+      - {text: "I can conduct an investigation safely, making observations over time or changing the independent variable, then tabulate and graph the data to draw a conclusion.", covers: [otu-10, otu-11, otu-12]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why a theory is accepted only after many repeated observations and experiments, and why it can still change.", covers: [otu-04]}
+      - {text: "I can link collaboration and peer checking to the reliability of scientific knowledge, with an example.", covers: [otu-03]}
+      - {text: "I can justify which approach, systematic observation or controlled experiment, suits a question, using reasons.", covers: [otu-09]}
+    application:
+      - {text: "I can choose the best measuring device for a task, and justify my choice by its range, sensitivity and accuracy.", covers: [otu-06]}
+      - {text: "I can identify trends and patterns in my graph, and use them to justify my conclusion.", covers: [otu-12]}
+      - {text: "I can explain how controlling variables made my results more reliable, and suggest an improvement to my method.", covers: [otu-10]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how a scientific idea changed when new observations or technology appeared, using a case study.", covers: [otu-04]}
+      - {text: "I can assess the strengths and limits of senses, instruments and inferences when scientists study things too far away to visit, such as stars.", covers: [otu-07, otu-08]}
+      - {text: "I can analyse how a modern problem needs several branches of science working together.", covers: [otu-02]}
+    application:
+      - {text: "I can plan my own investigation into an unfamiliar question, deciding which observations to make and how often.", covers: [otu-11]}
+      - {text: "I can judge whether a measuring device's accuracy is good enough for the conclusion I want to draw.", covers: [otu-06]}
+      - {text: "I can evaluate my conclusion, including how reliable my data is and what other explanations fit it.", covers: [otu-12]}
+  extending:
+    knowledge:
+      - {text: "I can explain the difference between accuracy, precision and reliability, and how scientists report uncertainty in a measurement.", covers: []}
+      - {text: "I can explain how peer review checks scientific claims before they are published.", covers: [otu-03]}
+      - {text: "I can explain why a scientific theory can never be proven true, only supported by evidence or shown to be wrong.", covers: [otu-04]}
+    application:
+      - {text: "I can calculate the mean and range of repeated measurements and use the range to show how uncertain my result is.", covers: []}
+      - {text: "I can use a data logger or spreadsheet to collect and graph a large set of observations over time.", covers: [otu-11]}
+      - {text: "I can design a controlled experiment that tests a prediction from my own systematic observations.", covers: [otu-09]}

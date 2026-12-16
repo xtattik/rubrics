@@ -1,0 +1,64 @@
+# Mathematics Stage 4 (Years 7 and 8) outcome rubrics, as a course for Marking_Tools/Rubric_Generator.
+# Check and print:  "C:/Code Projects/Marking_Tools/Rubric_Generator/venv/Scripts/python.exe" "C:/Code Projects/Marking_Tools/Rubric_Generator/rubrics.py" pdf .
+# Library file for the Rubric Tool Suite:  ... rubrics.py library .   (writes out/library/mathematics-stage-4.json)
+# Design: ../DESIGN.md. Wording rules: ../LANGUAGE-GUIDE.md. Content points: syllabus/mathematics-4.yaml.
+
+name: Mathematics Stage 4
+ladder: ../ladder.yaml
+
+# Student-facing print settings: students see only the level names (no grade letters, no Common Grade Scale words);
+# each sheet shows its outcome code beside the title, for teachers.
+show_grades: false
+show_captions: false
+show_outcomes: true
+
+# The two rows, named after the Working mathematically processes. Keys stay knowledge / application.
+rows:
+  knowledge: Understanding and fluency
+  application: Problem solving and reasoning
+
+# The six levels. Grade and caption (the Common Grade Scale word) stay here for teachers and the marks tools, but are not printed.
+levels:
+- {key: emerging, name: Emerging, grade: E, caption: Elementary}
+- {key: developing, name: Developing, grade: D, caption: Basic}
+- {key: competent, name: Competent, grade: C, caption: Sound}
+- {key: proficient, name: Proficient, grade: B, caption: Thorough}
+- {key: mastery, name: Mastery, grade: A, caption: Extensive}
+- {key: extending, name: Beyond Stage 4, grade: A+, caption: Beyond the syllabus}
+
+front_page:
+  intro: >-
+    Each rubric describes what you can do in one area of Stage 4 mathematics, across all the work you do in it: class work, investigations, tests and tasks.
+    Read across from left to right: the level where most of the statements are true for you is where you are now, and the level to its right is your next step.
+    A tick on a rubric is not a mark.
+  levels:
+    emerging: I know some of the key words and steps. I can do this with step-by-step help.
+    developing: I know the main ideas and methods. I can do this with some help, in a familiar question.
+    competent: I understand the main ideas. I can choose a method and solve familiar problems on my own.
+    proficient: I understand the topic well. I can explain why methods work, check my answers and solve problems with several steps.
+    mastery: I understand the topic in depth. I can solve unfamiliar problems, justify my reasoning and compare methods.
+    extending: Work past the Stage 4 course, at the level of a strong Stage 5 mathematics student.
+
+pdfs:   # one file per sheet (content/mathematics-4/<section id>.yaml), in syllabus order; Working mathematically last
+  - name: mathematics-stage4-outcome-rubrics
+    title: "Mathematics Stage 4: Outcome Rubrics"
+    syllabus: mathematics-4
+    topics:
+      - content/mathematics-4/int-integers.yaml
+      - content/mathematics-4/frc-fractions-decimals.yaml
+      - content/mathematics-4/frc-operations-percentages.yaml
+      - content/mathematics-4/rat-ratios-rates.yaml
+      - content/mathematics-4/alg-algebraic-techniques.yaml
+      - content/mathematics-4/ind-indices.yaml
+      - content/mathematics-4/equ-equations.yaml
+      - content/mathematics-4/lin-linear-relationships.yaml
+      - content/mathematics-4/len-length.yaml
+      - content/mathematics-4/pyt-pythagoras.yaml
+      - content/mathematics-4/are-area.yaml
+      - content/mathematics-4/vol-volume.yaml
+      - content/mathematics-4/ang-angle-relationships.yaml
+      - content/mathematics-4/geo-geometrical-figures.yaml
+      - content/mathematics-4/dat-classify-display.yaml
+      - content/mathematics-4/dat-analysis.yaml
+      - content/mathematics-4/pro-probability.yaml
+      - content/mathematics-4/wm-working-mathematically.yaml

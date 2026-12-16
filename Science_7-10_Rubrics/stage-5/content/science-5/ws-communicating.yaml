@@ -1,0 +1,57 @@
+# SC5-WS-08 Working scientifically: Communicating. Used across every Stage 5 topic. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: ws-communicating
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the sections of a practical report.", covers: [ws-36]}
+      - {text: "I can recognise scientific terms for a topic.", covers: [ws-35]}
+      - {text: "I can recognise that writing can try to persuade a reader.", covers: [ws-37]}
+    application:
+      - {text: "I can share my findings in a sentence or a labelled diagram.", covers: [ws-35]}
+      - {text: "I can fill in a report scaffold.", covers: [ws-36]}
+      - {text: "I can use some scientific terms correctly.", covers: [ws-35]}
+  developing:
+    knowledge:
+      - {text: "I can describe what goes in each section of a report.", covers: [ws-36]}
+      - {text: "I can describe the parts of a scientific argument: claim, evidence and reasoning.", covers: [ws-35]}
+      - {text: "I can identify the audience and purpose of a text.", covers: [ws-35]}
+    application:
+      - {text: "I can write a practical report with all its sections.", covers: [ws-36]}
+      - {text: "I can present a claim with evidence.", covers: [ws-35]}
+      - {text: "I can identify persuasive language in a text.", covers: [ws-37]}
+  competent:
+    knowledge:
+      - {text: "I can recognise that scientific texts develop arguments by encouraging a perspective and positioning the reader to accept their authority.", covers: [ws-37]}
+      - {text: "I can explain how to suit language and form to audience and purpose.", covers: [ws-35]}
+      - {text: "I can explain scientific theories and principles accurately using correct terminology.", covers: [ws-36]}
+    application:
+      - {text: "I can present scientific arguments using evidence and correct scientific language, as appropriate to audience and purpose.", covers: [ws-35]}
+      - {text: "I can create written texts that communicate investigations, explain theories and principles, structure an argument and evaluate findings.", covers: [ws-36]}
+      - {text: "I can write a discussion that evaluates my findings using scientific knowledge.", covers: [ws-36]}
+  proficient:
+    knowledge:
+      - {text: "I can analyse how a text positions its reader, such as through selected evidence or authority.", covers: [ws-37]}
+      - {text: "I can justify my choice of form and language for an audience.", covers: [ws-35]}
+      - {text: "I can explain how linking evidence to reasoning makes an argument convincing.", covers: [ws-35]}
+    application:
+      - {text: "I can write concise, logical texts where each paragraph builds the argument.", covers: [ws-36]}
+      - {text: "I can respond to a counter-argument in my writing.", covers: [ws-35]}
+      - {text: "I can improve my writing from feedback and explain the changes.", covers: [ws-36]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate a scientific text for accuracy, bias and how it positions its reader.", covers: [ws-37]}
+      - {text: "I can assess how the same findings could be communicated for different audiences.", covers: [ws-35]}
+      - {text: "I can evaluate the strength of a scientific argument.", covers: [ws-35]}
+    application:
+      - {text: "I can communicate complex ideas to an unfamiliar audience in a form I choose.", covers: [ws-35]}
+      - {text: "I can write a balanced, evidence-based argument that reaches a justified judgement.", covers: [ws-36]}
+      - {text: "I can communicate uncertainty and limitations clearly and honestly.", covers: [ws-36]}
+  extending:
+    knowledge:
+      - {text: "I can explain the structure of a scientific journal article.", covers: []}
+      - {text: "I can explain how peer review shapes scientific communication.", covers: []}
+      - {text: "I can explain hedging language in science, such as 'suggests' and 'is consistent with'.", covers: [ws-37]}
+    application:
+      - {text: "I can write an abstract and a report in journal style with references.", covers: [ws-36]}
+      - {text: "I can present at a science fair or symposium and answer questions.", covers: [ws-35]}
+      - {text: "I can write a science article for the public that keeps the science accurate.", covers: [ws-35]}

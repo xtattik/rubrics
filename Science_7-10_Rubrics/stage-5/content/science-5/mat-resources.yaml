@@ -1,0 +1,57 @@
+# SC5-MAT-01 Materials: Earth's resources. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: mat-resources
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name some minerals and resources mined in Australia, such as iron ore, coal and gold.", covers: [mat-01]}
+      - {text: "I can recognise that minerals will run out one day.", covers: [mat-01]}
+      - {text: "I can recognise that Aboriginal and Torres Strait Islander Peoples have used minerals, such as ochre and stone, for many thousands of years.", covers: [mat-03]}
+    application:
+      - {text: "I can match a mineral to a product made from it, with help.", covers: [mat-02]}
+      - {text: "I can find where a resource is mined on a map of Australia.", covers: [mat-02]}
+      - {text: "I can identify one effect of mining on the environment.", covers: [mat-04]}
+  developing:
+    knowledge:
+      - {text: "I can describe the difference between renewable and finite (non-renewable) resources.", covers: [mat-01]}
+      - {text: "I can describe products made from Australian minerals and resources.", covers: [mat-02]}
+      - {text: "I can describe how Aboriginal and Torres Strait Islander Peoples used minerals and resources, such as ochre for art and stone for tools.", covers: [mat-03]}
+    application:
+      - {text: "I can describe the steps from mining a resource to making a product.", covers: [mat-02]}
+      - {text: "I can list environmental impacts of extracting a resource, such as land clearing and water use.", covers: [mat-04]}
+      - {text: "I can gather information on a resource from sources my teacher gives me.", covers: [mat-04]}
+  competent:
+    knowledge:
+      - {text: "I can identify the finite nature of the minerals and resources extracted in Australia, and explain why this matters.", covers: [mat-01]}
+      - {text: "I can explain how Aboriginal and Torres Strait Islander Peoples used minerals and resources for a wide range of purposes.", covers: [mat-03]}
+      - {text: "I can explain how the properties of a mineral make it suitable for the products made from it.", covers: [mat-02]}
+    application:
+      - {text: "I can investigate the products produced from Australian minerals and resources.", covers: [mat-02]}
+      - {text: "I can evaluate the environmental impact of extracting and using a named resource and document my findings in a written scientific report.", covers: [mat-04]}
+      - {text: "I can use data to describe how long a resource might last at current rates of use.", covers: [mat-01]}
+  proficient:
+    knowledge:
+      - {text: "I can link the demand for a resource to the products and technologies that use it.", covers: [mat-02]}
+      - {text: "I can explain how the use of minerals by Aboriginal and Torres Strait Islander Peoples shows knowledge of their properties.", covers: [mat-03]}
+      - {text: "I can justify ways to make a finite resource last longer, such as recycling or substitution.", covers: [mat-01]}
+    application:
+      - {text: "I can justify the conclusions in my report with evidence from several reliable sources.", covers: [mat-04]}
+      - {text: "I can compare the environmental impacts of extracting two resources.", covers: [mat-04]}
+      - {text: "I can analyse resource production data and describe the trend.", covers: [mat-01]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the balance between the economic benefits and environmental costs of mining.", covers: [mat-04]}
+      - {text: "I can assess how land rehabilitation and recycling reduce the impact of using a resource.", covers: [mat-04]}
+      - {text: "I can analyse the social, economic and Cultural considerations of mining on Country, including consultation with Communities.", covers: [mat-03]}
+    application:
+      - {text: "I can write a report that evaluates an unfamiliar resource and proposes ways to reduce its impact.", covers: [mat-04]}
+      - {text: "I can analyse data on reserves and use to predict when a resource might run out, and evaluate the assumptions.", covers: [mat-01]}
+      - {text: "I can propose a substitute material for a finite resource and justify it.", covers: [mat-02]}
+  extending:
+    knowledge:
+      - {text: "I can explain how metals are extracted from their ores using reduction or electrolysis.", covers: []}
+      - {text: "I can explain life-cycle assessment and use it to compare products.", covers: [mat-04]}
+      - {text: "I can explain why critical minerals, such as lithium, matter for new technologies.", covers: [mat-02]}
+    application:
+      - {text: "I can calculate the percentage of metal in an ore from its formula.", covers: []}
+      - {text: "I can calculate how many years a reserve will last from reserve and production data.", covers: [mat-01]}
+      - {text: "I can compare life-cycle data for two products and justify which is more sustainable.", covers: [mat-04]}

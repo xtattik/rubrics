@@ -1,0 +1,60 @@
+# MA4-EQU-C-01 Equations. Sample sheet, written to ../../../LANGUAGE-GUIDE.md.
+# Rows: knowledge = Understanding and fluency, application = Problem solving and reasoning (names set in course.yaml).
+sheet: equ-equations
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that a letter, such as x, can stand for an unknown number.", covers: [equ-01]}
+      - {text: "I can recognise an equation because it has an equals sign.", covers: [equ-02]}
+      - {text: "I can find the missing number in a simple number sentence, such as 4 + □ = 10.", covers: [equ-01]}
+    application:
+      - {text: "I can follow worked steps to solve a one-step equation, such as x + 5 = 12.", covers: [equ-04]}
+      - {text: "I can check an answer by putting the number back into the equation, with help.", covers: [equ-06]}
+      - {text: "I can find the value of a square number, such as x² when x = 4.", covers: [equ-08]}
+  developing:
+    knowledge:
+      - {text: "I can write a number sentence with a pronumeral for the unknown, such as n + 7 = 15.", covers: [equ-01]}
+      - {text: "I can describe the difference between an expression, such as 3x + 2, and an equation, such as 3x + 2 = 11.", covers: [equ-02, equ-03]}
+      - {text: "I can describe solving as doing the same thing to both sides to keep the equation balanced.", covers: [equ-04]}
+    application:
+      - {text: "I can solve one-step equations with whole-number answers using inverse operations.", covers: [equ-04]}
+      - {text: "I can solve two-step equations, such as 2x + 3 = 11, following a set method.", covers: [equ-04]}
+      - {text: "I can substitute my answer back into an equation to check that both sides are equal.", covers: [equ-06]}
+      - {text: "I can substitute given values into a simple formula, such as P = 2l + 2w, to find the unknown.", covers: [equ-07]}
+  competent:
+    knowledge:
+      - {text: "I can represent number sentences involving unknown quantities using pronumerals and describe number sentences as equations.", covers: [equ-01, equ-02]}
+      - {text: "I can distinguish between and compare algebraic expressions and equations.", covers: [equ-03]}
+      - {text: "I can reason why there are 2 values of x that satisfy a quadratic equation of the form x² = c if c > 0.", covers: [equ-08]}
+    application:
+      - {text: "I can solve linear equations of up to 2 steps with integer and non-integer solutions, including equations with pronumerals on both sides.", covers: [equ-04]}
+      - {text: "I can model and solve word problems using equations of up to 2 steps, and verify my solutions by substitution.", covers: [equ-05, equ-06]}
+      - {text: "I can solve problems involving linear equations, including those from substituting given values into formulas.", covers: [equ-07]}
+      - {text: "I can solve quadratic equations of the form ax² = c, including ones from a formula, giving exact answers and decimal approximations.", covers: [equ-09, equ-10]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why each step I use keeps the equation balanced, and why the order of my inverse operations matters.", covers: [equ-04]}
+      - {text: "I can explain why x² = c has 2 solutions when c > 0, one solution when c = 0 and none when c < 0.", covers: [equ-08]}
+      - {text: "I can explain when to leave an answer in exact form, such as √7, and when to round it.", covers: [equ-09]}
+    application:
+      - {text: "I can solve equations with pronumerals on both sides and negative or fractional answers, and check each answer.", covers: [equ-04, equ-06]}
+      - {text: "I can write an equation from a word problem, define my pronumeral, and state my answer in the context with units.", covers: [equ-05]}
+      - {text: "I can rearrange my working to find any unknown in a formula, such as finding r in A = πr².", covers: [equ-07, equ-10]}
+  mastery:
+    knowledge:
+      - {text: "I can compare different methods for solving the same equation, such as backtracking and balancing, and justify which is more efficient.", covers: [equ-04]}
+      - {text: "I can evaluate another student's solution, find any error in it and explain how to fix it.", covers: [equ-06]}
+      - {text: "I can justify whether both solutions of a quadratic equation make sense in a real context, such as a length.", covers: [equ-09]}
+    application:
+      - {text: "I can solve unfamiliar, multi-part word problems by forming and solving my own equations.", covers: [equ-05]}
+      - {text: "I can design a word problem that leads to a given equation and judge whether the answer is reasonable.", covers: [equ-05]}
+      - {text: "I can solve problems where a formula leads to a quadratic equation, and judge which solution fits the problem.", covers: [equ-10]}
+  extending:
+    knowledge:
+      - {text: "I can explain how to solve equations with grouping symbols and fractions that take 3 or more steps.", covers: []}
+      - {text: "I can explain what a linear inequality is and why reversing the sign is needed when I multiply or divide by a negative number.", covers: []}
+      - {text: "I can explain why some quadratic equations, such as x² + 5x + 6 = 0, can be solved by factorising.", covers: []}
+    application:
+      - {text: "I can solve equations with grouping symbols and fractions on both sides.", covers: []}
+      - {text: "I can solve linear inequalities and show the solution on a number line.", covers: []}
+      - {text: "I can solve a pair of simultaneous linear equations by graphing or substitution.", covers: []}

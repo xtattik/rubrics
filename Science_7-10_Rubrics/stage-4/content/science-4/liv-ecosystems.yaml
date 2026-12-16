@@ -1,0 +1,58 @@
+# SC4-LIV-01 Living systems: Ecosystems. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: liv-ecosystems
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name living (biotic) and non-living (abiotic) parts of an ecosystem.", covers: [ls-09]}
+      - {text: "I can recognise that plants make food using light from the Sun.", covers: [ls-11]}
+      - {text: "I can recognise that some Australian species are endangered.", covers: [ls-15]}
+    application:
+      - {text: "I can draw a simple food chain with arrows, with help.", covers: [ls-12]}
+      - {text: "I can record the organisms I find in a local area, using a checklist.", covers: [ls-12]}
+      - {text: "I can measure an abiotic factor, such as temperature, with help.", covers: [ls-10]}
+  developing:
+    knowledge:
+      - {text: "I can identify producers, consumers and decomposers in an ecosystem.", covers: [ls-09]}
+      - {text: "I can describe how energy passes along a food chain from producers to consumers.", covers: [ls-11]}
+      - {text: "I can describe how a biotic factor and an abiotic factor affect a living thing.", covers: [ls-10]}
+    application:
+      - {text: "I can draw a food web from a list of organisms and their food.", covers: [ls-12]}
+      - {text: "I can read a population graph and describe how the population changed.", covers: [ls-14]}
+      - {text: "I can describe the trophic levels shown in an energy pyramid.", covers: [ls-13]}
+  competent:
+    knowledge:
+      - {text: "I can identify the components that make up an ecosystem.", covers: [ls-09]}
+      - {text: "I can identify how matter and energy are cycled through an ecosystem.", covers: [ls-11]}
+      - {text: "I can investigate factors that lead to a species becoming endangered or extinct, and explain why Australia has some of the world's highest rates of decline and extinction.", covers: [ls-15]}
+    application:
+      - {text: "I can investigate the interactions of biotic and abiotic factors in an ecosystem.", covers: [ls-10]}
+      - {text: "I can create a food web and an energy pyramid from local area observations to describe how matter and energy move.", covers: [ls-12]}
+      - {text: "I can create a written text to explain how energy pyramids show the amount of energy or matter at each trophic level.", covers: [ls-13]}
+      - {text: "I can examine secondary-source data on factors that change populations, including an introduced species, to identify trends and draw conclusions.", covers: [ls-14]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why only about 10% of energy passes from one trophic level to the next.", covers: [ls-13]}
+      - {text: "I can predict how a change in one population will affect others in a food web, and justify my prediction.", covers: [ls-10]}
+      - {text: "I can link decomposers to the cycling of matter, and explain what would happen without them.", covers: [ls-11]}
+    application:
+      - {text: "I can analyse population data to explain the impact of an introduced species, using evidence.", covers: [ls-14]}
+      - {text: "I can justify a conclusion about an endangered species, using data on several threats.", covers: [ls-15]}
+      - {text: "I can calculate the energy available at each trophic level from given data.", covers: [ls-13]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate a strategy to protect an endangered species, weighing its benefits and risks.", covers: [ls-15]}
+      - {text: "I can apply food web ideas to predict the effects of an unfamiliar change, such as a disease or drought.", covers: [ls-10]}
+      - {text: "I can assess how human activity interrupts the cycling of matter and energy.", covers: [ls-11]}
+    application:
+      - {text: "I can plan a field study of an ecosystem and evaluate how well my sampling represented it.", covers: [ls-12]}
+      - {text: "I can analyse complex population data with several factors and propose an explanation for the trend.", covers: [ls-14]}
+      - {text: "I can propose a management plan for an introduced species, using evidence.", covers: [ls-14]}
+  extending:
+    knowledge:
+      - {text: "I can explain the carbon cycle, linking photosynthesis, respiration and combustion.", covers: [ls-11]}
+      - {text: "I can explain how biodiversity makes an ecosystem more resilient.", covers: []}
+      - {text: "I can explain how a keystone species affects a whole ecosystem.", covers: []}
+    application:
+      - {text: "I can use quadrat or transect data to estimate population size and density.", covers: []}
+      - {text: "I can calculate the percentage of energy transferred between trophic levels.", covers: [ls-13]}
+      - {text: "I can use mark-release-recapture data to estimate a population.", covers: []}

@@ -1,0 +1,58 @@
+# SC5-ENV-01 Environmental sustainability: Climate and climate change. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: env-climate
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that weather changes from day to day.", covers: [env-03]}
+      - {text: "I can name a greenhouse gas, such as carbon dioxide or methane.", covers: [env-05]}
+      - {text: "I can recognise that the Earth's average temperature is rising.", covers: [env-09]}
+    application:
+      - {text: "I can read a temperature from a climate graph, with help.", covers: [env-04]}
+      - {text: "I can identify one way to reduce greenhouse gas emissions, such as using less electricity.", covers: [env-07]}
+      - {text: "I can identify one effect of climate change, such as more heatwaves.", covers: [env-10]}
+  developing:
+    knowledge:
+      - {text: "I can distinguish between climate and weather.", covers: [env-03]}
+      - {text: "I can describe how greenhouse gases trap heat near the Earth's surface.", covers: [env-05]}
+      - {text: "I can identify the characteristics of climate change, such as rising temperatures and sea levels.", covers: [env-09]}
+    application:
+      - {text: "I can describe the trend in a global temperature graph.", covers: [env-04]}
+      - {text: "I can describe consequences of climate change, such as droughts, floods and coral bleaching.", covers: [env-10]}
+      - {text: "I can describe how satellites collect data about the Earth.", covers: [env-12]}
+  competent:
+    knowledge:
+      - {text: "I can explain how the natural greenhouse effect influences global climate.", covers: [env-05]}
+      - {text: "I can identify the advantages and limitations of methods used to reduce greenhouse gas emissions.", covers: [env-07]}
+      - {text: "I can investigate and explain the effects of climate change on the water cycle and ecosystems.", covers: [env-11]}
+    application:
+      - {text: "I can investigate data to determine the trends in the world's climate.", covers: [env-04]}
+      - {text: "I can analyse data on global emissions and atmospheric temperatures to explain the enhanced greenhouse effect and its impact on climate and ecosystems.", covers: [env-06]}
+      - {text: "I can analyse data that shows the relationship between industrialisation and the rise in global temperatures.", covers: [env-08]}
+      - {text: "I can investigate and report on the consequences of climate change, including how satellite data on oceans, sea levels, forests and ice is used to evaluate its impact.", covers: [env-10, env-12]}
+  proficient:
+    knowledge:
+      - {text: "I can explain the difference between the natural and enhanced greenhouse effect, and why the enhanced effect causes warming.", covers: [env-06]}
+      - {text: "I can link a change in the water cycle to its effects on an ecosystem.", covers: [env-11]}
+      - {text: "I can justify which methods of reducing emissions would have the greatest effect.", covers: [env-07]}
+    application:
+      - {text: "I can analyse two datasets together, such as CO₂ and temperature, and describe the relationship.", covers: [env-08]}
+      - {text: "I can interpret satellite data to describe a change, such as in sea ice or sea level.", covers: [env-12]}
+      - {text: "I can justify a conclusion about climate trends, using data and the difference between weather and climate.", covers: [env-04]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate strategies for reducing emissions, weighing cost, effectiveness and fairness.", covers: [env-07]}
+      - {text: "I can analyse how feedback effects, such as melting ice, can speed up climate change.", covers: [env-11]}
+      - {text: "I can assess the strength of the evidence that human activity is causing climate change.", covers: [env-08]}
+    application:
+      - {text: "I can analyse unfamiliar climate data and evaluate its reliability.", covers: [env-04]}
+      - {text: "I can construct an evidence-based argument about a climate change impact on Australia.", covers: [env-10]}
+      - {text: "I can propose a plan to reduce emissions for a community and justify it with data.", covers: [env-07]}
+  extending:
+    knowledge:
+      - {text: "I can explain how greenhouse gases absorb and re-emit infrared radiation.", covers: [env-05]}
+      - {text: "I can explain how climate models are built and tested.", covers: []}
+      - {text: "I can explain ocean acidification and its chemical cause.", covers: []}
+    application:
+      - {text: "I can calculate the rate of change of temperature or sea level from data.", covers: [env-04]}
+      - {text: "I can use a climate model or simulation to compare emission scenarios.", covers: []}
+      - {text: "I can calculate a personal or school carbon footprint.", covers: [env-07]}

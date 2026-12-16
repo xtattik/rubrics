@@ -1,0 +1,58 @@
+# SC4-WS-06 Working scientifically: Analysing data and information. Used across every Stage 4 topic. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: ws-analysing
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise a pattern in a set of results, such as numbers getting bigger.", covers: [ws-24]}
+      - {text: "I can state what a conclusion is.", covers: [ws-26]}
+      - {text: "I can recognise that results can be checked by comparing them with others.", covers: [ws-23]}
+    application:
+      - {text: "I can describe what happened in my experiment, with help.", covers: [ws-26]}
+      - {text: "I can point to the highest and lowest values on a graph.", covers: [ws-24]}
+      - {text: "I can say whether my result matched my prediction.", covers: [ws-25]}
+  developing:
+    knowledge:
+      - {text: "I can describe the difference between an observation and an inference.", covers: [ws-27]}
+      - {text: "I can describe a trend as increasing, decreasing or staying the same.", covers: [ws-24]}
+      - {text: "I can describe one way to improve an investigation.", covers: [ws-28]}
+    application:
+      - {text: "I can identify a pattern in a table or graph and describe it in a sentence.", covers: [ws-24]}
+      - {text: "I can identify data that supports or does not support my prediction.", covers: [ws-25]}
+      - {text: "I can write a conclusion that answers the aim.", covers: [ws-26]}
+  competent:
+    knowledge:
+      - {text: "I can explain how comparing my data with other sources, including published scientific writing, shows how reliable it is.", covers: [ws-23]}
+      - {text: "I can propose inferences based on presented information and observations.", covers: [ws-27]}
+      - {text: "I can explain how the quality of the data affects how much I can trust a conclusion.", covers: [ws-28]}
+    application:
+      - {text: "I can assess the reliability of my data by comparing it with observations and information from other sources.", covers: [ws-23]}
+      - {text: "I can identify patterns and relationships in graphs, keys, models, diagrams, tables and spreadsheets.", covers: [ws-24]}
+      - {text: "I can identify data which supports or refutes a testable statement or a proposed solution, and use scientific understanding to draw conclusions from my data and secondary sources.", covers: [ws-25, ws-26]}
+      - {text: "I can evaluate my method, including the quality of my data, and identify possible improvements.", covers: [ws-28]}
+  proficient:
+    knowledge:
+      - {text: "I can explain a trend in my data using scientific ideas.", covers: [ws-26]}
+      - {text: "I can justify an inference with several pieces of evidence.", covers: [ws-27]}
+      - {text: "I can explain how a specific improvement would make my data more reliable or valid.", covers: [ws-28]}
+    application:
+      - {text: "I can describe the relationship between variables precisely, such as 'as temperature doubles, the time halves'.", covers: [ws-24]}
+      - {text: "I can identify outliers and suggest their likely causes.", covers: [ws-23]}
+      - {text: "I can write a conclusion that answers the aim, gives data as evidence and explains it with science.", covers: [ws-26]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate other possible explanations for my results.", covers: [ws-27]}
+      - {text: "I can assess how far my conclusion can be applied beyond my investigation.", covers: [ws-26]}
+      - {text: "I can evaluate whether data is strong enough to support a claim.", covers: [ws-25]}
+    application:
+      - {text: "I can analyse an unfamiliar or complex dataset and draw a justified conclusion.", covers: [ws-24]}
+      - {text: "I can evaluate my investigation in detail, linking each weakness to its effect on the results and proposing a fix.", covers: [ws-28]}
+      - {text: "I can compare my data with published data and explain differences.", covers: [ws-23]}
+  extending:
+    knowledge:
+      - {text: "I can explain the difference between correlation and causation.", covers: []}
+      - {text: "I can explain how uncertainty in data limits a conclusion.", covers: []}
+      - {text: "I can explain how scientists decide whether a difference between results is real or due to chance.", covers: []}
+    application:
+      - {text: "I can calculate percentage error by comparing my result with an accepted value.", covers: [ws-23]}
+      - {text: "I can use the range of repeated results to judge whether two groups are really different.", covers: [ws-25]}
+      - {text: "I can use the equation of a trend line to describe a relationship.", covers: [ws-24]}

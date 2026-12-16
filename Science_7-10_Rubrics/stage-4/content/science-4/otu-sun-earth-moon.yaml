@@ -1,0 +1,58 @@
+# SC4-OTU-01 Observing the Universe: The Sun, Earth and Moon (space science and Aboriginal and Torres Strait Islander Peoples' Knowledges of astronomy). Written to ../../../LANGUAGE-GUIDE.md.
+sheet: otu-sun-earth-moon
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the Sun, the Earth and the Moon, and state that the Earth orbits the Sun and the Moon orbits the Earth.", covers: [otu-14]}
+      - {text: "I can name the phases of the Moon, such as new moon, full moon and quarter moon.", covers: [otu-15]}
+      - {text: "I can recognise that Aboriginal and Torres Strait Islander Peoples have observed the stars and the Moon for many thousands of years.", covers: [otu-18]}
+    application:
+      - {text: "I can draw the shape of the Moon on different nights in an observation diary.", covers: [otu-15]}
+      - {text: "I can use a torch and a ball to show day and night, with help.", covers: [otu-14]}
+      - {text: "I can label the Sun and the planets on a diagram of the solar system.", covers: [otu-13]}
+  developing:
+    knowledge:
+      - {text: "I can describe how day and night, the seasons and the phases of the Moon happen in a repeating pattern.", covers: [otu-14]}
+      - {text: "I can describe the difference between a model with the Earth at the centre and one with the Sun at the centre.", covers: [otu-13]}
+      - {text: "I can describe how a solar eclipse and a lunar eclipse happen.", covers: [otu-15]}
+      - {text: "I can describe how Aboriginal and Torres Strait Islander Peoples use the stars and the Moon to know when seasons change.", covers: [otu-18]}
+    application:
+      - {text: "I can use a model to show the position of the Sun, Earth and Moon at a full moon and a new moon.", covers: [otu-15]}
+      - {text: "I can record tide times and Moon phases from a table and describe a pattern.", covers: [otu-16]}
+      - {text: "I can find information about a recent discovery in space science from a source my teacher gives me.", covers: [otu-19]}
+  competent:
+    knowledge:
+      - {text: "I can compare historical and current solar system models, and explain how new scientific evidence led to models being modified or rejected.", covers: [otu-13]}
+      - {text: "I can explain how day and night, the seasons, tides and Moon phases are caused by the relative positions of the Sun, the Earth and the Moon.", covers: [otu-14]}
+      - {text: "I can explain how Aboriginal and Torres Strait Islander Peoples use stars to identify weather phenomena, and use stars and Moon phases to predict animal behaviour, plant cycles and tides.", covers: [otu-17, otu-18]}
+    application:
+      - {text: "I can use physical models or simulations to explain the cyclic patterns of lunar phases and eclipses of the Sun and Moon.", covers: [otu-15]}
+      - {text: "I can investigate the similarities between Aboriginal and Torres Strait Islander accounts and scientific explanations of Moon phases and tides.", covers: [otu-16]}
+      - {text: "I can investigate how a recent advancement in science has increased knowledge of the world and the Universe, and report what I find.", covers: [otu-19]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why eclipses do not happen every month, using the tilt of the Moon's orbit.", covers: [otu-15]}
+      - {text: "I can link the Moon's position to the size of tides, and explain spring and neap tides.", covers: [otu-14, otu-16]}
+      - {text: "I can justify why the Sun-centred model replaced the Earth-centred model, using the observations each could explain.", covers: [otu-13]}
+    application:
+      - {text: "I can use a model to predict the Moon phase and the type of eclipse possible from a given Sun-Earth-Moon position.", covers: [otu-15]}
+      - {text: "I can relate Aboriginal and Torres Strait Islander seasonal calendars to the star and Moon observations they are based on.", covers: [otu-18]}
+      - {text: "I can explain how the technology in a recent advancement made new observations possible.", covers: [otu-19]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the strengths and limits of a physical model of the Sun, Earth and Moon, such as its scale.", covers: [otu-15]}
+      - {text: "I can assess how Aboriginal and Torres Strait Islander Knowledges of astronomy and Western science together give a fuller understanding of the sky and the seasons.", covers: [otu-16, otu-17]}
+      - {text: "I can apply the Sun-Earth-Moon model to explain an unfamiliar observation, such as why the same side of the Moon always faces Earth.", covers: [otu-14]}
+    application:
+      - {text: "I can design a model or simulation that shows phases and eclipses, and evaluate how well it matches real observations.", covers: [otu-15]}
+      - {text: "I can propose an explanation for an unfamiliar observation of the sky and suggest how to test it.", covers: [otu-14]}
+      - {text: "I can evaluate how a recent advancement changed a scientific model of the Universe.", covers: [otu-19]}
+  extending:
+    knowledge:
+      - {text: "I can explain how gravity holds the Moon and planets in their orbits.", covers: []}
+      - {text: "I can explain why a planet's apparent backward (retrograde) motion was hard to explain with an Earth-centred model.", covers: [otu-13]}
+      - {text: "I can explain how scientists find planets around other stars.", covers: [otu-19]}
+    application:
+      - {text: "I can use data on orbit times and distances to find a pattern for the planets.", covers: []}
+      - {text: "I can use scale calculations to build a model of the solar system with correct relative distances.", covers: []}
+      - {text: "I can analyse real tide data over a month and link the pattern to the Moon's phases.", covers: [otu-16]}

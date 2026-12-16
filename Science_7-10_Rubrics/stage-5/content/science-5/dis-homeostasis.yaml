@@ -1,0 +1,58 @@
+# SC5-DIS-01 Disease: Coordination and homeostasis. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: dis-homeostasis
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that the body keeps conditions such as temperature steady.", covers: [dis-01]}
+      - {text: "I can name the brain, spinal cord and nerves as parts of the nervous system.", covers: [dis-04]}
+      - {text: "I can recognise a stimulus, such as touching something hot, and a response, such as pulling away.", covers: [dis-02]}
+    application:
+      - {text: "I can follow steps to measure my reaction time, with help.", covers: [dis-02]}
+      - {text: "I can measure my body temperature or pulse.", covers: [dis-01]}
+      - {text: "I can label the main parts of the nervous system on a diagram.", covers: [dis-04]}
+  developing:
+    knowledge:
+      - {text: "I can identify why the body needs stable internal conditions, such as temperature and water balance.", covers: [dis-01]}
+      - {text: "I can describe the nervous system as sending fast electrical signals and the endocrine system as releasing hormones.", covers: [dis-04]}
+      - {text: "I can describe a stimulus-response pathway: receptor, nerve, brain, nerve, effector.", covers: [dis-05]}
+    application:
+      - {text: "I can investigate a response to a stimulus, such as reaction time, and record my results.", covers: [dis-02]}
+      - {text: "I can draw a flow diagram of a simple feedback loop, such as sweating when hot.", covers: [dis-03]}
+      - {text: "I can identify the gland and hormone in a simple example, such as insulin from the pancreas.", covers: [dis-04]}
+  competent:
+    knowledge:
+      - {text: "I can identify the importance of maintaining stable internal conditions in the body.", covers: [dis-01]}
+      - {text: "I can identify the role of feedback loops in maintaining homeostasis, using an example such as temperature or blood glucose.", covers: [dis-03]}
+      - {text: "I can compare and contrast the responses of the nervous and endocrine systems.", covers: [dis-04]}
+      - {text: "I can describe how the nervous and endocrine systems coordinate the body's response to stimuli.", covers: [dis-05]}
+    application:
+      - {text: "I can investigate examples of an organism's observable response to a stimulus.", covers: [dis-02]}
+      - {text: "I can draw a feedback loop that shows the stimulus, receptor, control centre, effector and response.", covers: [dis-03]}
+      - {text: "I can analyse my reaction-time data and describe the pattern.", covers: [dis-02]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why a negative feedback loop brings a condition back towards normal.", covers: [dis-03]}
+      - {text: "I can justify which system, nervous or endocrine, suits a particular response.", covers: [dis-04]}
+      - {text: "I can explain how a reflex protects the body and why it skips the brain.", covers: [dis-05]}
+    application:
+      - {text: "I can control variables in a stimulus-response investigation and justify my conclusion.", covers: [dis-02]}
+      - {text: "I can interpret a graph of blood glucose or body temperature and explain the changes.", covers: [dis-03]}
+      - {text: "I can apply a feedback loop to an unfamiliar example, such as water balance.", covers: [dis-03]}
+  mastery:
+    knowledge:
+      - {text: "I can analyse what happens when homeostasis breaks down, such as in diabetes or heatstroke.", covers: [dis-01]}
+      - {text: "I can evaluate how the nervous and endocrine systems work together in a complex response, such as fight or flight.", covers: [dis-05]}
+      - {text: "I can assess how a treatment helps the body restore homeostasis.", covers: [dis-03]}
+    application:
+      - {text: "I can design an investigation into a response to a stimulus and evaluate its reliability.", covers: [dis-02]}
+      - {text: "I can analyse unfamiliar data on homeostasis and propose an explanation.", covers: [dis-01]}
+      - {text: "I can design a model of a feedback loop and evaluate how well it shows the real process.", covers: [dis-03]}
+  extending:
+    knowledge:
+      - {text: "I can explain how a nerve impulse passes across a synapse.", covers: []}
+      - {text: "I can explain how insulin and glucagon work together to control blood glucose.", covers: [dis-03]}
+      - {text: "I can explain positive feedback with an example, such as childbirth.", covers: []}
+    application:
+      - {text: "I can calculate the speed of a nerve impulse from distance and time data.", covers: []}
+      - {text: "I can use statistics to compare reaction times between groups.", covers: [dis-02]}
+      - {text: "I can analyse a glucose tolerance test graph for a person with and without diabetes.", covers: []}

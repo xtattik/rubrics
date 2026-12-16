@@ -1,0 +1,57 @@
+# SC4-WS-02 Working scientifically: Questioning and predicting. Used across every Stage 4 topic. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: ws-questioning
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise a question that can be answered by doing an experiment.", covers: [ws-05]}
+      - {text: "I can state that a prediction says what I think will happen.", covers: [ws-06]}
+      - {text: "I can recognise that observations can lead to questions.", covers: [ws-05]}
+    application:
+      - {text: "I can ask a question about something I observe, beginning with what, how or why.", covers: [ws-05]}
+      - {text: "I can make a guess about what will happen in an experiment, with help.", covers: [ws-06]}
+      - {text: "I can check my result against my prediction.", covers: [ws-06]}
+  developing:
+    knowledge:
+      - {text: "I can describe the difference between a question that science can test and one that needs another kind of answer, such as an opinion.", covers: [ws-05]}
+      - {text: "I can describe the difference between a guess and a prediction based on knowledge.", covers: [ws-06]}
+      - {text: "I can identify what is changed and what is measured in a question.", covers: [ws-05]}
+    application:
+      - {text: "I can write a question for an investigation from an observation.", covers: [ws-05]}
+      - {text: "I can write a prediction and give a simple reason for it.", covers: [ws-06]}
+      - {text: "I can say whether my results matched my prediction.", covers: [ws-06]}
+  competent:
+    knowledge:
+      - {text: "I can identify questions and problems that can be investigated scientifically.", covers: [ws-05]}
+      - {text: "I can explain how a prediction is based on scientific knowledge and observations.", covers: [ws-06]}
+      - {text: "I can explain why a good question names what will be changed and what will be measured.", covers: [ws-05]}
+    application:
+      - {text: "I can write a testable question that links what I will change to what I will measure.", covers: [ws-05]}
+      - {text: "I can make a prediction based on scientific knowledge and observations, in the form 'If … then … because …'.", covers: [ws-06]}
+      - {text: "I can compare my results with my prediction and explain any difference.", covers: [ws-06]}
+  proficient:
+    knowledge:
+      - {text: "I can justify why one question is more testable than another.", covers: [ws-05]}
+      - {text: "I can link my prediction to a scientific idea, and explain how the idea leads to it.", covers: [ws-06]}
+      - {text: "I can explain how a result that does not match a prediction can still be useful.", covers: [ws-06]}
+    application:
+      - {text: "I can turn a broad question into a testable one.", covers: [ws-05]}
+      - {text: "I can write a prediction that says how much or in which direction a result will change.", covers: [ws-06]}
+      - {text: "I can use my results to suggest a new question to investigate.", covers: [ws-05]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate a set of questions for an unfamiliar problem and choose the most useful one to investigate.", covers: [ws-05]}
+      - {text: "I can assess how confident I am in a prediction, using the strength of the evidence behind it.", covers: [ws-06]}
+      - {text: "I can propose several possible explanations for an observation before testing.", covers: [ws-06]}
+    application:
+      - {text: "I can develop my own testable question for an unfamiliar problem and justify why it is worth investigating.", covers: [ws-05]}
+      - {text: "I can predict results for an unfamiliar situation, using scientific knowledge from more than one topic.", covers: [ws-06]}
+      - {text: "I can refine my question and prediction after a trial run.", covers: [ws-05]}
+  extending:
+    knowledge:
+      - {text: "I can explain the difference between a hypothesis and a prediction.", covers: []}
+      - {text: "I can explain why a hypothesis must be able to be shown wrong.", covers: []}
+      - {text: "I can explain the role of a null hypothesis.", covers: []}
+    application:
+      - {text: "I can write a hypothesis that names the independent and dependent variables and a scientific reason.", covers: [ws-06]}
+      - {text: "I can sketch a predicted graph before I collect data.", covers: [ws-06]}
+      - {text: "I can use secondary data to write a question that has not yet been answered.", covers: [ws-05]}

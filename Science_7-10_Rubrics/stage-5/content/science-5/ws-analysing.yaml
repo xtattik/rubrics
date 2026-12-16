@@ -1,0 +1,58 @@
+# SC5-WS-06 Working scientifically: Analysing data and information. Used across every Stage 5 topic. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: ws-analysing
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise a pattern in data, such as values increasing.", covers: [ws-21]}
+      - {text: "I can state what a conclusion is.", covers: [ws-25]}
+      - {text: "I can recognise that some sources are more trustworthy than others.", covers: [ws-28]}
+    application:
+      - {text: "I can describe what happened in my investigation, with help.", covers: [ws-21]}
+      - {text: "I can read a value from a graph.", covers: [ws-24]}
+      - {text: "I can say whether my result matched my prediction.", covers: [ws-25]}
+  developing:
+    knowledge:
+      - {text: "I can describe validity as testing what you meant to test, and reliability as getting consistent results.", covers: [ws-23]}
+      - {text: "I can describe a trend and an inconsistency in data.", covers: [ws-21]}
+      - {text: "I can describe interpolation as reading between data points and extrapolation as extending beyond them.", covers: [ws-24]}
+    application:
+      - {text: "I can describe the trend in a table or graph in a sentence.", covers: [ws-21]}
+      - {text: "I can describe the relationship between two variables, such as 'as x increases, y increases'.", covers: [ws-22]}
+      - {text: "I can write a conclusion that answers the aim.", covers: [ws-25]}
+  competent:
+    knowledge:
+      - {text: "I can assess the validity and reliability of first-hand data.", covers: [ws-23]}
+      - {text: "I can evaluate conclusions and evidence, identifying sources of uncertainty and possible alternative explanations.", covers: [ws-27]}
+      - {text: "I can analyse the validity of information from secondary sources.", covers: [ws-28]}
+    application:
+      - {text: "I can describe patterns, trends and inconsistencies in data, and the relationships between variables.", covers: [ws-21, ws-22]}
+      - {text: "I can use graphed data to interpolate or extrapolate to make predictions.", covers: [ws-24]}
+      - {text: "I can use scientific concepts to draw conclusions consistent with evidence.", covers: [ws-25]}
+      - {text: "I can synthesise data and information to develop evidence-based arguments.", covers: [ws-26]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why extrapolating far beyond the data is risky.", covers: [ws-24]}
+      - {text: "I can justify my judgement of validity and reliability with specific features of the method.", covers: [ws-23]}
+      - {text: "I can explain how an alternative explanation could also fit my data.", covers: [ws-27]}
+    application:
+      - {text: "I can describe a relationship precisely, such as directly proportional, using the graph's shape.", covers: [ws-22]}
+      - {text: "I can write a conclusion with data as evidence and a scientific explanation.", covers: [ws-25]}
+      - {text: "I can combine my data with secondary sources to support an argument.", covers: [ws-26]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how far a conclusion can be generalised.", covers: [ws-27]}
+      - {text: "I can assess conflicting evidence and decide which is stronger.", covers: [ws-26]}
+      - {text: "I can evaluate the uncertainty in my conclusion and how it could be reduced.", covers: [ws-27]}
+    application:
+      - {text: "I can analyse unfamiliar or complex data and draw a justified conclusion.", covers: [ws-21]}
+      - {text: "I can construct an argument that weighs evidence and alternative explanations.", covers: [ws-26]}
+      - {text: "I can evaluate secondary sources for validity and use the best in my analysis.", covers: [ws-28]}
+  extending:
+    knowledge:
+      - {text: "I can explain correlation coefficients and statistical significance.", covers: []}
+      - {text: "I can explain how uncertainty in each measurement adds up in a result.", covers: []}
+      - {text: "I can explain the difference between correlation and causation with examples.", covers: [ws-22]}
+    application:
+      - {text: "I can find the equation of a trend line and use it to predict values.", covers: [ws-24]}
+      - {text: "I can calculate percentage error and percentage uncertainty and compare them.", covers: [ws-23]}
+      - {text: "I can use error bars to judge whether a difference between results is real.", covers: [ws-27]}

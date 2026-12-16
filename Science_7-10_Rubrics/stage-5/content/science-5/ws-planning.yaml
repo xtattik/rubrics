@@ -1,0 +1,58 @@
+# SC5-WS-03 Working scientifically: Planning investigations. Used across every Stage 5 topic. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: ws-planning
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state the aim of an investigation.", covers: [ws-05]}
+      - {text: "I can name the independent and dependent variables, with help.", covers: [ws-06]}
+      - {text: "I can recognise a hazard in an investigation.", covers: [ws-09]}
+    application:
+      - {text: "I can list the equipment needed for an investigation.", covers: [ws-09]}
+      - {text: "I can follow a given method.", covers: [ws-08]}
+      - {text: "I can identify one safety precaution.", covers: [ws-09]}
+  developing:
+    knowledge:
+      - {text: "I can describe the purpose of an investigation.", covers: [ws-05]}
+      - {text: "I can identify the independent, dependent and controlled variables.", covers: [ws-06]}
+      - {text: "I can describe qualitative and quantitative data.", covers: [ws-07]}
+    application:
+      - {text: "I can write a method with numbered steps and a list of equipment.", covers: [ws-08]}
+      - {text: "I can identify risks and write ways to manage them.", covers: [ws-09]}
+      - {text: "I can describe the difference between fieldwork and laboratory work.", covers: [ws-08]}
+  competent:
+    knowledge:
+      - {text: "I can explain the use of variables and experimental controls in a valid investigation.", covers: [ws-06]}
+      - {text: "I can assess the types of data that need to be collected in a range of investigation types.", covers: [ws-07]}
+      - {text: "I can identify ethical issues in an investigation, such as using animals or people.", covers: [ws-09]}
+    application:
+      - {text: "I can describe the purpose of an investigation and plan to meet it.", covers: [ws-05]}
+      - {text: "I can select and explain investigation methods, including fieldwork and laboratory experiments, to collect reliable data.", covers: [ws-08]}
+      - {text: "I can identify risks, consider ethical issues and select suitable materials and technologies.", covers: [ws-09]}
+      - {text: "I can modify an investigation in response to new evidence.", covers: [ws-10]}
+  proficient:
+    knowledge:
+      - {text: "I can justify how each control makes the investigation more valid.", covers: [ws-06]}
+      - {text: "I can explain how repeats, range and sample size improve reliability.", covers: [ws-08]}
+      - {text: "I can justify the method chosen by comparing it with other possible methods.", covers: [ws-08]}
+    application:
+      - {text: "I can plan a valid and reliable investigation on my own, including a control where needed.", covers: [ws-06]}
+      - {text: "I can write a risk assessment that rates each risk and justifies each control.", covers: [ws-09]}
+      - {text: "I can justify changes to my plan after a trial run.", covers: [ws-10]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate a plan for threats to validity and reliability, and propose improvements.", covers: [ws-06]}
+      - {text: "I can assess the ethical issues in an unfamiliar investigation and propose how to address them.", covers: [ws-09]}
+      - {text: "I can evaluate which type of investigation best answers an unfamiliar question.", covers: [ws-07]}
+    application:
+      - {text: "I can design a safe, ethical, valid and reliable investigation for an unfamiliar question.", covers: [ws-08]}
+      - {text: "I can plan fieldwork that monitors and records variables outside my control, such as weather.", covers: [ws-08]}
+      - {text: "I can plan how I will analyse my data before collecting it.", covers: [ws-07]}
+  extending:
+    knowledge:
+      - {text: "I can explain randomisation and why it reduces bias.", covers: []}
+      - {text: "I can explain blind and double-blind designs.", covers: []}
+      - {text: "I can explain how scientific ethics committees approve research.", covers: [ws-09]}
+    application:
+      - {text: "I can design an investigation with randomised groups and a control.", covers: [ws-06]}
+      - {text: "I can calculate a sample size needed to detect a difference, using a simple rule.", covers: []}
+      - {text: "I can write a full ethics and risk plan using safety data sheets and guidelines.", covers: [ws-09]}

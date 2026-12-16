@@ -1,0 +1,258 @@
+# SC5-WS-01 | selects and uses scientific tools and instruments for accurate observations
+## WS Observing
+Select and use equipment correctly, including digital technologies, to make observations to increase the accuracy of measurements appropriate to the task
+Make a series of observations with precision
+# SC5-WS-02 | develops questions and hypotheses for scientific investigation
+## WS Questioning and predicting
+Formulate questions or hypotheses that can be investigated scientifically
+Predict outcomes based on observations and scientific knowledge
+# SC5-WS-03 | designs safe, ethical, valid and reliable investigations
+## WS Planning investigations
+Describe the purpose of an investigation
+Explain the use of variables and experimental controls in a valid scientific investigation
+Assess the types of data that need to be collected in a range of investigation types
+Select and explain investigation methods, including fieldwork and laboratory experimentation, to collect reliable data
+Identify risks, consider ethical issues and select suitable materials and technologies for a range of investigations
+Modify an investigation in response to new evidence
+# SC5-WS-04 | follows a planned procedure to undertake safe, ethical, valid and reliable investigations
+## WS Conducting investigations
+Implement safe work practices and manage risks
+Assemble, construct and manipulate identified equipment to perform the investigation
+Follow the planned procedure and identify and respond to errors if they occur
+Systematically and accurately collect and record data, information, evidence and findings
+Extract information from a wide range of reliable secondary sources and acknowledge these sources using an accepted referencing style
+# SC5-WS-05 | selects and uses a range of tools to process and represent data
+## WS Processing data and information
+Select and use a range of representations to organise data and information, including graphs, keys, models, diagrams, tables and spreadsheets
+Select and extract information from texts, diagrams, flow charts, tables, databases, graphs and multimedia resources
+Calculate a range of descriptive statistics using SI units
+Identify data which supports or refutes questions, hypotheses and proposed solutions to problems
+Describe specific ways to improve the quality of data collected in an investigation
+# SC5-WS-06 | analyses data from investigations to identify trends, patterns and relationships, and draws conclusions
+## WS Analysing data and information
+Describe patterns and trends, including inconsistencies in data and information
+Describe relationships between variables
+Assess the validity and reliability of first-hand data
+Use graphed data from investigations to extrapolate or interpolate information to make predictions
+Use knowledge of scientific concepts to draw conclusions that are consistent with evidence
+Synthesise data and information to develop evidence-based arguments
+Evaluate conclusions and evidence, including identifying sources of uncertainty and possible alternative explanations
+Analyse the validity of information from secondary sources
+# SC5-WS-07 | selects suitable problem-solving strategies and evaluates proposed solutions to identified problems
+## WS Problem-solving
+Select suitable strategies and implement them to solve an identified problem
+Develop evaluation criteria relevant to identified problems
+Assess the solutions proposed based on the relevant evaluation criteria
+Use cause-and-effect relationships and models to explain ideas and make predictions
+Evaluate different approaches used to solve problems
+Evaluate claims using scientific knowledge and findings from investigations
+# SC5-WS-08 | communicates scientific arguments with evidence, using scientific language and terminology in a range of communication forms
+## WS Communicating
+Present scientific arguments using evidence, correct scientific language and terminology, as appropriate to audience and purpose
+Create written texts to communicate scientific investigations, explain scientific theories and principles, structure a scientific argument, and evaluate findings in light of scientific knowledge
+Recognise that scientific texts develop arguments by encouraging the reader to adopt a specific perspective and positioning them to accept the authority of a text
+# SC5-EGY-01 | evaluates current and alternative energy use based on ethical and sustainability considerations
+## EGY Law of conservation of energy
+Use the law of conservation of energy, and calculations, to explain that total energy is maintained in energy transfers and transformations in a closed system
+Explain efficiency in relation to energy transfers
+Explain how to improve energy efficiency in energy transfers and transformations
+## EGY Sources of energy
+Identify different types of energy sources
+Describe how electrical energy can be produced from different types of sources
+Evaluate the advantages and disadvantages of using renewable and non-renewable sources of energy to generate electricity, including efficiency, economical and technological considerations
+## EGY Electrical energy
+Identify the elements of a complete circuit
+Construct circuits and draw circuit diagrams that contain several components to show the flow of electricity through a complete circuit
+Measure and compare voltage and current at different points in series and parallel circuits
+Conduct an investigation to determine the relationship between voltage (V), current (I), and resistance (R), as described by Ohm’s law (V = IR)
+Conduct an investigation to compare the energy transformed over time in model circuits or appliances
+Investigate the energy star ratings of a range of appliances and explain the criteria used to determine these ratings
+## EGY Global future energy needs
+Evaluate ways to optimise current energy use
+Examine data to identify past trends in energy use, and predict possible future demands, at a state, national and global level
+Explain reasons for the development of alternative sources of energy
+## EGY Energy in context
+Use data, evidence and research to evaluate the development of alternative energy sources to meet and reduce global energy demand
+# SC5-DIS-01 | explains how an understanding of the causes of disease can be used to prevent and manage the spread of disease
+## DIS Homeostasis
+Identify the importance of maintaining stable internal conditions in the body
+Investigate examples of an organism’s observable response to a stimuli
+Identify the role of feedback loops in maintaining homeostasis
+Compare and contrast the responses of the nervous and endocrine systems
+Describe how the nervous and endocrine systems coordinate the body’s response to stimuli
+## DIS Infectious and non-infectious diseases
+Distinguish between infectious and non-infectious diseases
+Identify causes of non-infectious and infectious diseases
+Compare the features and incidences of epidemics, endemics and pandemics
+Investigate data relating to a common non-infectious disease affecting Australians today
+Use modelling to investigate how infectious diseases can be spread
+Identify how the body prevents the entry of pathogens and describe how it responds to pathogens that enter the body
+Outline how a vaccination stimulates the body to produce antibodies to fight infection
+## DIS Disease control and prevention
+Describe ways to reduce the incidence of non-infectious diseases
+Assess ways to reduce the incidence and spread of infectious diseases
+Investigate Aboriginal and/or Torres Strait Islander Peoples’ use of plants to prevent or control disease
+Analyse data about immunisation programs and the occurrence of infectious diseases to identify trends, patterns and relationships, and document conclusions in a written text
+## DIS Disease in context
+Investigate technological advances developed in Australia to address disease, disorders or physical trauma in the human body
+# SC5-MAT-01 | assesses the uses of materials based on their physical and chemical properties
+## MAT Resources
+Identify the finite nature of the minerals and resources extracted in Australia
+Investigate the products produced from Australian minerals and resources
+Explain how Aboriginal and Torres Strait Islander Peoples used minerals and resources for a wide range of purposes
+Evaluate the environmental impact of extracting and using a named resource and document findings in a written scientific report
+## MAT Bonding
+Use valency to describe the number of electrons an atom needs to gain, lose or share to achieve a stable electron configuration
+Explain noble gas configuration and identify that it occurs during chemical bonding
+Describe types of chemical bonds, including ionic, covalent and metallic bonds
+Use models to describe the formation of cations and anions
+Recognise that some elements exist as diatomic molecules
+Construct chemical formulas of some common ionic compounds and covalent molecules
+Conduct an investigation to observe and compare the physical and chemical properties of ionic, covalent and metallic substances, and explain how these relate to their uses
+## MAT Chemistry of organic compounds
+Distinguish between organic and inorganic compounds
+Describe how hydrocarbons can be separated from crude oil and identify the uses of these products
+Use International Union of Pure and Applied Chemistry (IUPAC) nomenclature to name simple organic compounds
+Identify and reproduce the structure of simple alkanes C1–C8
+Describe the differences between complete and incomplete combustion reactions of hydrocarbons, and use examples from everyday applications to compare the products of the chemical reaction and amount of energy released
+Research the uses of hydrocarbon compounds and how this has changed over time
+## MAT Polymers
+Identify the raw materials used to make polymers
+Investigate and describe the properties of a range of polymers
+Determine the quantity and types of polymers found in the environment by undertaking a physical survey of the local area
+Conduct an investigation to determine the biodegradability of different packaging materials
+Investigate case studies to explain the effect of bioaccumulation of microplastics in the environment
+## MAT Materials in context
+Assess the environmental impacts of materials that are used as alternatives to those derived from crude oil
+# SC5-ENV-01 | analyses the impact of human activity on the natural world
+## ENV Sustainability
+Identify the principles and goals of sustainability
+Apply scientific understanding to propose valid solutions to identified problems relating to sustainability
+## ENV Climate science
+Distinguish between climate and weather
+Investigate data to determine what trends are evident in the world’s climate
+Explain how the natural greenhouse effect influences global climate
+Analyse data on global emissions and atmospheric temperatures to explain the enhanced greenhouse effect and its impact on climate and ecosystems
+Identify the advantages and limitations of methods used to reduce greenhouse gas emissions
+Analyse data that shows the relationship between industrialisation and the rise in global temperatures
+## ENV Impacts of present-day climate change
+Identify the characteristics of climate change
+Investigate and report on the consequences of climate change
+Investigate the effects of climate change on the water cycle and ecosystems
+Investigate how satellites collect global data, including data on ocean temperatures, sea levels, and forest and ice cover, and examine how this data is used to evaluate the impact of climate change
+## ENV Alternative resource use and recycling
+Describe the causes of environmental pollution and discuss its implications
+Research how Aboriginal and Torres Strait Islander Peoples have developed sustainable harvesting practices and Cultural protocols based on deep ecological understandings
+Discuss alternatives to the current resource use, including how to reduce, reuse and recycle
+Describe current processes for recycling materials
+Investigate how scientists have developed innovative ways to recycle materials
+## ENV Environmental sustainability in context
+Discuss the link between human activity and one specific environmental pollution concern
+# SC5-GEV-02 | explains how DNA is responsible for the transmission of heritable characteristics and can be manipulated through genetic technologies
+## GEV DNA structure and function
+Identify that all organisms have information coded in genetic material
+Observe and model the arrangement of genetic information in an organism to define and compare the terms DNA, gene, chromosome and genome
+Relate the structure of the DNA double helix to its functions
+Discuss the nature of scientific discovery by comparing the contributions of scientists involved in the discovery of the double helix structure of DNA
+## GEV Variation and inheritance
+Outline how genetic information is passed on to offspring by sexual and asexual reproduction
+Identify that multiple genes and multiple environmental factors interact in the development of most traits
+Explain how DNA mutation can result in genetic variation with beneficial, harmful or minimal effects on the functioning of an organism
+Outline the connection between genotypes and phenotypes, using Mendelian inheritance for both plants and animals
+Use pedigrees and Punnett squares to model monogenic gene-trait relationships and make predictions about patterns of inheritance
+## GEV Genetic technologies
+Identify examples of current and emerging genetic technologies
+Discuss applications of genetic technologies in conservation, agriculture, industry and medicine
+Discuss the applications of genetic testing and its associated social, economic and ethical implications
+# SC5-GEV-01 | describes the relationship between the diversity of living things and the theory of evolution
+## GEV The theory of evolution and evidence of natural selection
+Explain how the processes of natural selection and isolation can lead to changes within and between species
+Investigate, using evidence, how the complexity and diversity of organisms have changed over geological timescales
+Identify and discuss Aboriginal and/or Torres Strait Islander Peoples’ artwork that indicate changes in plants and animals, including megafauna
+Discuss how scientists developed and refined the theory of evolution, and explain why an understanding of the origins of species is important
+# SC5-GEV-02 | explains how DNA is responsible for the transmission of heritable characteristics and can be manipulated through genetic technologies
+## GEV Genetics and evolutionary change in context
+Use an ethical framework to construct evidence-based written arguments about the implications of a genetic technology, including the ethical implications of the continued use of the immortal HeLa cell line
+# SC5-RXN-01 | describes a range of reaction types
+## RXN Law of conservation of mass
+Explain the meaning of the law of conservation of mass
+Conduct a practical investigation to demonstrate the law of conservation of mass in a chemical reaction
+Investigate and explain how mass is conserved in closed systems
+## RXN Chemical reactions
+Use IUPAC naming conventions to construct the chemical formula for common ionic and covalent compounds
+Represent chemical reactions, by predicting products and writing word and balanced chemical equations with states, as they are encountered
+Model simple chemical reactions to show that atoms are rearranged and mass is conserved during a reaction
+Determine the features of reactions by conducting synthesis, decomposition, displacement and neutralisation reactions
+Identify pH as the measure of acidity and compare the pH of a range of common substances to the pH of pure water
+Use pH indicators or meters to measure the pH change of neutralisation reactions
+# SC5-RXN-02 | explains the factors that affect the rate of chemical reactions
+## RXN Rate of chemical reactions
+Investigate and explain how concentration, surface area, temperature and catalysts affect the rate of reactions
+Conduct a practical investigation to test a measurable hypothesis, with a cause-and-effect relationship, that predicts changes to the rate of a chemical reaction, and graph data that communicates the investigation findings in a scientific report
+# SC5-RXN-01 | describes a range of reaction types
+## RXN Nuclear reactions
+Outline how the first elements were formed after the Big Bang
+Describe the conditions that cause a nucleus to be unstable
+Represent alpha and beta reactions as nuclear reactions
+Identify that the half-life of a radioactive isotope is the time taken for half of the atoms in a sample to undergo radioactive decay
+Evaluate the societal benefits and considerations of using radioisotopes in medicine, industry and environmental monitoring
+Describe nuclear fission and nuclear fusion
+Outline the impacts on the environment of nuclear reactions, including the raw materials used, the various stages of production and nuclear waste
+## RXN Reactions in context
+Investigate a chemical or nuclear reaction used in industry to produce an important product
+# SC5-WAM-01 | describes the features and applications of different forms of waves
+## WAM Common properties of waves
+Demonstrate that a mechanical wave requires a medium to travel through, while an electromagnetic (EM) wave does not
+Use the wave model to explain how energy is transferred without the net transfer of particles
+Use models to compare and describe the features of transverse and longitudinal waves
+Compare the different wave regions of the electromagnetic spectrum
+Investigate the features of waves, including amplitude, frequency, speed and wavelength by exploring a range of wave types
+Use the formula v = fλ to explain the relationship between a wave’s frequency, speed and wavelength
+Analyse data from secondary sources to compare the uses of different EM waves based on their properties
+## WAM Sound waves
+Model the transfer of sound energy as compressions and rarefactions in waves
+Investigate and describe how amplitude and frequency affect the pitch and volume of sound
+Investigate the Doppler effect of waves
+Describe how the ear responds to sound waves
+Investigate and outline the impact of material selection on the transfer of sound energy in Aboriginal and/or Torres Strait Islander Peoples’ traditional musical and communication instruments
+Describe how sound waves are used in medical diagnosis
+## WAM Light waves
+Describe how the eye responds to light
+Investigate the properties of light, including absorption, reflection, refraction and scattering
+Investigate applications of absorption, reflection and refraction in everyday life
+Explain how the electromagnetic spectrum is used to learn about stars
+# SC5-WAM-02 | explains the motion of objects using Newton’s laws of motion
+## WAM Motion
+Conduct an investigation to analyse the relationships between distance, time, speed, displacement and velocity
+Investigate the motion of objects and represent them using motion diagrams
+Conduct investigations to analyse the relationship between distance, time and speed, and draw and analyse a line graph of the results
+Conduct an investigation to analyse the relationships between force, mass and acceleration
+Investigate applications of Newton’s laws of motion
+Determine, using vector analysis, the net force on an object in one dimension
+Use mathematical representations, including graphs and the algebraic formulas v = d/t, a = Δv/t and F = ma, to quantitatively relate force, distance, time, speed, displacement, acceleration, velocity and mass
+## WAM Waves and motion in context
+Structure an argument to analyse how waves and motion have changed society
+# SC5-DA2-01 | assesses the use of scientific knowledge and data in evidence-based decisions and when verifying the legitimacy of claims
+## DA2 Investigating questions and claims
+Discuss the features of investigable and non-investigable questions, including considerations of available resources
+Investigate how scientific knowledge is verified and refined by scientists through hypothesis testing and peer review
+Develop criteria and use them to evaluate whether online content is valid and reliable
+Identify a claim that can be scientifically tested with an investigation, or series of investigations, to test the claim
+Explain the evidence and reasoning used to support conclusions about claims, using data from investigations
+Conduct a written scientific argument showing how a range of evidence supports a claim
+## DA2 Pseudoscience
+Explain the distinction between science and pseudoscience using examples
+Identify examples of pseudoscientific claims
+Investigate incidences of pseudoscience in popular media
+Investigate how data, or its analysis and interpretation, can be distorted to manipulate findings that support specific viewpoints
+Determine if an assertion of a claim or theory is pseudoscientific
+## DA2 Large datasets and scientific argumentation
+Outline the features, collection, uses and applications of large datasets
+Use available large datasets to develop and test a question
+Conduct a descriptive analysis of a large dataset
+Identify and outline the benefits of using descriptive statistical analysis techniques to assist in recognising or communicating patterns
+Conduct a univariate analysis and a bivariate analysis using large datasets
+Recognise the difference between causal and correlational relationships
+Explore the role of large datasets and statistical analysis in validating scientific findings
+## DA2 Data science 2 in context
+Use data to make evidence-based decisions about a familiar issue and assess the implications of these decisions

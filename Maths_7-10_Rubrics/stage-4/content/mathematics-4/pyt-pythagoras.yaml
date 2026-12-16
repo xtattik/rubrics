@@ -1,0 +1,57 @@
+# MA4-PYT-C-01 Right-angled triangles (Pythagoras' theorem). Written to ../../../LANGUAGE-GUIDE.md.
+sheet: pyt-pythagoras
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise a right angle and a right-angled triangle.", covers: [pyt-01]}
+      - {text: "I can point to the longest side of a right-angled triangle.", covers: [pyt-01]}
+      - {text: "I can recognise that Pythagoras' theorem connects the 3 sides of a right-angled triangle.", covers: [pyt-02]}
+    application:
+      - {text: "I can square and add 2 numbers, such as 3² + 4², with help.", covers: [pyt-04]}
+      - {text: "I can label the hypotenuse on a right-angled triangle.", covers: [pyt-01]}
+      - {text: "I can follow worked steps to find a hypotenuse.", covers: [pyt-04]}
+  developing:
+    knowledge:
+      - {text: "I can describe the hypotenuse as the side opposite the right angle.", covers: [pyt-01]}
+      - {text: "I can state Pythagoras' theorem as a² + b² = c².", covers: [pyt-03]}
+      - {text: "I can describe a Pythagorean triad, such as 3, 4, 5.", covers: [pyt-07]}
+    application:
+      - {text: "I can find the hypotenuse of a right-angled triangle using a calculator.", covers: [pyt-04]}
+      - {text: "I can round my answer to a given number of decimal places.", covers: [pyt-04]}
+      - {text: "I can test whether 3 given whole numbers make a Pythagorean triad.", covers: [pyt-07]}
+  competent:
+    knowledge:
+      - {text: "I can identify and describe the hypotenuse as the side opposite the right angle and the longest side.", covers: [pyt-01]}
+      - {text: "I can establish the relationship between the sides of a right-angled triangle, and record Pythagoras' theorem algebraically and in words.", covers: [pyt-02, pyt-03]}
+      - {text: "I can justify whether a set of 3 integers is a Pythagorean triad.", covers: [pyt-07]}
+    application:
+      - {text: "I can apply Pythagoras' theorem to find an unknown side, giving answers in exact form or as decimal approximations.", covers: [pyt-04]}
+      - {text: "I can apply the converse of Pythagoras' theorem to decide whether a triangle is right-angled.", covers: [pyt-05]}
+      - {text: "I can solve practical problems involving Pythagoras' theorem, then explore related problems.", covers: [pyt-06]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why the theorem only works for right-angled triangles.", covers: [pyt-02, pyt-05]}
+      - {text: "I can explain a visual proof of Pythagoras' theorem using squares on the sides.", covers: [pyt-02]}
+      - {text: "I can explain why the converse can show a corner is square, such as in building.", covers: [pyt-05]}
+    application:
+      - {text: "I can choose when to add or subtract the squares to find the hypotenuse or a shorter side.", covers: [pyt-04]}
+      - {text: "I can draw a labelled diagram for a word problem and solve it, such as a ladder against a wall.", covers: [pyt-06]}
+      - {text: "I can give exact answers as surds, such as √41, when asked.", covers: [pyt-04]}
+  mastery:
+    knowledge:
+      - {text: "I can generalise a method to make new Pythagorean triads and justify why it works.", covers: [pyt-07]}
+      - {text: "I can evaluate whether an answer is reasonable by checking the hypotenuse is the longest side.", covers: [pyt-01, pyt-04]}
+      - {text: "I can compare different proofs of the theorem.", covers: [pyt-02]}
+    application:
+      - {text: "I can solve unfamiliar problems that need Pythagoras' theorem more than once, such as the diagonal of a rectangular prism.", covers: [pyt-06]}
+      - {text: "I can find distances between points on the Cartesian plane using Pythagoras' theorem.", covers: [pyt-06]}
+      - {text: "I can solve problems where the triangle is hidden in a composite shape.", covers: [pyt-06]}
+  extending:
+    knowledge:
+      - {text: "I can explain the sine, cosine and tangent ratios in a right-angled triangle.", covers: []}
+      - {text: "I can explain the distance formula and how it comes from Pythagoras' theorem.", covers: []}
+      - {text: "I can explain angles of elevation and depression.", covers: []}
+    application:
+      - {text: "I can use trigonometry to find an unknown side or angle in a right-angled triangle.", covers: []}
+      - {text: "I can use the distance formula on the Cartesian plane.", covers: []}
+      - {text: "I can solve height and distance problems using angles of elevation and depression.", covers: []}

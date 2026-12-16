@@ -1,0 +1,17 @@
+# The Rubrics page on the Stage 4 site (docs/resources/rubrics.md), written by ../build_site.py.
+# Sheets are grouped by branch, as on the site; each group is one section of the page.
+page: resources/rubrics.md
+pdf_dir: files/rubrics          # under docs/; the course's PDFs (out/*.pdf) are copied here
+groups:
+  - name: Biology
+    sheets: [cls-classification, cls-cells, liv-organ-systems, liv-ecosystems]
+  - name: Chemistry
+    sheets: [sol-states, sol-solutions, sol-mixtures, prt-atoms, prt-properties, chg-chemical]
+  - name: Earth and space
+    sheets: [otu-sun-earth-moon, chg-earth]
+  - name: Physics
+    sheets: [for-forces, for-magnetism, for-machines, chg-energy]
+  - name: Thinking like a scientist
+    sheets: [otu-how-science-works, da1-data, da1-models]
+  - name: Working scientifically
+    sheets: [ws-observing, ws-questioning, ws-planning, ws-conducting, ws-processing, ws-analysing, ws-problem-solving, ws-communicating]

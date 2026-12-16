@@ -1,0 +1,59 @@
+# SC5-RXN-01 Reactions: Nuclear reactions (including how the first elements formed). Written to ../../../LANGUAGE-GUIDE.md.
+sheet: rxn-nuclear
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that some atoms are radioactive and give off radiation.", covers: [rxn-13]}
+      - {text: "I can name a use of radiation, such as X-rays or cancer treatment.", covers: [rxn-16]}
+      - {text: "I can recognise that the Universe began with the Big Bang.", covers: [rxn-12]}
+    application:
+      - {text: "I can label the protons and neutrons in a nucleus on a diagram.", covers: [rxn-13]}
+      - {text: "I can identify the radiation warning symbol.", covers: [rxn-16]}
+      - {text: "I can read a value from a half-life graph, with help.", covers: [rxn-15]}
+  developing:
+    knowledge:
+      - {text: "I can describe alpha and beta particles.", covers: [rxn-14]}
+      - {text: "I can describe half-life as the time for half the atoms in a sample to decay.", covers: [rxn-15]}
+      - {text: "I can describe fission as splitting a nucleus and fusion as joining nuclei.", covers: [rxn-17]}
+      - {text: "I can outline that hydrogen and helium formed first after the Big Bang.", covers: [rxn-12]}
+    application:
+      - {text: "I can use a graph to find the half-life of a sample.", covers: [rxn-15]}
+      - {text: "I can describe uses of radioisotopes in medicine, industry and environmental monitoring.", covers: [rxn-16]}
+      - {text: "I can describe environmental impacts of nuclear power, such as waste.", covers: [rxn-18]}
+  competent:
+    knowledge:
+      - {text: "I can outline how the first elements were formed after the Big Bang.", covers: [rxn-12]}
+      - {text: "I can describe the conditions that cause a nucleus to be unstable.", covers: [rxn-13]}
+      - {text: "I can describe nuclear fission and nuclear fusion.", covers: [rxn-17]}
+      - {text: "I can outline the environmental impacts of nuclear reactions, including raw materials, stages of production and nuclear waste.", covers: [rxn-18]}
+    application:
+      - {text: "I can represent alpha and beta decay as nuclear reactions.", covers: [rxn-14]}
+      - {text: "I can identify that half-life is the time for half the atoms to decay, and use it to find how much remains after a time.", covers: [rxn-15]}
+      - {text: "I can evaluate the benefits and considerations of using radioisotopes in medicine, industry and environmental monitoring.", covers: [rxn-16]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why heavy elements are made in stars, not in the Big Bang.", covers: [rxn-12]}
+      - {text: "I can link the neutron-to-proton ratio to the type of decay a nucleus undergoes.", covers: [rxn-13]}
+      - {text: "I can compare fission and fusion as energy sources.", covers: [rxn-17]}
+    application:
+      - {text: "I can complete nuclear equations by balancing mass and atomic numbers.", covers: [rxn-14]}
+      - {text: "I can justify the choice of a radioisotope for a use, using its half-life and radiation type.", covers: [rxn-16]}
+      - {text: "I can solve half-life problems over several half-lives.", covers: [rxn-15]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate nuclear power for Australia, weighing its benefits, risks and environmental impacts.", covers: [rxn-18]}
+      - {text: "I can analyse how evidence from the Universe supports the Big Bang theory.", covers: [rxn-12]}
+      - {text: "I can assess the safety measures needed for an unfamiliar use of radiation.", covers: [rxn-16]}
+    application:
+      - {text: "I can solve unfamiliar nuclear equation problems, including decay chains.", covers: [rxn-14]}
+      - {text: "I can analyse decay data to find a half-life and evaluate its accuracy.", covers: [rxn-15]}
+      - {text: "I can construct an evidence-based argument about storing nuclear waste.", covers: [rxn-18]}
+  extending:
+    knowledge:
+      - {text: "I can explain E = mc² and how it accounts for the energy released in nuclear reactions.", covers: [rxn-17]}
+      - {text: "I can explain gamma radiation and its penetrating power.", covers: []}
+      - {text: "I can explain how nucleosynthesis in stars and supernovae makes heavier elements.", covers: [rxn-12]}
+    application:
+      - {text: "I can calculate the energy released from a mass defect using E = mc².", covers: [rxn-17]}
+      - {text: "I can use the half-life equation to calculate the fraction remaining after any time.", covers: [rxn-15]}
+      - {text: "I can analyse data from a radiation detector and correct for background radiation.", covers: []}

@@ -1,0 +1,58 @@
+# MA4-LEN-C-01 Length (perimeter and circumference). Written to ../../../LANGUAGE-GUIDE.md.
+sheet: len-length
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise perimeter as the distance around a shape.", covers: [len-01]}
+      - {text: "I can name the centre, radius and diameter of a circle.", covers: [len-04]}
+      - {text: "I can recognise π as a number close to 3.14.", covers: [len-05]}
+    application:
+      - {text: "I can add the side lengths of a shape to find its perimeter.", covers: [len-01]}
+      - {text: "I can measure the radius and diameter of a circle with a ruler.", covers: [len-04]}
+      - {text: "I can find the perimeter of a rectangle drawn on a grid.", covers: [len-01]}
+  developing:
+    knowledge:
+      - {text: "I can describe the radius, diameter, chord, arc, sector, segment and tangent of a circle.", covers: [len-04]}
+      - {text: "I can state the formula for the circumference of a circle.", covers: [len-07]}
+      - {text: "I can describe a diameter as twice the radius.", covers: [len-04]}
+    application:
+      - {text: "I can find the perimeter of parallelograms, trapeziums, rhombuses and kites when all sides are given.", covers: [len-01]}
+      - {text: "I can calculate the circumference of a circle from its diameter or radius using a calculator.", covers: [len-07]}
+      - {text: "I can find a missing side length to complete a perimeter, with help.", covers: [len-02]}
+  competent:
+    knowledge:
+      - {text: "I can identify and describe the relationship between the radius, diameter, arc, chord, sector, segment and tangent of a circle.", covers: [len-04]}
+      - {text: "I can define π as the ratio of circumference to diameter, verify it is a constant and develop the circumference formula.", covers: [len-05, len-06]}
+      - {text: "I can establish the arc length formula l = θ/360 × 2πr.", covers: [len-08]}
+    application:
+      - {text: "I can solve problems with the perimeter of plane shapes and simple composite figures, and compare the efficiency of different methods.", covers: [len-01, len-02, len-03]}
+      - {text: "I can apply C = πd or C = 2πr to solve problems.", covers: [len-07]}
+      - {text: "I can find arc lengths and the perimeter of sectors, giving answers exactly in terms of π or as approximations.", covers: [len-09]}
+      - {text: "I can find the perimeter of quadrants, semicircles and composite figures of 2 shapes in a variety of contexts, including with digital tools.", covers: [len-10]}
+  proficient:
+    knowledge:
+      - {text: "I can explain how the arc length formula comes from the fraction of the full circle.", covers: [len-08]}
+      - {text: "I can explain why an exact answer in terms of π is more accurate than a rounded one.", covers: [len-09]}
+      - {text: "I can explain why the ratio of circumference to diameter is the same for every circle.", covers: [len-06]}
+    application:
+      - {text: "I can find missing side lengths in composite figures and calculate the total perimeter.", covers: [len-02]}
+      - {text: "I can work backwards from a circumference or arc length to find the radius.", covers: [len-07, len-08]}
+      - {text: "I can solve practical perimeter problems, such as fencing a curved garden bed, with correct units.", covers: [len-10]}
+  mastery:
+    knowledge:
+      - {text: "I can justify the most efficient method for the perimeter of a complex shape.", covers: [len-03]}
+      - {text: "I can evaluate a measurement investigation of π and explain its sources of error.", covers: [len-05, len-06]}
+      - {text: "I can compare the perimeters of shapes with the same area and explain the pattern.", covers: [len-01]}
+    application:
+      - {text: "I can solve unfamiliar problems with arcs and sectors, such as the length of a running track.", covers: [len-09, len-10]}
+      - {text: "I can design a shape with a given perimeter using straight and curved edges, and check it.", covers: [len-10]}
+      - {text: "I can solve problems where the perimeter is given and a missing dimension must be found.", covers: [len-02]}
+  extending:
+    knowledge:
+      - {text: "I can explain how Pythagoras' theorem helps find missing lengths in perimeter problems.", covers: []}
+      - {text: "I can explain the error and precision of measurements.", covers: []}
+      - {text: "I can explain how trigonometry finds unknown sides in right-angled triangles.", covers: []}
+    application:
+      - {text: "I can calculate perimeters that need Pythagoras' theorem to find a missing side.", covers: []}
+      - {text: "I can calculate absolute and percentage error for a measured length.", covers: []}
+      - {text: "I can find perimeters of shapes with sides found by trigonometry.", covers: []}

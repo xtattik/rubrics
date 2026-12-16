@@ -1,0 +1,57 @@
+# SC5-WS-01 Working scientifically: Observing. Used across every Stage 5 topic. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: ws-observing
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name common equipment and digital tools, such as data loggers and sensors.", covers: [ws-01]}
+      - {text: "I can recognise that careful measurements give better results.", covers: [ws-02]}
+      - {text: "I can match each quantity to its SI unit.", covers: [ws-01]}
+    application:
+      - {text: "I can use a piece of equipment to make a measurement, with help.", covers: [ws-01]}
+      - {text: "I can record a series of observations in a table my teacher gives me.", covers: [ws-02]}
+      - {text: "I can read a digital display and record the value with its unit.", covers: [ws-01]}
+  developing:
+    knowledge:
+      - {text: "I can describe how to read common equipment correctly.", covers: [ws-01]}
+      - {text: "I can describe accuracy as how close a measurement is to the true value.", covers: [ws-01]}
+      - {text: "I can describe precision as how close repeated measurements are to each other.", covers: [ws-02]}
+    application:
+      - {text: "I can select equipment from a list to measure a quantity, and use it correctly.", covers: [ws-01]}
+      - {text: "I can make a series of observations and record them with units and consistent decimal places.", covers: [ws-02]}
+      - {text: "I can use a sensor or data logger by following instructions.", covers: [ws-01]}
+  competent:
+    knowledge:
+      - {text: "I can explain how the choice of equipment, including digital technologies, affects the accuracy of measurements.", covers: [ws-01]}
+      - {text: "I can explain why precision matters when making a series of observations.", covers: [ws-02]}
+      - {text: "I can explain the difference between accuracy and precision with an example.", covers: [ws-02]}
+    application:
+      - {text: "I can select and use equipment correctly, including digital technologies, to increase the accuracy of measurements for the task.", covers: [ws-01]}
+      - {text: "I can make a series of observations with precision.", covers: [ws-02]}
+      - {text: "I can record measurements to the precision of the instrument.", covers: [ws-02]}
+  proficient:
+    knowledge:
+      - {text: "I can justify my choice of instrument by its resolution, range and accuracy.", covers: [ws-01]}
+      - {text: "I can explain how to reduce random variation in a series of observations.", covers: [ws-02]}
+      - {text: "I can explain when a digital tool gives better data than an analog one, and when it does not.", covers: [ws-01]}
+    application:
+      - {text: "I can choose the most suitable equipment for a task on my own and justify my choice.", covers: [ws-01]}
+      - {text: "I can decide how many repeats and what intervals are needed for precise data.", covers: [ws-02]}
+      - {text: "I can check an instrument's reading against a known value before using it.", covers: [ws-01]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate whether an instrument's accuracy is good enough for the conclusion I need to draw.", covers: [ws-01]}
+      - {text: "I can assess how observation methods could introduce bias, and propose ways to reduce it.", covers: [ws-02]}
+      - {text: "I can propose ways to measure something that is hard to observe directly.", covers: [ws-01]}
+    application:
+      - {text: "I can plan observations for an unfamiliar investigation, choosing instruments, precision and timing on my own.", covers: [ws-02]}
+      - {text: "I can adapt equipment to improve the accuracy of a measurement and test the improvement.", covers: [ws-01]}
+      - {text: "I can evaluate the precision of my observations from the spread of my data.", covers: [ws-02]}
+  extending:
+    knowledge:
+      - {text: "I can explain absolute and percentage uncertainty in a measurement.", covers: []}
+      - {text: "I can explain the difference between random and systematic errors in observation.", covers: []}
+      - {text: "I can explain how a sensor converts a physical quantity into a digital signal.", covers: [ws-01]}
+    application:
+      - {text: "I can record measurements with absolute uncertainties and calculate percentage uncertainties.", covers: []}
+      - {text: "I can calibrate a sensor against standards and use the calibration in my results.", covers: [ws-01]}
+      - {text: "I can use a microcontroller or data logger to collect high-frequency data.", covers: [ws-02]}

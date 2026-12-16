@@ -1,0 +1,57 @@
+# SC4-DA1-01 Data science 1: Scientific models. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: da1-models
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that a model is a way of showing something that is too big, too small or too complex to see easily.", covers: [ds-05]}
+      - {text: "I can name a type of model, such as a diagram, a physical model or a computer simulation.", covers: [ds-06]}
+      - {text: "I can recognise that scientists use data to build models.", covers: [ds-09]}
+    application:
+      - {text: "I can use a simple model, such as a globe, to show a fact, with help.", covers: [ds-06]}
+      - {text: "I can read a value from a model, such as a graph or map.", covers: [ds-07]}
+      - {text: "I can change one setting in a computer simulation and describe what happens.", covers: [ds-08]}
+  developing:
+    knowledge:
+      - {text: "I can identify that a scientific model is a representation based on data and observations of real-world phenomena.", covers: [ds-05]}
+      - {text: "I can describe examples of models scientists use, such as physical, mathematical, computer and conceptual models.", covers: [ds-06]}
+      - {text: "I can describe how a computer model lets variables be changed easily.", covers: [ds-08]}
+    application:
+      - {text: "I can describe a trend shown by a model, such as a weather map or graph.", covers: [ds-07]}
+      - {text: "I can identify the data and observations used to build a model.", covers: [ds-09]}
+      - {text: "I can make a simple model of an observable phenomenon by following a design.", covers: [ds-14]}
+  competent:
+    knowledge:
+      - {text: "I can identify examples of the types of models used by scientists and what each shows.", covers: [ds-06]}
+      - {text: "I can explain how computer-based models simulate phenomena and let variables be changed to investigate their effect.", covers: [ds-08]}
+      - {text: "I can outline how scientists develop workable theories from models.", covers: [ds-10]}
+    application:
+      - {text: "I can analyse a model to identify data and trends, and generate predictions.", covers: [ds-07]}
+      - {text: "I can identify the data and observations used by scientists to develop a model.", covers: [ds-05, ds-09]}
+      - {text: "I can create a model that can be used to explain an observable phenomenon.", covers: [ds-14]}
+  proficient:
+    knowledge:
+      - {text: "I can explain the strengths and limits of a model, such as what it shows well and what it leaves out.", covers: [ds-05]}
+      - {text: "I can explain why models change when new data is found, with an example.", covers: [ds-10]}
+      - {text: "I can compare two models of the same thing and justify which is more useful for a purpose.", covers: [ds-06]}
+    application:
+      - {text: "I can use a simulation to test a prediction by changing one variable at a time.", covers: [ds-08]}
+      - {text: "I can improve my model using feedback or new data, and explain my changes.", covers: [ds-14]}
+      - {text: "I can justify a prediction made from a model, using the trends in its data.", covers: [ds-07]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how well a model represents reality, and propose improvements.", covers: [ds-05]}
+      - {text: "I can assess the reliability of a prediction made by a computer model, such as a weather or climate forecast.", covers: [ds-08]}
+      - {text: "I can evaluate how a model became a theory, using a case study.", covers: [ds-10]}
+    application:
+      - {text: "I can design a model to explain an unfamiliar phenomenon and test it against observations.", covers: [ds-14]}
+      - {text: "I can analyse an unfamiliar model and evaluate the predictions it makes.", covers: [ds-07]}
+      - {text: "I can plan the data I would need to build a model of a phenomenon.", covers: [ds-09]}
+  extending:
+    knowledge:
+      - {text: "I can explain how a mathematical model, such as an equation, describes a relationship between variables.", covers: []}
+      - {text: "I can explain why every model is a simplification, and how scientists decide what to leave out.", covers: [ds-05]}
+      - {text: "I can explain how scientists check a computer model against real data before trusting it.", covers: [ds-08]}
+    application:
+      - {text: "I can build a simple spreadsheet model and use it to make predictions.", covers: []}
+      - {text: "I can fit a trend line to data and use its equation to predict values.", covers: []}
+      - {text: "I can compare a model's predictions with real data and calculate how far off they are.", covers: [ds-07]}

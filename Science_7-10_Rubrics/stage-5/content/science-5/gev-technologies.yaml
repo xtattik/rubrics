@@ -1,0 +1,57 @@
+# SC5-GEV-02 Genetics and evolutionary change: Genetic technologies. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: gev-technologies
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name a genetic technology, such as genetic testing or genetic modification.", covers: [gev-10]}
+      - {text: "I can recognise that genetic technologies can help people, such as in medicine.", covers: [gev-11]}
+      - {text: "I can recognise that people have different views about genetic technologies.", covers: [gev-12]}
+    application:
+      - {text: "I can find a use of genetic technology from a source my teacher gives me.", covers: [gev-11]}
+      - {text: "I can state one benefit and one concern about a genetic technology.", covers: [gev-12]}
+      - {text: "I can share my view on a genetic technology with a reason.", covers: [gev-17]}
+  developing:
+    knowledge:
+      - {text: "I can identify examples of current and emerging genetic technologies, such as GM crops, gene therapy and CRISPR.", covers: [gev-10]}
+      - {text: "I can describe a use of genetic technology in conservation, agriculture, industry or medicine.", covers: [gev-11]}
+      - {text: "I can describe what genetic testing can tell a person.", covers: [gev-12]}
+    application:
+      - {text: "I can describe social, economic or ethical issues raised by a genetic technology.", covers: [gev-12]}
+      - {text: "I can describe the HeLa cell line and why its use raises ethical questions.", covers: [gev-17]}
+      - {text: "I can write a paragraph giving my view on a genetic technology with evidence.", covers: [gev-17]}
+  competent:
+    knowledge:
+      - {text: "I can identify examples of current and emerging genetic technologies and explain what each does.", covers: [gev-10]}
+      - {text: "I can discuss applications of genetic technologies in conservation, agriculture, industry and medicine.", covers: [gev-11]}
+      - {text: "I can discuss the applications of genetic testing and its social, economic and ethical implications.", covers: [gev-12]}
+    application:
+      - {text: "I can use an ethical framework to construct an evidence-based written argument about the implications of a genetic technology.", covers: [gev-17]}
+      - {text: "I can discuss the ethical implications of the continued use of the HeLa cell line.", covers: [gev-17]}
+      - {text: "I can compare the benefits and risks of a genetic technology using evidence.", covers: [gev-11]}
+  proficient:
+    knowledge:
+      - {text: "I can explain how a genetic technology works, such as how a gene is transferred into a crop.", covers: [gev-10]}
+      - {text: "I can justify which applications of a technology are more beneficial than others.", covers: [gev-11]}
+      - {text: "I can analyse a genetic testing case from more than one perspective, such as patient, family and insurer.", covers: [gev-12]}
+    application:
+      - {text: "I can write a structured argument that uses more than one ethical perspective and evidence.", covers: [gev-17]}
+      - {text: "I can analyse a source about a genetic technology for reliability and bias.", covers: [gev-11]}
+      - {text: "I can justify my position on a technology and respond to a counter-argument.", covers: [gev-17]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate an emerging genetic technology, weighing its benefits, risks and ethical issues.", covers: [gev-10]}
+      - {text: "I can assess how laws and guidelines should respond to new genetic technologies.", covers: [gev-12]}
+      - {text: "I can propose how a genetic technology could help solve an unfamiliar problem, and evaluate the risks.", covers: [gev-11]}
+    application:
+      - {text: "I can construct a sophisticated argument that compares ethical frameworks and reaches a justified judgement.", covers: [gev-17]}
+      - {text: "I can evaluate how consent and ownership issues in the HeLa case apply to today's research.", covers: [gev-17]}
+      - {text: "I can synthesise evidence from several sources to evaluate a genetic technology.", covers: [gev-11]}
+  extending:
+    knowledge:
+      - {text: "I can explain how CRISPR edits DNA.", covers: [gev-10]}
+      - {text: "I can explain how gel electrophoresis separates DNA fragments.", covers: []}
+      - {text: "I can explain how DNA profiling is used in forensics.", covers: []}
+    application:
+      - {text: "I can interpret a DNA profile or gel to match samples.", covers: []}
+      - {text: "I can analyse a bioethics case using the principles of autonomy, beneficence, non-maleficence and justice.", covers: [gev-17]}
+      - {text: "I can evaluate a scientific paper's summary about a genetic technology.", covers: []}

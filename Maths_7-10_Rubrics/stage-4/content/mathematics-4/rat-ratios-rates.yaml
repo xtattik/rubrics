@@ -1,0 +1,59 @@
+# MA4-RAT-C-01 Ratios and rates. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: rat-ratios-rates
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can read a ratio such as 2 : 3 as 2 parts to 3 parts.", covers: [rat-01]}
+      - {text: "I can recognise a rate in everyday life, such as kilometres per hour or dollars per kilogram.", covers: [rat-07]}
+      - {text: "I can recognise that a distance–time graph shows how far something has travelled over time.", covers: [rat-12]}
+    application:
+      - {text: "I can write a ratio from a picture, such as 3 red to 5 blue counters.", covers: [rat-01]}
+      - {text: "I can share an amount in a simple ratio using a diagram, with help.", covers: [rat-05]}
+      - {text: "I can read a distance or a time from a point on a distance–time graph.", covers: [rat-12]}
+  developing:
+    knowledge:
+      - {text: "I can describe a ratio as a comparison of quantities in the same units.", covers: [rat-01]}
+      - {text: "I can describe a rate as a comparison of quantities in different units.", covers: [rat-07]}
+      - {text: "I can describe what a flat section and a steep section of a distance–time graph mean.", covers: [rat-12]}
+    application:
+      - {text: "I can simplify a ratio by dividing both parts by a common factor.", covers: [rat-03]}
+      - {text: "I can write one part of a ratio as a fraction of the whole.", covers: [rat-02]}
+      - {text: "I can divide a quantity in a given ratio following a set method.", covers: [rat-05]}
+      - {text: "I can calculate a simple rate, such as cost per item.", covers: [rat-08]}
+  competent:
+    knowledge:
+      - {text: "I can use ratios to compare 2 or more quantities in the same units, and express one part as a fraction of the whole.", covers: [rat-01, rat-02]}
+      - {text: "I can explain the differences between ratios and rates.", covers: [rat-07]}
+      - {text: "I can interpret distance–time graphs made of straight-line segments with a negative, zero or positive slope.", covers: [rat-12]}
+    application:
+      - {text: "I can simplify ratios, apply the unitary method and divide a quantity in a given ratio to solve real-life problems.", covers: [rat-03, rat-04, rat-05, rat-06]}
+      - {text: "I can represent information as a simplified rate and convert between units for rates.", covers: [rat-08, rat-09]}
+      - {text: "I can solve real-life problems with rates, including financial ones such as best buys.", covers: [rat-10, rat-11]}
+      - {text: "I can calculate speeds for straight-line segments of distance–time graphs, and create distance–time graphs from authentic data.", covers: [rat-13, rat-14]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why the slope of a distance–time graph shows speed.", covers: [rat-12, rat-13]}
+      - {text: "I can explain why the unitary method works for both ratio and rate problems.", covers: [rat-04]}
+      - {text: "I can explain why units must match before I simplify a ratio, using an example with centimetres and metres.", covers: [rat-01, rat-03]}
+    application:
+      - {text: "I can solve ratio problems where I know one part or the difference between parts, not the total.", covers: [rat-06]}
+      - {text: "I can convert compound rates, such as km/h to m/s, and use them in problems.", covers: [rat-09, rat-10]}
+      - {text: "I can describe a whole journey from a distance–time graph, including speeds, rests and the return trip.", covers: [rat-12, rat-13]}
+  mastery:
+    knowledge:
+      - {text: "I can justify which of 2 offers is better value by comparing rates, including hidden costs or unit sizes.", covers: [rat-11]}
+      - {text: "I can evaluate whether a distance–time graph is realistic for a situation, such as a car journey.", covers: [rat-12]}
+      - {text: "I can compare ratios given in different forms, such as 3 : 5 and 0.6, and judge which is larger.", covers: [rat-02]}
+    application:
+      - {text: "I can solve unfamiliar problems combining ratios and rates, such as mixing ingredients for a different number of people at a set cost.", covers: [rat-06, rat-10]}
+      - {text: "I can collect my own distance and time data, construct a graph and analyse it.", covers: [rat-14]}
+      - {text: "I can divide a quantity in a ratio of 3 or more parts in a real context and check my answer.", covers: [rat-05]}
+  extending:
+    knowledge:
+      - {text: "I can explain the gradient of a straight line as rise over run.", covers: []}
+      - {text: "I can explain direct proportion and how it relates to rates.", covers: []}
+      - {text: "I can explain scale factors for similar figures as ratios.", covers: []}
+    application:
+      - {text: "I can calculate the gradient of a line and interpret it as a rate in context.", covers: []}
+      - {text: "I can solve problems using scale drawings and maps.", covers: []}
+      - {text: "I can interpret curved distance–time graphs to describe changing speed.", covers: []}

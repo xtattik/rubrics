@@ -1,0 +1,17 @@
+# The Rubrics page on the Stage 5 site (docs/resources/rubrics.md), written by ../build_site.py.
+# Sheets are grouped by branch, as on the site; each group is one section of the page.
+page: resources/rubrics.md
+pdf_dir: files/rubrics          # under docs/; the course's PDFs (out/*.pdf) are copied here
+groups:
+  - name: Biology
+    sheets: [dis-homeostasis, dis-disease, dis-immunity, gev-dna, gev-technologies, gev-evolution]
+  - name: Chemistry
+    sheets: [mat-bonding, mat-hydrocarbons, mat-polymers, rxn-reactions, rxn-rates, rxn-nuclear]
+  - name: Earth and space
+    sheets: [mat-resources, env-climate, env-sustainability]
+  - name: Physics
+    sheets: [egy-efficiency, egy-circuits, egy-sources, wam-waves, wam-sound-light, wam-motion]
+  - name: Data science
+    sheets: [da2-claims, da2-big-data]
+  - name: Working scientifically
+    sheets: [ws-observing, ws-questioning, ws-planning, ws-conducting, ws-processing, ws-analysing, ws-problem-solving, ws-communicating]

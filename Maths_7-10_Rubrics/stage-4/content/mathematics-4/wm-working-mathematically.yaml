@@ -1,0 +1,58 @@
+# MAO-WM-01 Working mathematically. Written to ../../../LANGUAGE-GUIDE.md.
+# NESA assesses Working mathematically together with the content outcomes; use this sheet across a unit or the year.
+sheet: wm-working-mathematically
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the mathematical idea a question is about, such as fractions or area.", covers: [wm-01]}
+      - {text: "I can recall a method I have been shown when reminded.", covers: [wm-02]}
+      - {text: "I can use some maths words correctly, such as sum, product or perimeter.", covers: [wm-03]}
+    application:
+      - {text: "I can start a familiar question with step-by-step help.", covers: [wm-02]}
+      - {text: "I can show some working, not just an answer.", covers: [wm-03]}
+      - {text: "I can use a diagram or materials to help me understand a question.", covers: [wm-01]}
+  developing:
+    knowledge:
+      - {text: "I can describe the main steps of methods I have practised.", covers: [wm-02]}
+      - {text: "I can identify what a question asks me to find and what information it gives.", covers: [wm-02]}
+      - {text: "I can describe my working using correct maths words and symbols.", covers: [wm-03]}
+    application:
+      - {text: "I can solve familiar one- or two-step problems with some help.", covers: [wm-02]}
+      - {text: "I can show my working in order so someone can follow it.", covers: [wm-03]}
+      - {text: "I can check whether my answer is reasonable by estimating.", covers: [wm-02]}
+  competent:
+    knowledge:
+      - {text: "I can explore and connect mathematical concepts, such as fractions, decimals and percentages, or area and algebra.", covers: [wm-01]}
+      - {text: "I can recall and use the facts and methods for the stage fluently and accurately.", covers: [wm-02]}
+      - {text: "I can communicate my thinking and reasoning coherently and clearly, using correct notation, diagrams and words.", covers: [wm-03]}
+    application:
+      - {text: "I can choose and apply mathematical techniques to solve familiar problems on my own.", covers: [wm-02]}
+      - {text: "I can represent a problem in more than one way, such as a table, graph or equation.", covers: [wm-01]}
+      - {text: "I can give reasons for my steps and check my answer in the context of the problem.", covers: [wm-03]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why the methods I use work, not just how to do them.", covers: [wm-01, wm-03]}
+      - {text: "I can link ideas from different areas of maths to solve a problem.", covers: [wm-01]}
+      - {text: "I can explain my reasoning precisely, choosing the clearest representation.", covers: [wm-03]}
+    application:
+      - {text: "I can solve multi-step problems by choosing and combining methods, and justify my choices.", covers: [wm-02]}
+      - {text: "I can check and improve my solution, and explain any errors I find.", covers: [wm-02, wm-03]}
+      - {text: "I can make and test a conjecture using examples.", covers: [wm-01]}
+  mastery:
+    knowledge:
+      - {text: "I can generalise a pattern or rule and justify why it always works.", covers: [wm-01]}
+      - {text: "I can compare different solution methods and judge which is most efficient or elegant.", covers: [wm-02]}
+      - {text: "I can evaluate another person's reasoning and give useful, mathematical feedback.", covers: [wm-03]}
+    application:
+      - {text: "I can solve unfamiliar, non-routine problems by planning my own approach.", covers: [wm-02]}
+      - {text: "I can construct a logical argument or simple proof to support a conclusion.", covers: [wm-03]}
+      - {text: "I can model a real situation mathematically and judge how well my model fits.", covers: [wm-01, wm-02]}
+  extending:
+    knowledge:
+      - {text: "I can connect Stage 4 ideas to Stage 5 ideas, such as linking patterns to gradients.", covers: []}
+      - {text: "I can explain the difference between a convincing example and a general proof.", covers: []}
+      - {text: "I can explain how mathematicians use counterexamples to test claims.", covers: []}
+    application:
+      - {text: "I can write a formal proof using algebra or geometry.", covers: []}
+      - {text: "I can pose my own extension questions and investigate them.", covers: []}
+      - {text: "I can solve competition-style problems that need several areas of maths.", covers: []}

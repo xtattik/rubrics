@@ -1,0 +1,59 @@
+# MA4-INT-C-01 Computation with integers. Written to ../../../LANGUAGE-GUIDE.md. New: the old Stage 4 set had no Integers rubric.
+sheet: int-integers
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise a negative number, such as −5, and give an everyday example, such as a temperature below zero.", covers: [int-01]}
+      - {text: "I can point to where a positive or negative whole number sits on a number line.", covers: [int-02]}
+      - {text: "I can name the symbols < and > and say which means less than.", covers: [int-03]}
+    application:
+      - {text: "I can count forwards and backwards past zero on a number line to add or subtract, with help.", covers: [int-05]}
+      - {text: "I can use a calculator to add and subtract integers when shown which keys to press.", covers: [int-05]}
+      - {text: "I can order 3 or 4 integers from smallest to largest using a number line.", covers: [int-04]}
+  developing:
+    knowledge:
+      - {text: "I can describe an integer by its direction (positive or negative) and its size, such as 6 metres below sea level.", covers: [int-01]}
+      - {text: "I can describe the rules for the sign of an answer when I multiply or divide two integers.", covers: [int-09]}
+      - {text: "I can describe the order of operations, including grouping symbols.", covers: [int-12]}
+    application:
+      - {text: "I can compare two integers using < or > and order a list of integers.", covers: [int-03, int-04]}
+      - {text: "I can add and subtract integers using a number line or a set method.", covers: [int-05]}
+      - {text: "I can multiply and divide integers using the sign rules.", covers: [int-09]}
+      - {text: "I can write a number sentence for a simple situation, such as a temperature that drops 8 degrees from 3 °C.", covers: [int-06]}
+  competent:
+    knowledge:
+      - {text: "I can recognise and describe the direction and magnitude of integers, and identify and represent them on a number line.", covers: [int-01, int-02]}
+      - {text: "I can examine the different meanings of the + and − signs (a position or an operation), depending on context.", covers: [int-07]}
+      - {text: "I can represent multiples of negative integers as repeated addition, such as 3 × (−4) = (−4) + (−4) + (−4).", covers: [int-08]}
+    application:
+      - {text: "I can compare the relative value of integers using < and >, and order integers.", covers: [int-03, int-04]}
+      - {text: "I can add, subtract, multiply and divide positive and negative integers, with and without digital tools.", covers: [int-05, int-09, int-10]}
+      - {text: "I can construct a directed number sentence to model a situation and solve it.", covers: [int-06]}
+      - {text: "I can apply the order of operations to evaluate expressions with integers and grouping symbols, and solve problems with them.", covers: [int-11, int-12]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why subtracting a negative integer gives the same result as adding a positive one, using a number line or pattern.", covers: [int-05, int-07]}
+      - {text: "I can explain the sign rules for multiplication using patterns or repeated addition.", covers: [int-08, int-09]}
+      - {text: "I can explain why the order of operations matters, using an example that gives two different answers.", covers: [int-12]}
+    application:
+      - {text: "I can solve multi-step problems with integers in contexts such as bank balances, temperatures or heights, and check my answer makes sense.", covers: [int-06, int-10]}
+      - {text: "I can evaluate long expressions with several operations, grouping symbols and negative numbers accurately.", covers: [int-11, int-12]}
+      - {text: "I can estimate an answer before calculating and use it to check my result.", covers: [int-10]}
+  mastery:
+    knowledge:
+      - {text: "I can justify a general rule for operating with integers, such as why a negative times a negative is positive.", covers: [int-09]}
+      - {text: "I can evaluate someone else's working with integers, find the error and explain how to correct it.", covers: [int-12]}
+      - {text: "I can compare different models of integers, such as a number line and counters, and judge which explains an operation best.", covers: [int-02, int-08]}
+    application:
+      - {text: "I can solve unfamiliar problems with integers, such as finding missing numbers in a magic square with negatives.", covers: [int-10]}
+      - {text: "I can insert operations and grouping symbols into a string of integers to reach a target answer, and justify my choices.", covers: [int-11]}
+      - {text: "I can create my own word problem that needs a directed number sentence and solve it.", covers: [int-06]}
+  extending:
+    knowledge:
+      - {text: "I can explain how integer rules extend to negative fractions and decimals.", covers: []}
+      - {text: "I can explain what happens to a negative number when it is squared or cubed.", covers: []}
+      - {text: "I can explain absolute value as the distance of a number from zero.", covers: []}
+    application:
+      - {text: "I can substitute negative numbers into algebraic expressions with powers, such as 2x² − 3x when x = −2.", covers: []}
+      - {text: "I can solve equations whose solutions are negative numbers and check them by substitution.", covers: []}
+      - {text: "I can evaluate expressions with negative numbers, powers and roots together, such as (−3)³ + √16 × (−2).", covers: []}

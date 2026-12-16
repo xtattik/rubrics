@@ -1,0 +1,57 @@
+# SC4-SOL-01 Solutions and mixtures: Solutions. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: sol-solutions
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that some substances dissolve in water and some do not.", covers: [sm-08]}
+      - {text: "I can name a solute, a solvent and a solution in an everyday example, such as cordial.", covers: [sm-08]}
+      - {text: "I can recognise that warm water dissolves sugar faster than cold water.", covers: [sm-10]}
+    application:
+      - {text: "I can follow steps to test whether a substance dissolves in water.", covers: [sm-08]}
+      - {text: "I can record whether each substance dissolves in a table.", covers: [sm-09]}
+      - {text: "I can stir a solute into water and describe what I see.", covers: [sm-08]}
+  developing:
+    knowledge:
+      - {text: "I can define soluble, insoluble, solubility, solute, solvent and solution.", covers: [sm-08]}
+      - {text: "I can describe the difference between a dilute and a concentrated solution.", covers: [sm-12]}
+      - {text: "I can describe a saturated solution as one where no more solute will dissolve.", covers: [sm-12]}
+    application:
+      - {text: "I can measure how much of a solute dissolves in a set volume of water, following a method.", covers: [sm-09]}
+      - {text: "I can draw a bar graph of my solubility results.", covers: [sm-09]}
+      - {text: "I can describe what happens to solubility when I heat the water.", covers: [sm-10]}
+  competent:
+    knowledge:
+      - {text: "I can investigate what substances dissolve in water and discuss my findings using soluble, insoluble, solubility, solute, solvent and solution.", covers: [sm-08]}
+      - {text: "I can describe how solutions are modelled using particle theory.", covers: [sm-11]}
+      - {text: "I can compare the properties of dilute, concentrated, saturated and supersaturated solutions.", covers: [sm-12]}
+    application:
+      - {text: "I can conduct and document an investigation to measure the solubility of different solutes, presenting data in tables and graphs.", covers: [sm-09]}
+      - {text: "I can investigate qualitatively the effect of temperature on solubility.", covers: [sm-10]}
+      - {text: "I can draw particle diagrams of a dilute, a concentrated and a saturated solution.", covers: [sm-11, sm-12]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why heating usually lets more solute dissolve, using particle movement.", covers: [sm-10, sm-11]}
+      - {text: "I can explain how a supersaturated solution forms and why it can crystallise suddenly.", covers: [sm-12]}
+      - {text: "I can link the solubility of a substance to an everyday use, such as dissolving stains or making medicines.", covers: [sm-08]}
+    application:
+      - {text: "I can control variables in a solubility investigation and justify my conclusion with my data.", covers: [sm-09]}
+      - {text: "I can choose the best graph for my solubility data and justify my choice.", covers: [sm-09]}
+      - {text: "I can predict the solubility at an untested temperature from my results.", covers: [sm-10]}
+  mastery:
+    knowledge:
+      - {text: "I can apply particle theory to explain an unfamiliar observation, such as why fizzy drinks go flat faster when warm.", covers: [sm-11]}
+      - {text: "I can evaluate how well a particle model shows what happens when a substance dissolves.", covers: [sm-11]}
+      - {text: "I can assess how solution concentration matters in a real situation, such as medicine doses or water quality.", covers: [sm-12]}
+    application:
+      - {text: "I can plan a quantitative investigation into temperature and solubility and evaluate the reliability of my results.", covers: [sm-10]}
+      - {text: "I can analyse a solubility graph for several substances and use it to answer unfamiliar questions.", covers: [sm-09]}
+      - {text: "I can design a method to grow crystals from a solution and refine it from my results.", covers: [sm-12]}
+  extending:
+    knowledge:
+      - {text: "I can explain why some substances dissolve in water and others dissolve only in other solvents.", covers: [sm-08]}
+      - {text: "I can explain concentration in grams per litre.", covers: [sm-12]}
+      - {text: "I can explain why gases become less soluble as temperature rises.", covers: [sm-10]}
+    application:
+      - {text: "I can calculate the concentration of a solution in grams per litre.", covers: []}
+      - {text: "I can read solubility curves to calculate how much solid crystallises when a solution cools.", covers: []}
+      - {text: "I can make a dilution of a known concentration from a stock solution.", covers: []}

@@ -1,0 +1,58 @@
+# SC5-WS-04 Working scientifically: Conducting investigations. Used across every Stage 5 topic. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: ws-conducting
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recall the main lab safety rules.", covers: [ws-11]}
+      - {text: "I can name the equipment I need for a task.", covers: [ws-12]}
+      - {text: "I can recognise that results need units.", covers: [ws-14]}
+    application:
+      - {text: "I can wear safety equipment and follow safety instructions.", covers: [ws-11]}
+      - {text: "I can set up equipment by copying a diagram, with help.", covers: [ws-12]}
+      - {text: "I can find information in a source my teacher gives me.", covers: [ws-15]}
+  developing:
+    knowledge:
+      - {text: "I can describe safe ways to use equipment and chemicals.", covers: [ws-11]}
+      - {text: "I can describe what an error is, such as a misreading or a spill.", covers: [ws-13]}
+      - {text: "I can describe what makes a source reliable.", covers: [ws-15]}
+    application:
+      - {text: "I can assemble equipment from a diagram and follow a method step by step.", covers: [ws-12]}
+      - {text: "I can record data in a table with headings and units.", covers: [ws-14]}
+      - {text: "I can record the details of the sources I use.", covers: [ws-15]}
+  competent:
+    knowledge:
+      - {text: "I can explain how safe work practices manage the risks in an investigation.", covers: [ws-11]}
+      - {text: "I can explain how errors affect results and why they need a response.", covers: [ws-13]}
+      - {text: "I can explain why systematic recording matters.", covers: [ws-14]}
+    application:
+      - {text: "I can implement safe work practices and manage risks.", covers: [ws-11]}
+      - {text: "I can assemble, construct and manipulate equipment to perform the investigation.", covers: [ws-12]}
+      - {text: "I can follow the planned procedure, identify and respond to errors, and collect and record data systematically and accurately.", covers: [ws-13, ws-14]}
+      - {text: "I can extract information from reliable secondary sources and acknowledge them using an accepted referencing style.", covers: [ws-15]}
+  proficient:
+    knowledge:
+      - {text: "I can justify each safety step by the hazard it controls.", covers: [ws-11]}
+      - {text: "I can explain how a specific error would change my results.", covers: [ws-13]}
+      - {text: "I can compare sources and justify which are more reliable.", covers: [ws-15]}
+    application:
+      - {text: "I can conduct an investigation efficiently on my own, managing time and equipment.", covers: [ws-12]}
+      - {text: "I can notice an unexpected result while working and decide whether to repeat it.", covers: [ws-13]}
+      - {text: "I can reference sources with in-text citations and a consistent reference list.", covers: [ws-15]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the safety and ethics of an unfamiliar procedure and propose changes.", covers: [ws-11]}
+      - {text: "I can assess how well my investigation was carried out and the effect on my data.", covers: [ws-13]}
+      - {text: "I can evaluate an unfamiliar source for purpose, bias and reliability.", covers: [ws-15]}
+    application:
+      - {text: "I can adapt equipment or a procedure when it does not work, and record the change.", covers: [ws-12]}
+      - {text: "I can lead a group investigation so it is safe, accurate and on time.", covers: [ws-11]}
+      - {text: "I can combine evidence from my data and several reliable sources.", covers: [ws-15]}
+  extending:
+    knowledge:
+      - {text: "I can explain how random and systematic errors differ and how each is reduced.", covers: []}
+      - {text: "I can explain good laboratory practice, such as keeping a lab notebook.", covers: [ws-14]}
+      - {text: "I can explain how safety data sheets set out chemical risks.", covers: [ws-11]}
+    application:
+      - {text: "I can identify a systematic error and correct my data for it.", covers: [ws-13]}
+      - {text: "I can keep a dated lab notebook with all raw data and changes.", covers: [ws-14]}
+      - {text: "I can reference journal articles and datasets correctly.", covers: [ws-15]}

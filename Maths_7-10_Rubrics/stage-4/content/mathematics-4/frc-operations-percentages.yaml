@@ -1,0 +1,59 @@
+# MA4-FRC-C-01 Fractions, decimals and percentages, sheet 2 of 2: calculating with fractions and decimals, and percentages.
+sheet: frc-operations-percentages
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that fractions need the same denominator before I add or subtract them.", covers: [frc-23]}
+      - {text: "I can recognise that per cent means out of 100.", covers: [frc-34]}
+      - {text: "I can recognise that multiplying by a number less than one makes a number smaller.", covers: [frc-26]}
+    application:
+      - {text: "I can add fractions with the same denominator using a diagram.", covers: [frc-23]}
+      - {text: "I can find a simple fraction of a quantity, such as half of 30, with help.", covers: [frc-32]}
+      - {text: "I can find 10% or 50% of an amount, with help.", covers: [frc-37]}
+  developing:
+    knowledge:
+      - {text: "I can describe the steps to add and subtract fractions with different denominators.", covers: [frc-23, frc-24]}
+      - {text: "I can describe the steps to multiply and divide fractions.", covers: [frc-28]}
+      - {text: "I can describe what a percentage increase and a percentage decrease mean, such as a 20% discount.", covers: [frc-35]}
+    application:
+      - {text: "I can add and subtract fractions with related denominators, such as 1/4 + 3/8.", covers: [frc-23, frc-24]}
+      - {text: "I can multiply and divide decimals and fractions following a set method, using a calculator where allowed.", covers: [frc-29, frc-30]}
+      - {text: "I can calculate a percentage of an amount, and write one quantity as a fraction or percentage of another.", covers: [frc-34, frc-37]}
+      - {text: "I can estimate an answer before I calculate.", covers: [frc-31]}
+  competent:
+    knowledge:
+      - {text: "I can compare and generalise the effect of multiplying or dividing by a number between zero and one.", covers: [frc-26]}
+      - {text: "I can represent addition and subtraction of fractions, and multiplication and division of fractions, mixed numbers and decimals, with diagrams or models.", covers: [frc-23, frc-27, frc-28]}
+      - {text: "I can examine the financial uses of percentage increase and decrease, including profit and loss as a percentage of cost or selling price.", covers: [frc-36]}
+    application:
+      - {text: "I can solve problems adding and subtracting fractions and mixed numbers, including finding a common denominator and subtracting a fraction from a whole number.", covers: [frc-24, frc-25]}
+      - {text: "I can multiply and divide fractions, mixed numbers and decimals to solve problems, with and without digital tools, and compare my estimates with my results.", covers: [frc-29, frc-30, frc-31, frc-32, frc-33]}
+      - {text: "I can represent one quantity as a fraction, decimal or percentage of another using appropriate units, and calculate percentage increases and decreases.", covers: [frc-34, frc-35, frc-38]}
+      - {text: "I can solve real-life and financial problems with percentages, using the unitary method or other techniques, including GST, profit and loss.", covers: [frc-37, frc-39, frc-40]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why dividing by a fraction is the same as multiplying by its reciprocal.", covers: [frc-28, frc-30]}
+      - {text: "I can explain why a 10% increase followed by a 10% decrease does not return to the starting amount.", covers: [frc-35, frc-38]}
+      - {text: "I can explain how the unitary method works, and why it gives the original price before GST was added.", covers: [frc-39, frc-40]}
+    application:
+      - {text: "I can solve multi-step problems with mixed numbers, decimals and percentages, choosing efficient methods and checking with estimates.", covers: [frc-31, frc-33]}
+      - {text: "I can use a multiplier, such as 1.1 or 0.85, to calculate percentage increases and decreases in one step.", covers: [frc-35, frc-38]}
+      - {text: "I can calculate the original amount, profit or loss as a percentage, and GST in a range of shopping and business problems.", covers: [frc-36, frc-40]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate different methods for a percentage problem, such as unitary and multiplier methods, and judge which is clearer.", covers: [frc-39]}
+      - {text: "I can justify whether an answer is reasonable by reasoning about the size of fractions and decimals in the calculation.", covers: [frc-26, frc-31]}
+      - {text: "I can assess claims in advertising, such as \"up to 50% off\", using percentage calculations.", covers: [frc-36]}
+    application:
+      - {text: "I can solve unfamiliar problems combining fractions, decimals and percentages, such as successive discounts or sharing a profit.", covers: [frc-32, frc-38]}
+      - {text: "I can compare financial options, such as 2 different sales or prices with and without GST, and recommend the better choice with reasons.", covers: [frc-36, frc-40]}
+      - {text: "I can design a fraction problem in a real context and write a fully worked solution.", covers: [frc-24]}
+  extending:
+    knowledge:
+      - {text: "I can explain simple interest and how it differs from compound interest.", covers: []}
+      - {text: "I can explain how a depreciation rate reduces the value of an item each year.", covers: []}
+      - {text: "I can explain how to add and subtract algebraic fractions using the same steps as numerical fractions.", covers: []}
+    application:
+      - {text: "I can calculate simple interest using I = Prn and solve for any unknown.", covers: []}
+      - {text: "I can calculate compound interest by repeated multiplication and compare it with simple interest.", covers: []}
+      - {text: "I can solve problems involving successive percentage changes using a single multiplier, such as 1.05³.", covers: []}

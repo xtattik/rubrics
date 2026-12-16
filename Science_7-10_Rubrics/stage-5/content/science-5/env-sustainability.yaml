@@ -1,0 +1,58 @@
+# SC5-ENV-01 Environmental sustainability: Sustainability, pollution and recycling. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: env-sustainability
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that sustainability means meeting our needs without harming the future.", covers: [env-01]}
+      - {text: "I can name types of pollution, such as air, water and land pollution.", covers: [env-13]}
+      - {text: "I can recognise that Aboriginal and Torres Strait Islander Peoples have cared for Country sustainably for many thousands of years.", covers: [env-14]}
+    application:
+      - {text: "I can sort waste into recycling, compost and landfill.", covers: [env-15]}
+      - {text: "I can identify a source of pollution in my local area.", covers: [env-18]}
+      - {text: "I can suggest one way to reduce waste.", covers: [env-15]}
+  developing:
+    knowledge:
+      - {text: "I can identify the principles and goals of sustainability.", covers: [env-01]}
+      - {text: "I can describe the causes of environmental pollution.", covers: [env-13]}
+      - {text: "I can describe how a material, such as paper or aluminium, is recycled.", covers: [env-16]}
+    application:
+      - {text: "I can describe ways to reduce, reuse and recycle resources.", covers: [env-15]}
+      - {text: "I can describe a sustainable harvesting practice of Aboriginal and Torres Strait Islander Peoples, using sources my teacher provides.", covers: [env-14]}
+      - {text: "I can describe a new recycling method from a source my teacher gives me.", covers: [env-17]}
+  competent:
+    knowledge:
+      - {text: "I can describe the causes of environmental pollution and discuss its implications.", covers: [env-13]}
+      - {text: "I can describe current processes for recycling materials.", covers: [env-16]}
+      - {text: "I can research how Aboriginal and Torres Strait Islander Peoples developed sustainable harvesting practices and Cultural protocols based on deep ecological understandings.", covers: [env-14]}
+    application:
+      - {text: "I can apply scientific understanding to propose valid solutions to sustainability problems.", covers: [env-01, env-02]}
+      - {text: "I can discuss alternatives to current resource use, including how to reduce, reuse and recycle.", covers: [env-15]}
+      - {text: "I can investigate how scientists have developed innovative ways to recycle materials.", covers: [env-17]}
+      - {text: "I can discuss the link between human activity and one specific environmental pollution concern.", covers: [env-18]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why reducing and reusing usually save more resources than recycling.", covers: [env-15]}
+      - {text: "I can link a pollutant to its effects on living things and ecosystems.", covers: [env-13]}
+      - {text: "I can explain how Cultural protocols for harvesting support the sustainability of a species.", covers: [env-14]}
+    application:
+      - {text: "I can justify a solution to a sustainability problem with evidence and scientific reasoning.", covers: [env-02]}
+      - {text: "I can compare two recycling processes and justify which is more sustainable.", covers: [env-16]}
+      - {text: "I can analyse data on a pollution concern and justify a conclusion about its cause.", covers: [env-18]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate a sustainability solution, weighing environmental, social and economic effects.", covers: [env-02]}
+      - {text: "I can assess how Aboriginal and Torres Strait Islander Knowledges and Western science together can improve land and sea management.", covers: [env-14]}
+      - {text: "I can evaluate the barriers to recycling a material and propose ways to overcome them.", covers: [env-17]}
+    application:
+      - {text: "I can plan a sustainability project for my school or community and evaluate its likely impact.", covers: [env-02]}
+      - {text: "I can construct an evidence-based argument about how to reduce a pollution concern.", covers: [env-18]}
+      - {text: "I can evaluate an innovative recycling technology and judge whether it should be used widely.", covers: [env-17]}
+  extending:
+    knowledge:
+      - {text: "I can explain the circular economy and how it differs from a take-make-waste economy.", covers: [env-15]}
+      - {text: "I can explain biomagnification of pollutants in food chains.", covers: [env-13]}
+      - {text: "I can explain how life-cycle assessment compares the impact of products.", covers: []}
+    application:
+      - {text: "I can measure water or air quality with sensors and compare my data with guidelines.", covers: [env-18]}
+      - {text: "I can calculate the resources and energy saved by recycling, using data.", covers: [env-16]}
+      - {text: "I can design a waste audit and analyse the results statistically.", covers: []}

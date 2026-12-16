@@ -1,0 +1,59 @@
+# SC4-FOR-01 Forces: Forces, gravity and weight (forces in action). Written to ../../../LANGUAGE-GUIDE.md.
+sheet: for-forces
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise a force as a push or a pull.", covers: [for-01]}
+      - {text: "I can name a contact force, such as friction, and a non-contact force, such as gravity.", covers: [for-01]}
+      - {text: "I can recognise that gravity pulls objects towards the Earth.", covers: [for-06]}
+    application:
+      - {text: "I can follow instructions to investigate the effect of a force, such as a push on a toy car.", covers: [for-02]}
+      - {text: "I can draw an arrow to show the direction of a force on an object.", covers: [for-03]}
+      - {text: "I can measure a force with a spring balance, with help.", covers: [for-08]}
+  developing:
+    knowledge:
+      - {text: "I can describe the effects a force can have: changing an object's speed, direction or shape.", covers: [for-02]}
+      - {text: "I can describe the difference between balanced and unbalanced forces.", covers: [for-03]}
+      - {text: "I can describe electrostatic and gravitational forces as non-contact forces.", covers: [for-06]}
+      - {text: "I can describe the difference between mass and weight.", covers: [for-08]}
+    application:
+      - {text: "I can draw a force diagram with labelled arrows for an object with two forces acting on it.", covers: [for-03]}
+      - {text: "I can carry out an investigation on the effect of a direct or indirect force and record my results.", covers: [for-02]}
+      - {text: "I can substitute into F = mg to calculate a weight, with the unit newtons.", covers: [for-09]}
+  competent:
+    knowledge:
+      - {text: "I can explain forces as either direct (contact) or indirect (non-contact), with examples of each.", covers: [for-01]}
+      - {text: "I can describe the electrostatic and gravitational forces between objects, and explain what makes them stronger or weaker.", covers: [for-06]}
+      - {text: "I can examine the relationship between force and energy, explaining how a force transfers energy when it moves an object.", covers: [for-05]}
+      - {text: "I can use the concept of forces to describe how gravity keeps objects in orbit.", covers: [for-07]}
+    application:
+      - {text: "I can conduct a practical investigation on the effects of a range of direct and indirect forces.", covers: [for-02]}
+      - {text: "I can use force diagrams to model balanced and unbalanced forces, and analyse them to predict what the object will do.", covers: [for-03, for-04]}
+      - {text: "I can define weight as mass × the acceleration due to gravity (F = mg) and use the equation to solve for unknowns.", covers: [for-08, for-09]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why an object in orbit is always falling towards the body it orbits but never hits it.", covers: [for-07]}
+      - {text: "I can link the size of the net force to how quickly an object speeds up or slows down.", covers: [for-04]}
+      - {text: "I can explain why my weight would change on another planet while my mass stays the same.", covers: [for-08]}
+    application:
+      - {text: "I can find the net force from a force diagram with several forces along one line and predict the motion.", covers: [for-04]}
+      - {text: "I can rearrange F = mg to find mass or the acceleration due to gravity, showing my working and units.", covers: [for-09]}
+      - {text: "I can analyse the results of my forces investigation and justify a conclusion with evidence.", covers: [for-02]}
+  mastery:
+    knowledge:
+      - {text: "I can apply force diagrams to an unfamiliar situation, such as a parachutist falling, and explain each stage of the motion.", covers: [for-04]}
+      - {text: "I can evaluate the force and energy changes in a complex everyday system, such as a car braking.", covers: [for-05]}
+      - {text: "I can compare gravitational and electrostatic forces, assessing how they are alike and how they differ.", covers: [for-06]}
+    application:
+      - {text: "I can solve multi-step problems with F = mg, including weights on other planets, and check my answers make sense.", covers: [for-09]}
+      - {text: "I can design an investigation into a force of my choosing and evaluate the reliability of my data.", covers: [for-02]}
+      - {text: "I can model a complex situation with a force diagram and use it to propose a way to change the outcome.", covers: [for-03]}
+  extending:
+    knowledge:
+      - {text: "I can explain Newton's three laws of motion using examples.", covers: []}
+      - {text: "I can explain how the gravitational force depends on the masses of the objects and the distance between them.", covers: [for-06]}
+      - {text: "I can explain why astronauts in orbit feel weightless even though gravity acts on them.", covers: [for-07]}
+    application:
+      - {text: "I can use F = ma to calculate the acceleration produced by a net force.", covers: []}
+      - {text: "I can calculate the work done by a force using W = Fs.", covers: [for-05]}
+      - {text: "I can graph force and stretch data for a spring and use the gradient to describe the relationship.", covers: []}

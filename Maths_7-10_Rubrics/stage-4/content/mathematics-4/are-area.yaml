@@ -1,0 +1,59 @@
+# MA4-ARE-C-01 Area. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: are-area
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise area as the space inside a flat shape.", covers: [are-01]}
+      - {text: "I can recognise square units, such as cm² and m².", covers: [are-12]}
+      - {text: "I can name rectangles, triangles, parallelograms and circles.", covers: [are-01]}
+    application:
+      - {text: "I can count squares on a grid to find an area.", covers: [are-01]}
+      - {text: "I can find the area of a rectangle by multiplying length by breadth, with help.", covers: [are-01]}
+      - {text: "I can choose cm² or m² for a familiar surface, such as a book or a floor.", covers: [are-12]}
+  developing:
+    knowledge:
+      - {text: "I can state the formulas for the area of a rectangle, a triangle and a parallelogram.", covers: [are-01, are-02, are-03]}
+      - {text: "I can identify the perpendicular height of a triangle or parallelogram.", covers: [are-02, are-03]}
+      - {text: "I can state the formula for the area of a circle.", covers: [are-05]}
+    application:
+      - {text: "I can find the area of rectangles, triangles and parallelograms when the measurements are given.", covers: [are-01, are-02, are-03]}
+      - {text: "I can calculate the area of a circle from its radius using a calculator.", covers: [are-05]}
+      - {text: "I can split a simple composite shape into 2 rectangles to find its area.", covers: [are-04]}
+      - {text: "I can find the area of a kite, rhombus or trapezium by substituting into its formula.", covers: [are-09, are-10]}
+  competent:
+    knowledge:
+      - {text: "I can develop the area formulas for a triangle (A = ½bh) and a parallelogram (A = bh) from the area of a rectangle.", covers: [are-02, are-03]}
+      - {text: "I can develop the formula A = πr² and explain how the area of a sector comes from it: A = θ/360 × πr².", covers: [are-05, are-06]}
+      - {text: "I can develop the formulas for a kite or rhombus (A = ½xy) and a trapezium (A = h/2 (a + b)).", covers: [are-09, are-10]}
+    application:
+      - {text: "I can apply area formulas for rectangles, squares, triangles, parallelograms, kites, rhombuses and trapeziums to solve problems.", covers: [are-01, are-02, are-03, are-09, are-10]}
+      - {text: "I can find the area of circles, quadrants, semicircles and sectors, and apply them in real-life problems.", covers: [are-05, are-07]}
+      - {text: "I can calculate the area of composite shapes made of these shapes, including quadrants, semicircles and sectors.", covers: [are-04, are-08, are-11]}
+      - {text: "I can choose and justify an appropriate unit of area, and convert between units using 1 cm² = 100 mm².", covers: [are-12, are-13]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why the area of a triangle is half that of a parallelogram with the same base and height.", covers: [are-02, are-03]}
+      - {text: "I can explain why 1 m² = 10 000 cm², using a diagram.", covers: [are-13]}
+      - {text: "I can explain why the trapezium formula works by rearranging 2 trapeziums into a parallelogram.", covers: [are-10]}
+    application:
+      - {text: "I can choose whether to add or subtract areas for a composite shape and show clear working.", covers: [are-04, are-08, are-11]}
+      - {text: "I can work backwards from an area to find a missing length.", covers: [are-02, are-05]}
+      - {text: "I can solve practical area problems, such as the cost of turf or paint, with correct units.", covers: [are-07, are-12]}
+  mastery:
+    knowledge:
+      - {text: "I can compare different ways of dividing a composite shape and justify the most efficient one.", covers: [are-04, are-11]}
+      - {text: "I can evaluate how area changes when the side lengths are doubled or halved.", covers: [are-01, are-05]}
+      - {text: "I can justify the area formula for a circle by rearranging sectors into a near-parallelogram.", covers: [are-05, are-06]}
+    application:
+      - {text: "I can solve unfamiliar area problems, such as designing a garden within a budget.", covers: [are-08, are-12]}
+      - {text: "I can solve problems that combine area, perimeter and unit conversions.", covers: [are-13]}
+      - {text: "I can find the shaded area in complex diagrams with curved and straight edges.", covers: [are-08]}
+  extending:
+    knowledge:
+      - {text: "I can explain how the surface area of a prism comes from the areas of its faces.", covers: []}
+      - {text: "I can explain how area changes by the square of the scale factor for similar shapes.", covers: []}
+      - {text: "I can explain the surface area formula for a cylinder.", covers: []}
+    application:
+      - {text: "I can calculate the surface area of right prisms using nets.", covers: []}
+      - {text: "I can calculate the surface area of cylinders.", covers: []}
+      - {text: "I can convert between hectares, square metres and square kilometres.", covers: []}

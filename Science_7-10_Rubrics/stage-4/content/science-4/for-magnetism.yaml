@@ -1,0 +1,59 @@
+# SC4-FOR-01 Forces: Magnets and electromagnets. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: for-magnetism
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the north and south poles of a magnet.", covers: [for-10]}
+      - {text: "I can recognise that magnets attract some metals, such as iron and steel.", covers: [for-10]}
+      - {text: "I can recognise that an electromagnet is a magnet made with electricity.", covers: [for-13]}
+    application:
+      - {text: "I can sort objects into magnetic and non-magnetic, with help.", covers: [for-19]}
+      - {text: "I can follow instructions to show two magnets attracting and repelling.", covers: [for-10]}
+      - {text: "I can sprinkle iron filings around a magnet and draw what I see.", covers: [for-12]}
+  developing:
+    knowledge:
+      - {text: "I can describe the rule that like poles repel and unlike poles attract.", covers: [for-10]}
+      - {text: "I can describe a magnetic field as the area around a magnet where it pushes or pulls.", covers: [for-12]}
+      - {text: "I can describe how to make an electromagnet with a coil of wire, an iron core and a battery.", covers: [for-13]}
+      - {text: "I can identify everyday uses of magnets, such as fridge doors, compasses and speakers.", covers: [for-19]}
+    application:
+      - {text: "I can use a compass to find the direction of a magnetic field around a magnet.", covers: [for-12]}
+      - {text: "I can measure how many paper clips a magnet holds at different distances, following a set method.", covers: [for-11]}
+      - {text: "I can build an electromagnet by following instructions and test whether it picks up paper clips.", covers: [for-13]}
+  competent:
+    knowledge:
+      - {text: "I can describe how magnets attract or repel each other based on their polarity.", covers: [for-10]}
+      - {text: "I can explain what the pattern and spacing of magnetic field lines show about the field's direction and strength.", covers: [for-12]}
+      - {text: "I can explain how the number of coils, the current and the core affect an electromagnet's strength.", covers: [for-13]}
+      - {text: "I can explain examples of forces and magnetism in familiar contexts.", covers: [for-19]}
+    application:
+      - {text: "I can conduct a practical investigation to test the effect of distance on the action of a magnet, and graph my results.", covers: [for-11]}
+      - {text: "I can observe and map the magnetic fields of magnets, showing the direction of the field lines.", covers: [for-12]}
+      - {text: "I can construct electromagnets and compare their strength in a fair test.", covers: [for-13]}
+  proficient:
+    knowledge:
+      - {text: "I can link the shape of a field map to what will happen when two magnets are brought together.", covers: [for-12]}
+      - {text: "I can justify why electromagnets are more useful than permanent magnets for some jobs, such as moving scrap metal.", covers: [for-13, for-19]}
+      - {text: "I can explain why a compass points north, using Earth's magnetic field.", covers: [for-12]}
+    application:
+      - {text: "I can describe the pattern in my distance results, such as how quickly the force drops, and use it to predict an untested distance.", covers: [for-11]}
+      - {text: "I can control variables in my electromagnet investigation and justify my conclusion with my data.", covers: [for-13]}
+      - {text: "I can draw field maps for two magnets with like and unlike poles facing.", covers: [for-12]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the design of a device that uses magnets or electromagnets, such as a maglev train or an electric doorbell.", covers: [for-19]}
+      - {text: "I can propose how to make an electromagnet stronger for a given job and justify each change.", covers: [for-13]}
+      - {text: "I can apply ideas about magnetic fields to explain an unfamiliar observation.", covers: [for-12]}
+    application:
+      - {text: "I can design my own investigation into a magnet or electromagnet and evaluate the reliability of my results.", covers: [for-11, for-13]}
+      - {text: "I can design a simple device that uses an electromagnet to solve a problem.", covers: [for-19]}
+      - {text: "I can analyse data from a magnet investigation and identify an outlier and its likely cause.", covers: [for-11]}
+  extending:
+    knowledge:
+      - {text: "I can explain how a current in a wire makes a magnetic field, and how the field's direction depends on the current's direction.", covers: [for-13]}
+      - {text: "I can explain how an electric motor uses magnetic forces to turn.", covers: []}
+      - {text: "I can explain magnetism using magnetic domains inside a material.", covers: [for-10]}
+    application:
+      - {text: "I can graph electromagnet strength against current and describe the relationship mathematically.", covers: [for-13]}
+      - {text: "I can build a simple electric motor and explain each part.", covers: []}
+      - {text: "I can use a magnetic field sensor to measure field strength and plot it against distance.", covers: [for-11]}

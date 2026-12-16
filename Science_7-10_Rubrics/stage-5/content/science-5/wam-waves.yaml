@@ -1,0 +1,60 @@
+# SC5-WAM-01 Waves and motion: Waves and the electromagnetic spectrum. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: wam-waves
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that waves carry energy, such as sound, light and water waves.", covers: [wam-02]}
+      - {text: "I can name some types of electromagnetic waves, such as radio waves, microwaves, visible light and X-rays.", covers: [wam-04]}
+      - {text: "I can label the crest and trough on a wave diagram.", covers: [wam-05]}
+    application:
+      - {text: "I can make a wave on a slinky spring, with help.", covers: [wam-03]}
+      - {text: "I can match a type of EM wave to a use, such as microwaves for cooking.", covers: [wam-07]}
+      - {text: "I can measure the length of a wave on a diagram with a ruler.", covers: [wam-05]}
+  developing:
+    knowledge:
+      - {text: "I can describe the difference between mechanical waves, which need a medium, and electromagnetic waves, which do not.", covers: [wam-01]}
+      - {text: "I can describe transverse and longitudinal waves using a slinky or diagram.", covers: [wam-03]}
+      - {text: "I can define amplitude, frequency, speed and wavelength.", covers: [wam-05]}
+      - {text: "I can list the regions of the EM spectrum in order.", covers: [wam-04]}
+    application:
+      - {text: "I can label amplitude and wavelength on a wave diagram.", covers: [wam-05]}
+      - {text: "I can substitute into v = fλ to calculate one quantity.", covers: [wam-06]}
+      - {text: "I can describe how astronomers use light from stars to learn about them.", covers: [wam-17]}
+  competent:
+    knowledge:
+      - {text: "I can use the wave model to explain how energy is transferred without the net transfer of particles.", covers: [wam-02]}
+      - {text: "I can use models to compare and describe the features of transverse and longitudinal waves.", covers: [wam-03]}
+      - {text: "I can compare the different wave regions of the electromagnetic spectrum.", covers: [wam-04]}
+      - {text: "I can explain how the electromagnetic spectrum is used to learn about stars.", covers: [wam-17]}
+    application:
+      - {text: "I can demonstrate that a mechanical wave needs a medium to travel through, while an EM wave does not.", covers: [wam-01]}
+      - {text: "I can investigate amplitude, frequency, speed and wavelength by exploring a range of wave types.", covers: [wam-05]}
+      - {text: "I can use the formula v = fλ to explain the relationship between a wave's frequency, speed and wavelength.", covers: [wam-06]}
+      - {text: "I can analyse data from secondary sources to compare the uses of different EM waves based on their properties.", covers: [wam-07]}
+  proficient:
+    knowledge:
+      - {text: "I can link the frequency of an EM wave to its energy and its dangers.", covers: [wam-04]}
+      - {text: "I can explain how a star's spectrum shows what elements it contains.", covers: [wam-17]}
+      - {text: "I can explain why the speed of a wave depends on its medium, with an example.", covers: [wam-01]}
+    application:
+      - {text: "I can rearrange v = fλ and solve problems with unit conversions, such as kHz and nm.", covers: [wam-06]}
+      - {text: "I can justify the choice of an EM wave for a use, using its properties.", covers: [wam-07]}
+      - {text: "I can measure the speed of a wave in a ripple tank or slinky and compare it with v = fλ.", covers: [wam-05]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the benefits and risks of using a type of EM radiation.", covers: [wam-07]}
+      - {text: "I can apply the wave model to explain an unfamiliar observation.", covers: [wam-02]}
+      - {text: "I can analyse how waves technologies have changed society, using evidence.", covers: [wam-25]}
+    application:
+      - {text: "I can design an investigation into wave properties and evaluate its accuracy.", covers: [wam-05]}
+      - {text: "I can solve multi-step wave problems in unfamiliar contexts.", covers: [wam-06]}
+      - {text: "I can analyse unfamiliar data about EM waves and draw a justified conclusion.", covers: [wam-07]}
+  extending:
+    knowledge:
+      - {text: "I can explain wave interference and diffraction.", covers: []}
+      - {text: "I can explain redshift and how it shows the Universe is expanding.", covers: [wam-17]}
+      - {text: "I can explain the inverse square law for light intensity.", covers: []}
+    application:
+      - {text: "I can calculate the frequency or wavelength of light using c = 3 × 10⁸ m/s and scientific notation.", covers: [wam-06]}
+      - {text: "I can use spectral line data to identify the elements in a star.", covers: [wam-17]}
+      - {text: "I can calculate the period of a wave from its frequency.", covers: []}

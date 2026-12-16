@@ -1,0 +1,58 @@
+# SC5-RXN-01 Reactions: Chemical reactions and equations (conservation of mass, reaction types, acids and bases). Written to ../../../LANGUAGE-GUIDE.md.
+sheet: rxn-reactions
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that a chemical reaction makes new substances.", covers: [rxn-06]}
+      - {text: "I can name reactants and products.", covers: [rxn-05]}
+      - {text: "I can recognise that acids have a low pH and bases have a high pH.", covers: [rxn-08]}
+    application:
+      - {text: "I can follow steps to carry out a reaction safely, with help.", covers: [rxn-07]}
+      - {text: "I can use an indicator to test whether a substance is acidic or basic, with help.", covers: [rxn-09]}
+      - {text: "I can measure the mass of a container before and after a reaction.", covers: [rxn-02]}
+  developing:
+    knowledge:
+      - {text: "I can describe the law of conservation of mass in my own words.", covers: [rxn-01]}
+      - {text: "I can describe synthesis, decomposition, displacement and neutralisation reactions.", covers: [rxn-07]}
+      - {text: "I can identify pH as the measure of acidity and place common substances on the pH scale.", covers: [rxn-08]}
+    application:
+      - {text: "I can write word equations for familiar reactions.", covers: [rxn-05]}
+      - {text: "I can write the formulas of simple ionic compounds using a table of ions.", covers: [rxn-04]}
+      - {text: "I can use a model, such as beads or a diagram, to show atoms rearranging.", covers: [rxn-06]}
+  competent:
+    knowledge:
+      - {text: "I can explain the meaning of the law of conservation of mass, and how mass is conserved in closed systems.", covers: [rxn-01, rxn-03]}
+      - {text: "I can identify pH as the measure of acidity and compare the pH of common substances to pure water.", covers: [rxn-08]}
+      - {text: "I can investigate a chemical or nuclear reaction used in industry to produce an important product.", covers: [rxn-19]}
+    application:
+      - {text: "I can conduct a practical investigation to demonstrate the law of conservation of mass in a chemical reaction.", covers: [rxn-02, rxn-03]}
+      - {text: "I can use IUPAC naming to construct formulas, predict products and write word and balanced equations with states.", covers: [rxn-04, rxn-05, mat-10]}
+      - {text: "I can model simple reactions to show atoms are rearranged and mass is conserved.", covers: [rxn-06]}
+      - {text: "I can conduct synthesis, decomposition, displacement and neutralisation reactions to determine their features, using pH indicators or meters to track neutralisation.", covers: [rxn-07, rxn-09]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why mass seems to change in an open system, such as when a gas escapes.", covers: [rxn-03]}
+      - {text: "I can classify an unfamiliar reaction by type and justify my answer.", covers: [rxn-07]}
+      - {text: "I can explain neutralisation as an acid and a base reacting to form a salt and water.", covers: [rxn-09]}
+    application:
+      - {text: "I can balance equations with polyatomic ions and include states.", covers: [rxn-05]}
+      - {text: "I can predict the products of displacement and neutralisation reactions and write their equations.", covers: [rxn-05]}
+      - {text: "I can graph pH changes during a neutralisation and identify the neutral point.", covers: [rxn-09]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate an industrial chemical process, weighing its products, wastes and energy use.", covers: [rxn-19]}
+      - {text: "I can apply conservation of mass to explain an unfamiliar observation.", covers: [rxn-01]}
+      - {text: "I can analyse an everyday problem, such as acid soil or indigestion, and propose a chemical solution.", covers: [rxn-09]}
+    application:
+      - {text: "I can design an investigation to show conservation of mass with a gas-producing reaction, and evaluate my method.", covers: [rxn-02]}
+      - {text: "I can write balanced equations for unfamiliar reactions from descriptions.", covers: [rxn-05]}
+      - {text: "I can design an experiment to compare antacids and evaluate the results.", covers: [rxn-09]}
+  extending:
+    knowledge:
+      - {text: "I can explain the mole as a counting unit for particles.", covers: []}
+      - {text: "I can explain pH as a measure of hydrogen ion concentration.", covers: [rxn-08]}
+      - {text: "I can explain redox reactions as transfers of electrons.", covers: [rxn-07]}
+    application:
+      - {text: "I can use mole ratios from a balanced equation to calculate the mass of a product.", covers: []}
+      - {text: "I can write ionic equations for neutralisation and displacement reactions.", covers: [rxn-07]}
+      - {text: "I can carry out a titration to find the concentration of an acid.", covers: []}

@@ -1,0 +1,57 @@
+# SC5-WS-05 Working scientifically: Processing data and information. Used across every Stage 5 topic. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: ws-processing
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name types of graphs and tables.", covers: [ws-16]}
+      - {text: "I can name the mean as an average.", covers: [ws-18]}
+      - {text: "I can recognise common SI units.", covers: [ws-18]}
+    application:
+      - {text: "I can find information in a text, table or graph, with help.", covers: [ws-17]}
+      - {text: "I can put data into a table.", covers: [ws-16]}
+      - {text: "I can calculate a mean, with help.", covers: [ws-18]}
+  developing:
+    knowledge:
+      - {text: "I can describe when to use each type of graph.", covers: [ws-16]}
+      - {text: "I can describe the mean, median, mode and range.", covers: [ws-18]}
+      - {text: "I can describe ways to improve data quality, such as repeating trials.", covers: [ws-20]}
+    application:
+      - {text: "I can draw a graph with a title, labelled axes, units and a suitable scale.", covers: [ws-16]}
+      - {text: "I can extract information from texts, diagrams, tables and graphs.", covers: [ws-17]}
+      - {text: "I can calculate the mean and range of my data.", covers: [ws-18]}
+  competent:
+    knowledge:
+      - {text: "I can explain how each representation organises data for a purpose.", covers: [ws-16]}
+      - {text: "I can identify data which supports or refutes questions, hypotheses and proposed solutions.", covers: [ws-19]}
+      - {text: "I can describe specific ways to improve the quality of data collected in an investigation.", covers: [ws-20]}
+    application:
+      - {text: "I can select and use a range of representations to organise data, including graphs, keys, models, diagrams, tables and spreadsheets.", covers: [ws-16]}
+      - {text: "I can select and extract information from texts, diagrams, flow charts, tables, databases, graphs and multimedia.", covers: [ws-17]}
+      - {text: "I can calculate a range of descriptive statistics using SI units.", covers: [ws-18]}
+  proficient:
+    knowledge:
+      - {text: "I can justify which representation best shows a pattern in my data.", covers: [ws-16]}
+      - {text: "I can explain which descriptive statistic best summarises a dataset, and why.", covers: [ws-18]}
+      - {text: "I can link each improvement to the type of error it reduces.", covers: [ws-20]}
+    application:
+      - {text: "I can use a spreadsheet to process data and draw graphs with trend lines.", covers: [ws-16]}
+      - {text: "I can identify outliers and justify whether to exclude them.", covers: [ws-18]}
+      - {text: "I can explain exactly how my data supports or refutes my hypothesis.", covers: [ws-19]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate a representation for features that could mislead.", covers: [ws-16]}
+      - {text: "I can assess how data quality limits what can be concluded.", covers: [ws-20]}
+      - {text: "I can evaluate which processing method suits an unfamiliar dataset.", covers: [ws-18]}
+    application:
+      - {text: "I can process complex or unfamiliar data on my own and choose the best representation.", covers: [ws-16]}
+      - {text: "I can combine information from several sources and representations to answer a question.", covers: [ws-17]}
+      - {text: "I can propose and test specific improvements to data quality.", covers: [ws-20]}
+  extending:
+    knowledge:
+      - {text: "I can explain standard deviation as a measure of spread.", covers: [ws-18]}
+      - {text: "I can explain error bars and what overlapping error bars mean.", covers: []}
+      - {text: "I can explain linearising data to find a relationship.", covers: []}
+    application:
+      - {text: "I can calculate the standard deviation of my data with a spreadsheet.", covers: [ws-18]}
+      - {text: "I can add error bars to a graph and use them in my analysis.", covers: []}
+      - {text: "I can transform data, such as squaring a variable, to produce a straight-line graph.", covers: []}

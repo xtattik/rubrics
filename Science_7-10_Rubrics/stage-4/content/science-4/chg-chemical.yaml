@@ -1,0 +1,58 @@
+# SC4-CHG-01 Change: Physical and chemical change. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: chg-chemical
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that a chemical change makes a new substance.", covers: [ch-08]}
+      - {text: "I can name signs of a chemical change, such as a colour change, bubbles or a smell.", covers: [ch-08]}
+      - {text: "I can recognise that living things use food and oxygen to get energy.", covers: [ch-11]}
+    application:
+      - {text: "I can follow steps to carry out a simple reaction safely, with help.", covers: [ch-08]}
+      - {text: "I can record what I observe before and after a reaction.", covers: [ch-09]}
+      - {text: "I can feel whether a reaction gets warmer or colder, using safe methods.", covers: [ch-10]}
+  developing:
+    knowledge:
+      - {text: "I can describe the difference between a physical change and a chemical change, with an example of each.", covers: [ch-08]}
+      - {text: "I can identify the reactants and products in a word equation.", covers: [ch-09]}
+      - {text: "I can describe a reaction as giving out heat (exothermic) or taking in heat (endothermic).", covers: [ch-10]}
+      - {text: "I can describe photosynthesis and respiration in words.", covers: [ch-11]}
+    application:
+      - {text: "I can carry out a set of experiments and sort the changes into physical and chemical.", covers: [ch-08]}
+      - {text: "I can measure the temperature before and after a reaction and record the change.", covers: [ch-10]}
+      - {text: "I can write a word equation from a description of a reaction.", covers: [ch-09]}
+  competent:
+    knowledge:
+      - {text: "I can describe the initial and final changes observed in a chemical reaction, and write a word equation to represent it.", covers: [ch-09]}
+      - {text: "I can explain how energy changes show whether a reaction is exothermic or endothermic.", covers: [ch-10]}
+      - {text: "I can explain how respiration and photosynthesis are linked, using their word equations.", covers: [ch-11]}
+    application:
+      - {text: "I can undertake experiments to identify the indicators of physical and chemical changes.", covers: [ch-08]}
+      - {text: "I can investigate and observe energy changes in different chemical reactions.", covers: [ch-10]}
+      - {text: "I can conduct an investigation to model respiration and photosynthesis, and document my findings in a written report.", covers: [ch-11]}
+  proficient:
+    knowledge:
+      - {text: "I can justify whether a change is physical or chemical using several pieces of evidence.", covers: [ch-08]}
+      - {text: "I can explain a reaction as particles rearranging to form new substances.", covers: [ch-09]}
+      - {text: "I can explain why photosynthesis takes in energy and respiration gives out energy.", covers: [ch-10, ch-11]}
+    application:
+      - {text: "I can write word equations for unfamiliar reactions from a description.", covers: [ch-09]}
+      - {text: "I can control variables when comparing energy changes in reactions, and justify my conclusion.", covers: [ch-10]}
+      - {text: "I can improve my model of respiration or photosynthesis from my results and explain the changes.", covers: [ch-11]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate evidence for a chemical change where the signs are unclear, such as dissolving with a colour change.", covers: [ch-08]}
+      - {text: "I can assess how exothermic and endothermic reactions are useful, such as in hand warmers and cold packs.", covers: [ch-10]}
+      - {text: "I can analyse how the balance of photosynthesis and respiration affects carbon dioxide in the air.", covers: [ch-11]}
+    application:
+      - {text: "I can design an investigation to test a claim about a chemical change, and evaluate my method.", covers: [ch-08]}
+      - {text: "I can plan an investigation into the rate of photosynthesis or respiration and evaluate my data.", covers: [ch-11]}
+      - {text: "I can design a product that uses an energy change in a reaction, and test it.", covers: [ch-10]}
+  extending:
+    knowledge:
+      - {text: "I can explain that mass is conserved in a chemical reaction.", covers: []}
+      - {text: "I can explain energy changes in reactions as bonds breaking and forming.", covers: [ch-10]}
+      - {text: "I can explain what a catalyst does in a reaction.", covers: []}
+    application:
+      - {text: "I can write balanced chemical equations with formulas for simple reactions.", covers: [ch-09]}
+      - {text: "I can measure mass before and after a reaction in a closed container to show mass is conserved.", covers: []}
+      - {text: "I can graph temperature against time for a reaction and calculate the temperature change.", covers: [ch-10]}

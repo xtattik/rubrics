@@ -5,7 +5,13 @@
 name: Design Innovation Technology Stage 5
 ladder: ladder.yaml
 
-# The six levels. The caption is the Common Grade Scale word for each grade, shown under the level name.
+# Student-facing print settings: students see only the level names (no grade letters, no Common Grade Scale words);
+# each sheet shows its outcome code beside the title, for teachers.
+show_grades: false
+show_captions: false
+show_outcomes: true
+
+# The six levels. Grade and caption (the Common Grade Scale word) stay here for teachers and the marks tools, but are not printed.
 levels:
 - {key: emerging, name: Emerging, grade: E, caption: Elementary}
 - {key: developing, name: Developing, grade: D, caption: Basic}
@@ -20,11 +26,11 @@ front_page:
     Each rubric describes what you can do across every design project, not in one task. Read across from left to right: the level where
     most of the statements are true for you is where you are now, and the level to its right is your next step. A tick on a rubric is not a mark.
   levels:
-    emerging: Elementary knowledge and a very limited level of skill. I can do this with step-by-step help.
-    developing: Basic knowledge and a limited level of skill. I can do this with some help, in a familiar task.
-    competent: Sound knowledge and an adequate level of skill. I can do this on my own, in a familiar task.
-    proficient: Thorough knowledge and a high level of skill. I can do this on my own, choosing between options and refining my work.
-    mastery: Extensive knowledge and a very high level of skill. I can apply it in new situations and judge the trade-offs.
+    emerging: I know some of the key words and ideas. I can do this with step-by-step help.
+    developing: I know the main ideas. I can do this with some help, in a familiar task.
+    competent: I know and understand the main ideas. I can do this on my own, in a familiar task.
+    proficient: I understand it well. I can do this on my own, choosing between options and refining my work.
+    mastery: I understand it in depth. I can apply it in new situations and judge the trade-offs.
     extending: Work past the Stage 5 course, at the level of a strong Year 11 Design and Technology or Engineering Studies student.
 
 pdfs:

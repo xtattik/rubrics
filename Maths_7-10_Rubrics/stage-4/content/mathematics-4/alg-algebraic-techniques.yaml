@@ -1,0 +1,59 @@
+# MA4-ALG-C-01 Algebraic techniques. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: alg-algebraic-techniques
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that a letter in algebra stands for a number.", covers: [alg-01]}
+      - {text: "I can recognise that 3a means 3 × a.", covers: [alg-03]}
+      - {text: "I can find terms that look alike, such as 2x and 5x.", covers: [alg-09]}
+    application:
+      - {text: "I can substitute a whole number into a simple expression, such as x + 4 when x = 3.", covers: [alg-05]}
+      - {text: "I can continue a number pattern from a rule, with help.", covers: [alg-06]}
+      - {text: "I can list the factors of a small number.", covers: [alg-14]}
+  developing:
+    knowledge:
+      - {text: "I can describe the parts of an algebraic expression: terms, coefficients, pronumerals and constants.", covers: [alg-02]}
+      - {text: "I can write expressions in short form, such as a × b as ab and x ÷ 2 as x/2.", covers: [alg-03]}
+      - {text: "I can describe like terms as terms with exactly the same pronumerals.", covers: [alg-09]}
+    application:
+      - {text: "I can write an expression from simple words, such as 5 more than n.", covers: [alg-04]}
+      - {text: "I can substitute numbers into expressions with 2 operations and evaluate them.", covers: [alg-05]}
+      - {text: "I can add and subtract like terms to simplify an expression.", covers: [alg-09]}
+      - {text: "I can expand a simple expression, such as 3(x + 2), following a set method.", covers: [alg-13]}
+  competent:
+    knowledge:
+      - {text: "I can recognise that pronumerals can stand for one or more values (variables), and define an algebraic expression.", covers: [alg-01, alg-02]}
+      - {text: "I can use concise algebraic notation for multiplication, division and powers, and explain what each convention means.", covers: [alg-03]}
+      - {text: "I can generalise the associative and commutative properties to algebraic expressions, and explain the role of grouping symbols.", covers: [alg-07, alg-08, alg-12]}
+    application:
+      - {text: "I can translate descriptions into algebraic expressions and back, substitute to evaluate them and generate number patterns from them.", covers: [alg-04, alg-05, alg-06]}
+      - {text: "I can simplify expressions by collecting like terms and with multiplication, division, simple algebraic fractions and mixed operations.", covers: [alg-09, alg-10, alg-11]}
+      - {text: "I can apply the distributive law to expand and simplify expressions by removing grouping symbols.", covers: [alg-13]}
+      - {text: "I can list factors of a term and factorise expressions using the highest common factor, including more than 2 terms, and verify by expanding.", covers: [alg-14, alg-15, alg-16]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why expanding and factorising are reverse processes, using an area model.", covers: [alg-13, alg-15]}
+      - {text: "I can explain why 2x × 3y simplifies to 6xy while 2x + 3y stays as it is.", covers: [alg-09, alg-10]}
+      - {text: "I can explain why the order of terms in a sum or product does not change its value, but in a difference it does.", covers: [alg-07, alg-08]}
+    application:
+      - {text: "I can expand and simplify expressions with negative terms, such as −2(3x − 4) + 5x.", covers: [alg-11, alg-13]}
+      - {text: "I can factorise expressions with a common algebraic factor, such as 6x²y − 9xy, and check by expanding.", covers: [alg-16]}
+      - {text: "I can write an expression for a perimeter, area or cost in a real situation and evaluate it.", covers: [alg-04, alg-05]}
+  mastery:
+    knowledge:
+      - {text: "I can justify whether 2 expressions are equivalent by simplifying them or substituting values, and explain why testing one value is not enough.", covers: [alg-05, alg-11]}
+      - {text: "I can evaluate another student's algebra working, find any errors and explain the correction.", covers: [alg-13]}
+      - {text: "I can generalise a pattern into an algebraic rule and justify why the rule always works.", covers: [alg-06]}
+    application:
+      - {text: "I can solve unfamiliar problems by forming and simplifying expressions, such as for the total cost of a group booking.", covers: [alg-04, alg-11]}
+      - {text: "I can choose the best factorisation of an expression and explain why it is fully factorised.", covers: [alg-15, alg-16]}
+      - {text: "I can simplify complex algebraic fractions and expressions with several operations accurately.", covers: [alg-10]}
+  extending:
+    knowledge:
+      - {text: "I can explain how to expand binomial products, such as (x + 2)(x + 3).", covers: []}
+      - {text: "I can explain the index laws with pronumeral bases.", covers: []}
+      - {text: "I can explain how to factorise a simple quadratic expression.", covers: []}
+    application:
+      - {text: "I can expand binomial products and special products, such as (a + b)².", covers: []}
+      - {text: "I can add and subtract algebraic fractions with different denominators.", covers: []}
+      - {text: "I can factorise monic quadratic expressions, such as x² + 5x + 6.", covers: []}

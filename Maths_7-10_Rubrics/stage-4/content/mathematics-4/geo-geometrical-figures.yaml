@@ -1,0 +1,59 @@
+# MA4-GEO-C-01 Properties of geometrical figures. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: geo-geometrical-figures
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name triangles and common quadrilaterals, such as squares and rectangles.", covers: [geo-02, geo-03]}
+      - {text: "I can recognise that a triangle has 3 angles and a quadrilateral has 4.", covers: [geo-09]}
+      - {text: "I can recognise equal sides marked on a diagram.", covers: [geo-01]}
+    application:
+      - {text: "I can sort shapes into triangles and quadrilaterals.", covers: [geo-07]}
+      - {text: "I can label the vertices of a triangle with capital letters.", covers: [geo-01]}
+      - {text: "I can measure the angles of a triangle and add them, with help.", covers: [geo-09]}
+  developing:
+    knowledge:
+      - {text: "I can describe equilateral, isosceles and scalene triangles and acute, right and obtuse triangles.", covers: [geo-02]}
+      - {text: "I can describe the properties of squares, rectangles, rhombuses, parallelograms, trapeziums and kites.", covers: [geo-05]}
+      - {text: "I can state that the angles in a triangle add to 180° and in a quadrilateral add to 360°.", covers: [geo-09, geo-11]}
+    application:
+      - {text: "I can name a quadrilateral using its vertices in order, such as ABCD.", covers: [geo-03]}
+      - {text: "I can mark equal sides, equal angles and parallel sides on special quadrilaterals.", covers: [geo-06]}
+      - {text: "I can find a missing angle in a triangle or quadrilateral.", covers: [geo-12]}
+      - {text: "I can identify convex and non-convex quadrilaterals.", covers: [geo-04]}
+  competent:
+    knowledge:
+      - {text: "I can classify and describe triangles by side and angle properties, and label them using appropriate text and symbols.", covers: [geo-01, geo-02]}
+      - {text: "I can verify and describe the properties of the special quadrilaterals, and distinguish between convex and non-convex quadrilaterals.", covers: [geo-04, geo-05]}
+      - {text: "I can justify why some quadrilaterals can be classified as more than one type.", covers: [geo-08]}
+    application:
+      - {text: "I can identify quadrilaterals using naming conventions, label their properties and classify them.", covers: [geo-03, geo-06, geo-07]}
+      - {text: "I can prove that the angle sum of a triangle is 180° and that an exterior angle equals the sum of the 2 interior opposite angles.", covers: [geo-09, geo-10]}
+      - {text: "I can apply the triangle angle sum to prove that the angle sum of a quadrilateral is 360°.", covers: [geo-11]}
+      - {text: "I can apply the properties of triangles and quadrilaterals to find unknown sides and angles, giving reasons.", covers: [geo-12]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why a square is a special rectangle and a special rhombus, using their properties.", covers: [geo-08]}
+      - {text: "I can explain each step of the proof of the triangle angle sum using parallel lines.", covers: [geo-09]}
+      - {text: "I can explain which properties are enough to identify a quadrilateral, such as diagonals that bisect each other.", covers: [geo-05, geo-07]}
+    application:
+      - {text: "I can solve problems that combine triangle and quadrilateral properties with parallel-line angles.", covers: [geo-12]}
+      - {text: "I can use the exterior angle property to find unknown angles quickly, with reasons.", covers: [geo-10, geo-12]}
+      - {text: "I can draw a hierarchy diagram showing how the special quadrilaterals are related.", covers: [geo-07, geo-08]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate whether a set of properties defines a unique quadrilateral and justify my answer.", covers: [geo-07]}
+      - {text: "I can justify the angle sum of a non-convex quadrilateral.", covers: [geo-04, geo-11]}
+      - {text: "I can compare different proofs of the triangle angle sum.", covers: [geo-09]}
+    application:
+      - {text: "I can solve unfamiliar multi-step problems with triangles and quadrilaterals, giving a full chain of reasons.", covers: [geo-12]}
+      - {text: "I can construct quadrilaterals with given properties using digital tools and test my conjectures.", covers: [geo-05]}
+      - {text: "I can write my own proof that uses the exterior angle property.", covers: [geo-10]}
+  extending:
+    knowledge:
+      - {text: "I can explain the tests for congruent triangles (SSS, SAS, AAS, RHS).", covers: []}
+      - {text: "I can explain the angle sum of any polygon.", covers: []}
+      - {text: "I can explain similar figures and their scale factors.", covers: []}
+    application:
+      - {text: "I can prove that 2 triangles are congruent and use this to prove properties of quadrilaterals.", covers: []}
+      - {text: "I can find interior angles of regular polygons.", covers: []}
+      - {text: "I can find unknown sides in similar triangles.", covers: []}

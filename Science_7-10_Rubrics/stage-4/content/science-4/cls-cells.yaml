@@ -1,0 +1,60 @@
+# SC4-CLS-01 Cells and classification: Cells. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: cls-cells
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that all living things are made of cells.", covers: [cc-08]}
+      - {text: "I can name the parts of a microscope, such as the eyepiece, lens, stage and focus knob.", covers: [cc-12]}
+      - {text: "I can name the nucleus, cell membrane and cytoplasm on a cell diagram.", covers: [cc-09]}
+    application:
+      - {text: "I can follow steps to focus a microscope on a prepared slide, with help.", covers: [cc-18]}
+      - {text: "I can draw what I see under a microscope.", covers: [cc-14]}
+      - {text: "I can label a plant cell and an animal cell using a word bank.", covers: [cc-09]}
+  developing:
+    knowledge:
+      - {text: "I can outline cell theory: all living things are made of cells and all cells come from other cells.", covers: [cc-08]}
+      - {text: "I can identify which organelles are found in plant cells and which are found in animal cells.", covers: [cc-09]}
+      - {text: "I can describe what the nucleus, cell membrane, cytoplasm, mitochondria and chloroplasts do.", covers: [cc-10]}
+      - {text: "I can identify mitochondria as the site of cellular respiration and chloroplasts as the site of photosynthesis.", covers: [cc-13]}
+    application:
+      - {text: "I can prepare a simple wet mount slide and focus it on low power.", covers: [cc-12]}
+      - {text: "I can draw a single-celled organism seen under a microscope, with a title and magnification.", covers: [cc-14]}
+      - {text: "I can identify a specialised cell, such as a red blood cell, from an image.", covers: [cc-17]}
+  competent:
+    knowledge:
+      - {text: "I can describe the functions of the cell membrane, cytoplasm, nucleus containing DNA, mitochondria and chloroplasts.", covers: [cc-10]}
+      - {text: "I can compare the structure of plant and animal cells to identify similarities and differences.", covers: [cc-09, cc-11]}
+      - {text: "I can explain the role of specialised cells in multicellular organisms and why they are needed.", covers: [cc-15]}
+      - {text: "I can examine the relationship between structure and function for a range of specialised cells.", covers: [cc-13, cc-17]}
+    application:
+      - {text: "I can observe and record similarities and differences between fungi, bacteria, plant and animal cells, using microscopes or microscope images.", covers: [cc-12]}
+      - {text: "I can draw single-celled organisms observed under a microscope as accurate scientific drawings.", covers: [cc-14]}
+      - {text: "I can represent the arrangement of specialised cells in tissues and in organs.", covers: [cc-16]}
+      - {text: "I can conduct a practical investigation to observe and compare prepared slides of specialised cells.", covers: [cc-18]}
+  proficient:
+    knowledge:
+      - {text: "I can explain how cell theory developed as microscopes improved.", covers: [cc-08]}
+      - {text: "I can link the number of mitochondria or chloroplasts in a cell to the job the cell does.", covers: [cc-13]}
+      - {text: "I can justify why a multicellular organism needs cells, tissues and organs working together.", covers: [cc-15, cc-16]}
+    application:
+      - {text: "I can calculate the total magnification and use it to estimate the actual size of a cell.", covers: [cc-12]}
+      - {text: "I can identify an unknown cell as plant, animal, fungus or bacterium from its features and justify my answer.", covers: [cc-11]}
+      - {text: "I can use my observations of prepared slides to explain how each specialised cell's shape suits its function.", covers: [cc-18]}
+  mastery:
+    knowledge:
+      - {text: "I can predict the features of an unfamiliar specialised cell from its function, and justify my prediction.", covers: [cc-17]}
+      - {text: "I can evaluate how well a cell model or diagram represents a real cell.", covers: [cc-10]}
+      - {text: "I can analyse how damage to one type of specialised cell would affect the whole organism.", covers: [cc-15]}
+    application:
+      - {text: "I can plan and carry out my own investigation using a microscope, choosing the stain and magnification.", covers: [cc-12]}
+      - {text: "I can design a model of a specialised cell that shows how its structure suits its function, and evaluate it.", covers: [cc-17]}
+      - {text: "I can interpret unfamiliar microscope images and identify the cells and tissues shown.", covers: [cc-16]}
+  extending:
+    knowledge:
+      - {text: "I can explain the difference between prokaryotic and eukaryotic cells.", covers: []}
+      - {text: "I can explain how substances move in and out of cells by diffusion and osmosis.", covers: [cc-10]}
+      - {text: "I can explain how cells divide to make new cells for growth and repair.", covers: [cc-08]}
+    application:
+      - {text: "I can use a scale bar or eyepiece graticule to measure the size of cells in micrometres.", covers: []}
+      - {text: "I can investigate osmosis in plant tissue and graph the change in mass.", covers: []}
+      - {text: "I can compare light and electron microscope images and explain what extra detail each shows.", covers: [cc-12]}

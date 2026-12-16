@@ -1,0 +1,59 @@
+# MA4-LIN-C-01 Linear relationships. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: lin-linear-relationships
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the x-axis, the y-axis and the origin on a Cartesian plane.", covers: [lin-01]}
+      - {text: "I can recognise that a coordinate is written as (x, y).", covers: [lin-02]}
+      - {text: "I can recognise a growing pattern of shapes, such as matchstick squares.", covers: [lin-03]}
+    application:
+      - {text: "I can plot points with whole-number coordinates in the first quadrant.", covers: [lin-01]}
+      - {text: "I can read the coordinates of a point on a grid, with help.", covers: [lin-02]}
+      - {text: "I can continue a pattern and count the matchsticks in each step.", covers: [lin-03]}
+  developing:
+    knowledge:
+      - {text: "I can describe a number pattern in words, such as add 3 each time.", covers: [lin-05]}
+      - {text: "I can describe how a table of values matches the points on a graph.", covers: [lin-07]}
+      - {text: "I can identify the point where 2 lines cross on a graph.", covers: [lin-13]}
+    application:
+      - {text: "I can plot and read points in all 4 quadrants.", covers: [lin-01, lin-02]}
+      - {text: "I can record a pattern in a table of values, including decreasing patterns.", covers: [lin-03, lin-04]}
+      - {text: "I can complete a table of values from a rule, such as y = 2x + 1, and plot the points.", covers: [lin-06, lin-07]}
+      - {text: "I can use a graphing application to draw a line from its rule.", covers: [lin-09]}
+  competent:
+    knowledge:
+      - {text: "I can describe a number pattern in words and generate an equation using algebraic symbols.", covers: [lin-05]}
+      - {text: "I can recognise that a linear relationship can be shown as a pattern, equation, table, set of coordinates or line, and move flexibly between them.", covers: [lin-07]}
+      - {text: "I can explain that infinitely many ordered pairs satisfy a linear relationship, and that each point on the line satisfies its equation.", covers: [lin-08, lin-11]}
+    application:
+      - {text: "I can plot, label, identify and record points on the Cartesian plane, including coordinates that are not whole numbers.", covers: [lin-01, lin-02]}
+      - {text: "I can construct a geometric pattern, record it in a table of values and use its equation to find values for smaller or larger steps.", covers: [lin-03, lin-04, lin-06]}
+      - {text: "I can compare multiple straight-line graphs on the same axes using graphing applications, and describe and solve real-life linear problems.", covers: [lin-09, lin-10]}
+      - {text: "I can solve linear equations with graphs, graph 2 intersecting lines, find the point of intersection and verify it satisfies both equations.", covers: [lin-12, lin-13, lin-14]}
+  proficient:
+    knowledge:
+      - {text: "I can explain how the numbers in a rule, such as y = 3x + 2, change the steepness and position of the line.", covers: [lin-09]}
+      - {text: "I can explain what the point of intersection means in a real situation, such as when 2 phone plans cost the same.", covers: [lin-10, lin-13]}
+      - {text: "I can explain why the points of a linear pattern lie in a straight line.", covers: [lin-07, lin-08]}
+    application:
+      - {text: "I can find the rule for a pattern from its table or graph, including decreasing patterns, and use it to predict.", covers: [lin-05, lin-06]}
+      - {text: "I can model a real situation with a linear rule, graph it and answer questions from the graph.", covers: [lin-10, lin-12]}
+      - {text: "I can find a point of intersection from a table of values without graphing, and check it algebraically.", covers: [lin-13, lin-14]}
+  mastery:
+    knowledge:
+      - {text: "I can justify whether a relationship is linear from its table, equation or graph.", covers: [lin-07]}
+      - {text: "I can evaluate whether a graphical solution is exact or approximate, and when an algebraic check is needed.", covers: [lin-12, lin-14]}
+      - {text: "I can compare 2 linear models for the same situation and judge which fits the data better.", covers: [lin-09, lin-10]}
+    application:
+      - {text: "I can solve unfamiliar problems by forming 2 linear rules, graphing them and interpreting where they meet.", covers: [lin-10, lin-13]}
+      - {text: "I can design my own geometric pattern with a given rule and justify that it works.", covers: [lin-03, lin-05]}
+      - {text: "I can use a graph to decide which option is better over different ranges of values, such as hiring costs.", covers: [lin-12]}
+  extending:
+    knowledge:
+      - {text: "I can explain the gradient–intercept form y = mx + c.", covers: []}
+      - {text: "I can explain how parallel lines have equal gradients.", covers: []}
+      - {text: "I can explain the difference between linear and non-linear graphs, such as y = x².", covers: []}
+    application:
+      - {text: "I can find the gradient and y-intercept of a line and write its equation.", covers: []}
+      - {text: "I can solve simultaneous equations algebraically and check them with a graph.", covers: []}
+      - {text: "I can sketch parabolas from a table of values and describe their features.", covers: []}

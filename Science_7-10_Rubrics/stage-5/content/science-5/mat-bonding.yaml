@@ -1,0 +1,58 @@
+# SC5-MAT-01 Materials: Atoms, bonding and formulas. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: mat-bonding
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that atoms join together to form compounds.", covers: [mat-07]}
+      - {text: "I can name the three types of bonds: ionic, covalent and metallic.", covers: [mat-07]}
+      - {text: "I can recognise that noble gases do not usually react.", covers: [mat-06]}
+    application:
+      - {text: "I can use the periodic table to find the number of outer-shell electrons in an atom, with help.", covers: [mat-05]}
+      - {text: "I can count the atoms of each element in a formula, such as H₂O or NaCl.", covers: [mat-10]}
+      - {text: "I can sort substances into metals and non-metals.", covers: [mat-11]}
+  developing:
+    knowledge:
+      - {text: "I can describe a full outer shell as a stable electron arrangement, like a noble gas.", covers: [mat-06]}
+      - {text: "I can describe ionic bonds as electrons transferred, covalent bonds as electrons shared and metallic bonds as a sea of electrons.", covers: [mat-07]}
+      - {text: "I can describe cations as positive ions and anions as negative ions.", covers: [mat-08]}
+      - {text: "I can recognise that some elements, such as hydrogen and oxygen, exist as diatomic molecules.", covers: [mat-09]}
+    application:
+      - {text: "I can draw electron shell diagrams for elements 1 to 20.", covers: [mat-05]}
+      - {text: "I can write the formula of a simple ionic compound, such as NaCl or MgO, using a table of ions.", covers: [mat-10]}
+      - {text: "I can test substances for properties such as melting point and conductivity and record the results.", covers: [mat-11]}
+  competent:
+    knowledge:
+      - {text: "I can use valency to describe how many electrons an atom needs to gain, lose or share to achieve a stable electron configuration.", covers: [mat-05]}
+      - {text: "I can explain noble gas configuration and identify that it occurs during chemical bonding.", covers: [mat-06]}
+      - {text: "I can describe ionic, covalent and metallic bonds, and recognise that some elements exist as diatomic molecules.", covers: [mat-07, mat-09]}
+    application:
+      - {text: "I can use models, such as electron dot diagrams, to describe the formation of cations and anions.", covers: [mat-08]}
+      - {text: "I can construct chemical formulas of some common ionic compounds and covalent molecules.", covers: [mat-10, rxn-04]}
+      - {text: "I can conduct an investigation to compare the physical and chemical properties of ionic, covalent and metallic substances, and explain how they relate to their uses.", covers: [mat-11]}
+  proficient:
+    knowledge:
+      - {text: "I can explain the properties of ionic, covalent and metallic substances using their bonding.", covers: [mat-11]}
+      - {text: "I can predict the type of bond between two elements from their positions on the periodic table.", covers: [mat-07]}
+      - {text: "I can explain why the charge on an ion depends on its group in the periodic table.", covers: [mat-05, mat-08]}
+    application:
+      - {text: "I can write formulas for ionic compounds that contain polyatomic ions, such as calcium carbonate.", covers: [mat-10]}
+      - {text: "I can draw electron dot diagrams for simple covalent molecules, such as water and methane.", covers: [mat-07]}
+      - {text: "I can identify an unknown substance's bond type from its test results and justify my answer.", covers: [mat-11]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the strengths and limits of different bonding models.", covers: [mat-08]}
+      - {text: "I can apply bonding ideas to propose a material for an unfamiliar use.", covers: [mat-11]}
+      - {text: "I can analyse substances that do not fit simple bonding patterns, such as graphite.", covers: [mat-07]}
+    application:
+      - {text: "I can design an investigation to classify unknown substances by bond type and evaluate my results.", covers: [mat-11]}
+      - {text: "I can write formulas and names for unfamiliar ionic and covalent compounds.", covers: [mat-10]}
+      - {text: "I can build models of compounds to compare their structures and evaluate the models.", covers: [mat-08]}
+  extending:
+    knowledge:
+      - {text: "I can explain electronegativity and polar covalent bonds.", covers: []}
+      - {text: "I can explain intermolecular forces and how they affect boiling points.", covers: []}
+      - {text: "I can explain the structures of covalent network solids, such as diamond.", covers: [mat-11]}
+    application:
+      - {text: "I can draw Lewis structures for molecules with double and triple bonds.", covers: [mat-07]}
+      - {text: "I can calculate the molar mass of a compound from its formula.", covers: []}
+      - {text: "I can predict molecular shapes using a simple model.", covers: []}

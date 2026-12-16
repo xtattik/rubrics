@@ -1,0 +1,59 @@
+# SC4-CLS-01 Cells and classification: Classifying living things. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: cls-classification
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise whether something is living, dead or never lived.", covers: [cc-01]}
+      - {text: "I can name some groups of living things, such as plants, animals, fungi and bacteria.", covers: [cc-02]}
+      - {text: "I can recognise that Aboriginal and Torres Strait Islander Peoples group plants and animals in their own ways.", covers: [cc-07]}
+    application:
+      - {text: "I can sort pictures of living things into groups, such as animals with and without a backbone, with help.", covers: [cc-04]}
+      - {text: "I can follow a simple key to name an organism, with help.", covers: [cc-06]}
+      - {text: "I can identify a feature that helps an animal live in its habitat, such as thick fur.", covers: [cc-05]}
+  developing:
+    knowledge:
+      - {text: "I can describe the characteristics of living things, such as moving, reproducing, sensing, growing, respiring, excreting and needing nutrition.", covers: [cc-01]}
+      - {text: "I can describe why scientists classify living things.", covers: [cc-02]}
+      - {text: "I can list the levels of classification in order: kingdom, phylum, class, order, family, genus and species.", covers: [cc-03]}
+    application:
+      - {text: "I can use a dichotomous key to identify an organism.", covers: [cc-06]}
+      - {text: "I can describe the structural features I observe in a group of organisms and record them in a table.", covers: [cc-04]}
+      - {text: "I can write a scientific name in the correct format, with the genus capitalised and both names in italics or underlined.", covers: [cc-03]}
+      - {text: "I can describe how an organism is adapted to its Australian habitat.", covers: [cc-05]}
+  competent:
+    knowledge:
+      - {text: "I can discuss the role and importance of classification in ordering and organising the diversity of life on Earth.", covers: [cc-02]}
+      - {text: "I can classify species using the binomial system, including kingdom, phylum, class, order, family, genus and species.", covers: [cc-03]}
+      - {text: "I can explain how plants and animals are classified in Aboriginal and Torres Strait Islander Cultures based on their uses, forms and functions.", covers: [cc-07]}
+    application:
+      - {text: "I can conduct an investigation to observe and identify similarities and differences in structural features within and between groups of organisms.", covers: [cc-04]}
+      - {text: "I can investigate how organisms in an Australian habitat are adapted to their environment and write a scientific report.", covers: [cc-05]}
+      - {text: "I can interpret dichotomous keys to identify organisms surveyed in an Australian habitat.", covers: [cc-06]}
+      - {text: "I can research an organism to explain its classification and describe how it shows all the characteristics of living things.", covers: [cc-01, cc-19]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why two organisms in the same genus are more closely related than two in the same class.", covers: [cc-03]}
+      - {text: "I can compare a classification system based on uses with one based on structure, and justify when each is useful.", covers: [cc-07]}
+      - {text: "I can link an organism's structural adaptations to how they help it survive and reproduce in its habitat.", covers: [cc-05]}
+    application:
+      - {text: "I can construct a dichotomous key for a group of organisms, using observable features.", covers: [cc-06]}
+      - {text: "I can justify where an organism belongs in a classification using its structural features.", covers: [cc-04]}
+      - {text: "I can test my key on a classmate and improve it where it gives the wrong answer.", covers: [cc-06]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate why some organisms, such as the platypus or viruses, are hard to classify.", covers: [cc-02]}
+      - {text: "I can assess how different classification systems, including Aboriginal and Torres Strait Islander systems, each organise knowledge for a purpose.", covers: [cc-07]}
+      - {text: "I can predict the features of an unfamiliar organism from its classification.", covers: [cc-03]}
+    application:
+      - {text: "I can design a key for an unfamiliar group of organisms and evaluate how well it works.", covers: [cc-06]}
+      - {text: "I can plan a habitat survey and analyse how the adaptations I find suit the conditions there.", covers: [cc-05]}
+      - {text: "I can propose and justify a classification for an unfamiliar organism from its features.", covers: [cc-04]}
+  extending:
+    knowledge:
+      - {text: "I can explain how DNA evidence has changed the classification of some organisms.", covers: [cc-02]}
+      - {text: "I can explain how classification reflects evolutionary relationships between organisms.", covers: []}
+      - {text: "I can explain why viruses are not classified as living things by most scientists.", covers: [cc-01]}
+    application:
+      - {text: "I can read a simple evolutionary tree (cladogram) to find which organisms are most closely related.", covers: []}
+      - {text: "I can use an online database to check and correct the classification of an organism.", covers: [cc-19]}
+      - {text: "I can use survey data to calculate the population density of an organism in a habitat.", covers: []}

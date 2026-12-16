@@ -1,0 +1,1529 @@
+{
+ "format": "rubric-library",
+ "format_version": 1,
+ "id": "mathematics-stage-4",
+ "name": "Mathematics Stage 4",
+ "subject": "Mathematics",
+ "stage": "Stage 4",
+ "year": null,
+ "course": "Mathematics Stage 4",
+ "levels": [
+  {
+   "key": "emerging",
+   "name": "Emerging",
+   "grade": "E",
+   "caption": "Elementary",
+   "scores": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "key": "developing",
+   "name": "Developing",
+   "grade": "D",
+   "caption": "Basic",
+   "scores": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "key": "competent",
+   "name": "Competent",
+   "grade": "C",
+   "caption": "Sound",
+   "scores": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "key": "proficient",
+   "name": "Proficient",
+   "grade": "B",
+   "caption": "Thorough",
+   "scores": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "key": "mastery",
+   "name": "Mastery",
+   "grade": "A",
+   "caption": "Extensive",
+   "scores": [
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "key": "extending",
+   "name": "Beyond Stage 4",
+   "grade": "A+",
+   "caption": "Beyond the syllabus",
+   "scores": [
+    16,
+    16,
+    16
+   ]
+  }
+ ],
+ "components": {
+  "knowledge": "Understanding and fluency",
+  "application": "Problem solving and reasoning"
+ },
+ "outcomes": [
+  {
+   "code": "MA4-INT-C-01",
+   "statement": "compares, orders and calculates with integers to solve problems",
+   "kind": "content",
+   "topics": [
+    {
+     "key": "int-integers",
+     "title": "Computation with integers",
+     "kind": "content",
+     "practicals": null,
+     "components": {
+      "knowledge": {
+       "emerging": [
+        "I can recognise a negative number, such as −5, and give an everyday example, such as a temperature below zero.",
+        "I can point to where a positive or negative whole number sits on a number line.",
+        "I can name the symbols < and > and say which means less than."
+       ],
+       "developing": [
+        "I can describe an integer by its direction (positive or negative) and its size, such as 6 metres below sea level.",
+        "I can describe the rules for the sign of an answer when I multiply or divide two integers.",
+        "I can describe the order of operations, including grouping symbols."
+       ],
+       "competent": [
+        "I can recognise and describe the direction and magnitude of integers, and identify and represent them on a number line.",
+        "I can examine the different meanings of the + and − signs (a position or an operation), depending on context.",
+        "I can represent multiples of negative integers as repeated addition, such as 3 × (−4) = (−4) + (−4) + (−4)."
+       ],
+       "proficient": [
+        "I can explain why subtracting a negative integer gives the same result as adding a positive one, using a number line or pattern.",
+        "I can explain the sign rules for multiplication using patterns or repeated addition.",
+        "I can explain why the order of operations matters, using an example that gives two different answers."
+       ],
+       "mastery": [
+        "I can justify a general rule for operating with integers, such as why a negative times a negative is positive.",
+        "I can evaluate someone else's working with integers, find the error and explain how to correct it.",
+        "I can compare different models of integers, such as a number line and counters, and judge which explains an operation best."
+       ],
+       "extending": [
+        "I can explain how integer rules extend to negative fractions and decimals.",
+        "I can explain what happens to a negative number when it is squared or cubed.",
+        "I can explain absolute value as the distance of a number from zero."
+       ]
+      },
+      "application": {
+       "emerging": [
+        "I can count forwards and backwards past zero on a number line to add or subtract, with help.",
+        "I can use a calculator to add and subtract integers when shown which keys to press.",
+        "I can order 3 or 4 integers from smallest to largest using a number line."
+       ],
+       "developing": [
+        "I can compare two integers using < or > and order a list of integers.",
+        "I can add and subtract integers using a number line or a set method.",
+        "I can multiply and divide integers using the sign rules.",
+        "I can write a number sentence for a simple situation, such as a temperature that drops 8 degrees from 3 °C."
+       ],
+       "competent": [
+        "I can compare the relative value of integers using < and >, and order integers.",
+        "I can add, subtract, multiply and divide positive and negative integers, with and without digital tools.",
+        "I can construct a directed number sentence to model a situation and solve it.",
+        "I can apply the order of operations to evaluate expressions with integers and grouping symbols, and solve problems with them."
+       ],
+       "proficient": [
+        "I can solve multi-step problems with integers in contexts such as bank balances, temperatures or heights, and check my answer makes sense.",
+        "I can evaluate long expressions with several operations, grouping symbols and negative numbers accurately.",
+        "I can estimate an answer before calculating and use it to check my result."
+       ],
+       "mastery": [
+        "I can solve unfamiliar problems with integers, such as finding missing numbers in a magic square with negatives.",
+        "I can insert operations and grouping symbols into a string of integers to reach a target answer, and justify my choices.",
+        "I can create my own word problem that needs a directed number sentence and solve it."
+       ],
+       "extending": [
+        "I can substitute negative numbers into algebraic expressions with powers, such as 2x² − 3x when x = −2.",
+        "I can solve equations whose solutions are negative numbers and check them by substitution.",
+        "I can evaluate expressions with negative numbers, powers and roots together, such as (−3)³ + √16 × (−2)."
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "MA4-FRC-C-01",
+   "statement": "represents and operates with fractions, decimals and percentages to solve problems",
+   "kind": "content",
+   "topics": [
+    {
+     "key": "frc-fractions-decimals",
+     "title": "Fractions, decimals and percentages: equivalence and order",
+     "kind": "content",
+     "practicals": null,
+     "components": {
+      "knowledge": {
+       "emerging": [
+        "I can recognise simple equivalent fractions, such as 1/2 = 2/4, from a diagram.",
+        "I can name the numerator and denominator of a fraction.",
+        "I can recognise common matching fractions, decimals and percentages, such as 1/2, 0.5 and 50%."
+       ],
+       "developing": [
+        "I can describe how to make an equivalent fraction by multiplying the numerator and denominator by the same number.",
+        "I can describe the difference between a terminating decimal, such as 0.25, and a recurring decimal, such as 0.333...",
+        "I can describe what the symbol ≈ means."
+       ],
+       "competent": [
+        "I can examine methods of generating equivalent fractions and simplify fractions using the HCF or repeated common factors.",
+        "I can define rational numbers as numbers of the form a/b (b ≠ 0), and classify fractions, percentages and terminating or recurring decimals as rational.",
+        "I can identify and define irrational numbers as numbers that are not of the form a/b, and find their approximations with digital tools.",
+        "I can reason why an approximation may be more appropriate than an exact answer, and vice versa, using ≈ correctly."
+       ],
+       "proficient": [
+        "I can explain why a fraction gives a terminating or a recurring decimal by looking at its denominator.",
+        "I can explain why equivalent fractions have the same value, using a diagram or the idea of multiplying by 1.",
+        "I can explain the difference between rational and irrational numbers using examples such as √2 and π."
+       ],
+       "mastery": [
+        "I can justify whether a number is rational or irrational, including numbers given as roots, recurring decimals or percentages.",
+        "I can evaluate when rounding causes errors to build up in a calculation, and how to avoid it.",
+        "I can compare different methods for ordering fractions and judge which is best for a given set."
+       ],
+       "extending": [
+        "I can explain a proof that √2 is irrational.",
+        "I can explain what a surd is and why surds are exact values.",
+        "I can explain scientific notation for very large and very small numbers."
+       ]
+      },
+      "application": {
+       "emerging": [
+        "I can list the factors of a small whole number, with help.",
+        "I can round a decimal to the nearest whole number.",
+        "I can place simple fractions and decimals between 0 and 1 on a number line."
+       ],
+       "developing": [
+        "I can find the highest common factor of 2 whole numbers and use it to simplify a fraction.",
+        "I can round decimals to 1 or 2 decimal places.",
+        "I can convert between common fractions, decimals and percentages, and between improper fractions and mixed numbers.",
+        "I can compare 2 fractions by writing them with the same denominator."
+       ],
+       "competent": [
+        "I can create fractions with the same denominator to compare and order fractions with different denominators.",
+        "I can round decimals to a given number of places, and classify and write recurring decimals using dot or vinculum notation.",
+        "I can represent fractions, terminating decimals, improper fractions, mixed numbers and percentages in each other's forms.",
+        "I can locate positive and negative fractions, decimals, mixed numbers and irrational numbers on a number line, and compare and order them with percentages."
+       ],
+       "proficient": [
+        "I can choose the most efficient form (fraction, decimal or percentage) to compare a mixed set of numbers, and justify my choice.",
+        "I can convert recurring decimals with one repeating digit, such as 0.3̇, into fractions.",
+        "I can decide how many decimal places a rounded answer needs in a real context and justify it."
+       ],
+       "mastery": [
+        "I can solve unfamiliar problems that need me to find a fraction between 2 given fractions, or to order numbers close in value.",
+        "I can position irrational numbers such as √10 between consecutive whole numbers and justify the position without a calculator.",
+        "I can convert recurring decimals with longer repeating patterns into fractions and check the result."
+       ],
+       "extending": [
+        "I can simplify surds, such as √12 = 2√3.",
+        "I can write numbers in scientific notation and round them to a given number of significant figures.",
+        "I can convert any recurring decimal, including ones like 0.13̇, into a fraction using algebra."
+       ]
+      }
+     }
+    },
+    {
+     "key": "frc-operations-percentages",
+     "title": "Fractions, decimals and percentages: calculating and percentages",
+     "kind": "content",
+     "practicals": null,
+     "components": {
+      "knowledge": {
+       "emerging": [
+        "I can recognise that fractions need the same denominator before I add or subtract them.",
+        "I can recognise that per cent means out of 100.",
+        "I can recognise that multiplying by a number less than one makes a number smaller."
+       ],
+       "developing": [
+        "I can describe the steps to add and subtract fractions with different denominators.",
+        "I can describe the steps to multiply and divide fractions.",
+        "I can describe what a percentage increase and a percentage decrease mean, such as a 20% discount."
+       ],
+       "competent": [
+        "I can compare and generalise the effect of multiplying or dividing by a number between zero and one.",
+        "I can represent addition and subtraction of fractions, and multiplication and division of fractions, mixed numbers and decimals, with diagrams or models.",
+        "I can examine the financial uses of percentage increase and decrease, including profit and loss as a percentage of cost or selling price."
+       ],
+       "proficient": [
+        "I can explain why dividing by a fraction is the same as multiplying by its reciprocal.",
+        "I can explain why a 10% increase followed by a 10% decrease does not return to the starting amount.",
+        "I can explain how the unitary method works, and why it gives the original price before GST was added."
+       ],
+       "mastery": [
+        "I can evaluate different methods for a percentage problem, such as unitary and multiplier methods, and judge which is clearer.",
+        "I can justify whether an answer is reasonable by reasoning about the size of fractions and decimals in the calculation.",
+        "I can assess claims in advertising, such as \"up to 50% off\", using percentage calculations."
+       ],
+       "extending": [
+        "I can explain simple interest and how it differs from compound interest.",
+        "I can explain how a depreciation rate reduces the value of an item each year.",
+        "I can explain how to add and subtract algebraic fractions using the same steps as numerical fractions."
+       ]
+      },
+      "application": {
+       "emerging": [
+        "I can add fractions with the same denominator using a diagram.",
+        "I can find a simple fraction of a quantity, such as half of 30, with help.",
+        "I can find 10% or 50% of an amount, with help."
+       ],
+       "developing": [
+        "I can add and subtract fractions with related denominators, such as 1/4 + 3/8.",
+        "I can multiply and divide decimals and fractions following a set method, using a calculator where allowed.",
+        "I can calculate a percentage of an amount, and write one quantity as a fraction or percentage of another.",
+        "I can estimate an answer before I calculate."
+       ],
+       "competent": [
+        "I can solve problems adding and subtracting fractions and mixed numbers, including finding a common denominator and subtracting a fraction from a whole number.",
+        "I can multiply and divide fractions, mixed numbers and decimals to solve problems, with and without digital tools, and compare my estimates with my results.",
+        "I can represent one quantity as a fraction, decimal or percentage of another using appropriate units, and calculate percentage increases and decreases.",
+        "I can solve real-life and financial problems with percentages, using the unitary method or other techniques, including GST, profit and loss."
+       ],
+       "proficient": [
+        "I can solve multi-step problems with mixed numbers, decimals and percentages, choosing efficient methods and checking with estimates.",
+        "I can use a multiplier, such as 1.1 or 0.85, to calculate percentage increases and decreases in one step.",
+        "I can calculate the original amount, profit or loss as a percentage, and GST in a range of shopping and business problems."
+       ],
+       "mastery": [
+        "I can solve unfamiliar problems combining fractions, decimals and percentages, such as successive discounts or sharing a profit.",
+        "I can compare financial options, such as 2 different sales or prices with and without GST, and recommend the better choice with reasons.",
+        "I can design a fraction problem in a real context and write a fully worked solution."
+       ],
+       "extending": [
+        "I can calculate simple interest using I = Prn and solve for any unknown.",
+        "I can calculate compound interest by repeated multiplication and compare it with simple interest.",
+        "I can solve problems involving successive percentage changes using a single multiplier, such as 1.05³."
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "MA4-RAT-C-01",
+   "statement": "solves problems involving ratios and rates, and analyses distance–time graphs",
+   "kind": "content",
+   "topics": [
+    {
+     "key": "rat-ratios-rates",
+     "title": "Ratios and rates",
+     "kind": "content",
+     "practicals": null,
+     "components": {
+      "knowledge": {
+       "emerging": [
+        "I can read a ratio such as 2 : 3 as 2 parts to 3 parts.",
+        "I can recognise a rate in everyday life, such as kilometres per hour or dollars per kilogram.",
+        "I can recognise that a distance–time graph shows how far something has travelled over time."
+       ],
+       "developing": [
+        "I can describe a ratio as a comparison of quantities in the same units.",
+        "I can describe a rate as a comparison of quantities in different units.",
+        "I can describe what a flat section and a steep section of a distance–time graph mean."
+       ],
+       "competent": [
+        "I can use ratios to compare 2 or more quantities in the same units, and express one part as a fraction of the whole.",
+        "I can explain the differences between ratios and rates.",
+        "I can interpret distance–time graphs made of straight-line segments with a negative, zero or positive slope."
+       ],
+       "proficient": [
+        "I can explain why the slope of a distance–time graph shows speed.",
+        "I can explain why the unitary method works for both ratio and rate problems.",
+        "I can explain why units must match before I simplify a ratio, using an example with centimetres and metres."
+       ],
+       "mastery": [
+        "I can justify which of 2 offers is better value by comparing rates, including hidden costs or unit sizes.",
+        "I can evaluate whether a distance–time graph is realistic for a situation, such as a car journey.",
+        "I can compare ratios given in different forms, such as 3 : 5 and 0.6, and judge which is larger."
+       ],
+       "extending": [
+        "I can explain the gradient of a straight line as rise over run.",
+        "I can explain direct proportion and how it relates to rates.",
+        "I can explain scale factors for similar figures as ratios."
+       ]
+      },
+      "application": {
+       "emerging": [
+        "I can write a ratio from a picture, such as 3 red to 5 blue counters.",
+        "I can share an amount in a simple ratio using a diagram, with help.",
+        "I can read a distance or a time from a point on a distance–time graph."
+       ],
+       "developing": [
+        "I can simplify a ratio by dividing both parts by a common factor.",
+        "I can write one part of a ratio as a fraction of the whole.",
+        "I can divide a quantity in a given ratio following a set method.",
+        "I can calculate a simple rate, such as cost per item."
+       ],
+       "competent": [
+        "I can simplify ratios, apply the unitary method and divide a quantity in a given ratio to solve real-life problems.",
+        "I can represent information as a simplified rate and convert between units for rates.",
+        "I can solve real-life problems with rates, including financial ones such as best buys.",
+        "I can calculate speeds for straight-line segments of distance–time graphs, and create distance–time graphs from authentic data."
+       ],
+       "proficient": [
+        "I can solve ratio problems where I know one part or the difference between parts, not the total.",
+        "I can convert compound rates, such as km/h to m/s, and use them in problems.",
+        "I can describe a whole journey from a distance–time graph, including speeds, rests and the return trip."
+       ],
+       "mastery": [
+        "I can solve unfamiliar problems combining ratios and rates, such as mixing ingredients for a different number of people at a set cost.",
+        "I can collect my own distance and time data, construct a graph and analyse it.",
+        "I can divide a quantity in a ratio of 3 or more parts in a real context and check my answer."
+       ],
+       "extending": [
+        "I can calculate the gradient of a line and interpret it as a rate in context.",
+        "I can solve problems using scale drawings and maps.",
+        "I can interpret curved distance–time graphs to describe changing speed."
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "MA4-ALG-C-01",
+   "statement": "generalises number properties to operate with algebraic expressions including expansion and factorisation",
+   "kind": "content",
+   "topics": [
+    {
+     "key": "alg-algebraic-techniques",
+     "title": "Algebraic techniques",
+     "kind": "content",
+     "practicals": null,
+     "components": {
+      "knowledge": {
+       "emerging": [
+        "I can recognise that a letter in algebra stands for a number.",
+        "I can recognise that 3a means 3 × a.",
+        "I can find terms that look alike, such as 2x and 5x."
+       ],
+       "developing": [
+        "I can describe the parts of an algebraic expression: terms, coefficients, pronumerals and constants.",
+        "I can write expressions in short form, such as a × b as ab and x ÷ 2 as x/2.",
+        "I can describe like terms as terms with exactly the same pronumerals."
+       ],
+       "competent": [
+        "I can recognise that pronumerals can stand for one or more values (variables), and define an algebraic expression.",
+        "I can use concise algebraic notation for multiplication, division and powers, and explain what each convention means.",
+        "I can generalise the associative and commutative properties to algebraic expressions, and explain the role of grouping symbols."
+       ],
+       "proficient": [
+        "I can explain why expanding and factorising are reverse processes, using an area model.",
+        "I can explain why 2x × 3y simplifies to 6xy while 2x + 3y stays as it is.",
+        "I can explain why the order of terms in a sum or product does not change its value, but in a difference it does."
+       ],
+       "mastery": [
+        "I can justify whether 2 expressions are equivalent by simplifying them or substituting values, and explain why testing one value is not enough.",
+        "I can evaluate another student's algebra working, find any errors and explain the correction.",
+        "I can generalise a pattern into an algebraic rule and justify why the rule always works."
+       ],
+       "extending": [
+        "I can explain how to expand binomial products, such as (x + 2)(x + 3).",
+        "I can explain the index laws with pronumeral bases.",
+        "I can explain how to factorise a simple quadratic expression."
+       ]
+      },
+      "application": {
+       "emerging": [
+        "I can substitute a whole number into a simple expression, such as x + 4 when x = 3.",
+        "I can continue a number pattern from a rule, with help.",
+        "I can list the factors of a small number."
+       ],
+       "developing": [
+        "I can write an expression from simple words, such as 5 more than n.",
+        "I can substitute numbers into expressions with 2 operations and evaluate them.",
+        "I can add and subtract like terms to simplify an expression.",
+        "I can expand a simple expression, such as 3(x + 2), following a set method."
+       ],
+       "competent": [
+        "I can translate descriptions into algebraic expressions and back, substitute to evaluate them and generate number patterns from them.",
+        "I can simplify expressions by collecting like terms and with multiplication, division, simple algebraic fractions and mixed operations.",
+        "I can apply the distributive law to expand and simplify expressions by removing grouping symbols.",
+        "I can list factors of a term and factorise expressions using the highest common factor, including more than 2 terms, and verify by expanding."
+       ],
+       "proficient": [
+        "I can expand and simplify expressions with negative terms, such as −2(3x − 4) + 5x.",
+        "I can factorise expressions with a common algebraic factor, such as 6x²y − 9xy, and check by expanding.",
+        "I can write an expression for a perimeter, area or cost in a real situation and evaluate it."
+       ],
+       "mastery": [
+        "I can solve unfamiliar problems by forming and simplifying expressions, such as for the total cost of a group booking.",
+        "I can choose the best factorisation of an expression and explain why it is fully factorised.",
+        "I can simplify complex algebraic fractions and expressions with several operations accurately."
+       ],
+       "extending": [
+        "I can expand binomial products and special products, such as (a + b)².",
+        "I can add and subtract algebraic fractions with different denominators.",
+        "I can factorise monic quadratic expressions, such as x² + 5x + 6."
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "MA4-IND-C-01",
+   "statement": "operates with primes and roots, positive-integer and zero indices involving numerical bases and establishes the relevant index laws",
+   "kind": "content",
+   "topics": [
+    {
+     "key": "ind-indices",
+     "title": "Indices",
+     "kind": "content",
+     "practicals": null,
+     "components": {
+      "knowledge": {
+       "emerging": [
+        "I can recognise that 2³ means 2 × 2 × 2.",
+        "I can recognise square numbers up to 100.",
+        "I can name a prime number as one with exactly 2 factors."
+       ],
+       "developing": [
+        "I can describe the base and the index (power or exponent) of a number in index form.",
+        "I can describe the link between squaring and square roots, such as 6² = 36 and √36 = 6.",
+        "I can state that any non-zero number to the power of zero equals 1."
+       ],
+       "competent": [
+        "I can describe numbers in index form using base, power, index and exponent, and use the notations √ and ∛.",
+        "I can describe the relationship between squares and square roots, and cubes and cube roots, and identify exact and approximate roots.",
+        "I can establish the multiplication, division and power of a power index laws, and the meaning of the zero index, using expanded form."
+       ],
+       "proficient": [
+        "I can explain why each index law works by writing the powers in expanded form.",
+        "I can explain why a⁰ = 1 using the division law, such as 5³ ÷ 5³.",
+        "I can explain why some square roots are exact and others are approximate."
+       ],
+       "mastery": [
+        "I can justify whether a statement about indices is true or false, such as 2³ + 2³ = 2⁶.",
+        "I can evaluate a classmate's use of the order of operations with powers and roots, and correct any errors.",
+        "I can generalise a divisibility test and justify why it works."
+       ],
+       "extending": [
+        "I can explain negative indices, such as 2⁻³ = 1/2³.",
+        "I can explain the index laws for pronumeral bases.",
+        "I can explain scientific notation using powers of 10."
+       ]
+      },
+      "application": {
+       "emerging": [
+        "I can evaluate a simple power, such as 5², with help.",
+        "I can find the square root of a square number, such as √49.",
+        "I can tell if a number divides by 2, 5 or 10."
+       ],
+       "developing": [
+        "I can write a repeated product in index form and evaluate it, including powers of 10.",
+        "I can use divisibility tests for 2, 3, 4, 5, 6 and 10.",
+        "I can write a number as a product of prime factors using a factor tree.",
+        "I can use the √ and ∛ keys on a calculator."
+       ],
+       "competent": [
+        "I can represent numbers in index notation and expanded form, and evaluate them, including powers of 10.",
+        "I can apply divisibility tests and write a whole number as a product of its prime factors using index notation.",
+        "I can verify with examples that √(ab) = √a × √b and (ab)² = a²b², and estimate roots of non-square and non-cube numbers, then check on a calculator.",
+        "I can apply the order of operations to expressions with indices, squares, cubes and roots, and apply index laws to simplify and evaluate expressions."
+       ],
+       "proficient": [
+        "I can use prime factorisation to find the highest common factor and lowest common multiple of 2 numbers.",
+        "I can simplify expressions that need several index laws, such as (2³ × 2⁵) ÷ 2⁴.",
+        "I can estimate a root between 2 consecutive whole numbers without a calculator, such as √50 between 7 and 8."
+       ],
+       "mastery": [
+        "I can use prime factorisation to decide whether a number is a perfect square or cube, and find its root.",
+        "I can solve unfamiliar problems with powers, such as the number of cells after repeated doubling.",
+        "I can use the index laws to compare very large numbers written as powers without evaluating them."
+       ],
+       "extending": [
+        "I can simplify expressions with negative and zero indices and pronumeral bases.",
+        "I can write very large and very small numbers in scientific notation and calculate with them.",
+        "I can simplify and calculate with surds, such as √12 + √27."
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "MA4-EQU-C-01",
+   "statement": "solves linear equations of up to 2 steps and quadratic equations of the form ax² = c",
+   "kind": "content",
+   "topics": [
+    {
+     "key": "equ-equations",
+     "title": "Equations",
+     "kind": "content",
+     "practicals": null,
+     "components": {
+      "knowledge": {
+       "emerging": [
+        "I can recognise that a letter, such as x, can stand for an unknown number.",
+        "I can recognise an equation because it has an equals sign.",
+        "I can find the missing number in a simple number sentence, such as 4 + □ = 10."
+       ],
+       "developing": [
+        "I can write a number sentence with a pronumeral for the unknown, such as n + 7 = 15.",
+        "I can describe the difference between an expression, such as 3x + 2, and an equation, such as 3x + 2 = 11.",
+        "I can describe solving as doing the same thing to both sides to keep the equation balanced."
+       ],
+       "competent": [
+        "I can represent number sentences involving unknown quantities using pronumerals and describe number sentences as equations.",
+        "I can distinguish between and compare algebraic expressions and equations.",
+        "I can reason why there are 2 values of x that satisfy a quadratic equation of the form x² = c if c > 0."
+       ],
+       "proficient": [
+        "I can explain why each step I use keeps the equation balanced, and why the order of my inverse operations matters.",
+        "I can explain why x² = c has 2 solutions when c > 0, one solution when c = 0 and none when c < 0.",
+        "I can explain when to leave an answer in exact form, such as √7, and when to round it."
+       ],
+       "mastery": [
+        "I can compare different methods for solving the same equation, such as backtracking and balancing, and justify which is more efficient.",
+        "I can evaluate another student's solution, find any error in it and explain how to fix it.",
+        "I can justify whether both solutions of a quadratic equation make sense in a real context, such as a length."
+       ],
+       "extending": [
+        "I can explain how to solve equations with grouping symbols and fractions that take 3 or more steps.",
+        "I can explain what a linear inequality is and why reversing the sign is needed when I multiply or divide by a negative number.",
+        "I can explain why some quadratic equations, such as x² + 5x + 6 = 0, can be solved by factorising."
+       ]
+      },
+      "application": {
+       "emerging": [
+        "I can follow worked steps to solve a one-step equation, such as x + 5 = 12.",
+        "I can check an answer by putting the number back into the equation, with help.",
+        "I can find the value of a square number, such as x² when x = 4."
+       ],
+       "developing": [
+        "I can solve one-step equations with whole-number answers using inverse operations.",
+        "I can solve two-step equations, such as 2x + 3 = 11, following a set method.",
+        "I can substitute my answer back into an equation to check that both sides are equal.",
+        "I can substitute given values into a simple formula, such as P = 2l + 2w, to find the unknown."
+       ],
+       "competent": [
+        "I can solve linear equations of up to 2 steps with integer and non-integer solutions, including equations with pronumerals on both sides.",
+        "I can model and solve word problems using equations of up to 2 steps, and verify my solutions by substitution.",
+        "I can solve problems involving linear equations, including those from substituting given values into formulas.",
+        "I can solve quadratic equations of the form ax² = c, including ones from a formula, giving exact answers and decimal approximations."
+       ],
+       "proficient": [
+        "I can solve equations with pronumerals on both sides and negative or fractional answers, and check each answer.",
+        "I can write an equation from a word problem, define my pronumeral, and state my answer in the context with units.",
+        "I can rearrange my working to find any unknown in a formula, such as finding r in A = πr²."
+       ],
+       "mastery": [
+        "I can solve unfamiliar, multi-part word problems by forming and solving my own equations.",
+        "I can design a word problem that leads to a given equation and judge whether the answer is reasonable.",
+        "I can solve problems where a formula leads to a quadratic equation, and judge which solution fits the problem."
+       ],
+       "extending": [
+        "I can solve equations with grouping symbols and fractions on both sides.",
+        "I can solve linear inequalities and show the solution on a number line.",
+        "I can solve a pair of simultaneous linear equations by graphing or substitution."
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "MA4-LIN-C-01",
+   "statement": "creates and displays number patterns and finds graphical solutions to problems involving linear relationships",
+   "kind": "content",
+   "topics": [
+    {
+     "key": "lin-linear-relationships",
+     "title": "Linear relationships",
+     "kind": "content",
+     "practicals": null,
+     "components": {
+      "knowledge": {
+       "emerging": [
+        "I can name the x-axis, the y-axis and the origin on a Cartesian plane.",
+        "I can recognise that a coordinate is written as (x, y).",
+        "I can recognise a growing pattern of shapes, such as matchstick squares."
+       ],
+       "developing": [
+        "I can describe a number pattern in words, such as add 3 each time.",
+        "I can describe how a table of values matches the points on a graph.",
+        "I can identify the point where 2 lines cross on a graph."
+       ],
+       "competent": [
+        "I can describe a number pattern in words and generate an equation using algebraic symbols.",
+        "I can recognise that a linear relationship can be shown as a pattern, equation, table, set of coordinates or line, and move flexibly between them.",
+        "I can explain that infinitely many ordered pairs satisfy a linear relationship, and that each point on the line satisfies its equation."
+       ],
+       "proficient": [
+        "I can explain how the numbers in a rule, such as y = 3x + 2, change the steepness and position of the line.",
+        "I can explain what the point of intersection means in a real situation, such as when 2 phone plans cost the same.",
+        "I can explain why the points of a linear pattern lie in a straight line."
+       ],
+       "mastery": [
+        "I can justify whether a relationship is linear from its table, equation or graph.",
+        "I can evaluate whether a graphical solution is exact or approximate, and when an algebraic check is needed.",
+        "I can compare 2 linear models for the same situation and judge which fits the data better."
+       ],
+       "extending": [
+        "I can explain the gradient–intercept form y = mx + c.",
+        "I can explain how parallel lines have equal gradients.",
+        "I can explain the difference between linear and non-linear graphs, such as y = x²."
+       ]
+      },
+      "application": {
+       "emerging": [
+        "I can plot points with whole-number coordinates in the first quadrant.",
+        "I can read the coordinates of a point on a grid, with help.",
+        "I can continue a pattern and count the matchsticks in each step."
+       ],
+       "developing": [
+        "I can plot and read points in all 4 quadrants.",
+        "I can record a pattern in a table of values, including decreasing patterns.",
+        "I can complete a table of values from a rule, such as y = 2x + 1, and plot the points.",
+        "I can use a graphing application to draw a line from its rule."
+       ],
+       "competent": [
+        "I can plot, label, identify and record points on the Cartesian plane, including coordinates that are not whole numbers.",
+        "I can construct a geometric pattern, record it in a table of values and use its equation to find values for smaller or larger steps.",
+        "I can compare multiple straight-line graphs on the same axes using graphing applications, and describe and solve real-life linear problems.",
+        "I can solve linear equations with graphs, graph 2 intersecting lines, find the point of intersection and verify it satisfies both equations."
+       ],
+       "proficient": [
+        "I can find the rule for a pattern from its table or graph, including decreasing patterns, and use it to predict.",
+        "I can model a real situation with a linear rule, graph it and answer questions from the graph.",
+        "I can find a point of intersection from a table of values without graphing, and check it algebraically."
+       ],
+       "mastery": [
+        "I can solve unfamiliar problems by forming 2 linear rules, graphing them and interpreting where they meet.",
+        "I can design my own geometric pattern with a given rule and justify that it works.",
+        "I can use a graph to decide which option is better over different ranges of values, such as hiring costs."
+       ],
+       "extending": [
+        "I can find the gradient and y-intercept of a line and write its equation.",
+        "I can solve simultaneous equations algebraically and check them with a graph.",
+        "I can sketch parabolas from a table of values and describe their features."
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "MA4-LEN-C-01",
+   "statement": "applies knowledge of the perimeter of plane shapes and the circumference of circles to solve problems",
+   "kind": "content",
+   "topics": [
+    {
+     "key": "len-length",
+     "title": "Length",
+     "kind": "content",
+     "practicals": null,
+     "components": {
+      "knowledge": {
+       "emerging": [
+        "I can recognise perimeter as the distance around a shape.",
+        "I can name the centre, radius and diameter of a circle.",
+        "I can recognise π as a number close to 3.14."
+       ],
+       "developing": [
+        "I can describe the radius, diameter, chord, arc, sector, segment and tangent of a circle.",
+        "I can state the formula for the circumference of a circle.",
+        "I can describe a diameter as twice the radius."
+       ],
+       "competent": [
+        "I can identify and describe the relationship between the radius, diameter, arc, chord, sector, segment and tangent of a circle.",
+        "I can define π as the ratio of circumference to diameter, verify it is a constant and develop the circumference formula.",
+        "I can establish the arc length formula l = θ/360 × 2πr."
+       ],
+       "proficient": [
+        "I can explain how the arc length formula comes from the fraction of the full circle.",
+        "I can explain why an exact answer in terms of π is more accurate than a rounded one.",
+        "I can explain why the ratio of circumference to diameter is the same for every circle."
+       ],
+       "mastery": [
+        "I can justify the most efficient method for the perimeter of a complex shape.",
+        "I can evaluate a measurement investigation of π and explain its sources of error.",
+        "I can compare the perimeters of shapes with the same area and explain the pattern."
+       ],
+       "extending": [
+        "I can explain how Pythagoras' theorem helps find missing lengths in perimeter problems.",
+        "I can explain the error and precision of measurements.",
+        "I can explain how trigonometry finds unknown sides in right-angled triangles."
+       ]
+      },
+      "application": {
+       "emerging": [
+        "I can add the side lengths of a shape to find its perimeter.",
+        "I can measure the radius and diameter of a circle with a ruler.",
+        "I can find the perimeter of a rectangle drawn on a grid."
+       ],
+       "developing": [
+        "I can find the perimeter of parallelograms, trapeziums, rhombuses and kites when all sides are given.",
+        "I can calculate the circumference of a circle from its diameter or radius using a calculator.",
+        "I can find a missing side length to complete a perimeter, with help."
+       ],
+       "competent": [
+        "I can solve problems with the perimeter of plane shapes and simple composite figures, and compare the efficiency of different methods.",
+        "I can apply C = πd or C = 2πr to solve problems.",
+        "I can find arc lengths and the perimeter of sectors, giving answers exactly in terms of π or as approximations.",
+        "I can find the perimeter of quadrants, semicircles and composite figures of 2 shapes in a variety of contexts, including with digital tools."
+       ],
+       "proficient": [
+        "I can find missing side lengths in composite figures and calculate the total perimeter.",
+        "I can work backwards from a circumference or arc length to find the radius.",
+        "I can solve practical perimeter problems, such as fencing a curved garden bed, with correct units."
+       ],
+       "mastery": [
+        "I can solve unfamiliar problems with arcs and sectors, such as the length of a running track.",
+        "I can design a shape with a given perimeter using straight and curved edges, and check it.",
+        "I can solve problems where the perimeter is given and a missing dimension must be found."
+       ],
+       "extending": [
+        "I can calculate perimeters that need Pythagoras' theorem to find a missing side.",
+        "I can calculate absolute and percentage error for a measured length.",
+        "I can find perimeters of shapes with sides found by trigonometry."
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "MA4-PYT-C-01",
+   "statement": "applies Pythagoras’ theorem to solve problems in various contexts",
+   "kind": "content",
+   "topics": [
+    {
+     "key": "pyt-pythagoras",
+     "title": "Right-angled triangles (Pythagoras’ theorem)",
+     "kind": "content",
+     "practicals": null,
+     "components": {
+      "knowledge": {
+       "emerging": [
+        "I can recognise a right angle and a right-angled triangle.",
+        "I can point to the longest side of a right-angled triangle.",
+        "I can recognise that Pythagoras' theorem connects the 3 sides of a right-angled triangle."
+       ],
+       "developing": [
+        "I can describe the hypotenuse as the side opposite the right angle.",
+        "I can state Pythagoras' theorem as a² + b² = c².",
+        "I can describe a Pythagorean triad, such as 3, 4, 5."
+       ],
+       "competent": [
+        "I can identify and describe the hypotenuse as the side opposite the right angle and the longest side.",
+        "I can establish the relationship between the sides of a right-angled triangle, and record Pythagoras' theorem algebraically and in words.",
+        "I can justify whether a set of 3 integers is a Pythagorean triad."
+       ],
+       "proficient": [
+        "I can explain why the theorem only works for right-angled triangles.",
+        "I can explain a visual proof of Pythagoras' theorem using squares on the sides.",
+        "I can explain why the converse can show a corner is square, such as in building."
+       ],
+       "mastery": [
+        "I can generalise a method to make new Pythagorean triads and justify why it works.",
+        "I can evaluate whether an answer is reasonable by checking the hypotenuse is the longest side.",
+        "I can compare different proofs of the theorem."
+       ],
+       "extending": [
+        "I can explain the sine, cosine and tangent ratios in a right-angled triangle.",
+        "I can explain the distance formula and how it comes from Pythagoras' theorem.",
+        "I can explain angles of elevation and depression."
+       ]
+      },
+      "application": {
+       "emerging": [
+        "I can square and add 2 numbers, such as 3² + 4², with help.",
+        "I can label the hypotenuse on a right-angled triangle.",
+        "I can follow worked steps to find a hypotenuse."
+       ],
+       "developing": [
+        "I can find the hypotenuse of a right-angled triangle using a calculator.",
+        "I can round my answer to a given number of decimal places.",
+        "I can test whether 3 given whole numbers make a Pythagorean triad."
+       ],
+       "competent": [
+        "I can apply Pythagoras' theorem to find an unknown side, giving answers in exact form or as decimal approximations.",
+        "I can apply the converse of Pythagoras' theorem to decide whether a triangle is right-angled.",
+        "I can solve practical problems involving Pythagoras' theorem, then explore related problems."
+       ],
+       "proficient": [
+        "I can choose when to add or subtract the squares to find the hypotenuse or a shorter side.",
+        "I can draw a labelled diagram for a word problem and solve it, such as a ladder against a wall.",
+        "I can give exact answers as surds, such as √41, when asked."
+       ],
+       "mastery": [
+        "I can solve unfamiliar problems that need Pythagoras' theorem more than once, such as the diagonal of a rectangular prism.",
+        "I can find distances between points on the Cartesian plane using Pythagoras' theorem.",
+        "I can solve problems where the triangle is hidden in a composite shape."
+       ],
+       "extending": [
+        "I can use trigonometry to find an unknown side or angle in a right-angled triangle.",
+        "I can use the distance formula on the Cartesian plane.",
+        "I can solve height and distance problems using angles of elevation and depression."
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "MA4-ARE-C-01",
+   "statement": "applies knowledge of area and composite area involving triangles, quadrilaterals and circles to solve problems",
+   "kind": "content",
+   "topics": [
+    {
+     "key": "are-area",
+     "title": "Area",
+     "kind": "content",
+     "practicals": null,
+     "components": {
+      "knowledge": {
+       "emerging": [
+        "I can recognise area as the space inside a flat shape.",
+        "I can recognise square units, such as cm² and m².",
+        "I can name rectangles, triangles, parallelograms and circles."
+       ],
+       "developing": [
+        "I can state the formulas for the area of a rectangle, a triangle and a parallelogram.",
+        "I can identify the perpendicular height of a triangle or parallelogram.",
+        "I can state the formula for the area of a circle."
+       ],
+       "competent": [
+        "I can develop the area formulas for a triangle (A = ½bh) and a parallelogram (A = bh) from the area of a rectangle.",
+        "I can develop the formula A = πr² and explain how the area of a sector comes from it: A = θ/360 × πr².",
+        "I can develop the formulas for a kite or rhombus (A = ½xy) and a trapezium (A = h/2 (a + b))."
+       ],
+       "proficient": [
+        "I can explain why the area of a triangle is half that of a parallelogram with the same base and height.",
+        "I can explain why 1 m² = 10 000 cm², using a diagram.",
+        "I can explain why the trapezium formula works by rearranging 2 trapeziums into a parallelogram."
+       ],
+       "mastery": [
+        "I can compare different ways of dividing a composite shape and justify the most efficient one.",
+        "I can evaluate how area changes when the side lengths are doubled or halved.",
+        "I can justify the area formula for a circle by rearranging sectors into a near-parallelogram."
+       ],
+       "extending": [
+        "I can explain how the surface area of a prism comes from the areas of its faces.",
+        "I can explain how area changes by the square of the scale factor for similar shapes.",
+        "I can explain the surface area formula for a cylinder."
+       ]
+      },
+      "application": {
+       "emerging": [
+        "I can count squares on a grid to find an area.",
+        "I can find the area of a rectangle by multiplying length by breadth, with help.",
+        "I can choose cm² or m² for a familiar surface, such as a book or a floor."
+       ],
+       "developing": [
+        "I can find the area of rectangles, triangles and parallelograms when the measurements are given.",
+        "I can calculate the area of a circle from its radius using a calculator.",
+        "I can split a simple composite shape into 2 rectangles to find its area.",
+        "I can find the area of a kite, rhombus or trapezium by substituting into its formula."
+       ],
+       "competent": [
+        "I can apply area formulas for rectangles, squares, triangles, parallelograms, kites, rhombuses and trapeziums to solve problems.",
+        "I can find the area of circles, quadrants, semicircles and sectors, and apply them in real-life problems.",
+        "I can calculate the area of composite shapes made of these shapes, including quadrants, semicircles and sectors.",
+        "I can choose and justify an appropriate unit of area, and convert between units using 1 cm² = 100 mm²."
+       ],
+       "proficient": [
+        "I can choose whether to add or subtract areas for a composite shape and show clear working.",
+        "I can work backwards from an area to find a missing length.",
+        "I can solve practical area problems, such as the cost of turf or paint, with correct units."
+       ],
+       "mastery": [
+        "I can solve unfamiliar area problems, such as designing a garden within a budget.",
+        "I can solve problems that combine area, perimeter and unit conversions.",
+        "I can find the shaded area in complex diagrams with curved and straight edges."
+       ],
+       "extending": [
+        "I can calculate the surface area of right prisms using nets.",
+        "I can calculate the surface area of cylinders.",
+        "I can convert between hectares, square metres and square kilometres."
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "MA4-VOL-C-01",
+   "statement": "applies knowledge of volume and capacity to solve problems involving right prisms and cylinders",
+   "kind": "content",
+   "topics": [
+    {
+     "key": "vol-volume",
+     "title": "Volume",
+     "kind": "content",
+     "practicals": null,
+     "components": {
+      "knowledge": {
+       "emerging": [
+        "I can recognise volume as the space a solid takes up and capacity as how much a container holds.",
+        "I can name a prism and a cylinder.",
+        "I can recognise cubic units, such as cm³, and litres."
+       ],
+       "developing": [
+        "I can describe a prism as a solid with the same cross-section all the way through.",
+        "I can state that 1000 L = 1 kL and 1000 kL = 1 ML.",
+        "I can state the formula V = Ah for a prism."
+       ],
+       "competent": [
+        "I can examine the idea that a prism has a uniform cross-section equal to its base area, and determine whether a solid has one.",
+        "I can develop the formula V = base area × height, leading to V = Ah.",
+        "I can recognise 1000 L = 1 kL and 1000 kL = 1 ML and use their abbreviations."
+       ],
+       "proficient": [
+        "I can explain why the cylinder formula is a special case of V = Ah.",
+        "I can explain why 1 m³ = 1000 L, using the link between cm³ and mL.",
+        "I can explain why some solids, such as pyramids, do not have a uniform cross-section."
+       ],
+       "mastery": [
+        "I can evaluate how the volume changes when one or more dimensions are changed.",
+        "I can justify which container design holds the most for a given amount of material.",
+        "I can compare views of a solid and justify how many cubes it could be made of."
+       ],
+       "extending": [
+        "I can explain the volume formulas for pyramids, cones and spheres.",
+        "I can explain how volume changes by the cube of the scale factor for similar solids.",
+        "I can explain the difference between surface area and volume."
+       ]
+      },
+      "application": {
+       "emerging": [
+        "I can count cubes to find the volume of a model.",
+        "I can draw the front view of a simple solid, with help.",
+        "I can read the capacity of a container in mL or L."
+       ],
+       "developing": [
+        "I can draw the top, side and front views of a prism.",
+        "I can find the volume of a rectangular prism by multiplying length, breadth and height.",
+        "I can calculate the volume of a cylinder by substituting into V = πr²h.",
+        "I can convert between cm³ and mL."
+       ],
+       "competent": [
+        "I can represent prisms and prism combinations in 2D from top, side, front and back views, and illustrate their cross-sections.",
+        "I can apply V = Ah to prisms and V = πr²h to cylinders to solve problems.",
+        "I can choose and justify a unit for volume or capacity, and convert between metric units of volume and capacity.",
+        "I can solve practical problems involving the volume and capacity of right prisms and cylinders."
+       ],
+       "proficient": [
+        "I can find the volume of prisms with triangular, trapezium or composite cross-sections.",
+        "I can work backwards from a volume to find a missing dimension, such as the height of a tank.",
+        "I can solve capacity problems that need unit conversions, such as how many litres fill a pool."
+       ],
+       "mastery": [
+        "I can solve unfamiliar problems with composite solids, such as a water tank with a cylindrical and a prism part.",
+        "I can solve problems involving rates of filling or draining a container.",
+        "I can build or draw a solid from its views and check it against all views."
+       ],
+       "extending": [
+        "I can calculate the volume of pyramids, cones and spheres.",
+        "I can calculate the surface area of prisms and cylinders.",
+        "I can solve problems with composite solids that include pyramids or cones."
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "MA4-ANG-C-01",
+   "statement": "applies angle relationships to solve problems, including those related to transversals on sets of parallel lines",
+   "kind": "content",
+   "topics": [
+    {
+     "key": "ang-angle-relationships",
+     "title": "Angle relationships",
+     "kind": "content",
+     "practicals": null,
+     "components": {
+      "knowledge": {
+       "emerging": [
+        "I can recognise right angles, acute angles and obtuse angles.",
+        "I can recognise parallel lines and perpendicular lines.",
+        "I can name the vertex and arms of an angle."
+       ],
+       "developing": [
+        "I can describe angles at a point: right, straight, revolution and vertically opposite.",
+        "I can state that complementary angles add to 90° and supplementary angles add to 180°.",
+        "I can identify a transversal and point out alternate, corresponding and co-interior angles."
+       ],
+       "competent": [
+        "I can define, label and name points, rays, lines, intervals and angles using the conventions of geometry.",
+        "I can apply the terms complementary, supplementary and adjacent, and identify vertically opposite angles and angles at a point.",
+        "I can identify and define transversals, and verify that corresponding and alternate angles are equal and co-interior angles supplementary on parallel lines."
+       ],
+       "proficient": [
+        "I can explain why vertically opposite angles are equal using angles on a straight line.",
+        "I can explain the difference between the angle pairs on parallel and non-parallel lines.",
+        "I can explain why reasons must name the angle relationship, not just the number."
+       ],
+       "mastery": [
+        "I can justify a chain of reasoning about angles as a short geometric argument.",
+        "I can evaluate a classmate's angle reasoning and correct any wrong reasons.",
+        "I can compare different routes to the same unknown angle and judge which is clearest."
+       ],
+       "extending": [
+        "I can explain the formula for the angle sum of any polygon.",
+        "I can explain the conditions for congruent triangles.",
+        "I can explain what a formal geometric proof needs."
+       ]
+      },
+      "application": {
+       "emerging": [
+        "I can measure an angle with a protractor, with help.",
+        "I can label points with capital letters on a diagram.",
+        "I can find a missing angle on a straight line when shown how."
+       ],
+       "developing": [
+        "I can name an angle using 3 letters, such as ∠ABC.",
+        "I can mark right angles, equal angles, equal intervals and parallel lines on a diagram.",
+        "I can find unknown angles using angles on a straight line, at a point and vertically opposite.",
+        "I can use the symbols ⊥ and ∥ to describe lines."
+       ],
+       "competent": [
+        "I can use conventions to mark right angles, equal angles, intervals and parallel lines, and the symbols ⊥ and ∥.",
+        "I can identify, name and measure alternate, corresponding and co-interior angle pairs for 2 lines cut by a transversal.",
+        "I can justify that 2 lines are parallel using alternate, corresponding or co-interior angles.",
+        "I can find unknown angles in diagrams using angles at a point and angles on parallel lines, and give reasons."
+       ],
+       "proficient": [
+        "I can find several unknown angles in a diagram in a logical order, with a reason for each step.",
+        "I can use algebra to find unknown angles, such as solving 3x + 20 = 110 from co-interior angles.",
+        "I can identify which angle relationship applies in rotated or unusual diagrams."
+       ],
+       "mastery": [
+        "I can solve unfamiliar angle problems, such as those with 2 transversals or zig-zag lines between parallel lines.",
+        "I can add a construction line, such as an extra parallel line, to make a problem solvable.",
+        "I can prove whether lines are parallel from given angle sizes."
+       ],
+       "extending": [
+        "I can find interior and exterior angles of regular polygons.",
+        "I can write formal proofs using angle relationships and parallel lines.",
+        "I can use bearings to describe directions."
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "MA4-GEO-C-01",
+   "statement": "identifies and applies the properties of triangles and quadrilaterals to solve problems",
+   "kind": "content",
+   "topics": [
+    {
+     "key": "geo-geometrical-figures",
+     "title": "Properties of geometrical figures",
+     "kind": "content",
+     "practicals": null,
+     "components": {
+      "knowledge": {
+       "emerging": [
+        "I can name triangles and common quadrilaterals, such as squares and rectangles.",
+        "I can recognise that a triangle has 3 angles and a quadrilateral has 4.",
+        "I can recognise equal sides marked on a diagram."
+       ],
+       "developing": [
+        "I can describe equilateral, isosceles and scalene triangles and acute, right and obtuse triangles.",
+        "I can describe the properties of squares, rectangles, rhombuses, parallelograms, trapeziums and kites.",
+        "I can state that the angles in a triangle add to 180° and in a quadrilateral add to 360°."
+       ],
+       "competent": [
+        "I can classify and describe triangles by side and angle properties, and label them using appropriate text and symbols.",
+        "I can verify and describe the properties of the special quadrilaterals, and distinguish between convex and non-convex quadrilaterals.",
+        "I can justify why some quadrilaterals can be classified as more than one type."
+       ],
+       "proficient": [
+        "I can explain why a square is a special rectangle and a special rhombus, using their properties.",
+        "I can explain each step of the proof of the triangle angle sum using parallel lines.",
+        "I can explain which properties are enough to identify a quadrilateral, such as diagonals that bisect each other."
+       ],
+       "mastery": [
+        "I can evaluate whether a set of properties defines a unique quadrilateral and justify my answer.",
+        "I can justify the angle sum of a non-convex quadrilateral.",
+        "I can compare different proofs of the triangle angle sum."
+       ],
+       "extending": [
+        "I can explain the tests for congruent triangles (SSS, SAS, AAS, RHS).",
+        "I can explain the angle sum of any polygon.",
+        "I can explain similar figures and their scale factors."
+       ]
+      },
+      "application": {
+       "emerging": [
+        "I can sort shapes into triangles and quadrilaterals.",
+        "I can label the vertices of a triangle with capital letters.",
+        "I can measure the angles of a triangle and add them, with help."
+       ],
+       "developing": [
+        "I can name a quadrilateral using its vertices in order, such as ABCD.",
+        "I can mark equal sides, equal angles and parallel sides on special quadrilaterals.",
+        "I can find a missing angle in a triangle or quadrilateral.",
+        "I can identify convex and non-convex quadrilaterals."
+       ],
+       "competent": [
+        "I can identify quadrilaterals using naming conventions, label their properties and classify them.",
+        "I can prove that the angle sum of a triangle is 180° and that an exterior angle equals the sum of the 2 interior opposite angles.",
+        "I can apply the triangle angle sum to prove that the angle sum of a quadrilateral is 360°.",
+        "I can apply the properties of triangles and quadrilaterals to find unknown sides and angles, giving reasons."
+       ],
+       "proficient": [
+        "I can solve problems that combine triangle and quadrilateral properties with parallel-line angles.",
+        "I can use the exterior angle property to find unknown angles quickly, with reasons.",
+        "I can draw a hierarchy diagram showing how the special quadrilaterals are related."
+       ],
+       "mastery": [
+        "I can solve unfamiliar multi-step problems with triangles and quadrilaterals, giving a full chain of reasons.",
+        "I can construct quadrilaterals with given properties using digital tools and test my conjectures.",
+        "I can write my own proof that uses the exterior angle property."
+       ],
+       "extending": [
+        "I can prove that 2 triangles are congruent and use this to prove properties of quadrilaterals.",
+        "I can find interior angles of regular polygons.",
+        "I can find unknown sides in similar triangles."
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "MA4-DAT-C-01",
+   "statement": "classifies and displays data using a variety of graphical representations",
+   "kind": "content",
+   "topics": [
+    {
+     "key": "dat-classify-display",
+     "title": "Data classification and visualisation",
+     "kind": "content",
+     "practicals": null,
+     "components": {
+      "knowledge": {
+       "emerging": [
+        "I can recognise that data can be numbers or categories, such as heights or favourite colours.",
+        "I can name column graphs, line graphs and pictograms.",
+        "I can recognise the title and axis labels on a graph."
+       ],
+       "developing": [
+        "I can describe a variable as something that can be measured or counted.",
+        "I can classify a variable as numerical or categorical.",
+        "I can describe what a dot plot, stem-and-leaf plot and sector graph show."
+       ],
+       "competent": [
+        "I can define a variable in statistics, and classify variables as numerical (discrete or continuous) or categorical (nominal or ordinal).",
+        "I can distinguish between and compare numerical and categorical variables and their types.",
+        "I can explain why a graph can lead to a misinterpretation of data."
+       ],
+       "proficient": [
+        "I can explain why some graphs suit categorical data and others suit numerical data.",
+        "I can explain how a broken axis or uneven scale changes the message of a graph.",
+        "I can explain the difference between a histogram and a column graph."
+       ],
+       "mastery": [
+        "I can evaluate graphs in the media and judge whether their conclusions are supported.",
+        "I can justify the best way to display a new dataset for a given audience.",
+        "I can assess the reliability of a data source shown on a graph."
+       ],
+       "extending": [
+        "I can explain back-to-back stem-and-leaf plots and box plots.",
+        "I can explain bivariate data and scatter plots.",
+        "I can explain how a time series shows trends and seasonal change."
+       ]
+      },
+      "application": {
+       "emerging": [
+        "I can read a value from a column graph or pictogram.",
+        "I can draw a column graph from a small table, with help.",
+        "I can say what is the most common category in a graph."
+       ],
+       "developing": [
+        "I can draw dot plots, column graphs and line graphs with a title, labels and scale.",
+        "I can read and interpret data from a stem-and-leaf plot or sector graph.",
+        "I can make a graph with a digital tool."
+       ],
+       "competent": [
+        "I can represent single datasets using frequency histograms and polygons, dot plots, stem-and-leaf plots, divided bar, column, line and sector graphs and pictograms, with or without digital tools.",
+        "I can include sources, titles, labels and scales, and select and justify the best type of graph for a dataset.",
+        "I can represent a dataset in a statistical infographic and justify my choice of graphs.",
+        "I can identify and interpret data on graphs, use features to draw conclusions and use patterns to make predictions."
+       ],
+       "proficient": [
+        "I can group continuous data into class intervals and draw a frequency histogram and polygon.",
+        "I can describe trends in a line graph and make a reasoned prediction.",
+        "I can redraw a misleading graph so it shows the data fairly."
+       ],
+       "mastery": [
+        "I can design an infographic that tells a clear, honest story from a dataset I have collected.",
+        "I can compare 2 different displays of the same data and argue which is more useful.",
+        "I can investigate a question by collecting, classifying and displaying my own data."
+       ],
+       "extending": [
+        "I can compare 2 datasets with back-to-back stem-and-leaf plots or parallel box plots.",
+        "I can draw a scatter plot and describe the relationship it shows.",
+        "I can construct and interpret time-series graphs from real data."
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "MA4-DAT-C-02",
+   "statement": "analyses simple datasets using measures of centre, range and shape of the data",
+   "kind": "content",
+   "topics": [
+    {
+     "key": "dat-analysis",
+     "title": "Data analysis",
+     "kind": "content",
+     "practicals": null,
+     "components": {
+      "knowledge": {
+       "emerging": [
+        "I can recognise the mode as the most common value.",
+        "I can recognise the highest and lowest values in a set of data.",
+        "I can recognise an average as a typical value."
+       ],
+       "developing": [
+        "I can describe how to find the mean, median, mode and range.",
+        "I can identify an outlier as a value far from the rest.",
+        "I can describe a census and a sample."
+       ],
+       "competent": [
+        "I can classify the mean, median and mode as measures of centre and the range as a measure of spread.",
+        "I can identify and explain the impact of outliers, and of adding or removing clustered values, on the measures of centre and range.",
+        "I can define a census and a sample, and describe a dataset's shape as symmetrical, negatively skewed or positively skewed."
+       ],
+       "proficient": [
+        "I can explain why the median is often better than the mean when there are outliers.",
+        "I can explain how skewness pulls the mean away from the median.",
+        "I can explain why a sample must represent the whole population."
+       ],
+       "mastery": [
+        "I can evaluate whether a sample could be biased and how that affects the conclusions.",
+        "I can justify a decision from data, considering both centre and spread.",
+        "I can judge claims that use averages, such as in advertising, and explain any misleading use."
+       ],
+       "extending": [
+        "I can explain quartiles and the interquartile range.",
+        "I can explain standard deviation as a measure of spread.",
+        "I can explain the difference between random and non-random sampling methods."
+       ]
+      },
+      "application": {
+       "emerging": [
+        "I can find the mode of a small set of data.",
+        "I can put a small set of data in order.",
+        "I can calculate a mean using a calculator, with help."
+       ],
+       "developing": [
+        "I can calculate the mean, median, mode and range of a small dataset.",
+        "I can find the mean, median and range from a dot plot or stem-and-leaf plot.",
+        "I can describe a dataset as having no mode, one mode, 2 modes or more."
+       ],
+       "competent": [
+        "I can calculate and describe the mean (x̄, using digital tools), median, mode and range, and describe datasets as uniform, unimodal, bimodal or multimodal.",
+        "I can describe and interpret data displays using mean, median and range, and compare simple datasets with them.",
+        "I can identify clusters, gaps and outliers informally, give reasons for them, and justify the best measure of centre in context.",
+        "I can draw conclusions and make informed decisions from census or sample data presented in tables, graphs and charts."
+       ],
+       "proficient": [
+        "I can calculate the mean from a frequency table.",
+        "I can compare 2 datasets using centre, spread and shape, and write a clear conclusion.",
+        "I can find a missing value when the mean is given."
+       ],
+       "mastery": [
+        "I can plan and carry out a statistical investigation, from question and sample to analysis and conclusion.",
+        "I can create datasets that meet given conditions, such as a given mean, median and range.",
+        "I can analyse a real dataset with digital tools and report my findings."
+       ],
+       "extending": [
+        "I can find quartiles and the interquartile range, and draw a box plot.",
+        "I can calculate standard deviation with a digital tool and compare datasets with it.",
+        "I can design a random sampling method for a survey."
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "MA4-PRO-C-01",
+   "statement": "solves problems involving the probabilities of simple chance experiments",
+   "kind": "content",
+   "topics": [
+    {
+     "key": "pro-probability",
+     "title": "Probability",
+     "kind": "content",
+     "practicals": null,
+     "components": {
+      "knowledge": {
+       "emerging": [
+        "I can use words such as impossible, unlikely, even chance, likely and certain.",
+        "I can recognise that a fair coin has an equal chance of heads or tails.",
+        "I can recognise that an event either happens or does not happen."
+       ],
+       "developing": [
+        "I can describe probability as a number from 0 to 1.",
+        "I can describe the sample space as all possible outcomes.",
+        "I can describe the complement of an event, such as not rolling a 6."
+       ],
+       "competent": [
+        "I can recognise that probabilities range from 0 to 1, equally likely outcomes have equal probabilities and all outcomes total 1.",
+        "I can identify and describe theoretical probability, and explain that observed probability is the relative frequency from repeated trials.",
+        "I can identify and describe the complement of an event and verify that an event and its complement add to 1."
+       ],
+       "proficient": [
+        "I can explain why observed and theoretical probabilities differ and why they get closer with more trials.",
+        "I can explain why outcomes that are not equally likely, such as on an uneven spinner, need care.",
+        "I can explain when it is easier to find the complement first."
+       ],
+       "mastery": [
+        "I can evaluate whether a game is fair and justify my answer with probabilities.",
+        "I can judge claims about chance, such as \"I'm due for a win\", and explain the error.",
+        "I can justify how many trials are needed for a reliable estimate."
+       ],
+       "extending": [
+        "I can explain multi-stage experiments and why probabilities multiply along a branch.",
+        "I can explain the difference between experiments with and without replacement.",
+        "I can explain the words and, or and not using Venn diagrams."
+       ]
+      },
+      "application": {
+       "emerging": [
+        "I can list the outcomes when I roll a die or flip a coin.",
+        "I can record the results of a simple experiment in a tally table.",
+        "I can place events on a likelihood scale from impossible to certain."
+       ],
+       "developing": [
+        "I can calculate the probability of a simple event as a fraction, decimal or percentage.",
+        "I can calculate a relative frequency from experiment results.",
+        "I can find the probability of a complement by subtracting from 1."
+       ],
+       "competent": [
+        "I can list the sample space and express a probability as P(event) = favourable outcomes / total outcomes.",
+        "I can determine observed probabilities and explore relative frequencies with a random number generator.",
+        "I can solve problems with complementary events and represent their outcomes in various forms."
+       ],
+       "proficient": [
+        "I can solve probability problems with cards, spinners or bags of counters, writing answers in simplest form.",
+        "I can run a simulation with many trials and compare the results with the theoretical probability.",
+        "I can use a Venn diagram or table to show an event and its complement."
+       ],
+       "mastery": [
+        "I can design a fair game or an experiment and test it with a simulation.",
+        "I can solve unfamiliar probability problems, such as finding how many counters to add to change a probability.",
+        "I can use observed data to estimate a probability for a real situation and explain its limits."
+       ],
+       "extending": [
+        "I can draw tree diagrams and two-way tables for 2-step experiments and find probabilities.",
+        "I can solve problems with and without replacement.",
+        "I can use Venn diagrams to find probabilities of combined events."
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "code": "MAO-WM-01",
+   "statement": "develops understanding and fluency in mathematics through exploring and connecting mathematical concepts, choosing and applying mathematical techniques to solve problems, and communicating their thinking and reasoning coherently and clearly",
+   "kind": "skill",
+   "topics": [
+    {
+     "key": "wm-working-mathematically",
+     "title": "Working mathematically",
+     "kind": "skill",
+     "practicals": null,
+     "components": {
+      "knowledge": {
+       "emerging": [
+        "I can name the mathematical idea a question is about, such as fractions or area.",
+        "I can recall a method I have been shown when reminded.",
+        "I can use some maths words correctly, such as sum, product or perimeter."
+       ],
+       "developing": [
+        "I can describe the main steps of methods I have practised.",
+        "I can identify what a question asks me to find and what information it gives.",
+        "I can describe my working using correct maths words and symbols."
+       ],
+       "competent": [
+        "I can explore and connect mathematical concepts, such as fractions, decimals and percentages, or area and algebra.",
+        "I can recall and use the facts and methods for the stage fluently and accurately.",
+        "I can communicate my thinking and reasoning coherently and clearly, using correct notation, diagrams and words."
+       ],
+       "proficient": [
+        "I can explain why the methods I use work, not just how to do them.",
+        "I can link ideas from different areas of maths to solve a problem.",
+        "I can explain my reasoning precisely, choosing the clearest representation."
+       ],
+       "mastery": [
+        "I can generalise a pattern or rule and justify why it always works.",
+        "I can compare different solution methods and judge which is most efficient or elegant.",
+        "I can evaluate another person's reasoning and give useful, mathematical feedback."
+       ],
+       "extending": [
+        "I can connect Stage 4 ideas to Stage 5 ideas, such as linking patterns to gradients.",
+        "I can explain the difference between a convincing example and a general proof.",
+        "I can explain how mathematicians use counterexamples to test claims."
+       ]
+      },
+      "application": {
+       "emerging": [
+        "I can start a familiar question with step-by-step help.",
+        "I can show some working, not just an answer.",
+        "I can use a diagram or materials to help me understand a question."
+       ],
+       "developing": [
+        "I can solve familiar one- or two-step problems with some help.",
+        "I can show my working in order so someone can follow it.",
+        "I can check whether my answer is reasonable by estimating."
+       ],
+       "competent": [
+        "I can choose and apply mathematical techniques to solve familiar problems on my own.",
+        "I can represent a problem in more than one way, such as a table, graph or equation.",
+        "I can give reasons for my steps and check my answer in the context of the problem."
+       ],
+       "proficient": [
+        "I can solve multi-step problems by choosing and combining methods, and justify my choices.",
+        "I can check and improve my solution, and explain any errors I find.",
+        "I can make and test a conjecture using examples."
+       ],
+       "mastery": [
+        "I can solve unfamiliar, non-routine problems by planning my own approach.",
+        "I can construct a logical argument or simple proof to support a conclusion.",
+        "I can model a real situation mathematically and judge how well my model fits."
+       ],
+       "extending": [
+        "I can write a formal proof using algebra or geometry.",
+        "I can pose my own extension questions and investigate them.",
+        "I can solve competition-style problems that need several areas of maths."
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "version": "7134d8e60c85",
+ "generated": "2026-12-15"
+}

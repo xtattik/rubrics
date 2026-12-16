@@ -1,0 +1,58 @@
+# SC4-LIV-01 Living systems: Organ systems in animals and plants. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: liv-organ-systems
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the major organs of the body, such as the heart, lungs, stomach and kidneys.", covers: [ls-02]}
+      - {text: "I can recognise that organs work together in body systems.", covers: [ls-01]}
+      - {text: "I can name the parts of a plant: roots, stem, leaves and flowers.", covers: [ls-07]}
+    application:
+      - {text: "I can label the major organs on a body outline, using a word bank.", covers: [ls-03]}
+      - {text: "I can match each organ to its system, with help.", covers: [ls-02]}
+      - {text: "I can follow steps to look at a plant tissue under a microscope.", covers: [ls-08]}
+  developing:
+    knowledge:
+      - {text: "I can identify the role of the digestive, circulatory, respiratory and excretory systems and name their major organs.", covers: [ls-02]}
+      - {text: "I can describe the order from cells to tissues to organs to systems.", covers: [ls-01]}
+      - {text: "I can describe what the xylem and phloem carry in a plant.", covers: [ls-07]}
+    application:
+      - {text: "I can draw and label a diagram of one organ system, showing the path food, air, blood or waste takes.", covers: [ls-03]}
+      - {text: "I can describe one specialised cell in an organ system and what it does.", covers: [ls-04]}
+      - {text: "I can observe and draw cells from a leaf or stem under a microscope.", covers: [ls-08]}
+  competent:
+    knowledge:
+      - {text: "I can explain the interrelationship among cells, tissues and organs.", covers: [ls-01]}
+      - {text: "I can describe how the structures of organ systems, and their specialised cells, enable them to carry out their functions.", covers: [ls-04]}
+      - {text: "I can describe how the components of each body system interact to allow the organism to function efficiently.", covers: [ls-06]}
+      - {text: "I can determine the role, structure and function of the parts of a plant, including the xylem and phloem.", covers: [ls-07]}
+    application:
+      - {text: "I can draw or annotate models of organ systems to describe their processes and functions.", covers: [ls-03]}
+      - {text: "I can explain how a disorder or disease in a body system, or removing a part, affects the system and the whole organism.", covers: [ls-05]}
+      - {text: "I can use scientific tools to observe the specialised cells and tissues in plants.", covers: [ls-08]}
+  proficient:
+    knowledge:
+      - {text: "I can link the structure of an organ, such as the alveoli or the small intestine, to how efficiently it works.", covers: [ls-04]}
+      - {text: "I can explain how two body systems depend on each other, such as the respiratory and circulatory systems.", covers: [ls-06]}
+      - {text: "I can compare transport in plants with transport in animals.", covers: [ls-07]}
+    application:
+      - {text: "I can use a model to show how a disease changes the way a system works, and justify my explanation.", covers: [ls-05]}
+      - {text: "I can investigate water movement in a plant, such as with dyed celery, and explain my results.", covers: [ls-07]}
+      - {text: "I can annotate a microscope image of plant tissue to show how its cells suit their function.", covers: [ls-08]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how a medical treatment, such as a transplant or dialysis, supports a failing body system.", covers: [ls-05]}
+      - {text: "I can analyse how all four body systems work together during an unfamiliar situation, such as exercise.", covers: [ls-06]}
+      - {text: "I can predict how damage to the xylem or phloem would affect a whole plant.", covers: [ls-07]}
+    application:
+      - {text: "I can design a model of an organ system and evaluate how well it represents the real system.", covers: [ls-03]}
+      - {text: "I can plan an investigation into a body system, such as heart rate and exercise, and evaluate my data.", covers: [ls-06]}
+      - {text: "I can interpret data about a disease and explain its effects on the organism.", covers: [ls-05]}
+  extending:
+    knowledge:
+      - {text: "I can explain how the nervous system coordinates the other body systems.", covers: []}
+      - {text: "I can explain how enzymes break down food in digestion.", covers: []}
+      - {text: "I can explain transpiration and how it moves water up a plant.", covers: [ls-07]}
+    application:
+      - {text: "I can investigate the effect of temperature on enzyme activity and graph my results.", covers: []}
+      - {text: "I can calculate breathing or heart rate changes and analyse them with a graph.", covers: []}
+      - {text: "I can measure the rate of transpiration with a potometer.", covers: []}

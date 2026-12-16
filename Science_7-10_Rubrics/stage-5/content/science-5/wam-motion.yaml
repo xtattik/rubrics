@@ -1,0 +1,59 @@
+# SC5-WAM-02 Waves and motion: Motion and Newton's laws. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: wam-motion
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the quantities of motion: distance, time and speed.", covers: [wam-18]}
+      - {text: "I can recognise that a push or pull can change how an object moves.", covers: [wam-22]}
+      - {text: "I can recall that speed is distance divided by time.", covers: [wam-24]}
+    application:
+      - {text: "I can measure a distance and a time, with help.", covers: [wam-18]}
+      - {text: "I can read a value from a distance-time graph.", covers: [wam-20]}
+      - {text: "I can draw arrows to show the forces on an object.", covers: [wam-23]}
+  developing:
+    knowledge:
+      - {text: "I can describe the difference between distance and displacement, and between speed and velocity.", covers: [wam-18]}
+      - {text: "I can describe acceleration as a change in velocity over time.", covers: [wam-24]}
+      - {text: "I can state Newton's three laws of motion in my own words.", covers: [wam-22]}
+    application:
+      - {text: "I can calculate average speed using v = d/t, with units.", covers: [wam-24]}
+      - {text: "I can draw a motion diagram for an object moving at constant speed.", covers: [wam-19]}
+      - {text: "I can plot a distance-time graph from my results.", covers: [wam-20]}
+      - {text: "I can find the net force when two forces act along one line.", covers: [wam-23]}
+  competent:
+    knowledge:
+      - {text: "I can investigate and explain applications of Newton's laws of motion, such as seatbelts and rockets.", covers: [wam-22]}
+      - {text: "I can explain the relationships between force, mass and acceleration.", covers: [wam-21]}
+      - {text: "I can structure an argument to analyse how waves and motion have changed society.", covers: [wam-25]}
+    application:
+      - {text: "I can conduct an investigation to analyse the relationships between distance, time, speed, displacement and velocity.", covers: [wam-18]}
+      - {text: "I can investigate the motion of objects and represent them using motion diagrams.", covers: [wam-19]}
+      - {text: "I can analyse distance, time and speed in an investigation, and draw and analyse a line graph of the results.", covers: [wam-20]}
+      - {text: "I can conduct an investigation into force, mass and acceleration, find the net force in one dimension using vectors, and use v = d/t, a = Δv/t and F = ma to relate the quantities.", covers: [wam-21, wam-23, wam-24]}
+  proficient:
+    knowledge:
+      - {text: "I can explain how a distance-time or speed-time graph shows constant speed, acceleration and being at rest.", covers: [wam-20]}
+      - {text: "I can justify which of Newton's laws explains a situation.", covers: [wam-22]}
+      - {text: "I can explain why the same force gives a smaller acceleration to a larger mass.", covers: [wam-21]}
+    application:
+      - {text: "I can rearrange v = d/t, a = Δv/t and F = ma and solve problems with units.", covers: [wam-24]}
+      - {text: "I can find speed from the gradient of a distance-time graph.", covers: [wam-20]}
+      - {text: "I can analyse my force-mass-acceleration data and justify the relationship it shows.", covers: [wam-21]}
+  mastery:
+    knowledge:
+      - {text: "I can apply Newton's laws to explain an unfamiliar or complex motion, such as a skydiver reaching terminal velocity.", covers: [wam-22]}
+      - {text: "I can evaluate a car safety feature, using Newton's laws.", covers: [wam-22]}
+      - {text: "I can analyse a motion graph with several stages and explain the forces in each stage.", covers: [wam-20]}
+    application:
+      - {text: "I can solve multi-step motion and force problems in unfamiliar contexts.", covers: [wam-24]}
+      - {text: "I can design an investigation into motion and evaluate its accuracy and reliability.", covers: [wam-18]}
+      - {text: "I can construct an evidence-based argument about how a waves or motion technology changed society.", covers: [wam-25]}
+  extending:
+    knowledge:
+      - {text: "I can explain momentum and why it is conserved in collisions.", covers: []}
+      - {text: "I can explain how the area under a speed-time graph gives the distance travelled.", covers: [wam-20]}
+      - {text: "I can explain motion in two dimensions using vectors.", covers: [wam-23]}
+    application:
+      - {text: "I can use the equations of motion, such as v = u + at, to solve problems.", covers: [wam-24]}
+      - {text: "I can resolve forces in two dimensions to find a net force.", covers: [wam-23]}
+      - {text: "I can calculate momentum before and after a collision.", covers: []}

@@ -1,0 +1,57 @@
+# SC4-WS-03 Working scientifically: Planning investigations. Used across every Stage 4 topic. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: ws-planning
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state the aim of an investigation in my own words.", covers: [ws-07]}
+      - {text: "I can recognise a hazard in the lab, such as broken glass or a hot plate.", covers: [ws-11]}
+      - {text: "I can name the equipment shown in a method.", covers: [ws-10]}
+    application:
+      - {text: "I can list the equipment for an investigation, with help.", covers: [ws-10]}
+      - {text: "I can follow a method my teacher gives me.", covers: [ws-10]}
+      - {text: "I can identify one way to stay safe, such as wearing safety glasses.", covers: [ws-11]}
+  developing:
+    knowledge:
+      - {text: "I can describe the independent variable as the one I change and the dependent variable as the one I measure.", covers: [ws-08]}
+      - {text: "I can describe the difference between qualitative and quantitative data.", covers: [ws-09]}
+      - {text: "I can describe why some variables must be kept the same.", covers: [ws-08]}
+    application:
+      - {text: "I can identify the purpose of an investigation.", covers: [ws-07]}
+      - {text: "I can write a numbered method that someone else could follow.", covers: [ws-10]}
+      - {text: "I can identify a risk and a way to reduce it.", covers: [ws-11]}
+  competent:
+    knowledge:
+      - {text: "I can identify the independent, dependent and controlled variables in an investigation.", covers: [ws-08]}
+      - {text: "I can identify the type of data that needs to be collected in a range of investigations.", covers: [ws-09]}
+      - {text: "I can explain why controlling variables makes an investigation valid.", covers: [ws-08]}
+    application:
+      - {text: "I can identify the purpose of an investigation and write it as a clear aim.", covers: [ws-07]}
+      - {text: "I can outline the method and equipment needed to undertake an investigation.", covers: [ws-10]}
+      - {text: "I can outline steps to manage safety risks before, during and after an investigation, in a risk assessment.", covers: [ws-11]}
+  proficient:
+    knowledge:
+      - {text: "I can justify how each controlled variable could affect the results if it changed.", covers: [ws-08]}
+      - {text: "I can explain how repeating trials and choosing a range of values make results more reliable.", covers: [ws-10]}
+      - {text: "I can justify whether qualitative or quantitative data would better answer a question.", covers: [ws-09]}
+    application:
+      - {text: "I can plan a fair test on my own, stating how each controlled variable will be kept the same.", covers: [ws-08, ws-10]}
+      - {text: "I can choose a sensible range and number of values for the independent variable and justify my choice.", covers: [ws-10]}
+      - {text: "I can write a risk assessment that rates each hazard and justifies each control.", covers: [ws-11]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate a plan written by someone else, finding threats to its validity.", covers: [ws-08]}
+      - {text: "I can assess when a field study or a survey is better than a controlled experiment.", covers: [ws-09]}
+      - {text: "I can propose controls for variables that are hard to keep the same, such as weather.", covers: [ws-08]}
+    application:
+      - {text: "I can plan a valid investigation for an unfamiliar question, including a trial run to test my method.", covers: [ws-10]}
+      - {text: "I can plan for safety in an unfamiliar investigation, including what to do if something goes wrong.", covers: [ws-11]}
+      - {text: "I can modify my plan after a trial run and justify the changes.", covers: [ws-10]}
+  extending:
+    knowledge:
+      - {text: "I can explain the purpose of a control group or control experiment.", covers: [ws-08]}
+      - {text: "I can explain how sample size affects how confident we can be in a result.", covers: []}
+      - {text: "I can explain ethical issues in an investigation, such as using animals or surveying people.", covers: []}
+    application:
+      - {text: "I can design an investigation with a control group and justify its role.", covers: [ws-08]}
+      - {text: "I can plan how I will process and analyse my data before I collect it.", covers: [ws-09]}
+      - {text: "I can write a risk assessment that uses safety data sheets for the chemicals I plan to use.", covers: [ws-11]}

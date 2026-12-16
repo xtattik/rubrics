@@ -1,0 +1,57 @@
+# SC4-WS-01 Working scientifically: Observing. Used across every Stage 4 topic. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: ws-observing
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name my five senses and say how each helps me observe.", covers: [ws-01]}
+      - {text: "I can name common equipment, such as a ruler, thermometer, balance and measuring cylinder.", covers: [ws-02]}
+      - {text: "I can match each quantity to its unit, such as length in metres and mass in grams.", covers: [ws-03]}
+    application:
+      - {text: "I can describe an object using my senses, with help.", covers: [ws-01]}
+      - {text: "I can use a ruler to measure a length, with help.", covers: [ws-03]}
+      - {text: "I can record one observation in a table my teacher gives me.", covers: [ws-04]}
+  developing:
+    knowledge:
+      - {text: "I can describe the difference between a qualitative observation (in words) and a quantitative observation (with numbers).", covers: [ws-01]}
+      - {text: "I can identify the right equipment to measure length, mass, temperature and volume.", covers: [ws-03]}
+      - {text: "I can describe why scientists make more than one observation.", covers: [ws-04]}
+    application:
+      - {text: "I can make observations using my senses to compare the properties of objects, living things or events.", covers: [ws-01]}
+      - {text: "I can measure length, mass, temperature and volume and record each with its unit.", covers: [ws-03]}
+      - {text: "I can use equipment safely by following instructions.", covers: [ws-02]}
+  competent:
+    knowledge:
+      - {text: "I can explain why measuring equipment gives more accurate and reliable observations than my senses alone.", covers: [ws-01]}
+      - {text: "I can explain how to read each instrument correctly, such as reading a measuring cylinder at eye level from the bottom of the meniscus.", covers: [ws-02]}
+      - {text: "I can explain why a series of observations is needed to answer a question.", covers: [ws-04]}
+    application:
+      - {text: "I can demonstrate competency when using scientific equipment to make observations.", covers: [ws-02]}
+      - {text: "I can make relevant observations and measure length, mass, temperature and volume accurately.", covers: [ws-03]}
+      - {text: "I can make a series of observations and measurements that are appropriate to answer a question that has been posed.", covers: [ws-04]}
+  proficient:
+    knowledge:
+      - {text: "I can justify my choice of equipment by its scale and the size of what I am measuring.", covers: [ws-02]}
+      - {text: "I can explain how repeating observations makes results more reliable.", covers: [ws-04]}
+      - {text: "I can explain how a measuring error, such as parallax, happens and how to avoid it.", covers: [ws-03]}
+    application:
+      - {text: "I can choose the most suitable equipment and units for a measurement and justify my choice.", covers: [ws-03]}
+      - {text: "I can decide how many observations to make, and how often, to answer a question.", covers: [ws-04]}
+      - {text: "I can make detailed qualitative and quantitative observations of the same event.", covers: [ws-01]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the accuracy of an instrument for a task, and judge whether it is good enough.", covers: [ws-02]}
+      - {text: "I can assess how my observations could be influenced by what I expect to see.", covers: [ws-01]}
+      - {text: "I can propose ways to observe something that is hard to measure directly.", covers: [ws-04]}
+    application:
+      - {text: "I can plan a series of observations for an unfamiliar question, choosing equipment, units and timing on my own.", covers: [ws-04]}
+      - {text: "I can measure with care in difficult conditions, such as a fast-changing temperature, and evaluate my method.", covers: [ws-03]}
+      - {text: "I can evaluate how well my observations answered the question, and propose improvements.", covers: [ws-04]}
+  extending:
+    knowledge:
+      - {text: "I can explain the difference between accuracy and precision.", covers: []}
+      - {text: "I can explain the uncertainty of a measurement as half the smallest division on the scale.", covers: []}
+      - {text: "I can explain how data loggers and sensors improve observations.", covers: [ws-02]}
+    application:
+      - {text: "I can record measurements with their uncertainty, such as 25.0 ± 0.5 °C.", covers: []}
+      - {text: "I can use a data logger or sensor to collect observations over time.", covers: [ws-04]}
+      - {text: "I can calibrate an instrument against a known standard.", covers: [ws-02]}

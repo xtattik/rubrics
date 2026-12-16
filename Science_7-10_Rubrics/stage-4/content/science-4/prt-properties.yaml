@@ -1,0 +1,57 @@
+# SC4-PRT-01 Periodic table and atomic structure: Properties and uses of elements and compounds. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: prt-properties
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name some common elements in everyday objects, such as copper in wires and iron in nails.", covers: [pt-01]}
+      - {text: "I can recognise a metal by how it looks, such as being shiny.", covers: [pt-02]}
+      - {text: "I can recognise that an alloy, such as steel or bronze, is a mixture of metals.", covers: [pt-03]}
+    application:
+      - {text: "I can follow steps to test whether a material conducts electricity.", covers: [pt-13]}
+      - {text: "I can sort elements into metals and non-metals, with help.", covers: [pt-02]}
+      - {text: "I can record my observations of an element in a table.", covers: [pt-02]}
+  developing:
+    knowledge:
+      - {text: "I can identify some common elements in everyday objects and say why they are used.", covers: [pt-01]}
+      - {text: "I can describe the properties of metals, non-metals and metalloids, such as lustre, conductivity and malleability.", covers: [pt-02]}
+      - {text: "I can describe the difference between an element, a compound and an alloy.", covers: [pt-03]}
+    application:
+      - {text: "I can carry out tests for conductivity, malleability and lustre and record the results.", covers: [pt-13]}
+      - {text: "I can classify an element as a metal, non-metal or metalloid from its test results.", covers: [pt-02]}
+      - {text: "I can describe how the properties of a material suit one of its uses.", covers: [pt-16]}
+  competent:
+    knowledge:
+      - {text: "I can explain how the properties of some common elements, compounds and alloys relate to their uses.", covers: [pt-03]}
+      - {text: "I can explain how the properties and availability of materials, including metals, alloys and compounds, influence their uses.", covers: [pt-16]}
+      - {text: "I can compare the physical properties of metals, non-metals and metalloids.", covers: [pt-02]}
+    application:
+      - {text: "I can conduct a series of investigations to identify and compare the physical properties of metals, non-metals and metalloids.", covers: [pt-01, pt-02]}
+      - {text: "I can investigate tests that could be used to identify metal and non-metal elements.", covers: [pt-13]}
+      - {text: "I can investigate how a material's properties and availability affect what it is used for, and report my findings.", covers: [pt-16]}
+  proficient:
+    knowledge:
+      - {text: "I can justify why an alloy is used instead of a pure metal for a purpose, such as steel instead of iron.", covers: [pt-03]}
+      - {text: "I can link the cost and availability of a material to the choices made by engineers and designers.", covers: [pt-16]}
+      - {text: "I can explain why metalloids, such as silicon, are useful in electronics.", covers: [pt-02]}
+    application:
+      - {text: "I can choose a fair set of tests to identify an unknown element and justify my choice.", covers: [pt-13]}
+      - {text: "I can analyse my test results to justify the classification of each element.", covers: [pt-02]}
+      - {text: "I can compare materials for a use and justify the best choice with their properties.", covers: [pt-16]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the materials used in a product, weighing properties, cost, availability and environmental impact.", covers: [pt-16]}
+      - {text: "I can propose a material for an unfamiliar use and justify it with its properties.", covers: [pt-03]}
+      - {text: "I can assess how new materials can change the way we make things.", covers: [pt-16]}
+    application:
+      - {text: "I can plan and carry out tests to identify several unknown elements and evaluate how certain my identifications are.", covers: [pt-13]}
+      - {text: "I can design a fair test to compare a property of several metals, and evaluate my results.", covers: [pt-02]}
+      - {text: "I can analyse data on several materials to choose the best one for a new product.", covers: [pt-16]}
+  extending:
+    knowledge:
+      - {text: "I can explain metal properties, such as conductivity and malleability, using a model of metal bonding.", covers: [pt-02]}
+      - {text: "I can explain how mixing metals in an alloy changes their properties at the particle level.", covers: [pt-03]}
+      - {text: "I can explain how scarce elements, such as lithium, affect the future of technology.", covers: [pt-16]}
+    application:
+      - {text: "I can calculate the density of metal samples and use it to identify them.", covers: []}
+      - {text: "I can test the reactivity of metals with acid and rank them in a reactivity series.", covers: []}
+      - {text: "I can use a materials database to compare properties with measured values.", covers: [pt-16]}

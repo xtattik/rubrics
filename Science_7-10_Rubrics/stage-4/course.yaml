@@ -1,0 +1,71 @@
+# Science Stage 4 (Years 7 and 8) outcome rubrics, as a course for Marking_Tools/Rubric_Generator.
+# Check and print:  "C:/Code Projects/Marking_Tools/Rubric_Generator/venv/Scripts/python.exe" "C:/Code Projects/Marking_Tools/Rubric_Generator/rubrics.py" pdf .
+# Design and the topic split: ../DESIGN.md. Wording rules: ../LANGUAGE-GUIDE.md. Content points: syllabus/science-4.yaml.
+
+name: Science Stage 4
+ladder: ../ladder.yaml
+
+# Student-facing print settings: students see only the level names (no grade letters, no Common Grade Scale words);
+# each sheet shows its outcome code beside the title, for teachers.
+show_grades: false
+show_captions: false
+show_outcomes: true
+
+# The six levels. Grade and caption (the Common Grade Scale word) stay here for teachers and the marks tools, but are not printed.
+levels:
+- {key: emerging, name: Emerging, grade: E, caption: Elementary}
+- {key: developing, name: Developing, grade: D, caption: Basic}
+- {key: competent, name: Competent, grade: C, caption: Sound}
+- {key: proficient, name: Proficient, grade: B, caption: Thorough}
+- {key: mastery, name: Mastery, grade: A, caption: Extensive}
+- {key: extending, name: Beyond Stage 4, grade: A+, caption: Beyond the syllabus}
+
+front_page:
+  intro: >-
+    Each rubric describes what you can do in one science topic, across all the work you do in it: practical work, models, tests and written tasks.
+    Read across from left to right: the level where most of the statements are true for you is where you are now, and the level to its right is your next step.
+    A tick on a rubric is not a mark.
+  levels:
+    emerging: I know some of the key words and ideas. I can do this with step-by-step help.
+    developing: I know the main ideas. I can do this with some help, in a familiar task.
+    competent: I know and understand the main ideas. I can do this on my own, in a familiar task.
+    proficient: I understand the topic well. I can explain why, link ideas across the topic and improve my work.
+    mastery: I understand the topic in depth. I can apply it in new situations and judge between explanations.
+    extending: Work past the Stage 4 course, at the level of a strong Stage 5 science student.
+
+pdfs:   # one file per sheet (content/science-4/<section id>.yaml), in syllabus order
+  - name: science-stage4-outcome-rubrics
+    title: "Science Stage 4: Outcome Rubrics"
+    syllabus: science-4
+    topics:
+      - content/science-4/otu-how-science-works.yaml
+      - content/science-4/otu-sun-earth-moon.yaml
+      - content/science-4/for-forces.yaml
+      - content/science-4/for-magnetism.yaml
+      - content/science-4/for-machines.yaml
+      - content/science-4/cls-classification.yaml
+      - content/science-4/cls-cells.yaml
+      - content/science-4/sol-states.yaml
+      - content/science-4/sol-solutions.yaml
+      - content/science-4/sol-mixtures.yaml
+      - content/science-4/liv-organ-systems.yaml
+      - content/science-4/liv-ecosystems.yaml
+      - content/science-4/prt-atoms.yaml
+      - content/science-4/prt-properties.yaml
+      - content/science-4/chg-energy.yaml
+      - content/science-4/chg-chemical.yaml
+      - content/science-4/chg-earth.yaml
+      - content/science-4/da1-data.yaml
+      - content/science-4/da1-models.yaml
+  - name: science-stage4-working-scientifically
+    title: "Science Stage 4: Working Scientifically Rubrics"
+    syllabus: science-4
+    topics:
+      - content/science-4/ws-observing.yaml
+      - content/science-4/ws-questioning.yaml
+      - content/science-4/ws-planning.yaml
+      - content/science-4/ws-conducting.yaml
+      - content/science-4/ws-processing.yaml
+      - content/science-4/ws-analysing.yaml
+      - content/science-4/ws-problem-solving.yaml
+      - content/science-4/ws-communicating.yaml

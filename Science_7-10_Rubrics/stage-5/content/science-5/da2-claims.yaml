@@ -1,0 +1,58 @@
+# SC5-DA2-01 Data science 2: Evaluating claims: evidence and pseudoscience. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: da2-claims
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that a claim is a statement that something is true.", covers: [da2-04]}
+      - {text: "I can recognise that not everything online is true.", covers: [da2-03]}
+      - {text: "I can name an example of pseudoscience, such as astrology.", covers: [da2-08]}
+    application:
+      - {text: "I can find the claim in an advertisement, with help.", covers: [da2-09]}
+      - {text: "I can sort questions into ones science can investigate and ones that need another kind of answer, with help.", covers: [da2-01]}
+      - {text: "I can state whether evidence supports a simple claim.", covers: [da2-05]}
+  developing:
+    knowledge:
+      - {text: "I can describe the features of investigable and non-investigable questions.", covers: [da2-01]}
+      - {text: "I can describe the difference between science and pseudoscience.", covers: [da2-07]}
+      - {text: "I can describe peer review as scientists checking each other's work.", covers: [da2-02]}
+    application:
+      - {text: "I can use a checklist to judge whether a website is reliable.", covers: [da2-03]}
+      - {text: "I can identify a claim that could be tested with an investigation.", covers: [da2-04]}
+      - {text: "I can identify examples of pseudoscientific claims in the media.", covers: [da2-08, da2-09]}
+  competent:
+    knowledge:
+      - {text: "I can discuss the features of investigable and non-investigable questions, including the resources available.", covers: [da2-01]}
+      - {text: "I can explain how scientific knowledge is verified and refined through hypothesis testing and peer review.", covers: [da2-02]}
+      - {text: "I can explain the distinction between science and pseudoscience using examples, and determine whether a claim or theory is pseudoscientific.", covers: [da2-07, da2-11]}
+    application:
+      - {text: "I can develop criteria and use them to evaluate whether online content is valid and reliable.", covers: [da2-03]}
+      - {text: "I can identify a claim that can be tested scientifically and explain the evidence and reasoning used to support conclusions about it.", covers: [da2-04, da2-05]}
+      - {text: "I can write a scientific argument showing how a range of evidence supports a claim.", covers: [da2-06]}
+      - {text: "I can investigate pseudoscience in popular media, and how data or its analysis can be distorted to support a viewpoint.", covers: [da2-08, da2-09, da2-10]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why peer review and repeated testing make scientific knowledge more reliable than a single study.", covers: [da2-02]}
+      - {text: "I can justify why a claim is pseudoscientific, using several features of pseudoscience.", covers: [da2-11]}
+      - {text: "I can explain common ways data is distorted, such as cherry-picking or misleading graphs.", covers: [da2-10]}
+    application:
+      - {text: "I can design an investigation to test a claim.", covers: [da2-04]}
+      - {text: "I can write an argument that links each piece of evidence to the claim with reasoning.", covers: [da2-06]}
+      - {text: "I can analyse a misleading graph and redraw it to show the data fairly.", covers: [da2-10]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate an unfamiliar claim, weighing the quality of its evidence and its sources.", covers: [da2-05]}
+      - {text: "I can assess why pseudoscience can be persuasive and the harm it can cause.", covers: [da2-07]}
+      - {text: "I can evaluate whether a question is worth investigating, given the resources available.", covers: [da2-01]}
+    application:
+      - {text: "I can construct an argument that weighs evidence for and against a claim and reaches a justified judgement.", covers: [da2-06]}
+      - {text: "I can test a claim with my own investigation and evaluate how far my results support it.", covers: [da2-04]}
+      - {text: "I can analyse a media report and compare it with the original scientific study.", covers: [da2-09]}
+  extending:
+    knowledge:
+      - {text: "I can explain falsifiability and why it separates science from pseudoscience.", covers: [da2-07]}
+      - {text: "I can explain confirmation bias and how scientific methods reduce it.", covers: []}
+      - {text: "I can explain how blind and double-blind trials reduce bias.", covers: []}
+    application:
+      - {text: "I can design a blind test of a claim and analyse the results.", covers: [da2-04]}
+      - {text: "I can read a scientific paper's abstract and identify its claim, method and evidence.", covers: [da2-02]}
+      - {text: "I can calculate whether a result could be due to chance using a simple test.", covers: []}

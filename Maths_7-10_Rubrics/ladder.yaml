@@ -1,0 +1,33 @@
+# The verbs that belong at each level for the Mathematics Stage 4 course (the levels are in stage-4/course.yaml).
+# Started from Science_7-10_Rubrics/ladder.yaml (itself from the Stage 6 ladder), extended 2026-12-15 with the mathematics verbs
+# the Stage 4 sheets use at each level (solve, simplify, expand, factorise, verify, prove...). In mathematics a level step is
+# mostly the complexity of the problem and the independence, so procedural verbs appear at several levels.
+# The build warns when a bullet's opening verb is not listed at its level. This file is a reviewing aid, not a rule.
+verbs:
+  knowledge:
+    emerging: [name, state, recall, recognise, identify, label, list, match, give, define, find, tell, point, sort, read, use]
+    developing: [describe, outline, identify, define, state, recognise, give, summarise, sketch, distinguish, classify, relate, match, sort, name, recall, list, write]
+    competent: [explain, account, compare, classify, describe, relate, distinguish, interpret, predict, illustrate, connect, link, summarise, identify, outline, use, discuss, examine, explore, define, recognise, investigate, determine, apply, propose,
+      assess, evaluate, research, write, structure, model, analyse, communicate, develop, establish, generalise, justify, reason, recall, represent, verify]
+    proficient: [justify, link, apply, relate, analyse, predict, interpret, compare, connect, explain, integrate, contrast, illustrate, use, examine, discuss, classify]
+    mastery: [evaluate, propose, distinguish, justify, analyse, critique, assess, synthesise, integrate, judge, discuss, argue, apply, predict, explain, link, examine, compare, relate, generalise]
+    extending: [derive, show, extend, prove, generalise, critique, evaluate, model, explain, analyse, connect, justify, relate]
+  application:
+    emerging: [follow, use, measure, read, record, label, draw, copy, identify, name, collect, select, sort, order, complete, handle, wear, set, point, carry, put, outline, find, clean, list, give, mark, make, sprinkle, observe, show, stir, match, count,
+      feel, change, describe, say, share, fill, ask, check, suggest, choose, build, state, time, calculate, add, continue, evaluate, place, plot, round, square, start, substitute, tell, write]
+    developing: [calculate, draw, record, plot, measure, follow, identify, convert, substitute, perform, set, state, describe, label, select, sketch, collect, complete, construct, organise, read, name, recognise, use, carry, write, outline, find, clean,
+      list, give, gather, suggest, round, present, check, change, add, test, mark, make, observe, investigate, graph, build, show, control, prepare, annotate, classify, say, assemble, extract, connect, define, model, compare, divide, estimate, expand,
+      multiply, simplify, solve, split]
+    competent: [solve, plan, construct, draw, plot, represent, process, interpret, convert, use, apply, identify, measure, record, rearrange, organise, communicate, conduct, select, analyse, describe, calculate, carry, choose, evaluate, predict, compare,
+      write, check, change, gather, extract, round, express, suggest, test, present, adjust, add, resolve, assess, model, mark, investigate, observe, explore, make, define, tabulate, graph, relate, control, show, demonstrate, determine, create, research,
+      undertake, follow, annotate, explain, prepare, examine, formulate, classify, assemble, employ, include, outline, acknowledge, decide, connect, discuss, name, balance, time, develop, synthesise, implement, modify, find, give, justify, list, locate,
+      multiply, prove, simplify, translate, verify]
+    proficient: [rearrange, resolve, design, solve, analyse, calculate, evaluate, modify, improve, justify, interpret, apply, plan, construct, select, determine, use, communicate, assess, represent, process, explain, predict, conduct, compare, choose,
+      identify, write, check, change, mitigate, gather, respond, calibrate, manage, extract, express, suggest, test, build, present, adjust, combine, judge, derive, record, organise, relate, control, graph, describe, draw, find, model, investigate, annotate,
+      refine, formulate, notice, acknowledge, decide, make, turn, convert, measure, propose, name, work, complete, balance, reference, weight, estimate, expand, factorise, give, group, redraw, run, simplify]
+    mastery: [model, evaluate, propose, design, solve, plan, justify, assess, select, communicate, modify, critique, analyse, apply, combine, determine, predict, refine, distinguish, argue, integrate, develop, rearrange, improve, write, change, mitigate,
+      respond, calibrate, manage, extract, fit, test, build, present, adjust, judge, estimate, construct, interpret, investigate, graph, identify, adapt, lead, measure, decide, choose, compare, process, name, synthesise, make, add, collect, convert, create,
+      divide, find, insert, position, prove, simplify, use]
+    extending: [derive, quantify, critique, model, propagate, apply, extend, design, analyse, evaluate, use, develop, implement, formulate, simulate, write, justify, integrate, generalise, test, estimate, show, construct, assess, propose, calibrate, manage,
+      fit, build, present, plan, calculate, graph, investigate, read, make, measure, rearrange, compare, identify, reference, record, add, sketch, draw, predict, name, solve, interpret, carry, resolve, create, find, keep, transform, convert, expand, factorise,
+      pose, prove, simplify, substitute]

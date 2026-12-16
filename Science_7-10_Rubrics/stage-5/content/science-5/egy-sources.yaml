@@ -1,0 +1,58 @@
+# SC5-EGY-01 Energy: Energy sources and the future. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: egy-sources
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name energy sources, such as coal, gas, solar, wind and hydro.", covers: [egy-04]}
+      - {text: "I can recognise that some energy sources will run out and others will not.", covers: [egy-06]}
+      - {text: "I can recognise that the world is using more energy over time.", covers: [egy-14]}
+    application:
+      - {text: "I can sort energy sources into renewable and non-renewable, with help.", covers: [egy-04]}
+      - {text: "I can read a value from an energy use graph.", covers: [egy-14]}
+      - {text: "I can identify one way my school could use less energy.", covers: [egy-13]}
+  developing:
+    knowledge:
+      - {text: "I can identify different types of energy sources and classify them as renewable or non-renewable.", covers: [egy-04]}
+      - {text: "I can describe how a generator makes electricity when a turbine spins.", covers: [egy-05]}
+      - {text: "I can describe an advantage and a disadvantage of a renewable and a non-renewable source.", covers: [egy-06]}
+      - {text: "I can describe reasons for developing alternative energy sources, such as climate change.", covers: [egy-15]}
+    application:
+      - {text: "I can describe the trend in energy use shown on a graph.", covers: [egy-14]}
+      - {text: "I can list ways to reduce energy use at home or school.", covers: [egy-13]}
+      - {text: "I can find information about an alternative energy source from a source my teacher gives me.", covers: [egy-16]}
+  competent:
+    knowledge:
+      - {text: "I can describe how electrical energy is produced from different types of sources.", covers: [egy-05]}
+      - {text: "I can evaluate the advantages and disadvantages of renewable and non-renewable sources for generating electricity, including efficiency, economic and technological considerations.", covers: [egy-06]}
+      - {text: "I can explain reasons for the development of alternative sources of energy.", covers: [egy-15]}
+    application:
+      - {text: "I can evaluate ways to optimise current energy use.", covers: [egy-13]}
+      - {text: "I can examine data to identify past trends in energy use, and predict future demand at a state, national and global level.", covers: [egy-14]}
+      - {text: "I can use data, evidence and research to evaluate alternative energy sources for meeting and reducing global energy demand.", covers: [egy-16]}
+  proficient:
+    knowledge:
+      - {text: "I can compare the energy transformations in different power stations, such as coal, hydro and solar.", covers: [egy-05]}
+      - {text: "I can justify which energy source suits a location, using its resources and needs.", covers: [egy-06]}
+      - {text: "I can explain why renewable sources need storage, such as batteries or pumped hydro.", covers: [egy-15]}
+    application:
+      - {text: "I can analyse energy data from several sources and justify a prediction about future demand.", covers: [egy-14]}
+      - {text: "I can propose a plan to reduce my school's energy use, with data to support it.", covers: [egy-13]}
+      - {text: "I can evaluate an alternative energy source using data on cost, efficiency and emissions.", covers: [egy-16]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate a mix of energy sources for Australia, weighing ethical and sustainability considerations.", covers: [egy-06]}
+      - {text: "I can assess the barriers to adopting a new energy technology, such as cost, reliability and public opinion.", covers: [egy-15]}
+      - {text: "I can analyse how ethical considerations, such as who bears the costs, affect energy decisions.", covers: [egy-06]}
+    application:
+      - {text: "I can construct an evidence-based argument for an energy future, using data and considering other views.", covers: [egy-16]}
+      - {text: "I can evaluate the reliability of energy predictions, including their assumptions.", covers: [egy-14]}
+      - {text: "I can design and justify an energy plan for an unfamiliar community.", covers: [egy-13]}
+  extending:
+    knowledge:
+      - {text: "I can explain how electromagnetic induction generates electricity.", covers: [egy-05]}
+      - {text: "I can explain how a solar cell converts light into electricity.", covers: []}
+      - {text: "I can explain how life-cycle emissions are used to compare energy sources.", covers: [egy-06]}
+    application:
+      - {text: "I can calculate the payback time of a solar panel system from cost and savings data.", covers: [egy-13]}
+      - {text: "I can calculate the energy output of a wind or solar farm from given data.", covers: []}
+      - {text: "I can model future energy demand in a spreadsheet and test different scenarios.", covers: [egy-14]}

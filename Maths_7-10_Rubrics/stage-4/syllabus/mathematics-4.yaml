@@ -1,0 +1,823 @@
+# Stage 4 Mathematics content points, verbatim from the syllabus (see ../../DESIGN.md).
+course: Mathematics
+stage: 4
+source: 'NESA Mathematics K–10 Syllabus (2022), Stage 4 core content and outcomes, curriculum.nsw.edu.au, copied 2026-12-15. One section per focus area. Point ids are our own: focus area prefix and position
+  in the syllabus; `group` is the syllabus heading the point sits under. The Working mathematically section uses the 3 parts of the overarching outcome as its points (syllabus overview, Working mathematically);
+  NESA assesses it in conjunction with the content outcomes. Formulas the web page renders with MathJax were typed back in as plain text.'
+sections:
+- id: int-integers
+  title: Computation with integers
+  outcome: MA4-INT-C-01
+  outcome_text: compares, orders and calculates with integers to solve problems
+  points:
+  - id: int-01
+    group: Compare and order integers
+    text: Recognise and describe the direction and magnitude of integers
+  - id: int-02
+    group: Compare and order integers
+    text: Identify and represent integers on a number line
+  - id: int-03
+    group: Compare and order integers
+    text: Compare the relative value of integers using the less than (<) and greater than (>) symbols
+  - id: int-04
+    group: Compare and order integers
+    text: Order integers
+  - id: int-05
+    group: Add and subtract positive and negative integers
+    text: Add and subtract integers with and without the use of digital tools
+  - id: int-06
+    group: Add and subtract positive and negative integers
+    text: Construct a directed number sentence to model a situation
+  - id: int-07
+    group: Add and subtract positive and negative integers
+    text: Examine different meanings (position or operation) for the + and − signs, depending on context
+  - id: int-08
+    group: Multiply and divide positive and negative integers
+    text: Represent multiples of negative integers as repeated addition
+  - id: int-09
+    group: Multiply and divide positive and negative integers
+    text: Multiply and divide positive and negative integers with and without the use of digital tools
+  - id: int-10
+    group: Apply the 4 operations to integers
+    text: Apply the 4 operations to integers
+  - id: int-11
+    group: Apply the 4 operations to integers
+    text: Solve problems involving grouping symbols with integers
+  - id: int-12
+    group: Apply the 4 operations to integers
+    text: Apply the order of operations to evaluate expressions involving integers, with and without the use of digital tools
+  also: []
+- id: frc-fractions-decimals
+  title: 'Fractions, decimals and percentages: equivalence and order'
+  outcome: MA4-FRC-C-01
+  outcome_text: represents and operates with fractions, decimals and percentages to solve problems
+  points:
+  - id: frc-01
+    group: Compare fractions using equivalence
+    text: Determine the highest common factor (HCF) of 2 whole numbers
+  - id: frc-02
+    group: Compare fractions using equivalence
+    text: Examine methods of generating equivalent fractions
+  - id: frc-03
+    group: Compare fractions using equivalence
+    text: Simplify fractions by using methods, including determining the HCF of the numerator and denominator or repeated simplification using common factors
+  - id: frc-04
+    group: Compare fractions using equivalence
+    text: Create fractions with the same denominator to compare their sizes
+  - id: frc-05
+    group: Compare fractions using equivalence
+    text: Compare and order fractions with different denominators
+  - id: frc-06
+    group: Round decimals to a specified degree of accuracy using approximations
+    text: Round decimals to a given number of decimal places
+  - id: frc-07
+    group: Round decimals to a specified degree of accuracy using approximations
+    text: Apply the notation ≈ as a symbol of numerical approximation
+  - id: frc-08
+    group: Round decimals to a specified degree of accuracy using approximations
+    text: Reason why an approximation may be more appropriate than an exact answer and vice versa
+  - id: frc-09
+    group: Identify terminating and recurring decimals
+    text: Use either dot or vinculum notation for recurring (repeating) decimals
+  - id: frc-10
+    group: Identify terminating and recurring decimals
+    text: Classify decimals as recurring or terminating
+  - id: frc-11
+    group: Identify and make use of the relationship between fractions, decimals and percentages to carry out simple conversions
+    text: Define rational numbers as numbers that can be written in the form a/b, where a and b are integers and b ≠ 0
+  - id: frc-12
+    group: Identify and make use of the relationship between fractions, decimals and percentages to carry out simple conversions
+    text: Classify fractions and percentages as rational numbers
+  - id: frc-13
+    group: Identify and make use of the relationship between fractions, decimals and percentages to carry out simple conversions
+    text: Recognise and explain that numbers with terminating or recurring decimals are rational
+  - id: frc-14
+    group: Identify and make use of the relationship between fractions, decimals and percentages to carry out simple conversions
+    text: Represent fractions as decimals (terminating and recurring) and percentages
+  - id: frc-15
+    group: Identify and make use of the relationship between fractions, decimals and percentages to carry out simple conversions
+    text: Represent terminating decimals as fractions and percentages
+  - id: frc-16
+    group: Identify and make use of the relationship between fractions, decimals and percentages to carry out simple conversions
+    text: Represent improper fractions as mixed numbers and decimals, and vice versa
+  - id: frc-17
+    group: Identify and make use of the relationship between fractions, decimals and percentages to carry out simple conversions
+    text: Represent percentages as fractions and decimals
+  - id: frc-18
+    group: Examine the concept of irrational numbers
+    text: Identify and define irrational numbers as numbers that cannot be written in the form a/b where a and b are integers and b ≠ 0
+  - id: frc-19
+    group: Examine the concept of irrational numbers
+    text: Find approximations of irrational numbers using digital tools
+  - id: frc-20
+    group: Examine the concept of irrational numbers
+    text: Locate the approximate position of irrational numbers on a number line
+  - id: frc-21
+    group: Order and compare the value of fractions, decimals and percentages
+    text: Locate positive and negative fractions, decimals and mixed numbers on a number line to compare their relative values
+  - id: frc-22
+    group: Order and compare the value of fractions, decimals and percentages
+    text: Compare and order fractions, mixed numbers, decimals (terminating and recurring) and percentages
+  also: &id001 []
+- id: frc-operations-percentages
+  title: 'Fractions, decimals and percentages: calculating and percentages'
+  outcome: MA4-FRC-C-01
+  outcome_text: represents and operates with fractions, decimals and percentages to solve problems
+  points:
+  - id: frc-23
+    group: Solve problems that involve the addition and subtraction of fractions
+    text: Represent addition and subtraction of fractions with the same or unrelated denominators
+  - id: frc-24
+    group: Solve problems that involve the addition and subtraction of fractions
+    text: Solve problems involving adding and subtracting fractions and mixed numbers, including finding a common denominator
+  - id: frc-25
+    group: Solve problems that involve the addition and subtraction of fractions
+    text: Solve problems that involve subtracting a fraction from a whole number, with and without the use of digital tools
+  - id: frc-26
+    group: Solve problems that involve the multiplication and division of fractions and decimals
+    text: Compare and generalise the effect of multiplying or dividing by a number with magnitude between zero and one
+  - id: frc-27
+    group: Solve problems that involve the multiplication and division of fractions and decimals
+    text: Represent multiplication and division of decimals
+  - id: frc-28
+    group: Solve problems that involve the multiplication and division of fractions and decimals
+    text: Represent multiplication and division of fractions, including mixed numbers
+  - id: frc-29
+    group: Solve problems that involve the multiplication and division of fractions and decimals
+    text: Multiply and divide decimals, using digital tools to solve problems
+  - id: frc-30
+    group: Solve problems that involve the multiplication and division of fractions and decimals
+    text: Multiply and divide fractions and mixed numbers, with and without using digital tools to solve problems
+  - id: frc-31
+    group: Solve problems that involve the multiplication and division of fractions and decimals
+    text: Compare initial estimates with the results of calculations
+  - id: frc-32
+    group: Solve problems that involve the multiplication and division of fractions and decimals
+    text: Apply knowledge of fractions and decimals of quantities to solve problems
+  - id: frc-33
+    group: Solve problems that involve the multiplication and division of fractions and decimals
+    text: Apply knowledge of multiplication and division of fractions and decimals to solve problems
+  - id: frc-34
+    group: Represent one quantity as a fraction, decimal or percentage of another, with and without the use of digital tools
+    text: Represent one quantity as a fraction, decimal or percentage of another by considering appropriate units
+  - id: frc-35
+    group: Represent one quantity as a fraction, decimal or percentage of another, with and without the use of digital tools
+    text: Calculate percentage increases and decreases in various contexts
+  - id: frc-36
+    group: Represent one quantity as a fraction, decimal or percentage of another, with and without the use of digital tools
+    text: Examine the financial applications of percentage increase and decrease, including profit and/or loss as a percentage of cost price or selling price
+  - id: frc-37
+    group: Solve problems that involve the use of percentages
+    text: Apply knowledge of percentages to calculate quantities in various contexts
+  - id: frc-38
+    group: Solve problems that involve the use of percentages
+    text: Apply knowledge of percentage increases and decreases to solve problems in various contexts
+  - id: frc-39
+    group: Solve problems that involve the use of percentages
+    text: Solve real-life problems involving percentages using the unitary method or other techniques
+  - id: frc-40
+    group: Solve problems that involve the use of percentages
+    text: Solve financial problems involving percentages, specifically considering GST, profit and loss
+  also: *id001
+- id: rat-ratios-rates
+  title: Ratios and rates
+  outcome: MA4-RAT-C-01
+  outcome_text: solves problems involving ratios and rates, and analyses distance–time graphs
+  points:
+  - id: rat-01
+    group: Recognise and simplify ratios
+    text: Use ratios to compare 2 or more quantities measured in the same units
+  - id: rat-02
+    group: Recognise and simplify ratios
+    text: Identify and express one part of a ratio as a fraction of the whole
+  - id: rat-03
+    group: Recognise and simplify ratios
+    text: Simplify ratios
+  - id: rat-04
+    group: Solve problems involving ratios
+    text: Apply the unitary method to solve ratio problems
+  - id: rat-05
+    group: Solve problems involving ratios
+    text: Divide a quantity in a given ratio
+  - id: rat-06
+    group: Solve problems involving ratios
+    text: Solve real-life problems involving ratios
+  - id: rat-07
+    group: Recognise and simplify rates
+    text: Explain the differences between ratios and rates
+  - id: rat-08
+    group: Recognise and simplify rates
+    text: Represent given information as a simplified rate
+  - id: rat-09
+    group: Recognise and simplify rates
+    text: Convert between units for rates
+  - id: rat-10
+    group: Solve problems involving rates
+    text: Solve a variety of real-life problems involving rates
+  - id: rat-11
+    group: Solve problems involving rates
+    text: Examine financial applications of rates, such as best buys
+  - id: rat-12
+    group: Interpret and construct distance–time graphs from authentic data
+    text: Interpret distance–time graphs made up of straight-line segments with a negative, zero or positive slope
+  - id: rat-13
+    group: Interpret and construct distance–time graphs from authentic data
+    text: Calculate speeds for straight-line segments of given distance–time graphs
+  - id: rat-14
+    group: Interpret and construct distance–time graphs from authentic data
+    text: Create distance–time graphs made up of straight-line segments
+  also: []
+- id: alg-algebraic-techniques
+  title: Algebraic techniques
+  outcome: MA4-ALG-C-01
+  outcome_text: generalises number properties to operate with algebraic expressions including expansion and factorisation
+  points:
+  - id: alg-01
+    group: Examine the concept of pronumerals as a way of representing numbers
+    text: Examine and recognise that pronumerals can be used to represent one or more numerical values and when pronumerals have more than one numerical value, they may then be referred to as variables
+  - id: alg-02
+    group: Examine the concept of pronumerals as a way of representing numbers
+    text: Identify and define an algebraic expression as an expression formed by combining numbers and algebraic symbols using arithmetic operations
+  - id: alg-03
+    group: Examine the concept of pronumerals as a way of representing numbers
+    text: Use concise algebraic notation and conventions for multiplication, division and powers, and explain the meanings for each convention
+  - id: alg-04
+    group: Create algebraic expressions and evaluate them by substitution
+    text: Generate algebraic expressions by translating descriptions and vice versa
+  - id: alg-05
+    group: Create algebraic expressions and evaluate them by substitution
+    text: Substitute numbers into algebraic expressions and evaluate the result
+  - id: alg-06
+    group: Create algebraic expressions and evaluate them by substitution
+    text: Generate a number pattern from an algebraic expression
+  - id: alg-07
+    group: Extend and apply the laws and properties of arithmetic to algebraic terms and expressions
+    text: Generalise the associative property of addition and multiplication to algebraic expressions
+  - id: alg-08
+    group: Extend and apply the laws and properties of arithmetic to algebraic terms and expressions
+    text: Generalise the commutative property to algebraic expressions
+  - id: alg-09
+    group: Extend and apply the laws and properties of arithmetic to algebraic terms and expressions
+    text: Identify like terms, and add and subtract them to simplify algebraic expressions
+  - id: alg-10
+    group: Extend and apply the laws and properties of arithmetic to algebraic terms and expressions
+    text: Simplify algebraic expressions that involve multiplication and division, including simple algebraic fractions
+  - id: alg-11
+    group: Extend and apply the laws and properties of arithmetic to algebraic terms and expressions
+    text: Simplify algebraic expressions involving mixed operations
+  - id: alg-12
+    group: Extend and apply the distributive law to the expansion of algebraic expressions
+    text: Explain the role and meaning of grouping symbols in algebraic expressions
+  - id: alg-13
+    group: Extend and apply the distributive law to the expansion of algebraic expressions
+    text: Apply the distributive law to expand and simplify algebraic expressions by removing grouping symbols
+  - id: alg-14
+    group: Factorise algebraic expressions by identifying numerical and algebraic factors
+    text: Identify and list factors of a single term
+  - id: alg-15
+    group: Factorise algebraic expressions by identifying numerical and algebraic factors
+    text: Factorise algebraic expressions using knowledge of factors and finding the highest common numerical factor (HCF)
+  - id: alg-16
+    group: Factorise algebraic expressions by identifying numerical and algebraic factors
+    text: Factorise algebraic expressions using knowledge of factors by finding a common algebraic factor, including expressions involving more than 2 terms, and verify the result by expansion
+  also: []
+- id: ind-indices
+  title: Indices
+  outcome: MA4-IND-C-01
+  outcome_text: operates with primes and roots, positive-integer and zero indices involving numerical bases and establishes the relevant index laws
+  points:
+  - id: ind-01
+    group: Apply index notation to represent whole numbers as products of powers of prime numbers
+    text: Describe numbers written in index form using terms such as base, power, index and exponent
+  - id: ind-02
+    group: Apply index notation to represent whole numbers as products of powers of prime numbers
+    text: Represent numbers in index notation limited to positive powers
+  - id: ind-03
+    group: Apply index notation to represent whole numbers as products of powers of prime numbers
+    text: Represent in expanded form and evaluate numbers expressed in index notation, including powers of 10
+  - id: ind-04
+    group: Apply index notation to represent whole numbers as products of powers of prime numbers
+    text: Apply the order of operations to evaluate expressions involving indices
+  - id: ind-05
+    group: Apply index notation to represent whole numbers as products of powers of prime numbers
+    text: Determine and apply tests for divisibility for 2, 3, 4, 5, 6 and 10
+  - id: ind-06
+    group: Apply index notation to represent whole numbers as products of powers of prime numbers
+    text: Represent a whole number greater than one as a product of its prime factors, using index notation where appropriate
+  - id: ind-07
+    group: Examine cube roots and square roots
+    text: Use the notations for square root (√) and cube root (∛)
+  - id: ind-08
+    group: Examine cube roots and square roots
+    text: Recognise and describe the relationship between squares and square roots, and cubes and cube roots for positive numbers
+  - id: ind-09
+    group: Examine cube roots and square roots
+    text: Verify, through numerical examples, that √(ab) = √a × √b
+  - id: ind-10
+    group: Examine cube roots and square roots
+    text: Estimate the square root of any non-square whole number and the cube root of any non-cube whole number, then check using a calculator
+  - id: ind-11
+    group: Examine cube roots and square roots
+    text: Identify and describe exact and approximate solutions in the context of square roots and cube roots
+  - id: ind-12
+    group: Examine cube roots and square roots
+    text: Apply the order of operations to evaluate expressions involving square roots, cube roots, square numbers and cube numbers
+  - id: ind-13
+    group: Use index notation to establish the index laws with positive-integer indices and the zero index
+    text: Establish the multiplication, division and the power of a power index laws, by expressing each number in expanded form with numerical bases and positive-integer indices
+  - id: ind-14
+    group: Use index notation to establish the index laws with positive-integer indices and the zero index
+    text: Verify through numerical examples that (ab)² = a²b²
+  - id: ind-15
+    group: Use index notation to establish the index laws with positive-integer indices and the zero index
+    text: Establish the meaning of the zero index
+  - id: ind-16
+    group: Use index notation to establish the index laws with positive-integer indices and the zero index
+    text: Apply index laws to simplify and evaluate expressions with numerical bases
+  also: []
+- id: equ-equations
+  title: Equations
+  outcome: MA4-EQU-C-01
+  outcome_text: solves linear equations of up to 2 steps and quadratic equations of the form ax² = c
+  points:
+  - id: equ-01
+    group: Solve linear equations up to 2 steps
+    text: Represent number sentences involving unknown quantities using pronumerals
+  - id: equ-02
+    group: Solve linear equations up to 2 steps
+    text: Describe number sentences as equations
+  - id: equ-03
+    group: Solve linear equations up to 2 steps
+    text: Distinguish between and compare algebraic expressions and equations
+  - id: equ-04
+    group: Solve linear equations up to 2 steps
+    text: Solve linear equations with integer and non-integer solutions using algebraic techniques that involve up to 2 steps, including equations with pronumerals on both sides
+  - id: equ-05
+    group: Solve linear equations up to 2 steps
+    text: Model and solve word problems using equations of up to 2 steps
+  - id: equ-06
+    group: Solve and verify linear equations by substitution
+    text: Verify solutions to equations by substitution
+  - id: equ-07
+    group: Solve and verify linear equations by substitution
+    text: Solve problems involving linear equations, including those arising from substituting given values into formulas
+  - id: equ-08
+    group: Solve quadratic equations
+    text: Reason why there are 2 values of x that satisfy a quadratic equation of the form x² = c if c > 0
+  - id: equ-09
+    group: Solve quadratic equations
+    text: Solve problems involving quadratic equations of the form ax² = c, giving answers in exact form and as decimal approximations
+  - id: equ-10
+    group: Solve quadratic equations
+    text: Solve quadratic equations arising from substitution into a formula
+  also: []
+- id: lin-linear-relationships
+  title: Linear relationships
+  outcome: MA4-LIN-C-01
+  outcome_text: creates and displays number patterns and finds graphical solutions to problems involving linear relationships
+  points:
+  - id: lin-01
+    group: Plot and identify points on the Cartesian plane
+    text: Plot and label points on the Cartesian plane of given coordinates, including those with coordinates that are not whole numbers
+  - id: lin-02
+    group: Plot and identify points on the Cartesian plane
+    text: Identify and record the coordinates of given points on the Cartesian plane, including those with coordinates that are not whole numbers
+  - id: lin-03
+    group: Plot linear relationships on the Cartesian plane
+    text: Construct a geometric pattern and record the results in a table of values
+  - id: lin-04
+    group: Plot linear relationships on the Cartesian plane
+    text: Represent a given number pattern (including decreasing patterns) using a table of values
+  - id: lin-05
+    group: Plot linear relationships on the Cartesian plane
+    text: Describe a number pattern in words and generate an equation using algebraic symbols
+  - id: lin-06
+    group: Plot linear relationships on the Cartesian plane
+    text: Apply an equation generated from a pattern to calculate the corresponding value for a smaller or larger number
+  - id: lin-07
+    group: Plot linear relationships on the Cartesian plane
+    text: Recognise that a linear relationship can be represented by a number pattern, an equation (or a rule using algebraic symbols), a table of values, a set of pairs of coordinates and a line graphed
+      on a Cartesian plane, and move flexibly between these representations
+  - id: lin-08
+    group: Plot linear relationships on the Cartesian plane
+    text: Explain that there are an infinite number of ordered pairs that satisfy a given linear relationship by extending a line joining a set of points on the Cartesian plane
+  - id: lin-09
+    group: Plot linear relationships on the Cartesian plane
+    text: Compare similarities and differences of multiple straight-line graphs on the same set of axes using graphing applications
+  - id: lin-10
+    group: Plot linear relationships on the Cartesian plane
+    text: Describe linear relationships in real-life contexts and solve related problems
+  - id: lin-11
+    group: Solve linear equations using graphical techniques
+    text: Recognise that each point on the graph of a linear relationship satisfies the equation of a line
+  - id: lin-12
+    group: Solve linear equations using graphical techniques
+    text: Apply graphs of linear relationships to solve a corresponding linear equation using graphing applications
+  - id: lin-13
+    group: Solve linear equations using graphical techniques
+    text: Graph 2 intersecting lines on the same set of axes and identify the point of intersection using either graphing applications or a table of values
+  - id: lin-14
+    group: Solve linear equations using graphical techniques
+    text: Verify that the point of intersection satisfies the equations of both lines
+  also: []
+- id: len-length
+  title: Length
+  outcome: MA4-LEN-C-01
+  outcome_text: applies knowledge of the perimeter of plane shapes and the circumference of circles to solve problems
+  points:
+  - id: len-01
+    group: Solve problems involving the perimeter of various quadrilaterals and simple composite figures
+    text: Solve problems involving the perimeter of plane shapes, including parallelograms, trapeziums, rhombuses and kites
+  - id: len-02
+    group: Solve problems involving the perimeter of various quadrilaterals and simple composite figures
+    text: Solve problems relating to the perimeter of simple composite figures
+  - id: len-03
+    group: Solve problems involving the perimeter of various quadrilaterals and simple composite figures
+    text: Compare methods of solution for finding perimeter and evaluate the efficiency of those methods
+  - id: len-04
+    group: Describe the relationships between the features of circles
+    text: Identify and describe the relationship between circle features, including the radius, diameter, arc, chord, sector and segment of a circle, and a tangent to a circle
+  - id: len-05
+    group: Describe the relationships between the features of circles
+    text: Define π as the ratio of the circumference to the diameter of any circle
+  - id: len-06
+    group: Describe the relationships between the features of circles
+    text: Verify that the number π is a constant and develop the formula for the circumference of a circle
+  - id: len-07
+    group: Describe the relationships between the features of circles
+    text: Apply the formula for the circumference of a circle in terms of the diameter d or radius r (circumference of a circle = πd or 2πr) to solve related problems
+  - id: len-08
+    group: Describe the relationships between the features of circles
+    text: Establish the arc length formula l = θ/360 × 2πr where l is the arc length and θ is the angle subtended at the centre by the arc
+  - id: len-09
+    group: Describe the relationships between the features of circles
+    text: Solve problems by finding arc lengths and the perimeter of sectors, giving an exact answer in terms of π or an approximate answer
+  - id: len-10
+    group: Describe the relationships between the features of circles
+    text: Find the perimeter of quadrants, semicircles and simple composite figures consisting of 2 shapes in a variety of contexts, including using digital tools
+  also: []
+- id: pyt-pythagoras
+  title: Right-angled triangles (Pythagoras’ theorem)
+  outcome: MA4-PYT-C-01
+  outcome_text: applies Pythagoras’ theorem to solve problems in various contexts
+  points:
+  - id: pyt-01
+    group: Identify and define Pythagoras’ theorem
+    text: Identify and describe the hypotenuse as the side opposite the right angle and the longest side in any right-angled triangle
+  - id: pyt-02
+    group: Identify and define Pythagoras’ theorem
+    text: Establish the relationship between the lengths of the sides of a right-angled triangle
+  - id: pyt-03
+    group: Identify and define Pythagoras’ theorem
+    text: Use the relationship to record and define Pythagoras’ theorem both algebraically and in words
+  - id: pyt-04
+    group: Examine problems involving Pythagoras’ theorem
+    text: Apply Pythagoras’ theorem to find the unknown length of a side in a right-angled triangle, giving answers in an exact form or as decimal approximations
+  - id: pyt-05
+    group: Examine problems involving Pythagoras’ theorem
+    text: Apply the converse of Pythagoras’ theorem to establish whether a triangle is right angled
+  - id: pyt-06
+    group: Examine problems involving Pythagoras’ theorem
+    text: Solve practical problems involving Pythagoras’ theorem before exploring a variety of related problems
+  - id: pyt-07
+    group: Examine problems involving Pythagoras’ theorem
+    text: Justify whether a set of 3 integers is a Pythagorean triad
+  also: []
+- id: are-area
+  title: Area
+  outcome: MA4-ARE-C-01
+  outcome_text: applies knowledge of area and composite area involving triangles, quadrilaterals and circles to solve problems
+  points:
+  - id: are-01
+    group: Develop and use formulas to find the area of rectangles, triangles and parallelograms to solve problems
+    text: 'Apply the formula to find the area of a rectangle or square: A = lb'
+  - id: are-02
+    group: Develop and use formulas to find the area of rectangles, triangles and parallelograms to solve problems
+    text: 'Develop and apply the formula to find the area of a triangle: A = ½bh, where b is the base length and h is the perpendicular height'
+  - id: are-03
+    group: Develop and use formulas to find the area of rectangles, triangles and parallelograms to solve problems
+    text: 'Develop and apply the formula to find the area of a parallelogram: A = bh where b is the base length and h is the perpendicular height'
+  - id: are-04
+    group: Develop and use formulas to find the area of rectangles, triangles and parallelograms to solve problems
+    text: Calculate the area of composite figures that can be dissected into rectangles, squares, parallelograms or triangles to solve problems
+  - id: are-05
+    group: Develop and use the formula to find the area of circles and sectors to solve problems
+    text: 'Develop and apply the formula to find the area of a circle: A = πr², where r is the length of the radius'
+  - id: are-06
+    group: Develop and use the formula to find the area of circles and sectors to solve problems
+    text: Explain how the area of a sector can be developed from the area of a circle A = θ/360 × πr²
+  - id: are-07
+    group: Develop and use the formula to find the area of circles and sectors to solve problems
+    text: Find the area of quadrants, semicircles and sectors, and apply these formulas in the context of real-life problems
+  - id: are-08
+    group: Develop and use the formula to find the area of circles and sectors to solve problems
+    text: Calculate the areas of composite shapes involving quadrants, semicircles and sectors to solve problems
+  - id: are-09
+    group: Develop and use the formulas to find the area of trapeziums, rhombuses and kites to solve problems
+    text: 'Develop and apply the formula to find the area of a kite or rhombus: A = ½xy, where x and y are the lengths of the diagonals'
+  - id: are-10
+    group: Develop and use the formulas to find the area of trapeziums, rhombuses and kites to solve problems
+    text: 'Develop and apply the formula to find the area of a trapezium: A = h/2 (a + b), where h is the perpendicular height and a and b are the lengths of parallel sides'
+  - id: are-11
+    group: Develop and use the formulas to find the area of trapeziums, rhombuses and kites to solve problems
+    text: Calculate the area of composite shapes involving trapeziums, kites and rhombuses to solve problems
+  - id: are-12
+    group: Choose appropriate units of measurement for area and convert between units
+    text: Choose an appropriate unit to measure the area of different shapes and surfaces, and justify the choice
+  - id: are-13
+    group: Choose appropriate units of measurement for area and convert between units
+    text: Convert between metric units of area using 1 cm² = 100 mm²
+  also: []
+- id: vol-volume
+  title: Volume
+  outcome: MA4-VOL-C-01
+  outcome_text: applies knowledge of volume and capacity to solve problems involving right prisms and cylinders
+  points:
+  - id: vol-01
+    group: Describe the different views of prisms and solids that have been formed from prism combinations
+    text: Represent prisms from different views in 2 dimensions, including top, side, front and back views
+  - id: vol-02
+    group: Describe the different views of prisms and solids that have been formed from prism combinations
+    text: Describe and illustrate solids formed from prism combinations from different views in 2 dimensions, including top, side, front and back views
+  - id: vol-03
+    group: Describe the different views of prisms and solids that have been formed from prism combinations
+    text: Identify and illustrate the cross-sections of different prisms
+  - id: vol-04
+    group: Describe the different views of prisms and solids that have been formed from prism combinations
+    text: Examine the idea that prisms have a uniform cross-section that is equal to the base area
+  - id: vol-05
+    group: Describe the different views of prisms and solids that have been formed from prism combinations
+    text: Determine if a particular solid has a uniform cross-section
+  - id: vol-06
+    group: Develop and apply the formula to find the volume of a prism to solve problems
+    text: 'Develop the formula for the volume of a prism: V = base area × height, leading to V = Ah'
+  - id: vol-07
+    group: Develop and apply the formula to find the volume of a prism to solve problems
+    text: Apply the formula for the volume of a prism to prisms with uniform cross-sections to solve problems
+  - id: vol-08
+    group: Develop the formula for finding the volume of a cylinder and apply the formula to solve problems
+    text: 'Develop and apply the formula to solve problems involving the volume of cylinders: V = πr²h, where r is the length of the radius of the base and h is the perpendicular height'
+  - id: vol-09
+    group: Choose appropriate units of measurement for volume and capacity and convert between units
+    text: Recognise that 1000 L is equal to 1 kilolitre (kL) and use the abbreviation
+  - id: vol-10
+    group: Choose appropriate units of measurement for volume and capacity and convert between units
+    text: Recognise that 1000 kL is equal to 1 megalitre (ML) and use the abbreviation
+  - id: vol-11
+    group: Choose appropriate units of measurement for volume and capacity and convert between units
+    text: Choose an appropriate unit to measure the volume or capacity of different objects and justify the choice
+  - id: vol-12
+    group: Choose appropriate units of measurement for volume and capacity and convert between units
+    text: Convert between metric units of volume and capacity (1 cm³ = 1000 mm³, 1 cm³ = 1 mL, 1 m³ = 1000 L = 1 kL, 1000 kL = 1 ML)
+  - id: vol-13
+    group: Choose appropriate units of measurement for volume and capacity and convert between units
+    text: Solve practical problems involving the volume and capacity of right prisms and cylinders
+  also: []
+- id: ang-angle-relationships
+  title: Angle relationships
+  outcome: MA4-ANG-C-01
+  outcome_text: applies angle relationships to solve problems, including those related to transversals on sets of parallel lines
+  points:
+  - id: ang-01
+    group: Apply the language, notation and conventions of geometry
+    text: Use appropriate terminology and conventions to define, label and name points, rays, lines and intervals using capital letters
+  - id: ang-02
+    group: Apply the language, notation and conventions of geometry
+    text: Identify and label the vertex and arms of an angle with capital letters
+  - id: ang-03
+    group: Apply the language, notation and conventions of geometry
+    text: Use appropriate conventions to label and name angles
+  - id: ang-04
+    group: Apply the language, notation and conventions of geometry
+    text: Use common conventions to indicate right angles, equal angles and intervals on diagrams
+  - id: ang-05
+    group: Identify geometrical properties of angles at a point
+    text: Identify right angles, straight angles, angles of complete revolution and vertically opposite angles
+  - id: ang-06
+    group: Identify geometrical properties of angles at a point
+    text: Apply the terms complementary and supplementary to a pair of angles adding to 90° and 180°, respectively
+  - id: ang-07
+    group: Identify geometrical properties of angles at a point
+    text: Apply the term adjacent angles to a pair of angles with a common arm and common vertex
+  - id: ang-08
+    group: Identify and describe corresponding, alternate and co-interior angles when 2 straight lines are crossed by a transversal, including parallel lines
+    text: Identify and describe perpendicular lines using the symbol for is perpendicular to (⊥)
+  - id: ang-09
+    group: Identify and describe corresponding, alternate and co-interior angles when 2 straight lines are crossed by a transversal, including parallel lines
+    text: Apply the common conventions to indicate parallel lines on diagrams
+  - id: ang-10
+    group: Identify and describe corresponding, alternate and co-interior angles when 2 straight lines are crossed by a transversal, including parallel lines
+    text: Identify and describe pairs of parallel lines using the symbol for is parallel to (∥)
+  - id: ang-11
+    group: Identify and describe corresponding, alternate and co-interior angles when 2 straight lines are crossed by a transversal, including parallel lines
+    text: Identify and define transversals, including transversals of parallel lines
+  - id: ang-12
+    group: Identify and describe corresponding, alternate and co-interior angles when 2 straight lines are crossed by a transversal, including parallel lines
+    text: Identify, name and measure alternate angle pairs, corresponding angle pairs and co-interior angle pairs for 2 lines cut by a transversal
+  - id: ang-13
+    group: Identify and describe corresponding, alternate and co-interior angles when 2 straight lines are crossed by a transversal, including parallel lines
+    text: Verify and identify corresponding angles and alternate angles as equal, and co-interior angles as supplementary, when a pair of parallel lines is cut by a transversal
+  - id: ang-14
+    group: Identify and describe corresponding, alternate and co-interior angles when 2 straight lines are crossed by a transversal, including parallel lines
+    text: Justify that 2 lines are parallel by using properties of alternate, corresponding or co-interior angles on parallel lines
+  - id: ang-15
+    group: Solve numerical problems involving angles using reasoning
+    text: Apply the knowledge of angle relationships including angles at a point to find the sizes of unknown angles embedded in diagrams and give reasons
+  - id: ang-16
+    group: Solve numerical problems involving angles using reasoning
+    text: Apply the knowledge of angles associated with parallel lines to find the sizes of unknown angles embedded in related diagrams and give reasons
+  also: []
+- id: geo-geometrical-figures
+  title: Properties of geometrical figures
+  outcome: MA4-GEO-C-01
+  outcome_text: identifies and applies the properties of triangles and quadrilaterals to solve problems
+  points:
+  - id: geo-01
+    group: Classify triangles according to their side and angle properties
+    text: Label triangles using appropriate text and symbols
+  - id: geo-02
+    group: Classify triangles according to their side and angle properties
+    text: Classify and describe types of triangles based on their properties, including acute-angled, right-angled, obtuse-angled, equilateral, isosceles and scalene triangles
+  - id: geo-03
+    group: Classify quadrilaterals and describe their properties
+    text: Identify quadrilaterals using naming conventions
+  - id: geo-04
+    group: Classify quadrilaterals and describe their properties
+    text: Distinguish between convex and non-convex quadrilaterals
+  - id: geo-05
+    group: Classify quadrilaterals and describe their properties
+    text: Verify and describe the properties of the special quadrilaterals which include parallelograms, rectangles, rhombuses, squares, trapeziums and kites
+  - id: geo-06
+    group: Classify quadrilaterals and describe their properties
+    text: Identify and label the properties of the special quadrilaterals using appropriate conventions
+  - id: geo-07
+    group: Classify quadrilaterals and describe their properties
+    text: Classify quadrilaterals based on their properties
+  - id: geo-08
+    group: Classify quadrilaterals and describe their properties
+    text: Justify why some quadrilaterals may be classified as more than one type of quadrilateral
+  - id: geo-09
+    group: Apply the properties of triangles and quadrilaterals
+    text: Prove that the interior angle sum of a triangle is 180° with or without digital tools
+  - id: geo-10
+    group: Apply the properties of triangles and quadrilaterals
+    text: Prove that any exterior angle of a triangle equals the sum of the 2 interior opposite angles
+  - id: geo-11
+    group: Apply the properties of triangles and quadrilaterals
+    text: Apply the angle sum of a triangle to prove that the angle sum of a quadrilateral is 360°
+  - id: geo-12
+    group: Apply the properties of triangles and quadrilaterals
+    text: Apply the properties of triangles and quadrilaterals to determine unknown sides and angles to solve problems, giving reasons
+  also: []
+- id: dat-classify-display
+  title: Data classification and visualisation
+  outcome: MA4-DAT-C-01
+  outcome_text: classifies and displays data using a variety of graphical representations
+  points:
+  - id: dcv-01
+    group: Classify data as either numerical (discrete or continuous) or categorical (nominal or ordinal) variables
+    text: Define a variable in the context of statistics as any characteristic, number or quantity that can be measured or counted
+  - id: dcv-02
+    group: Classify data as either numerical (discrete or continuous) or categorical (nominal or ordinal) variables
+    text: Classify and describe variables as numerical or categorical
+  - id: dcv-03
+    group: Classify data as either numerical (discrete or continuous) or categorical (nominal or ordinal) variables
+    text: Describe a numerical variable as either discrete or continuous
+  - id: dcv-04
+    group: Classify data as either numerical (discrete or continuous) or categorical (nominal or ordinal) variables
+    text: Describe a categorical variable as nominal or ordinal
+  - id: dcv-05
+    group: Classify data as either numerical (discrete or continuous) or categorical (nominal or ordinal) variables
+    text: Distinguish between and compare numerical (discrete or continuous) and categorical (nominal or ordinal) variables
+  - id: dcv-06
+    group: Display data using graphical representations relevant to the purpose of the data
+    text: Represent single datasets using graphs, including frequency histograms and polygons, dot plots, stem-and-leaf plots, divided bar graphs, column graphs, line graphs, sector graphs and pictograms,
+      with or without digital tools
+  - id: dcv-07
+    group: Display data using graphical representations relevant to the purpose of the data
+    text: Include sources, titles, labels and scales when displaying data in a graph
+  - id: dcv-08
+    group: Display data using graphical representations relevant to the purpose of the data
+    text: Select the type of graph best suited to represent various single datasets and justify the choice of graph
+  - id: dcv-09
+    group: Display data using graphical representations relevant to the purpose of the data
+    text: Represent a dataset using a statistical infographic and justify the choice of graphical representation used
+  - id: dcv-10
+    group: Interpret data in graphical representations
+    text: Identify and interpret data displayed on graphs
+  - id: dcv-11
+    group: Interpret data in graphical representations
+    text: Identify features of graphical representations to draw conclusions
+  - id: dcv-12
+    group: Interpret data in graphical representations
+    text: Interpret patterns in graphical representations to make predictions
+  - id: dcv-13
+    group: Interpret data in graphical representations
+    text: Explain why a given graphical representation can lead to a misinterpretation of data
+  also: []
+- id: dat-analysis
+  title: Data analysis
+  outcome: MA4-DAT-C-02
+  outcome_text: analyses simple datasets using measures of centre, range and shape of the data
+  points:
+  - id: dan-01
+    group: Calculate and compare the mean, median, mode and range for simple datasets
+    text: Calculate the mean (x̄) of a set of data using digital tools
+  - id: dan-02
+    group: Calculate and compare the mean, median, mode and range for simple datasets
+    text: Calculate and describe the mean, median, mode and range of a dataset
+  - id: dan-03
+    group: Calculate and compare the mean, median, mode and range for simple datasets
+    text: Classify the mean, median and/or mode as measure(s) of centre to represent the average or typical value of a dataset
+  - id: dan-04
+    group: Calculate and compare the mean, median, mode and range for simple datasets
+    text: Describe and interpret data displays using mean, median and range
+  - id: dan-05
+    group: Calculate and compare the mean, median, mode and range for simple datasets
+    text: Identify and describe datasets as having no modes (uniform), one mode (unimodal), 2 modes (bimodal) or multiple modes (multimodal)
+  - id: dan-06
+    group: Calculate and compare the mean, median, mode and range for simple datasets
+    text: Identify the range as a measure of spread to describe variation in a dataset
+  - id: dan-07
+    group: Calculate and compare the mean, median, mode and range for simple datasets
+    text: Compare simple datasets using the mean, median, mode and range
+  - id: dan-08
+    group: Interpret the effect individual data points have on measures of centre and range
+    text: Informally identify clusters, gaps and outliers in datasets and give reasons for their occurrence in the context of the data
+  - id: dan-09
+    group: Interpret the effect individual data points have on measures of centre and range
+    text: Identify and explain the impact of adding or removing data values that are clustered at one end of a dataset on the measures of centre
+  - id: dan-10
+    group: Interpret the effect individual data points have on measures of centre and range
+    text: Identify and explain the impact of outliers on the measures of centre and range
+  - id: dan-11
+    group: Interpret the effect individual data points have on measures of centre and range
+    text: Determine and justify the most appropriate measure of centre to summarise the data in its context
+  - id: dan-12
+    group: Analyse datasets presented in various ways and draw conclusions
+    text: Identify and describe the shape and distribution of a dataset using the terms symmetrical, negatively skewed and positively skewed
+  - id: dan-13
+    group: Analyse datasets presented in various ways and draw conclusions
+    text: Define a census as a study of every unit, everyone or everything in a population
+  - id: dan-14
+    group: Analyse datasets presented in various ways and draw conclusions
+    text: Define a sample as a subset of units in a population selected to represent all units in a population of interest
+  - id: dan-15
+    group: Analyse datasets presented in various ways and draw conclusions
+    text: Draw conclusions and make informed decisions about data gathered using data-collection techniques, including census and sampling, which is then presented in tables, graphs and charts
+  also: []
+- id: pro-probability
+  title: Probability
+  outcome: MA4-PRO-C-01
+  outcome_text: solves problems involving the probabilities of simple chance experiments
+  points:
+  - id: pro-01
+    group: Determine probabilities for chance experiments
+    text: List the sample space for chance experiments
+  - id: pro-02
+    group: Determine probabilities for chance experiments
+    text: Express the probability of an event, which has a finite number of equally likely outcomes, as P(event) = number of favourable outcomes / total number of outcomes
+  - id: pro-03
+    group: Determine probabilities for chance experiments
+    text: Recognise that probabilities range from 0 (impossible) to 1 (certain) and that equally likely outcomes have equal probabilities
+  - id: pro-04
+    group: Determine probabilities for chance experiments
+    text: Verify that the total of the probabilities of all possible outcomes of an event is 1
+  - id: pro-05
+    group: Determine probabilities for chance experiments
+    text: Identify and describe theoretical (expected) probabilities as being the likelihood of outcomes occurring under fair or unbiased conditions
+  - id: pro-06
+    group: Determine probabilities for chance experiments
+    text: Explain that observed probability is the relative frequency resulting from repeated trials of a simulation and determine observed probabilities
+  - id: pro-07
+    group: Determine probabilities for chance experiments
+    text: Explore relative frequencies by using a random number generator to repeat a chance experiment a number of times
+  - id: pro-08
+    group: Determine probabilities for complementary events
+    text: Identify and describe the complement of an event
+  - id: pro-09
+    group: Determine probabilities for complementary events
+    text: Verify that the sum of the probability of an event and its complement is a total of 1
+  - id: pro-10
+    group: Determine probabilities for complementary events
+    text: Solve problems involving the probability of complementary events
+  - id: pro-11
+    group: Determine probabilities for complementary events
+    text: Represent the possible outcomes for complementary events in various forms
+  also: []
+- id: wm-working-mathematically
+  title: Working mathematically
+  outcome: MAO-WM-01
+  outcome_text: develops understanding and fluency in mathematics through exploring and connecting mathematical concepts, choosing and applying mathematical techniques to solve problems, and communicating
+    their thinking and reasoning coherently and clearly
+  points:
+  - id: wm-01
+    group: 'A student develops understanding and fluency in mathematics through:'
+    text: exploring and connecting mathematical concepts
+  - id: wm-02
+    group: 'A student develops understanding and fluency in mathematics through:'
+    text: choosing and applying mathematical techniques to solve problems
+  - id: wm-03
+    group: 'A student develops understanding and fluency in mathematics through:'
+    text: communicating their thinking and reasoning coherently and clearly
+  also: []

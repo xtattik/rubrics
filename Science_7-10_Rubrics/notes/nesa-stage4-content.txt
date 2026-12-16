@@ -1,0 +1,235 @@
+# SC4-WS-01 | uses scientific tools and instruments for observations
+## WS Observing
+Make observations using the senses to compare properties of objects, living things and events
+Demonstrate competency when using scientific equipment to make observations
+Make relevant observations and measure quantities, including length, mass, temperature and volume
+Make a series of observations and measurements that are appropriate to answer a question that has been posed
+# SC4-WS-02 | identifies questions and makes predictions to guide scientific investigations
+## WS Questioning and predicting
+Identify questions and problems that can be investigated scientifically
+Make predictions based on scientific knowledge and observations
+# SC4-WS-03 | plans safe and valid investigations
+## WS Planning investigations
+Identify the purpose of an investigation
+Identify the independent, dependent and controlled variable(s)
+Identify the type of data that needs to be collected in a range of investigations
+Outline the method and equipment needed to undertake an investigation
+Outline steps to manage safety risks before, during and after an investigation
+# SC4-WS-04 | follows a planned procedure to undertake safe and valid investigations
+## WS Conducting investigations
+Employ safe work practices and manage risks using work health and safety (WHS) practices
+Assemble and use appropriate equipment and resources to perform an investigation
+Follow the planned procedure, including the measurement and control of variables
+Record observations and measurements accurately, using correct units for physical quantities
+Use a wide range of reliable secondary sources and acknowledge their sources
+# SC4-WS-05 | uses a variety of ways to process and represent data
+## WS Processing data and information
+Extract information from texts, diagrams, flow charts, tables, databases, graphs and multimedia resources
+Use a range of representations to organise data, including graphs, keys, models, diagrams, tables and spreadsheets
+Include sources, titles, labels and scales when displaying data in a graph
+Select the type of graph best suited to represent various single datasets and justify this choice
+Calculate the mean and range of a dataset
+Convert between units of measurement
+# SC4-WS-06 | uses data to identify trends, patterns and relationships, and draw conclusions
+## WS Analysing data and information
+Assess the reliability of gathered data and information by comparing it to observations and information from other sources, including published scientific writing
+Identify patterns and relationships in graphs, keys, models, diagrams, tables and spreadsheets
+Identify data which supports or refutes a testable statement being investigated or a proposed solution to a problem
+Use scientific understanding to identify relationships and draw conclusions based on students’ data and secondary sources
+Propose inferences based on presented information and observations
+Evaluate the method used to investigate a question or solve a problem, including evaluating the quality of the data collected and identifying possible improvements to the investigation
+# SC4-WS-07 | identifies problem-solving strategies and proposes solutions
+## WS Problem-solving
+Identify problems and devise possible strategies or solutions
+Use identified strategies to suggest possible solutions to a familiar problem
+Use given evaluation criteria to select optimal solutions to problems
+Identify cause-and-effect relationships and develop models to explain phenomena
+Evaluate the suitability of different strategies for solving an identified problem using given criteria
+# SC4-WS-08 | communicates scientific concepts and ideas using a range of communication forms
+## WS Communicating
+Present findings and ideas in a range of communication forms, including using relevant scientific terms, diagrams and graphical representations, as appropriate to audience and purpose
+Create written texts to communicate scientific concepts, ideas or investigations using conventional scientific text structures
+# SC4-OTU-01 | explains how observations are used by scientists to increase knowledge and understanding of the Universe
+## OTU Nature of science
+Discuss that the purpose of science is to build knowledge and understanding of the world and the Universe through observation, experimentation and analysis
+Recognise how scientific knowledge can be represented in branches of biology, chemistry, physics and geology, and consider how modern scientific knowledge is interdisciplinary and transdisciplinary
+Explore why scientific research is usually collaborative and builds on the work of others
+Identify that scientific theories and laws are based on repeated experiments and observations that describe or predict a range of natural phenomena
+## OTU Practice of science
+Identify that the practice of science involves using the Working scientifically processes
+Use a variety of analog and digital measuring devices in scientific investigations to compare the range, sensitivity and accuracy of observations provided by those instruments
+Compare and contrast the accuracy and reliability of observations made using the senses with those obtained using measuring equipment
+Explain how observations of natural phenomena can be used to make inferences and testable predictions
+Explore the different approaches scientists use in scientific research, including systematic observations and controlled experiments
+Follow a sequence of instructions to safely conduct an investigation, and use scientific tools and instruments to observe how changing the independent variable of the investigation can cause a change in its dependent variable
+Conduct an investigation using scientific tools and instruments to make a series of observations over time
+Tabulate and graph data from an investigation to identify trends, patterns and relationships, and draw conclusions
+## OTU Space science
+Compare historical and current solar system models to show how models are modified or rejected due to new scientific evidence
+Explain that predictable and observable phenomena on the Earth are caused by the relative positions of the Sun, the Earth and the Moon
+Use physical models or virtual simulations to explain the cyclic patterns of lunar phases and eclipses of the Sun and Moon
+## OTU Aboriginal and Torres Strait Islander Peoples’ Cultural Knowledges of astronomy
+Investigate the similarities between Aboriginal and Torres Strait Islander accounts and mainstream scientific explanations about the phases of the Moon and how the phases affect tides
+Explain how Aboriginal and Torres Strait Islander Peoples use stars to identify specific weather phenomena
+Describe how Aboriginal and/or Torres Strait Islander Peoples predicted seasonal phenomena based on their observations of the stars and phases of the Moon to predict animal behaviour, plant cycles and tidal changes
+## OTU Observing the Universe in context
+Investigate how a recent advancement in science has increased knowledge of the world and the Universe
+# SC4-FOR-01 | describes the effects of forces in everyday contexts
+## FOR Forces in action
+Explain forces as either direct (contact) or indirect (non-contact)
+Conduct a practical investigation on the effects of a range of direct and indirect forces
+Use force diagrams to model balanced and unbalanced forces
+Analyse force diagrams to make predictions
+Examine the relationship between force and energy
+Describe the electrostatic and gravitational forces exerted between objects
+Use the concept of forces to describe the motion of objects in orbit
+Define weight force as the mass × the acceleration due to gravity (F = mg)
+Perform calculations using the equation F = mg to solve for unknowns
+## FOR Magnets in everyday life
+Describe how magnets attract or repel each other based on their polarity
+Conduct a practical investigation to test the effect of distance on the action of a magnet
+Observe and map the magnetic fields of magnets
+Conduct a practical investigation to construct electromagnets and compare their strength
+## FOR Simple machines in everyday life
+Explore the role of simple machines, from now and in the past, as used in everyday life
+Conduct a series of practical investigations using simple machines to investigate the action of forces
+Investigate how simple machines, such as levers and pulleys, are used to change the magnitude of force needed when performing a task
+Identify examples of Aboriginal and Torres Strait Islander Peoples’ application of Knowledge about forces
+Investigate how simple machines can solve everyday issues
+## FOR Forces in context
+Investigate examples of forces and magnetism in familiar contexts
+# SC4-CLS-01 | describes the unique features of cells in living things and how structural features can be used to classify organisms
+## CC Classification of living things
+Describe the characteristics of living things
+Discuss the role and importance of classification in ordering and organising the diversity of life on Earth
+Classify species using scientific conventions from the binomial system of classification, including kingdom, phylum, class, order, family, genus and species
+Conduct an investigation to observe and identify the similarities and differences of structural features within and between groups of organisms
+Investigate how organisms in an Australian habitat are adapted to their environment and document findings in a written scientific report
+Interpret dichotomous keys to identify organisms surveyed in an Australian habitat
+Explain how plants and animals are classified in Aboriginal and Torres Strait Islander Cultures based on their uses, forms and functions
+## CC Cells
+Outline cell theory
+Identify which cell structures and organelles are common in plant and animal cells
+Describe the functions of the cell membrane, cytoplasm, nucleus containing DNA, mitochondria and chloroplasts
+Compare the structure of plant and animal cells to identify similarities and differences
+Conduct an investigation to observe and record the similarities and differences between different cells, including fungi, bacteria, plant and animal cells, using microscopes and/or images obtained from microscopes
+Identify cellular respiration via mitochondria, and photosynthesis via chloroplasts, as examples of important processes that take place in specialised organelles
+Draw single-celled organisms observed under a microscope
+Describe the role of specialised cells in multicellular organisms and explain why they are needed
+Represent the arrangement of specialised cells in tissues and in organs
+Examine the relationship between structure and function for a range of specialised cells
+Conduct a practical investigation to observe and compare prepared slides of specialised cells
+## CC Cells and classification in context
+Research an organism to explain its classification and describe how it embodies all the characteristics shared by living things
+# SC4-SOL-01 | explains how the properties of substances enable separation in a range of techniques
+## SM Properties of matter
+Identify the 3 main states of matter and how they are represented in the movement of water on earth
+Conduct an investigation to measure and graph the temperature of water to identify the changes of state as heated over time
+Represent changes in the state of matter in terms of particle arrangement and movement
+Compare the properties of matter in different states, including the relative strength of attractive forces between solid, liquid and gas particles, to explain differences in the behaviours of the 3 states of matter
+## SM Properties of water
+Investigate the other physical properties of water, such as density, buoyancy and surface tension
+Conduct a practical investigation and select appropriate equipment to measure the density of water and other substances, and record the results in a table to compare the calculated density with SI data
+Determine the volume and mass of regular-shaped and irregular-shaped objects to calculate their density using the formula (density = mass ÷ volume)
+## SM Solutions
+Investigate what substances dissolve in water and discuss findings using key terms, including soluble, insoluble, solubility, solute, solvent and solution
+Conduct and document a practical investigation to measure solubility of different solutes in water, and present data using tables and relevant graphs
+Qualitatively investigate the effect of temperature on solubility
+Describe how solutions can be modelled using particle theory
+Compare the properties of dilute, concentrated, saturated and supersaturated solutions
+## SM Separating mixtures
+Distinguish between atoms, mixtures and compounds and explain their properties using particle theory
+Classify matter as pure substances, including elements and compounds, and impure substances, including mixtures based on their particle composition
+Explain how the physical properties of substances are used to separate mixtures
+Conduct a series of practical investigations to explore common techniques to separate mixtures
+Investigate techniques used by Aboriginal and/or Torres Strait Islander Peoples to separate mixtures
+Investigate an industrial separation technique
+## SM Solutions and mixtures in context
+Model how a body of water can become polluted, and plan and conduct a practical investigation that attempts to remove the pollutants
+# SC4-LIV-01 | describes the role, structure and function of a range of living systems and their components
+## LS Body systems
+Explain the interrelationship among cells, tissues and organs
+Identify the role of the digestive, circulatory, respiratory and excretory systems of humans, and name the major organs
+Draw or annotate representations of models of organ systems to describe their processes and functions
+Describe how the structures of organ systems, and the specialised cells within these systems, enable them to carry out their functions
+Explain how a disorder or disease affecting the components of a body system, or the removal of any component in the body system, impacts on the overall functioning of the system and the organism as a whole
+Describe how the components of each body system interact to allow the efficient functioning of an organism
+## LS Plant systems
+Determine the role, structure and function of the components of a plant, including the xylem and phloem, in maintaining plants as multicellular organisms
+Use scientific tools and instruments to observe the specialised cells and tissues involved in the structure and function of plants
+## LS Ecosystems
+Identify the components that make up an ecosystem
+Investigate the interactions of biotic and abiotic factors in an ecosystem
+Identify how matter and energy are cycled through an ecosystem
+Create a food web and ecological energy pyramid based on local area observations to describe how matter and energy move through an ecosystem
+Create written texts to explain how energy pyramids show the amount of energy or matter at each trophic level
+Examine secondary-source data on the factors that change populations, including the introduction of a new species to an ecosystem, to identify trends, patterns and relationships, and draw conclusions
+## LS Living systems in context
+Investigate factors that lead to a species becoming endangered or extinct to explain why Australia has some of the world’s highest rates of species population decline and extinction
+# SC4-PRT-01 | explains how uses of elements and compounds are influenced by scientific understanding and discoveries relating to their properties
+## PT Classification of matter
+Identify some common elements in everyday objects
+Conduct a series of investigations to identify and compare the physical properties of metals, non-metals and metalloids
+Explain how the properties of some common elements, compounds and alloys relate to their use(s)
+## PT Atomic structure
+Identify the atom as the smallest unit of an element that retains the properties of that element
+Identify protons, neutrons and electrons as subatomic particles
+Describe the location, relative charge and mass of protons, neutrons and electrons using the planetary atomic model
+Outline how models of atomic structure have changed over time
+Explain how observations made possible by new technologies have led to a more detailed understanding of atomic structure
+## PT Periodic table
+Outline patterns and relationships found in the periodic table, including reactivity
+Predict the properties of elements based on their position and location on the periodic table
+Identify the unique symbol of a range of elements
+Use the periodic table to identify the elements in some common compounds
+Investigate some tests that could be used to identify metal and non-metal elements
+Model the atomic structure of the first 18 elements to identify that atomic structure changes with increasing atomic number
+Describe how the historical development of the periodic table demonstrated understanding of the chemical and physical properties of elements
+## PT Periodic table and atomic structure in context
+Investigate how the properties and availability of materials, including metals, alloys and compounds, influence their uses
+# SC4-CHG-01 | explains how energy causes geological and chemical change
+## CH Energy transfers
+Identify conduction, convection and radiation as different ways that energy can be transferred, and distinguish between these forms
+Describe, using the terms ‘potential energy’ (PE) or ‘kinetic energy’ (KE), how systems can store different forms of energy, including thermal, elastic, chemical and gravitational energy
+Identify examples of how energy can change from one form into another
+Use practical investigations and representations to illustrate energy transformations in a system
+Define open and closed systems to describe how energy is transferred into and out of systems, and how it cycles within a system
+Apply the law of conservation of energy to familiar examples
+Use representations to illustrate energy transformations, including how radiant energy from the Sun can be transformed into a different form of energy
+## CH Chemical change
+Undertake experiments to identify the indicators of physical and chemical changes
+Describe the initial and final changes that are observed in a chemical reaction, including writing a word equation to represent a chemical reaction
+Investigate and observe energy changes in different chemical reactions
+Conduct a practical investigation to model cellular processes, including respiration and photosynthesis, and document findings in a written report
+## CH Geological change
+Describe the processes associated with the movement of tectonic plates
+Identify the evidence used to develop the theory of plate tectonics
+Identify that earthquakes and volcanoes are natural phenomena that provide evidence of geological changes in the Earth’s crust and surface
+Describe how Aboriginal and/or Torres Strait Islander Cultural accounts provide evidence of earthquakes and volcanoes on-Country or under the sea
+Conduct investigations or simulations to compare the observable properties of different types of minerals and rocks
+Use the rock cycle to explain the geological processes that lead to the formation and transformation of different types of rocks
+Model the formation of fossils and explain how fossils show evidence that different organisms existed at different times in the past
+Recognise that the law of superposition allows scientists to determine the relative age of rock strata
+Describe the elemental composition of the Earth and one or more other planets
+## CH Change in context
+Observe or design a chain reaction machine to represent energy stores and explain the transfers in the system
+# SC4-DA1-01 | explains how data is used by scientists to model and predict scientific phenomena
+## DS Data
+Examine a range of sources of data and their applications
+Examine the digital footprint created by different online activities to recognise the importance of engaging safely with digital systems
+Recognise that data science is an interdisciplinary field that uses statistics, scientific methods and processes, algorithms and systems to develop knowledge by extracting or extrapolating insights from data
+## DS Scientific models
+Compare and contrast scientific inquiries of natural phenomena with nonscientific approaches
+Identify that a scientific model is a representation based on data and observations of real-world phenomena
+Identify examples of the types of models used by scientists
+Analyse a model to identify data and trends, and generate predictions
+Identify that computer-based models enable phenomena to be simulated, and variables can be easily changed to investigate their effect
+## DS Applications of models
+Identify data and observations used by scientists for the development of a model
+Outline how scientists develop workable theories from models
+## DS Collecting, using and analysing datasets
+Formulate and investigate scientific questions that can be addressed with data
+Conduct repeated experimental trials to calculate and compare the mean and range of data collected by different groups to discuss the accuracy and reliability of experimental data
+Analyse data collected from a range of student investigations to look for patterns and test whether data is consistent with an initial prediction
+## DS Data science 1 in context
+Create a model that can be used to explain an observable phenomenon

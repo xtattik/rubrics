@@ -1,0 +1,57 @@
+# SC5-WS-02 Working scientifically: Questioning and predicting. Used across every Stage 5 topic. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: ws-questioning
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise a question that can be answered by an investigation.", covers: [ws-03]}
+      - {text: "I can state what a prediction is.", covers: [ws-04]}
+      - {text: "I can name the parts of a hypothesis: what I will change and what I will measure.", covers: [ws-03]}
+    application:
+      - {text: "I can ask a question about something I observe.", covers: [ws-03]}
+      - {text: "I can make a prediction about an investigation, with help.", covers: [ws-04]}
+      - {text: "I can say whether a result matched a prediction.", covers: [ws-04]}
+  developing:
+    knowledge:
+      - {text: "I can describe the difference between a question, a hypothesis and a prediction.", covers: [ws-03]}
+      - {text: "I can describe how scientific knowledge helps me make a prediction.", covers: [ws-04]}
+      - {text: "I can identify the independent and dependent variables in a hypothesis.", covers: [ws-03]}
+    application:
+      - {text: "I can write a testable question from an observation.", covers: [ws-03]}
+      - {text: "I can write a prediction with a reason.", covers: [ws-04]}
+      - {text: "I can write a hypothesis using a scaffold.", covers: [ws-03]}
+  competent:
+    knowledge:
+      - {text: "I can explain what makes a question or hypothesis able to be investigated scientifically.", covers: [ws-03]}
+      - {text: "I can explain how a prediction comes from observations and scientific knowledge.", covers: [ws-04]}
+      - {text: "I can explain why a hypothesis must be measurable.", covers: [ws-03]}
+    application:
+      - {text: "I can formulate questions or hypotheses that can be investigated scientifically.", covers: [ws-03]}
+      - {text: "I can predict outcomes based on observations and scientific knowledge.", covers: [ws-04]}
+      - {text: "I can write a hypothesis that states a cause-and-effect relationship between two variables.", covers: [ws-03]}
+  proficient:
+    knowledge:
+      - {text: "I can justify my hypothesis with a scientific explanation of why the variables are linked.", covers: [ws-03]}
+      - {text: "I can explain how a hypothesis can be supported or refuted, and why it can never be proven.", covers: [ws-03]}
+      - {text: "I can link a prediction to a specific pattern I expect in the data.", covers: [ws-04]}
+    application:
+      - {text: "I can refine a broad question into a focused, testable hypothesis.", covers: [ws-03]}
+      - {text: "I can predict the shape of a graph before collecting data, and justify it.", covers: [ws-04]}
+      - {text: "I can use my results to propose a new hypothesis.", covers: [ws-03]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate competing hypotheses and decide which to test first.", covers: [ws-03]}
+      - {text: "I can assess the assumptions behind a prediction.", covers: [ws-04]}
+      - {text: "I can propose alternative hypotheses to explain the same observation.", covers: [ws-03]}
+    application:
+      - {text: "I can develop a hypothesis for an unfamiliar problem, using knowledge from several topics.", covers: [ws-03]}
+      - {text: "I can make quantitative predictions using scientific relationships.", covers: [ws-04]}
+      - {text: "I can evaluate how well my hypothesis held up and how it should change.", covers: [ws-03]}
+  extending:
+    knowledge:
+      - {text: "I can explain null and alternative hypotheses.", covers: []}
+      - {text: "I can explain falsifiability and why it matters for a hypothesis.", covers: [ws-03]}
+      - {text: "I can explain how scientists use models to generate predictions.", covers: [ws-04]}
+    application:
+      - {text: "I can write null and alternative hypotheses for an investigation.", covers: []}
+      - {text: "I can use a mathematical model or simulation to make a prediction before testing it.", covers: [ws-04]}
+      - {text: "I can use published research to identify an unanswered question.", covers: [ws-03]}

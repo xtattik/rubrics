@@ -1,0 +1,60 @@
+# MA4-FRC-C-01 Fractions, decimals and percentages, sheet 1 of 2: equivalence, rounding, rational and irrational numbers, order.
+sheet: frc-fractions-decimals
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise simple equivalent fractions, such as 1/2 = 2/4, from a diagram.", covers: [frc-02]}
+      - {text: "I can name the numerator and denominator of a fraction.", covers: [frc-03]}
+      - {text: "I can recognise common matching fractions, decimals and percentages, such as 1/2, 0.5 and 50%.", covers: [frc-14]}
+    application:
+      - {text: "I can list the factors of a small whole number, with help.", covers: [frc-01]}
+      - {text: "I can round a decimal to the nearest whole number.", covers: [frc-06]}
+      - {text: "I can place simple fractions and decimals between 0 and 1 on a number line.", covers: [frc-21]}
+  developing:
+    knowledge:
+      - {text: "I can describe how to make an equivalent fraction by multiplying the numerator and denominator by the same number.", covers: [frc-02]}
+      - {text: "I can describe the difference between a terminating decimal, such as 0.25, and a recurring decimal, such as 0.333...", covers: [frc-10]}
+      - {text: "I can describe what the symbol ≈ means.", covers: [frc-07]}
+    application:
+      - {text: "I can find the highest common factor of 2 whole numbers and use it to simplify a fraction.", covers: [frc-01, frc-03]}
+      - {text: "I can round decimals to 1 or 2 decimal places.", covers: [frc-06]}
+      - {text: "I can convert between common fractions, decimals and percentages, and between improper fractions and mixed numbers.", covers: [frc-14, frc-16, frc-17]}
+      - {text: "I can compare 2 fractions by writing them with the same denominator.", covers: [frc-04]}
+  competent:
+    knowledge:
+      - {text: "I can examine methods of generating equivalent fractions and simplify fractions using the HCF or repeated common factors.", covers: [frc-01, frc-02, frc-03]}
+      - {text: "I can define rational numbers as numbers of the form a/b (b ≠ 0), and classify fractions, percentages and terminating or recurring decimals as rational.", covers: [frc-11, frc-12, frc-13]}
+      - {text: "I can identify and define irrational numbers as numbers that are not of the form a/b, and find their approximations with digital tools.", covers: [frc-18, frc-19]}
+      - {text: "I can reason why an approximation may be more appropriate than an exact answer, and vice versa, using ≈ correctly.", covers: [frc-07, frc-08]}
+    application:
+      - {text: "I can create fractions with the same denominator to compare and order fractions with different denominators.", covers: [frc-04, frc-05]}
+      - {text: "I can round decimals to a given number of places, and classify and write recurring decimals using dot or vinculum notation.", covers: [frc-06, frc-09, frc-10]}
+      - {text: "I can represent fractions, terminating decimals, improper fractions, mixed numbers and percentages in each other's forms.", covers: [frc-14, frc-15, frc-16, frc-17]}
+      - {text: "I can locate positive and negative fractions, decimals, mixed numbers and irrational numbers on a number line, and compare and order them with percentages.", covers: [frc-20, frc-21, frc-22]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why a fraction gives a terminating or a recurring decimal by looking at its denominator.", covers: [frc-13, frc-14]}
+      - {text: "I can explain why equivalent fractions have the same value, using a diagram or the idea of multiplying by 1.", covers: [frc-02]}
+      - {text: "I can explain the difference between rational and irrational numbers using examples such as √2 and π.", covers: [frc-11, frc-18]}
+    application:
+      - {text: "I can choose the most efficient form (fraction, decimal or percentage) to compare a mixed set of numbers, and justify my choice.", covers: [frc-22]}
+      - {text: "I can convert recurring decimals with one repeating digit, such as 0.3̇, into fractions.", covers: [frc-09, frc-15]}
+      - {text: "I can decide how many decimal places a rounded answer needs in a real context and justify it.", covers: [frc-06, frc-08]}
+  mastery:
+    knowledge:
+      - {text: "I can justify whether a number is rational or irrational, including numbers given as roots, recurring decimals or percentages.", covers: [frc-12, frc-13, frc-18]}
+      - {text: "I can evaluate when rounding causes errors to build up in a calculation, and how to avoid it.", covers: [frc-08]}
+      - {text: "I can compare different methods for ordering fractions and judge which is best for a given set.", covers: [frc-05]}
+    application:
+      - {text: "I can solve unfamiliar problems that need me to find a fraction between 2 given fractions, or to order numbers close in value.", covers: [frc-05, frc-22]}
+      - {text: "I can position irrational numbers such as √10 between consecutive whole numbers and justify the position without a calculator.", covers: [frc-20]}
+      - {text: "I can convert recurring decimals with longer repeating patterns into fractions and check the result.", covers: [frc-09]}
+  extending:
+    knowledge:
+      - {text: "I can explain a proof that √2 is irrational.", covers: []}
+      - {text: "I can explain what a surd is and why surds are exact values.", covers: []}
+      - {text: "I can explain scientific notation for very large and very small numbers.", covers: []}
+    application:
+      - {text: "I can simplify surds, such as √12 = 2√3.", covers: []}
+      - {text: "I can write numbers in scientific notation and round them to a given number of significant figures.", covers: []}
+      - {text: "I can convert any recurring decimal, including ones like 0.13̇, into a fraction using algebra.", covers: []}

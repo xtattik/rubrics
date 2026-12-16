@@ -1,0 +1,59 @@
+# SC4-CHG-01 Change: Energy transfer and transformation. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: chg-energy
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name forms of energy, such as heat, light, sound, movement and electrical energy.", covers: [ch-03]}
+      - {text: "I can recognise that energy from the Sun warms the Earth and helps plants grow.", covers: [ch-07]}
+      - {text: "I can recognise that heat moves from hot things to cold things.", covers: [ch-01]}
+    application:
+      - {text: "I can identify the energy going in and out of an everyday device, such as a torch, with help.", covers: [ch-03]}
+      - {text: "I can follow steps to show that heat travels along a metal rod.", covers: [ch-01]}
+      - {text: "I can label the energy at the start and end of a simple chain of events.", covers: [ch-04]}
+  developing:
+    knowledge:
+      - {text: "I can describe conduction, convection and radiation, with an example of each.", covers: [ch-01]}
+      - {text: "I can describe potential energy as stored energy and kinetic energy as energy of movement.", covers: [ch-02]}
+      - {text: "I can identify examples of energy changing from one form into another.", covers: [ch-03]}
+      - {text: "I can describe the difference between an open system and a closed system.", covers: [ch-05]}
+    application:
+      - {text: "I can draw a flow diagram of the energy changes in a familiar device.", covers: [ch-04]}
+      - {text: "I can carry out an investigation on heat transfer and record my results in a table.", covers: [ch-01]}
+      - {text: "I can describe the energy transfers in a chain reaction machine I observe.", covers: [ch-21]}
+  competent:
+    knowledge:
+      - {text: "I can identify conduction, convection and radiation as different ways energy is transferred, and distinguish between them.", covers: [ch-01]}
+      - {text: "I can describe, using the terms potential energy (PE) and kinetic energy (KE), how systems store thermal, elastic, chemical and gravitational energy.", covers: [ch-02]}
+      - {text: "I can define open and closed systems to describe how energy is transferred into and out of a system and cycles within it.", covers: [ch-05]}
+      - {text: "I can apply the law of conservation of energy to familiar examples.", covers: [ch-06]}
+    application:
+      - {text: "I can use practical investigations and representations, such as flow diagrams, to illustrate energy transformations in a system.", covers: [ch-03, ch-04]}
+      - {text: "I can use representations to illustrate energy transformations, including how radiant energy from the Sun is transformed into other forms.", covers: [ch-07]}
+      - {text: "I can observe or design a chain reaction machine to represent energy stores and explain the transfers in the system.", covers: [ch-21]}
+  proficient:
+    knowledge:
+      - {text: "I can explain conduction, convection and radiation using particles, and why radiation can travel through space.", covers: [ch-01]}
+      - {text: "I can explain where the 'lost' energy goes in a transformation, using conservation of energy.", covers: [ch-06]}
+      - {text: "I can link energy from the Sun to the energy stored in food and fuels.", covers: [ch-07]}
+    application:
+      - {text: "I can draw a Sankey diagram for a device and identify the useful and wasted energy.", covers: [ch-04]}
+      - {text: "I can plan a fair test on insulation or heat transfer and justify my conclusion with data.", covers: [ch-01]}
+      - {text: "I can refine a chain reaction machine so more of its energy reaches the final step, and explain the changes.", covers: [ch-21]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the energy transfers in an unfamiliar system, such as a house or a car, and propose ways to reduce waste.", covers: [ch-05]}
+      - {text: "I can apply the law of conservation of energy to explain why a perpetual motion machine is impossible.", covers: [ch-06]}
+      - {text: "I can analyse how energy from the Sun drives weather, the water cycle and food webs.", covers: [ch-07]}
+    application:
+      - {text: "I can design an investigation to compare how well materials insulate, and evaluate the reliability of my data.", covers: [ch-01]}
+      - {text: "I can design a chain reaction machine to a brief, and evaluate each energy transfer in it.", covers: [ch-21]}
+      - {text: "I can analyse energy data for a device and judge how well it could be improved.", covers: [ch-04]}
+  extending:
+    knowledge:
+      - {text: "I can explain efficiency as the useful energy out divided by the total energy in.", covers: []}
+      - {text: "I can explain how temperature relates to the kinetic energy of particles.", covers: [ch-02]}
+      - {text: "I can explain why energy spreads out and becomes less useful in every transfer.", covers: [ch-06]}
+    application:
+      - {text: "I can calculate gravitational potential energy (mgh) and kinetic energy (½mv²) for a moving object.", covers: [ch-02]}
+      - {text: "I can calculate the efficiency of a device from energy data.", covers: []}
+      - {text: "I can use a temperature probe to graph a cooling curve and compare cooling rates.", covers: [ch-01]}

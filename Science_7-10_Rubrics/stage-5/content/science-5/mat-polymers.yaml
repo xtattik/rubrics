@@ -1,0 +1,57 @@
+# SC5-MAT-01 Materials: Polymers and plastics. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: mat-polymers
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that plastics are polymers, made of long chains.", covers: [mat-18]}
+      - {text: "I can name some everyday plastics, such as plastic bags and bottles.", covers: [mat-19]}
+      - {text: "I can recognise that plastic litter harms living things.", covers: [mat-22]}
+    application:
+      - {text: "I can count plastic items in an area of the school grounds, with help.", covers: [mat-20]}
+      - {text: "I can follow steps to test a property of a plastic, such as stretchiness.", covers: [mat-19]}
+      - {text: "I can sort packaging into plastic, paper and other materials.", covers: [mat-21]}
+  developing:
+    knowledge:
+      - {text: "I can identify the raw materials used to make polymers, such as crude oil and plants.", covers: [mat-18]}
+      - {text: "I can describe properties of polymers, such as flexibility, strength and resistance to water.", covers: [mat-19]}
+      - {text: "I can describe what biodegradable means.", covers: [mat-21]}
+    application:
+      - {text: "I can record the types and amounts of polymers found in a survey of the local area.", covers: [mat-20]}
+      - {text: "I can test packaging materials for biodegradability by following a method.", covers: [mat-21]}
+      - {text: "I can describe how microplastics get into the environment.", covers: [mat-22]}
+  competent:
+    knowledge:
+      - {text: "I can identify the raw materials used to make polymers.", covers: [mat-18]}
+      - {text: "I can investigate and describe the properties of a range of polymers.", covers: [mat-19]}
+      - {text: "I can investigate case studies to explain the effect of bioaccumulation of microplastics in the environment.", covers: [mat-22]}
+    application:
+      - {text: "I can determine the quantity and types of polymers in the environment by undertaking a physical survey of the local area.", covers: [mat-20]}
+      - {text: "I can conduct an investigation to determine the biodegradability of different packaging materials.", covers: [mat-21]}
+      - {text: "I can assess the environmental impacts of materials used as alternatives to those derived from crude oil.", covers: [mat-23]}
+  proficient:
+    knowledge:
+      - {text: "I can link the properties of a polymer to its uses.", covers: [mat-19]}
+      - {text: "I can explain how microplastics become more concentrated at each level of a food chain.", covers: [mat-22]}
+      - {text: "I can compare polymers made from crude oil with those made from plants.", covers: [mat-18]}
+    application:
+      - {text: "I can analyse my survey data to identify the most common polymers and justify a likely source.", covers: [mat-20]}
+      - {text: "I can control variables in my biodegradability investigation and justify my conclusion.", covers: [mat-21]}
+      - {text: "I can compare the environmental impacts of an alternative material and a plastic, using evidence.", covers: [mat-23]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate whether bioplastics are a better choice than crude-oil plastics, considering the whole life cycle.", covers: [mat-23]}
+      - {text: "I can assess solutions to microplastic pollution, weighing their effectiveness and cost.", covers: [mat-22]}
+      - {text: "I can propose a polymer for a new use and justify it with its properties.", covers: [mat-19]}
+    application:
+      - {text: "I can design a survey or investigation into plastic pollution and evaluate its reliability.", covers: [mat-20]}
+      - {text: "I can propose a plan to reduce plastic waste at my school, based on my survey data.", covers: [mat-20]}
+      - {text: "I can design an improved test for biodegradability and justify the changes.", covers: [mat-21]}
+  extending:
+    knowledge:
+      - {text: "I can explain addition polymerisation using ethene to make polyethylene.", covers: [mat-18]}
+      - {text: "I can explain the difference between thermoplastics and thermosetting polymers using their structure.", covers: [mat-19]}
+      - {text: "I can explain how resin identification codes help recycling.", covers: []}
+    application:
+      - {text: "I can draw the repeating unit of a polymer from its monomer.", covers: []}
+      - {text: "I can calculate the percentage loss in mass in a biodegradability test and graph it over time.", covers: [mat-21]}
+      - {text: "I can analyse data on microplastic concentrations at different trophic levels.", covers: [mat-22]}

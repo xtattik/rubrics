@@ -1,0 +1,59 @@
+# SC5-GEV-02 Genetics and evolutionary change: DNA and inheritance. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: gev-dna
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that DNA carries the instructions for living things.", covers: [gev-01]}
+      - {text: "I can recognise that children inherit features from their parents.", covers: [gev-05]}
+      - {text: "I can name DNA, genes and chromosomes.", covers: [gev-02]}
+    application:
+      - {text: "I can label a diagram of a cell to show where DNA is found.", covers: [gev-02]}
+      - {text: "I can identify inherited features in a family photo or picture, with help.", covers: [gev-08]}
+      - {text: "I can follow steps to extract DNA from fruit, with help.", covers: [gev-02]}
+  developing:
+    knowledge:
+      - {text: "I can identify that all organisms have information coded in genetic material.", covers: [gev-01]}
+      - {text: "I can define DNA, gene, chromosome and genome.", covers: [gev-02]}
+      - {text: "I can describe the double helix shape of DNA and its base pairs.", covers: [gev-03]}
+      - {text: "I can outline the difference between sexual and asexual reproduction in passing on genetic information.", covers: [gev-05]}
+    application:
+      - {text: "I can define dominant and recessive, genotype and phenotype, with examples.", covers: [gev-08]}
+      - {text: "I can complete a Punnett square for a single gene, with help.", covers: [gev-09]}
+      - {text: "I can describe a mutation as a change in DNA.", covers: [gev-07]}
+  competent:
+    knowledge:
+      - {text: "I can relate the structure of the DNA double helix to its functions.", covers: [gev-03]}
+      - {text: "I can discuss the nature of scientific discovery by comparing the contributions of the scientists involved in discovering the double helix.", covers: [gev-04]}
+      - {text: "I can outline how genetic information is passed to offspring by sexual and asexual reproduction, and identify that multiple genes and environmental factors interact in most traits.", covers: [gev-05, gev-06]}
+      - {text: "I can explain how DNA mutation can result in genetic variation with beneficial, harmful or very small effects on an organism.", covers: [gev-07]}
+    application:
+      - {text: "I can observe and model the arrangement of genetic information to define and compare DNA, gene, chromosome and genome.", covers: [gev-01, gev-02]}
+      - {text: "I can outline the connection between genotypes and phenotypes using Mendelian inheritance in plants and animals.", covers: [gev-08]}
+      - {text: "I can use pedigrees and Punnett squares to model single-gene traits and predict patterns of inheritance.", covers: [gev-09]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why sexual reproduction produces more variation than asexual reproduction, and why that matters.", covers: [gev-05]}
+      - {text: "I can link a mutation to a change in a protein and a trait.", covers: [gev-07]}
+      - {text: "I can explain how the environment can change the way a genotype is expressed, with an example.", covers: [gev-06]}
+    application:
+      - {text: "I can work out genotypes from a pedigree and justify my answer.", covers: [gev-09]}
+      - {text: "I can calculate the probability of an offspring trait as a ratio or percentage.", covers: [gev-09]}
+      - {text: "I can build a model of DNA that shows complementary base pairing.", covers: [gev-03]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how collaboration and competition both shaped the discovery of DNA's structure, including the recognition of Rosalind Franklin's work.", covers: [gev-04]}
+      - {text: "I can analyse an unfamiliar trait to judge whether it is mostly genetic, mostly environmental or both.", covers: [gev-06]}
+      - {text: "I can assess the possible effects of a mutation on an organism and a population.", covers: [gev-07]}
+    application:
+      - {text: "I can solve unfamiliar inheritance problems, including working backwards from offspring ratios.", covers: [gev-09]}
+      - {text: "I can analyse a complex pedigree and evaluate whether a trait is dominant or recessive.", covers: [gev-08]}
+      - {text: "I can design a model to show how genetic information is passed on, and evaluate its limits.", covers: [gev-02]}
+  extending:
+    knowledge:
+      - {text: "I can explain how DNA codes for proteins through transcription and translation.", covers: [gev-03]}
+      - {text: "I can explain sex-linked inheritance and codominance.", covers: []}
+      - {text: "I can explain how meiosis produces variation.", covers: [gev-05]}
+    application:
+      - {text: "I can solve sex-linked and codominance inheritance problems.", covers: []}
+      - {text: "I can use the chi-square test to compare observed and expected ratios.", covers: []}
+      - {text: "I can use a codon table to translate a DNA sequence into amino acids.", covers: []}

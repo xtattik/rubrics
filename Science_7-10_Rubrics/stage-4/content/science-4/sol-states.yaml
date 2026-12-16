@@ -1,0 +1,59 @@
+# SC4-SOL-01 Solutions and mixtures: States of matter and properties of water. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: sol-states
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the three states of matter: solid, liquid and gas.", covers: [sm-01]}
+      - {text: "I can give an example of water as a solid, a liquid and a gas.", covers: [sm-01]}
+      - {text: "I can name changes of state, such as melting, freezing, boiling and condensing.", covers: [sm-03]}
+    application:
+      - {text: "I can read a thermometer and record a temperature, with help.", covers: [sm-02]}
+      - {text: "I can sort objects into floating and sinking.", covers: [sm-05]}
+      - {text: "I can measure the mass of an object with a balance.", covers: [sm-07]}
+  developing:
+    knowledge:
+      - {text: "I can describe the properties of solids, liquids and gases, such as shape, volume and ability to flow.", covers: [sm-04]}
+      - {text: "I can describe how water moves on Earth through evaporation, condensation and precipitation.", covers: [sm-01]}
+      - {text: "I can describe density, buoyancy and surface tension in my own words.", covers: [sm-05]}
+    application:
+      - {text: "I can draw the particle arrangement in a solid, a liquid and a gas.", covers: [sm-03]}
+      - {text: "I can record the temperature of water as it is heated, at regular times, in a table.", covers: [sm-02]}
+      - {text: "I can measure the volume of a liquid with a measuring cylinder, reading the meniscus.", covers: [sm-06]}
+      - {text: "I can calculate density from a given mass and volume.", covers: [sm-07]}
+  competent:
+    knowledge:
+      - {text: "I can identify the 3 main states of matter and how they are represented in the movement of water on Earth.", covers: [sm-01]}
+      - {text: "I can compare the properties of the three states, including the relative strength of the attractive forces between particles, to explain how they behave.", covers: [sm-04]}
+      - {text: "I can explain the physical properties of water, such as density, buoyancy and surface tension.", covers: [sm-05]}
+    application:
+      - {text: "I can measure and graph the temperature of water as it is heated to identify its changes of state.", covers: [sm-02]}
+      - {text: "I can represent changes of state in terms of particle arrangement and movement.", covers: [sm-03]}
+      - {text: "I can select equipment to measure the density of water and other substances, and compare my results with SI data in a table.", covers: [sm-06]}
+      - {text: "I can determine the volume and mass of regular and irregular objects and calculate their density.", covers: [sm-07]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why the temperature stays the same during a change of state, using particle ideas.", covers: [sm-02, sm-04]}
+      - {text: "I can use density to explain and predict whether an object will float or sink.", covers: [sm-05]}
+      - {text: "I can explain surface tension using the attractive forces between water particles.", covers: [sm-05]}
+    application:
+      - {text: "I can choose the method for finding volume, such as measuring sides or displacement, and justify my choice.", covers: [sm-07]}
+      - {text: "I can interpret a heating curve to identify the melting and boiling points.", covers: [sm-02]}
+      - {text: "I can explain differences between my density results and SI data, and suggest how to make my method more accurate.", covers: [sm-06]}
+  mastery:
+    knowledge:
+      - {text: "I can explain why ice floats on water and evaluate why this matters for living things in lakes.", covers: [sm-05]}
+      - {text: "I can apply the particle model to explain an unfamiliar observation, such as a balloon shrinking in the cold.", covers: [sm-04]}
+      - {text: "I can evaluate the strengths and limits of the particle model.", covers: [sm-03]}
+    application:
+      - {text: "I can plan an investigation to identify an unknown substance from its density and evaluate my result.", covers: [sm-06, sm-07]}
+      - {text: "I can analyse a heating or cooling curve for an unfamiliar substance and explain each section.", covers: [sm-02]}
+      - {text: "I can design a test to compare the surface tension of different liquids.", covers: [sm-05]}
+  extending:
+    knowledge:
+      - {text: "I can explain why water has an unusually high boiling point and surface tension for a small molecule.", covers: [sm-05]}
+      - {text: "I can explain the link between temperature and the kinetic energy of particles.", covers: [sm-04]}
+      - {text: "I can explain how pressure affects the boiling point of water.", covers: []}
+    application:
+      - {text: "I can calculate the uncertainty in a density measurement from the uncertainty in mass and volume.", covers: [sm-07]}
+      - {text: "I can use a data logger to graph a cooling curve and calculate the rate of cooling.", covers: []}
+      - {text: "I can rearrange the density formula to find an unknown mass or volume.", covers: [sm-07]}

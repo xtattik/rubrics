@@ -1,0 +1,59 @@
+# SC4-PRT-01 Periodic table and atomic structure: Atoms and the periodic table. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: prt-atoms
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that everything is made of atoms.", covers: [pt-04]}
+      - {text: "I can name the three subatomic particles: protons, neutrons and electrons.", covers: [pt-05]}
+      - {text: "I can recognise the symbols of some common elements, such as H, O, C and Fe.", covers: [pt-11]}
+    application:
+      - {text: "I can find an element on the periodic table using its symbol or name.", covers: [pt-11]}
+      - {text: "I can label the nucleus and the electrons on a diagram of an atom.", covers: [pt-06]}
+      - {text: "I can count the atoms of each element in a simple formula, such as H₂O, with help.", covers: [pt-12]}
+  developing:
+    knowledge:
+      - {text: "I can identify the atom as the smallest unit of an element that keeps the element's properties.", covers: [pt-04]}
+      - {text: "I can describe where protons, neutrons and electrons are found and the charge of each.", covers: [pt-06]}
+      - {text: "I can describe groups as columns and periods as rows of the periodic table.", covers: [pt-09]}
+      - {text: "I can outline an earlier model of the atom, such as Dalton's or Thomson's.", covers: [pt-07]}
+    application:
+      - {text: "I can use the periodic table to find an element's atomic number and number of protons.", covers: [pt-14]}
+      - {text: "I can draw a Bohr diagram of the electrons in one of the first 10 elements.", covers: [pt-14]}
+      - {text: "I can use the periodic table to identify the elements in a common compound, such as table salt.", covers: [pt-12]}
+  competent:
+    knowledge:
+      - {text: "I can describe the location, relative charge and mass of protons, neutrons and electrons using the planetary model.", covers: [pt-05, pt-06]}
+      - {text: "I can outline how models of the atom have changed over time, and explain how new technologies led to a more detailed understanding.", covers: [pt-07, pt-08]}
+      - {text: "I can outline patterns and relationships in the periodic table, including reactivity, and predict an element's properties from its position.", covers: [pt-09, pt-10]}
+      - {text: "I can describe how the historical development of the periodic table showed understanding of the properties of elements.", covers: [pt-15]}
+    application:
+      - {text: "I can model the atomic structure of the first 18 elements to show how it changes with increasing atomic number.", covers: [pt-14]}
+      - {text: "I can identify the unique symbol of a range of elements.", covers: [pt-11]}
+      - {text: "I can use the periodic table to identify the elements in some common compounds.", covers: [pt-12]}
+  proficient:
+    knowledge:
+      - {text: "I can link an element's electron arrangement to its group and period.", covers: [pt-09, pt-14]}
+      - {text: "I can explain how a key experiment, such as the gold foil experiment, changed the model of the atom.", covers: [pt-08]}
+      - {text: "I can justify a prediction about an element's reactivity from its position in a group.", covers: [pt-10]}
+    application:
+      - {text: "I can calculate the number of neutrons from the mass number and atomic number.", covers: [pt-06]}
+      - {text: "I can draw electron shell diagrams for elements 1 to 18 and explain the pattern in the outer shells.", covers: [pt-14]}
+      - {text: "I can use a periodic table to predict which elements will behave alike, and justify my choice.", covers: [pt-10]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how each model of the atom explained the evidence of its time and where it fell short.", covers: [pt-07]}
+      - {text: "I can assess how Mendeleev's predictions of missing elements supported his periodic table.", covers: [pt-15]}
+      - {text: "I can apply periodic trends to predict the properties of an unfamiliar element.", covers: [pt-10]}
+    application:
+      - {text: "I can analyse data on element properties to identify a trend down a group or across a period.", covers: [pt-09]}
+      - {text: "I can design a model that shows how atomic structure relates to the periodic table, and evaluate it.", covers: [pt-14]}
+      - {text: "I can identify an unknown element from data about its atomic structure and properties, and justify my answer.", covers: [pt-11]}
+  extending:
+    knowledge:
+      - {text: "I can explain what isotopes are and why the atomic mass on the periodic table is not a whole number.", covers: []}
+      - {text: "I can explain how electron arrangement explains why elements react the way they do.", covers: [pt-09]}
+      - {text: "I can explain the modern electron cloud model of the atom.", covers: [pt-07]}
+    application:
+      - {text: "I can calculate a relative atomic mass from isotope data.", covers: []}
+      - {text: "I can write electron configurations, such as 2,8,1, for elements 1 to 20.", covers: [pt-14]}
+      - {text: "I can graph a property, such as melting point, against atomic number and explain the pattern.", covers: [pt-09]}

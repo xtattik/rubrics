@@ -1,0 +1,57 @@
+# SC5-EGY-01 Energy: Energy conservation and efficiency. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: egy-efficiency
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can state that energy is never created or destroyed, only changed from one form to another.", covers: [egy-01]}
+      - {text: "I can name useful and wasted energy in a device, such as light and heat from a globe.", covers: [egy-02]}
+      - {text: "I can recognise that efficient devices waste less energy.", covers: [egy-02]}
+    application:
+      - {text: "I can label the energy in and energy out of a device on a diagram, with help.", covers: [egy-01]}
+      - {text: "I can identify one way to save energy at home, such as turning off lights.", covers: [egy-03]}
+      - {text: "I can read an energy value in joules from a table.", covers: [egy-01]}
+  developing:
+    knowledge:
+      - {text: "I can describe the law of conservation of energy in my own words.", covers: [egy-01]}
+      - {text: "I can describe efficiency as how much of the energy put in becomes useful energy.", covers: [egy-02]}
+      - {text: "I can describe ways to improve efficiency, such as insulation or lubrication.", covers: [egy-03]}
+    application:
+      - {text: "I can draw an energy flow diagram for a device, showing useful and wasted energy.", covers: [egy-01]}
+      - {text: "I can calculate the wasted energy when given the energy in and the useful energy out.", covers: [egy-01]}
+      - {text: "I can calculate efficiency as a percentage using a given formula.", covers: [egy-02]}
+  competent:
+    knowledge:
+      - {text: "I can explain efficiency in relation to energy transfers, and why no real device is 100% efficient.", covers: [egy-02]}
+      - {text: "I can explain how to improve energy efficiency in energy transfers and transformations.", covers: [egy-03]}
+      - {text: "I can explain that total energy is maintained in a closed system, even when some is transferred as heat or sound.", covers: [egy-01]}
+    application:
+      - {text: "I can use the law of conservation of energy, and calculations, to show that total energy is maintained in transfers and transformations in a closed system.", covers: [egy-01]}
+      - {text: "I can calculate the efficiency of a device from energy data and compare devices.", covers: [egy-02]}
+      - {text: "I can draw a Sankey diagram to scale for a device.", covers: [egy-01, egy-02]}
+  proficient:
+    knowledge:
+      - {text: "I can link each way of improving efficiency to the specific energy loss it reduces.", covers: [egy-03]}
+      - {text: "I can explain why energy 'lost' as heat spreads out and becomes hard to use.", covers: [egy-01]}
+      - {text: "I can justify which of two devices is better, using efficiency and cost.", covers: [egy-02]}
+    application:
+      - {text: "I can rearrange the efficiency formula to find the useful energy or the energy input.", covers: [egy-02]}
+      - {text: "I can solve multi-step conservation of energy problems, showing my working and units.", covers: [egy-01]}
+      - {text: "I can measure the efficiency of a simple device, such as a kettle or motor, and suggest improvements.", covers: [egy-03]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate ways to improve efficiency in an unfamiliar system, weighing cost against energy saved.", covers: [egy-03]}
+      - {text: "I can analyse the energy transfers in a complex system, such as a power station, and propose where to improve it.", covers: [egy-02]}
+      - {text: "I can apply conservation of energy to evaluate a claim about a device.", covers: [egy-01]}
+    application:
+      - {text: "I can design an investigation into the efficiency of a device and evaluate my method.", covers: [egy-02]}
+      - {text: "I can analyse energy data for a building and propose changes, with calculations to support them.", covers: [egy-03]}
+      - {text: "I can solve unfamiliar energy problems that combine several transfers.", covers: [egy-01]}
+  extending:
+    knowledge:
+      - {text: "I can explain work as energy transferred by a force (W = Fs).", covers: []}
+      - {text: "I can explain power as the rate of energy transfer (P = E/t).", covers: []}
+      - {text: "I can explain why heat engines have a maximum possible efficiency.", covers: [egy-02]}
+    application:
+      - {text: "I can calculate kinetic energy (½mv²) and gravitational potential energy (mgh) and use them in conservation problems.", covers: [egy-01]}
+      - {text: "I can calculate power and use it to compare devices.", covers: []}
+      - {text: "I can calculate the specific heat capacity of a material from experimental data.", covers: []}

@@ -1,0 +1,58 @@
+# MA4-DAT-C-02 Data analysis. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: dat-analysis
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise the mode as the most common value.", covers: [dan-02]}
+      - {text: "I can recognise the highest and lowest values in a set of data.", covers: [dan-06]}
+      - {text: "I can recognise an average as a typical value.", covers: [dan-03]}
+    application:
+      - {text: "I can find the mode of a small set of data.", covers: [dan-02]}
+      - {text: "I can put a small set of data in order.", covers: [dan-02]}
+      - {text: "I can calculate a mean using a calculator, with help.", covers: [dan-01]}
+  developing:
+    knowledge:
+      - {text: "I can describe how to find the mean, median, mode and range.", covers: [dan-02]}
+      - {text: "I can identify an outlier as a value far from the rest.", covers: [dan-08]}
+      - {text: "I can describe a census and a sample.", covers: [dan-13, dan-14]}
+    application:
+      - {text: "I can calculate the mean, median, mode and range of a small dataset.", covers: [dan-01, dan-02]}
+      - {text: "I can find the mean, median and range from a dot plot or stem-and-leaf plot.", covers: [dan-04]}
+      - {text: "I can describe a dataset as having no mode, one mode, 2 modes or more.", covers: [dan-05]}
+  competent:
+    knowledge:
+      - {text: "I can classify the mean, median and mode as measures of centre and the range as a measure of spread.", covers: [dan-03, dan-06]}
+      - {text: "I can identify and explain the impact of outliers, and of adding or removing clustered values, on the measures of centre and range.", covers: [dan-09, dan-10]}
+      - {text: "I can define a census and a sample, and describe a dataset's shape as symmetrical, negatively skewed or positively skewed.", covers: [dan-12, dan-13, dan-14]}
+    application:
+      - {text: "I can calculate and describe the mean (x̄, using digital tools), median, mode and range, and describe datasets as uniform, unimodal, bimodal or multimodal.", covers: [dan-01, dan-02, dan-05]}
+      - {text: "I can describe and interpret data displays using mean, median and range, and compare simple datasets with them.", covers: [dan-04, dan-07]}
+      - {text: "I can identify clusters, gaps and outliers informally, give reasons for them, and justify the best measure of centre in context.", covers: [dan-08, dan-11]}
+      - {text: "I can draw conclusions and make informed decisions from census or sample data presented in tables, graphs and charts.", covers: [dan-15]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why the median is often better than the mean when there are outliers.", covers: [dan-10, dan-11]}
+      - {text: "I can explain how skewness pulls the mean away from the median.", covers: [dan-12]}
+      - {text: "I can explain why a sample must represent the whole population.", covers: [dan-14]}
+    application:
+      - {text: "I can calculate the mean from a frequency table.", covers: [dan-01, dan-02]}
+      - {text: "I can compare 2 datasets using centre, spread and shape, and write a clear conclusion.", covers: [dan-07, dan-12]}
+      - {text: "I can find a missing value when the mean is given.", covers: [dan-02]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate whether a sample could be biased and how that affects the conclusions.", covers: [dan-14, dan-15]}
+      - {text: "I can justify a decision from data, considering both centre and spread.", covers: [dan-11, dan-15]}
+      - {text: "I can judge claims that use averages, such as in advertising, and explain any misleading use.", covers: [dan-03]}
+    application:
+      - {text: "I can plan and carry out a statistical investigation, from question and sample to analysis and conclusion.", covers: [dan-15]}
+      - {text: "I can create datasets that meet given conditions, such as a given mean, median and range.", covers: [dan-02, dan-06]}
+      - {text: "I can analyse a real dataset with digital tools and report my findings.", covers: [dan-01, dan-04]}
+  extending:
+    knowledge:
+      - {text: "I can explain quartiles and the interquartile range.", covers: []}
+      - {text: "I can explain standard deviation as a measure of spread.", covers: []}
+      - {text: "I can explain the difference between random and non-random sampling methods.", covers: []}
+    application:
+      - {text: "I can find quartiles and the interquartile range, and draw a box plot.", covers: []}
+      - {text: "I can calculate standard deviation with a digital tool and compare datasets with it.", covers: []}
+      - {text: "I can design a random sampling method for a survey.", covers: []}

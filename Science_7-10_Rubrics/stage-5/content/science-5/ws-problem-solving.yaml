@@ -1,0 +1,57 @@
+# SC5-WS-07 Working scientifically: Problem-solving. Used across every Stage 5 topic. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: ws-problem-solving
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise a problem that science could help solve.", covers: [ws-29]}
+      - {text: "I can recognise a cause and its effect.", covers: [ws-32]}
+      - {text: "I can recognise that a claim needs evidence.", covers: [ws-34]}
+    application:
+      - {text: "I can suggest a solution to a familiar problem, with help.", covers: [ws-29]}
+      - {text: "I can choose between two solutions with a given reason.", covers: [ws-31]}
+      - {text: "I can use a simple model to show a cause and effect.", covers: [ws-32]}
+  developing:
+    knowledge:
+      - {text: "I can describe a problem and what a good solution needs to do.", covers: [ws-30]}
+      - {text: "I can describe strategies for solving problems.", covers: [ws-29]}
+      - {text: "I can describe a cause-and-effect relationship in a familiar situation.", covers: [ws-32]}
+    application:
+      - {text: "I can use a given strategy to solve a familiar problem.", covers: [ws-29]}
+      - {text: "I can use given criteria to rank solutions.", covers: [ws-31]}
+      - {text: "I can identify the evidence behind a claim.", covers: [ws-34]}
+  competent:
+    knowledge:
+      - {text: "I can use cause-and-effect relationships and models to explain ideas and make predictions.", covers: [ws-32]}
+      - {text: "I can evaluate different approaches used to solve problems.", covers: [ws-33]}
+      - {text: "I can evaluate claims using scientific knowledge and findings from investigations.", covers: [ws-34]}
+    application:
+      - {text: "I can select suitable strategies and implement them to solve an identified problem.", covers: [ws-29]}
+      - {text: "I can develop evaluation criteria relevant to an identified problem.", covers: [ws-30]}
+      - {text: "I can assess proposed solutions against the relevant criteria.", covers: [ws-31]}
+  proficient:
+    knowledge:
+      - {text: "I can justify my choice of strategy by comparing it with others.", covers: [ws-33]}
+      - {text: "I can link several causes and effects to explain a complex situation.", covers: [ws-32]}
+      - {text: "I can justify my judgement of a claim with specific evidence.", covers: [ws-34]}
+    application:
+      - {text: "I can weight my criteria by importance and justify the weighting.", covers: [ws-30]}
+      - {text: "I can test a solution, then refine it from the results.", covers: [ws-29]}
+      - {text: "I can use a model to predict the effect of a solution and test the prediction.", covers: [ws-32]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate solutions to an unfamiliar, complex problem, considering social, economic and environmental effects.", covers: [ws-31]}
+      - {text: "I can propose a solution that combines ideas from several areas of science.", covers: [ws-29]}
+      - {text: "I can evaluate the limits of a model used to solve a problem.", covers: [ws-32]}
+    application:
+      - {text: "I can plan, test and refine a solution to an unfamiliar problem on my own.", covers: [ws-29]}
+      - {text: "I can evaluate a claim in an unfamiliar context, designing a test where needed.", covers: [ws-34]}
+      - {text: "I can compare approaches others have used to solve a problem and judge which worked best.", covers: [ws-33]}
+  extending:
+    knowledge:
+      - {text: "I can explain how engineers and scientists use iterative design cycles.", covers: []}
+      - {text: "I can explain cost-benefit analysis.", covers: []}
+      - {text: "I can explain systems thinking and feedback in complex problems.", covers: [ws-32]}
+    application:
+      - {text: "I can use a weighted decision matrix with numbers to choose a solution.", covers: [ws-31]}
+      - {text: "I can model a problem in a spreadsheet or code and test solutions.", covers: [ws-32]}
+      - {text: "I can carry out a simple cost-benefit analysis of a solution.", covers: [ws-31]}

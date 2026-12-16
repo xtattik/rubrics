@@ -1,0 +1,60 @@
+# SC5-WAM-01 Waves and motion: Sound and light. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: wam-sound-light
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that sound is made by vibrations.", covers: [wam-08]}
+      - {text: "I can name the parts of the ear and the eye.", covers: [wam-11, wam-14]}
+      - {text: "I can recognise that light reflects off mirrors.", covers: [wam-15]}
+    application:
+      - {text: "I can make sounds louder and softer, and higher and lower, with an instrument.", covers: [wam-09]}
+      - {text: "I can follow steps to shine light onto a mirror and trace the reflected ray, with help.", covers: [wam-15]}
+      - {text: "I can identify a traditional Aboriginal and/or Torres Strait Islander instrument, such as clapsticks, from sources my teacher gives me.", covers: [wam-12]}
+  developing:
+    knowledge:
+      - {text: "I can describe sound as a longitudinal wave of compressions and rarefactions.", covers: [wam-08]}
+      - {text: "I can describe how amplitude affects volume and frequency affects pitch.", covers: [wam-09]}
+      - {text: "I can describe absorption, reflection, refraction and scattering of light.", covers: [wam-15]}
+      - {text: "I can describe the Doppler effect, such as a siren's pitch changing as it passes.", covers: [wam-10]}
+    application:
+      - {text: "I can describe how the ear changes sound into signals to the brain.", covers: [wam-11]}
+      - {text: "I can describe how the eye focuses light onto the retina.", covers: [wam-14]}
+      - {text: "I can describe an everyday use of reflection or refraction, such as mirrors or lenses.", covers: [wam-16]}
+      - {text: "I can describe how ultrasound is used in medicine.", covers: [wam-13]}
+  competent:
+    knowledge:
+      - {text: "I can model the transfer of sound energy as compressions and rarefactions.", covers: [wam-08]}
+      - {text: "I can describe how the ear responds to sound waves and how the eye responds to light.", covers: [wam-11, wam-14]}
+      - {text: "I can describe how sound waves are used in medical diagnosis.", covers: [wam-13]}
+    application:
+      - {text: "I can investigate and describe how amplitude and frequency affect the pitch and volume of sound.", covers: [wam-09]}
+      - {text: "I can investigate the Doppler effect of waves.", covers: [wam-10]}
+      - {text: "I can investigate and outline how material selection affects the transfer of sound energy in Aboriginal and/or Torres Strait Islander Peoples' traditional musical and communication instruments, such as the didgeridoo or bullroarer.", covers: [wam-12]}
+      - {text: "I can investigate the properties of light, including absorption, reflection, refraction and scattering, and their applications in everyday life.", covers: [wam-15, wam-16]}
+  proficient:
+    knowledge:
+      - {text: "I can explain the Doppler effect using the spacing of wavefronts.", covers: [wam-10]}
+      - {text: "I can explain why the sky is blue using the scattering of light.", covers: [wam-15]}
+      - {text: "I can link how a hearing or vision problem affects the way the ear or eye works.", covers: [wam-11, wam-14]}
+    application:
+      - {text: "I can use an oscilloscope or app to compare sound waves and explain the differences in pitch and volume.", covers: [wam-09]}
+      - {text: "I can draw ray diagrams for reflection and refraction and measure angles accurately.", covers: [wam-15]}
+      - {text: "I can explain how the materials and shape of an Aboriginal and/or Torres Strait Islander instrument produce its sound.", covers: [wam-12]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how sound and light technologies are used in medicine, weighing benefits and risks.", covers: [wam-13]}
+      - {text: "I can apply wave ideas to explain an unfamiliar sound or light phenomenon.", covers: [wam-10]}
+      - {text: "I can analyse how a technology, such as glasses or a cochlear implant, overcomes a problem in the ear or eye.", covers: [wam-11]}
+    application:
+      - {text: "I can design an investigation into a property of sound or light and evaluate the results.", covers: [wam-09]}
+      - {text: "I can design a simple device that uses reflection or refraction, and test it.", covers: [wam-16]}
+      - {text: "I can evaluate how material choice affects instrument sound, using my own measurements.", covers: [wam-12]}
+  extending:
+    knowledge:
+      - {text: "I can explain total internal reflection and its use in optical fibres.", covers: [wam-16]}
+      - {text: "I can explain resonance and standing waves in musical instruments.", covers: [wam-12]}
+      - {text: "I can explain how the refractive index relates to the speed of light in a material.", covers: []}
+    application:
+      - {text: "I can calculate the depth of an object from ultrasound echo times.", covers: [wam-13]}
+      - {text: "I can measure the speed of sound using echoes or two microphones.", covers: []}
+      - {text: "I can use Snell's law to calculate a refractive index.", covers: []}

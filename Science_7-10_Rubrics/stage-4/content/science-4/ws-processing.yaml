@@ -1,0 +1,59 @@
+# SC4-WS-05 Working scientifically: Processing data and information. Used across every Stage 4 topic. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: ws-processing
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name types of graphs, such as a bar graph and a line graph.", covers: [ws-18]}
+      - {text: "I can recognise that a graph needs a title and labelled axes.", covers: [ws-19]}
+      - {text: "I can recognise common units, such as cm, m, g and kg.", covers: [ws-22]}
+    application:
+      - {text: "I can find a fact in a text, table or diagram, with help.", covers: [ws-17]}
+      - {text: "I can put results into a table my teacher draws.", covers: [ws-18]}
+      - {text: "I can complete a bar graph with the axes already drawn.", covers: [ws-18]}
+  developing:
+    knowledge:
+      - {text: "I can describe when to use a bar graph and when to use a line graph.", covers: [ws-20]}
+      - {text: "I can describe how to find the mean of a set of results.", covers: [ws-21]}
+      - {text: "I can describe the parts of a good table: headings, units and the independent variable first.", covers: [ws-18]}
+    application:
+      - {text: "I can extract information from texts, diagrams, tables and graphs.", covers: [ws-17]}
+      - {text: "I can draw a graph with a title, labelled axes and units.", covers: [ws-19]}
+      - {text: "I can calculate the mean of a set of results.", covers: [ws-21]}
+      - {text: "I can convert between simple units, such as centimetres and metres.", covers: [ws-22]}
+  competent:
+    knowledge:
+      - {text: "I can explain how each representation, such as a graph, key, model, diagram, table or spreadsheet, organises data for a purpose.", covers: [ws-18]}
+      - {text: "I can explain why the type of graph depends on the type of data.", covers: [ws-20]}
+      - {text: "I can explain what the mean and range tell me about a dataset.", covers: [ws-21]}
+    application:
+      - {text: "I can extract information from texts, diagrams, flow charts, tables, databases, graphs and multimedia resources.", covers: [ws-17]}
+      - {text: "I can use a range of representations to organise data, including graphs, keys, models, diagrams, tables and spreadsheets.", covers: [ws-18]}
+      - {text: "I can include sources, titles, labels and scales when graphing, and select the best graph type for a dataset and justify my choice.", covers: [ws-19, ws-20]}
+      - {text: "I can calculate the mean and range of a dataset and convert between units of measurement.", covers: [ws-21, ws-22]}
+  proficient:
+    knowledge:
+      - {text: "I can justify my choice of scale so that a graph uses the space well and is easy to read.", covers: [ws-19]}
+      - {text: "I can explain how an outlier affects the mean.", covers: [ws-21]}
+      - {text: "I can explain why a line of best fit shows a trend better than joining the dots.", covers: [ws-18]}
+    application:
+      - {text: "I can draw a line graph with a line of best fit and identify any outliers.", covers: [ws-18]}
+      - {text: "I can use a spreadsheet to organise data, calculate means and draw graphs.", covers: [ws-18, ws-21]}
+      - {text: "I can convert units with prefixes, such as mL to L and mg to g, in multi-step problems.", covers: [ws-22]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how a graph has been drawn and identify features that could mislead a reader.", covers: [ws-19]}
+      - {text: "I can assess which representation best communicates a complex dataset to an audience.", covers: [ws-20]}
+      - {text: "I can propose how to present data with more than one variable clearly.", covers: [ws-18]}
+    application:
+      - {text: "I can process an unfamiliar dataset, choosing on my own how to organise, calculate and graph it.", covers: [ws-18]}
+      - {text: "I can extract and combine information from several unfamiliar sources to answer a question.", covers: [ws-17]}
+      - {text: "I can decide whether to exclude an outlier, and justify my decision.", covers: [ws-21]}
+  extending:
+    knowledge:
+      - {text: "I can explain the difference between the mean, median and mode, and when each is best.", covers: []}
+      - {text: "I can explain what error bars on a graph show.", covers: []}
+      - {text: "I can explain scientific notation and when to use it.", covers: []}
+    application:
+      - {text: "I can add error bars to a graph using the range of my repeated results.", covers: []}
+      - {text: "I can calculate the gradient of a straight-line graph and give its units.", covers: []}
+      - {text: "I can use scientific notation and significant figures correctly.", covers: [ws-22]}

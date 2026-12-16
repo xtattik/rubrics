@@ -1,0 +1,57 @@
+# SC5-DIS-01 Disease: Disease and how it spreads. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: dis-disease
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name some diseases, such as the flu, asthma and diabetes.", covers: [dis-06]}
+      - {text: "I can recognise that some diseases are caught from other people and some are not.", covers: [dis-06]}
+      - {text: "I can name a type of pathogen, such as bacteria or viruses.", covers: [dis-07]}
+    application:
+      - {text: "I can sort diseases into infectious and non-infectious, with help.", covers: [dis-06]}
+      - {text: "I can read a value from a disease data table.", covers: [dis-09]}
+      - {text: "I can follow steps in a simple model of disease spread, such as a handshake activity.", covers: [dis-10]}
+  developing:
+    knowledge:
+      - {text: "I can describe the difference between infectious and non-infectious diseases.", covers: [dis-06]}
+      - {text: "I can identify causes of infectious diseases (pathogens) and non-infectious diseases, such as genetics, lifestyle and environment.", covers: [dis-07]}
+      - {text: "I can describe what an epidemic, an endemic disease and a pandemic are.", covers: [dis-08]}
+    application:
+      - {text: "I can describe a trend in data about a common non-infectious disease.", covers: [dis-09]}
+      - {text: "I can record and graph the results of a disease spread model.", covers: [dis-10]}
+      - {text: "I can describe how a pathogen spreads, such as by air, water, touch or animals.", covers: [dis-07]}
+  competent:
+    knowledge:
+      - {text: "I can distinguish between infectious and non-infectious diseases, with examples.", covers: [dis-06]}
+      - {text: "I can identify causes of non-infectious and infectious diseases, including types of pathogens.", covers: [dis-07]}
+      - {text: "I can compare the features and incidences of epidemics, endemics and pandemics.", covers: [dis-08]}
+    application:
+      - {text: "I can investigate data relating to a common non-infectious disease affecting Australians today.", covers: [dis-09]}
+      - {text: "I can use modelling to investigate how infectious diseases can be spread.", covers: [dis-10]}
+      - {text: "I can explain what my model shows about how quickly a disease spreads.", covers: [dis-10]}
+  proficient:
+    knowledge:
+      - {text: "I can explain how factors such as population density and travel affect the spread of a disease.", covers: [dis-08, dis-10]}
+      - {text: "I can link risk factors to a non-infectious disease, using evidence.", covers: [dis-07, dis-09]}
+      - {text: "I can justify whether an outbreak is an epidemic or a pandemic from data.", covers: [dis-08]}
+    application:
+      - {text: "I can analyse data on a non-infectious disease and justify a conclusion about its causes.", covers: [dis-09]}
+      - {text: "I can change one variable in a disease model and explain its effect on the spread.", covers: [dis-10]}
+      - {text: "I can interpret a graph of an outbreak to describe its stages.", covers: [dis-08]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate a model of disease spread, including its assumptions and limits.", covers: [dis-10]}
+      - {text: "I can analyse why some diseases become pandemics and others stay endemic.", covers: [dis-08]}
+      - {text: "I can assess how social and economic factors affect disease rates in different communities.", covers: [dis-09]}
+    application:
+      - {text: "I can analyse unfamiliar outbreak data and propose how the disease is spreading.", covers: [dis-10]}
+      - {text: "I can plan an investigation into a disease using secondary data and evaluate the sources.", covers: [dis-09]}
+      - {text: "I can design a model to test a disease-control idea and evaluate the results.", covers: [dis-10]}
+  extending:
+    knowledge:
+      - {text: "I can explain Koch's postulates for linking a pathogen to a disease.", covers: []}
+      - {text: "I can explain the basic reproduction number (R₀) and what it means for spread.", covers: [dis-10]}
+      - {text: "I can explain how antibiotic resistance develops.", covers: []}
+    application:
+      - {text: "I can calculate incidence and prevalence from population data.", covers: [dis-09]}
+      - {text: "I can model disease spread in a spreadsheet and change R₀ to see its effect.", covers: [dis-10]}
+      - {text: "I can calculate how many cases there will be after several generations for a given R₀.", covers: []}

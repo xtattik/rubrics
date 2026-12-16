@@ -1,0 +1,59 @@
+# SC5-DIS-01 Disease: Immunity and preventing disease. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: dis-immunity
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that skin protects the body from germs.", covers: [dis-11]}
+      - {text: "I can recognise that vaccines help protect people from diseases.", covers: [dis-12]}
+      - {text: "I can name a healthy habit that reduces disease, such as exercise or not smoking.", covers: [dis-13]}
+    application:
+      - {text: "I can show how to wash my hands properly to stop the spread of germs.", covers: [dis-14]}
+      - {text: "I can read a value from an immunisation graph.", covers: [dis-16]}
+      - {text: "I can identify an Australian medical invention, such as the bionic ear, from a source my teacher gives me.", covers: [dis-17]}
+  developing:
+    knowledge:
+      - {text: "I can describe the body's first line of defence, such as skin, mucus and stomach acid.", covers: [dis-11]}
+      - {text: "I can describe how white blood cells fight pathogens.", covers: [dis-11]}
+      - {text: "I can outline how a vaccine helps the body make antibodies.", covers: [dis-12]}
+      - {text: "I can describe ways to reduce non-infectious diseases, such as diet, exercise and sun protection.", covers: [dis-13]}
+    application:
+      - {text: "I can describe a trend in immunisation data.", covers: [dis-16]}
+      - {text: "I can describe how Aboriginal and/or Torres Strait Islander Peoples have used plants to treat or prevent disease, from sources my teacher gives me.", covers: [dis-15]}
+      - {text: "I can describe an Australian technology that treats a disease, disorder or injury.", covers: [dis-17]}
+  competent:
+    knowledge:
+      - {text: "I can identify how the body prevents the entry of pathogens and describe how it responds to pathogens that enter.", covers: [dis-11]}
+      - {text: "I can outline how a vaccination stimulates the body to produce antibodies to fight infection.", covers: [dis-12]}
+      - {text: "I can describe ways to reduce the incidence of non-infectious diseases.", covers: [dis-13]}
+      - {text: "I can assess ways to reduce the incidence and spread of infectious diseases, such as hygiene, quarantine and vaccination.", covers: [dis-14]}
+    application:
+      - {text: "I can investigate Aboriginal and/or Torres Strait Islander Peoples' use of plants to prevent or control disease.", covers: [dis-15]}
+      - {text: "I can analyse data about immunisation programs and infectious disease to identify trends, patterns and relationships, and write my conclusions.", covers: [dis-16]}
+      - {text: "I can investigate technological advances developed in Australia to address disease, disorders or physical trauma.", covers: [dis-17]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why a second infection with the same pathogen is usually milder, using memory cells.", covers: [dis-12]}
+      - {text: "I can explain herd immunity and how it protects people too young or too unwell to be vaccinated.", covers: [dis-14]}
+      - {text: "I can justify which prevention method best suits a disease, from how it spreads.", covers: [dis-14]}
+    application:
+      - {text: "I can use immunisation data to justify a conclusion about the effect of a vaccination program.", covers: [dis-16]}
+      - {text: "I can explain how an Australian technology works and the problem it solves.", covers: [dis-17]}
+      - {text: "I can relate Aboriginal and/or Torres Strait Islander Knowledge of medicinal plants to the scientific testing of plant compounds, following Cultural protocols.", covers: [dis-15]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate a public health strategy, weighing its benefits, costs and ethical issues.", covers: [dis-14]}
+      - {text: "I can assess how lifestyle, genetics and environment together affect the risk of a non-infectious disease.", covers: [dis-13]}
+      - {text: "I can analyse why vaccination rates differ between groups and propose ways to improve them.", covers: [dis-16]}
+    application:
+      - {text: "I can analyse unfamiliar immunisation data, identify limitations and propose further data to collect.", covers: [dis-16]}
+      - {text: "I can evaluate the impact of an Australian medical technology on people's lives.", covers: [dis-17]}
+      - {text: "I can propose and justify a plan to reduce a disease in a community.", covers: [dis-14]}
+  extending:
+    knowledge:
+      - {text: "I can explain the roles of B cells and T cells in the immune response.", covers: [dis-11]}
+      - {text: "I can explain the difference between active and passive immunity.", covers: [dis-12]}
+      - {text: "I can explain how mRNA vaccines work.", covers: [dis-12]}
+    application:
+      - {text: "I can calculate the vaccination rate needed for herd immunity from R₀.", covers: []}
+      - {text: "I can graph primary and secondary antibody responses and explain their shapes.", covers: [dis-12]}
+      - {text: "I can analyse clinical trial data to judge whether a treatment works.", covers: []}

@@ -1,0 +1,57 @@
+# MA4-PRO-C-01 Probability. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: pro-probability
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can use words such as impossible, unlikely, even chance, likely and certain.", covers: [pro-03]}
+      - {text: "I can recognise that a fair coin has an equal chance of heads or tails.", covers: [pro-05]}
+      - {text: "I can recognise that an event either happens or does not happen.", covers: [pro-08]}
+    application:
+      - {text: "I can list the outcomes when I roll a die or flip a coin.", covers: [pro-01]}
+      - {text: "I can record the results of a simple experiment in a tally table.", covers: [pro-06]}
+      - {text: "I can place events on a likelihood scale from impossible to certain.", covers: [pro-03]}
+  developing:
+    knowledge:
+      - {text: "I can describe probability as a number from 0 to 1.", covers: [pro-03]}
+      - {text: "I can describe the sample space as all possible outcomes.", covers: [pro-01]}
+      - {text: "I can describe the complement of an event, such as not rolling a 6.", covers: [pro-08]}
+    application:
+      - {text: "I can calculate the probability of a simple event as a fraction, decimal or percentage.", covers: [pro-02]}
+      - {text: "I can calculate a relative frequency from experiment results.", covers: [pro-06]}
+      - {text: "I can find the probability of a complement by subtracting from 1.", covers: [pro-09]}
+  competent:
+    knowledge:
+      - {text: "I can recognise that probabilities range from 0 to 1, equally likely outcomes have equal probabilities and all outcomes total 1.", covers: [pro-03, pro-04]}
+      - {text: "I can identify and describe theoretical probability, and explain that observed probability is the relative frequency from repeated trials.", covers: [pro-05, pro-06]}
+      - {text: "I can identify and describe the complement of an event and verify that an event and its complement add to 1.", covers: [pro-08, pro-09]}
+    application:
+      - {text: "I can list the sample space and express a probability as P(event) = favourable outcomes / total outcomes.", covers: [pro-01, pro-02]}
+      - {text: "I can determine observed probabilities and explore relative frequencies with a random number generator.", covers: [pro-06, pro-07]}
+      - {text: "I can solve problems with complementary events and represent their outcomes in various forms.", covers: [pro-10, pro-11]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why observed and theoretical probabilities differ and why they get closer with more trials.", covers: [pro-05, pro-06, pro-07]}
+      - {text: "I can explain why outcomes that are not equally likely, such as on an uneven spinner, need care.", covers: [pro-02, pro-03]}
+      - {text: "I can explain when it is easier to find the complement first.", covers: [pro-10]}
+    application:
+      - {text: "I can solve probability problems with cards, spinners or bags of counters, writing answers in simplest form.", covers: [pro-02, pro-10]}
+      - {text: "I can run a simulation with many trials and compare the results with the theoretical probability.", covers: [pro-07]}
+      - {text: "I can use a Venn diagram or table to show an event and its complement.", covers: [pro-11]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate whether a game is fair and justify my answer with probabilities.", covers: [pro-05]}
+      - {text: "I can judge claims about chance, such as \"I'm due for a win\", and explain the error.", covers: [pro-06]}
+      - {text: "I can justify how many trials are needed for a reliable estimate.", covers: [pro-07]}
+    application:
+      - {text: "I can design a fair game or an experiment and test it with a simulation.", covers: [pro-07]}
+      - {text: "I can solve unfamiliar probability problems, such as finding how many counters to add to change a probability.", covers: [pro-02, pro-10]}
+      - {text: "I can use observed data to estimate a probability for a real situation and explain its limits.", covers: [pro-06]}
+  extending:
+    knowledge:
+      - {text: "I can explain multi-stage experiments and why probabilities multiply along a branch.", covers: []}
+      - {text: "I can explain the difference between experiments with and without replacement.", covers: []}
+      - {text: "I can explain the words and, or and not using Venn diagrams.", covers: []}
+    application:
+      - {text: "I can draw tree diagrams and two-way tables for 2-step experiments and find probabilities.", covers: []}
+      - {text: "I can solve problems with and without replacement.", covers: []}
+      - {text: "I can use Venn diagrams to find probabilities of combined events.", covers: []}

@@ -1,0 +1,58 @@
+# SC4-SOL-01 Solutions and mixtures: Mixtures and separating them. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: sol-mixtures
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that a mixture is made of different substances mixed together.", covers: [sm-14]}
+      - {text: "I can name a way to separate a mixture, such as sieving or filtering.", covers: [sm-16]}
+      - {text: "I can recognise that water can be polluted by things people put into it.", covers: [sm-19]}
+    application:
+      - {text: "I can follow steps to filter sand from water.", covers: [sm-16]}
+      - {text: "I can sort substances into mixtures and pure substances, with help.", covers: [sm-14]}
+      - {text: "I can use safety equipment, such as safety glasses, while separating a mixture.", covers: [sm-16]}
+  developing:
+    knowledge:
+      - {text: "I can describe the difference between an element, a compound and a mixture.", covers: [sm-13]}
+      - {text: "I can describe common separation techniques: sieving, filtration, evaporation, decanting, distillation and chromatography.", covers: [sm-16]}
+      - {text: "I can describe a separation technique used by Aboriginal and/or Torres Strait Islander Peoples.", covers: [sm-17]}
+    application:
+      - {text: "I can carry out filtration and evaporation and record what I observe.", covers: [sm-16]}
+      - {text: "I can draw particle diagrams of an element, a compound and a mixture.", covers: [sm-13]}
+      - {text: "I can describe an industrial separation technique from a source my teacher gives me.", covers: [sm-18]}
+  competent:
+    knowledge:
+      - {text: "I can distinguish between atoms, mixtures and compounds and explain their properties using particle theory.", covers: [sm-13]}
+      - {text: "I can classify matter as pure substances, including elements and compounds, or impure substances, including mixtures.", covers: [sm-14]}
+      - {text: "I can explain how the physical properties of substances, such as particle size, solubility and boiling point, are used to separate mixtures.", covers: [sm-15]}
+    application:
+      - {text: "I can conduct a series of practical investigations to explore common techniques to separate mixtures.", covers: [sm-16]}
+      - {text: "I can investigate techniques used by Aboriginal and/or Torres Strait Islander Peoples to separate mixtures.", covers: [sm-17]}
+      - {text: "I can investigate an industrial separation technique and explain the property it uses.", covers: [sm-18]}
+      - {text: "I can model how a body of water becomes polluted, and plan and conduct an investigation to remove the pollutants.", covers: [sm-19]}
+  proficient:
+    knowledge:
+      - {text: "I can justify the choice of separation technique for a mixture from the properties of its parts.", covers: [sm-15]}
+      - {text: "I can explain how Aboriginal and/or Torres Strait Islander separation techniques use the same physical properties as laboratory methods.", covers: [sm-17]}
+      - {text: "I can explain why a mixture can be separated by physical means but a compound needs a chemical reaction.", covers: [sm-13]}
+    application:
+      - {text: "I can plan a sequence of techniques to separate a mixture of three substances.", covers: [sm-16]}
+      - {text: "I can test how well my water treatment worked and improve my method.", covers: [sm-19]}
+      - {text: "I can interpret a chromatogram to identify the substances in a mixture.", covers: [sm-16]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate an industrial separation process, weighing its effectiveness, cost and environmental impact.", covers: [sm-18]}
+      - {text: "I can apply ideas about properties to propose how to separate an unfamiliar mixture.", covers: [sm-15]}
+      - {text: "I can assess how water treatment processes protect communities and the environment.", covers: [sm-19]}
+    application:
+      - {text: "I can design and refine a process to purify an unfamiliar mixture, and evaluate the purity of my product.", covers: [sm-16, sm-19]}
+      - {text: "I can analyse data on the purity of a product and judge whether a separation was successful.", covers: [sm-14]}
+      - {text: "I can plan an investigation comparing separation techniques and evaluate which is best.", covers: [sm-16]}
+  extending:
+    knowledge:
+      - {text: "I can explain how fractional distillation separates liquids with similar boiling points.", covers: [sm-18]}
+      - {text: "I can explain how chromatography separates substances by their attraction to the paper and the solvent.", covers: []}
+      - {text: "I can explain how reverse osmosis desalination works.", covers: []}
+    application:
+      - {text: "I can calculate Rf values from a chromatogram and use them to identify substances.", covers: []}
+      - {text: "I can calculate the percentage yield of a substance recovered from a mixture.", covers: []}
+      - {text: "I can test water quality with indicators or probes, such as pH, turbidity and dissolved oxygen.", covers: [sm-19]}

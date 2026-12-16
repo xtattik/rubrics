@@ -1,0 +1,58 @@
+# SC4-DA1-01 Data science 1: Data and scientific inquiry. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: da1-data
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that data is information we collect, such as measurements and counts.", covers: [ds-01]}
+      - {text: "I can recognise that my online activity leaves a digital footprint.", covers: [ds-02]}
+      - {text: "I can name a source of data, such as a weather station or a survey.", covers: [ds-01]}
+    application:
+      - {text: "I can record data from repeated trials in a table, with help.", covers: [ds-12]}
+      - {text: "I can follow steps to calculate an average, with help.", covers: [ds-12]}
+      - {text: "I can identify one safe practice when using digital systems, such as not sharing passwords.", covers: [ds-02]}
+  developing:
+    knowledge:
+      - {text: "I can describe different sources of data and what they are used for.", covers: [ds-01]}
+      - {text: "I can describe what a digital footprint is and how online activities create one.", covers: [ds-02]}
+      - {text: "I can describe the difference between a scientific inquiry and a non-scientific approach, such as an opinion.", covers: [ds-04]}
+    application:
+      - {text: "I can calculate the mean and range of a set of repeated trials.", covers: [ds-12]}
+      - {text: "I can write a question that can be answered with data.", covers: [ds-11]}
+      - {text: "I can describe a pattern in a set of class results.", covers: [ds-13]}
+  competent:
+    knowledge:
+      - {text: "I can examine a range of sources of data and their applications.", covers: [ds-01]}
+      - {text: "I can examine the digital footprint created by different online activities and explain why engaging safely with digital systems matters.", covers: [ds-02]}
+      - {text: "I can explain that data science is an interdisciplinary field that uses statistics, scientific methods, algorithms and systems to develop knowledge from data.", covers: [ds-03]}
+      - {text: "I can compare and contrast scientific inquiries of natural phenomena with non-scientific approaches.", covers: [ds-04]}
+    application:
+      - {text: "I can formulate and investigate scientific questions that can be addressed with data.", covers: [ds-11]}
+      - {text: "I can conduct repeated trials, calculate and compare the mean and range of different groups' data, and discuss its accuracy and reliability.", covers: [ds-12]}
+      - {text: "I can analyse data from a range of student investigations to look for patterns and test whether it is consistent with a prediction.", covers: [ds-13]}
+  proficient:
+    knowledge:
+      - {text: "I can explain how data scientists extract or extrapolate insights from data, with an example.", covers: [ds-03]}
+      - {text: "I can justify why a scientific inquiry gives more reliable knowledge than a non-scientific approach.", covers: [ds-04]}
+      - {text: "I can link the way data is collected to how trustworthy it is.", covers: [ds-01]}
+    application:
+      - {text: "I can identify outliers in repeated trials, explain how they affect the mean, and justify whether to exclude them.", covers: [ds-12]}
+      - {text: "I can use the range of each group's results to judge which data is more reliable.", covers: [ds-12]}
+      - {text: "I can refine a question so that it can be answered with the data available.", covers: [ds-11]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the benefits and risks of collecting large amounts of personal data online.", covers: [ds-02]}
+      - {text: "I can assess the quality of an unfamiliar data source for answering a scientific question.", covers: [ds-01]}
+      - {text: "I can evaluate a claim and decide whether it comes from scientific inquiry, using evidence.", covers: [ds-04]}
+    application:
+      - {text: "I can plan a data investigation to answer my own question, choosing what data to collect and how much.", covers: [ds-11]}
+      - {text: "I can analyse combined class data, judge its reliability and propose reasons for differences between groups.", covers: [ds-13]}
+      - {text: "I can evaluate whether data supports a prediction, considering how much the data varies.", covers: [ds-13]}
+  extending:
+    knowledge:
+      - {text: "I can explain how algorithms use data to make predictions or recommendations.", covers: [ds-03]}
+      - {text: "I can explain the difference between correlation and causation.", covers: []}
+      - {text: "I can explain how sampling can bias a data set.", covers: []}
+    application:
+      - {text: "I can use spreadsheet formulas to calculate the mean, median, mode and range of a large data set.", covers: []}
+      - {text: "I can calculate the standard deviation of a data set using a spreadsheet and explain what it shows.", covers: []}
+      - {text: "I can use an online database to answer a scientific question.", covers: [ds-11]}

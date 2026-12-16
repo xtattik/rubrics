@@ -1,0 +1,57 @@
+# SC5-RXN-02 Reactions: Rates of reaction. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: rxn-rates
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that some reactions are fast and some are slow.", covers: [rxn-10]}
+      - {text: "I can name a factor that speeds up a reaction, such as heating.", covers: [rxn-10]}
+      - {text: "I can recognise that food lasts longer in the fridge because reactions slow down.", covers: [rxn-10]}
+    application:
+      - {text: "I can time how long a reaction takes, with help.", covers: [rxn-11]}
+      - {text: "I can record my results in a table.", covers: [rxn-11]}
+      - {text: "I can identify signs that a reaction is happening, such as bubbles.", covers: [rxn-05]}
+  developing:
+    knowledge:
+      - {text: "I can describe how concentration, surface area, temperature and catalysts change the rate of a reaction.", covers: [rxn-10]}
+      - {text: "I can describe what a catalyst does.", covers: [rxn-10]}
+      - {text: "I can describe a hypothesis as a testable statement.", covers: [rxn-11]}
+    application:
+      - {text: "I can measure the rate of a reaction by timing it or collecting gas, following a method.", covers: [rxn-11]}
+      - {text: "I can draw a graph of my results with labelled axes and units.", covers: [rxn-11]}
+      - {text: "I can identify the independent and dependent variables in a rate investigation.", covers: [rxn-11]}
+  competent:
+    knowledge:
+      - {text: "I can investigate and explain how concentration, surface area, temperature and catalysts affect the rate of reactions.", covers: [rxn-10]}
+      - {text: "I can explain the effect of each factor using collisions between particles.", covers: [rxn-10]}
+      - {text: "I can write a measurable hypothesis with a cause-and-effect relationship.", covers: [rxn-11]}
+    application:
+      - {text: "I can conduct a practical investigation to test a measurable hypothesis that predicts changes to the rate of a reaction.", covers: [rxn-11]}
+      - {text: "I can graph my data and communicate my findings in a scientific report.", covers: [rxn-11]}
+      - {text: "I can write the word or balanced equation for the reaction I investigate.", covers: [rxn-05]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why temperature affects rate more than it would just by making more collisions, using collision energy.", covers: [rxn-10]}
+      - {text: "I can link the shape of a rate graph to what is happening to the reactants over time.", covers: [rxn-11]}
+      - {text: "I can justify the use of catalysts in industry.", covers: [rxn-10]}
+    application:
+      - {text: "I can control variables in my rate investigation and justify my conclusion with my graph.", covers: [rxn-11]}
+      - {text: "I can calculate an average rate from my data, with units.", covers: [rxn-11]}
+      - {text: "I can identify errors in my method and suggest specific improvements.", covers: [rxn-11]}
+  mastery:
+    knowledge:
+      - {text: "I can apply collision theory to predict and explain rate changes in an unfamiliar situation, such as a dust explosion.", covers: [rxn-10]}
+      - {text: "I can evaluate how industries control reaction rates for safety and profit.", covers: [rxn-10]}
+      - {text: "I can analyse a rate graph with two variables changing and explain each part.", covers: [rxn-11]}
+    application:
+      - {text: "I can design my own rate investigation, choosing the method of measuring rate, and evaluate its reliability.", covers: [rxn-11]}
+      - {text: "I can write a report that evaluates my hypothesis using uncertainty and other explanations.", covers: [rxn-11]}
+      - {text: "I can analyse unfamiliar rate data and draw a justified conclusion.", covers: [rxn-11]}
+  extending:
+    knowledge:
+      - {text: "I can explain activation energy and how a catalyst lowers it.", covers: [rxn-10]}
+      - {text: "I can explain an energy profile diagram.", covers: []}
+      - {text: "I can explain how enzymes act as biological catalysts.", covers: []}
+    application:
+      - {text: "I can draw tangents to a rate curve to find the rate at a given time.", covers: [rxn-11]}
+      - {text: "I can use a data logger to measure the rate of a reaction continuously.", covers: [rxn-11]}
+      - {text: "I can graph the rate against concentration and describe the relationship mathematically.", covers: []}

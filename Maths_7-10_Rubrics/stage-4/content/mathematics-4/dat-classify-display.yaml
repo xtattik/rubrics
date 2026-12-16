@@ -1,0 +1,58 @@
+# MA4-DAT-C-01 Data classification and visualisation. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: dat-classify-display
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that data can be numbers or categories, such as heights or favourite colours.", covers: [dcv-02]}
+      - {text: "I can name column graphs, line graphs and pictograms.", covers: [dcv-06]}
+      - {text: "I can recognise the title and axis labels on a graph.", covers: [dcv-07]}
+    application:
+      - {text: "I can read a value from a column graph or pictogram.", covers: [dcv-10]}
+      - {text: "I can draw a column graph from a small table, with help.", covers: [dcv-06]}
+      - {text: "I can say what is the most common category in a graph.", covers: [dcv-10]}
+  developing:
+    knowledge:
+      - {text: "I can describe a variable as something that can be measured or counted.", covers: [dcv-01]}
+      - {text: "I can classify a variable as numerical or categorical.", covers: [dcv-02]}
+      - {text: "I can describe what a dot plot, stem-and-leaf plot and sector graph show.", covers: [dcv-06]}
+    application:
+      - {text: "I can draw dot plots, column graphs and line graphs with a title, labels and scale.", covers: [dcv-06, dcv-07]}
+      - {text: "I can read and interpret data from a stem-and-leaf plot or sector graph.", covers: [dcv-10]}
+      - {text: "I can make a graph with a digital tool.", covers: [dcv-06]}
+  competent:
+    knowledge:
+      - {text: "I can define a variable in statistics, and classify variables as numerical (discrete or continuous) or categorical (nominal or ordinal).", covers: [dcv-01, dcv-02, dcv-03, dcv-04]}
+      - {text: "I can distinguish between and compare numerical and categorical variables and their types.", covers: [dcv-05]}
+      - {text: "I can explain why a graph can lead to a misinterpretation of data.", covers: [dcv-13]}
+    application:
+      - {text: "I can represent single datasets using frequency histograms and polygons, dot plots, stem-and-leaf plots, divided bar, column, line and sector graphs and pictograms, with or without digital tools.", covers: [dcv-06]}
+      - {text: "I can include sources, titles, labels and scales, and select and justify the best type of graph for a dataset.", covers: [dcv-07, dcv-08]}
+      - {text: "I can represent a dataset in a statistical infographic and justify my choice of graphs.", covers: [dcv-09]}
+      - {text: "I can identify and interpret data on graphs, use features to draw conclusions and use patterns to make predictions.", covers: [dcv-10, dcv-11, dcv-12]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why some graphs suit categorical data and others suit numerical data.", covers: [dcv-05, dcv-08]}
+      - {text: "I can explain how a broken axis or uneven scale changes the message of a graph.", covers: [dcv-13]}
+      - {text: "I can explain the difference between a histogram and a column graph.", covers: [dcv-06]}
+    application:
+      - {text: "I can group continuous data into class intervals and draw a frequency histogram and polygon.", covers: [dcv-03, dcv-06]}
+      - {text: "I can describe trends in a line graph and make a reasoned prediction.", covers: [dcv-12]}
+      - {text: "I can redraw a misleading graph so it shows the data fairly.", covers: [dcv-13]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate graphs in the media and judge whether their conclusions are supported.", covers: [dcv-11, dcv-13]}
+      - {text: "I can justify the best way to display a new dataset for a given audience.", covers: [dcv-08]}
+      - {text: "I can assess the reliability of a data source shown on a graph.", covers: [dcv-07]}
+    application:
+      - {text: "I can design an infographic that tells a clear, honest story from a dataset I have collected.", covers: [dcv-09]}
+      - {text: "I can compare 2 different displays of the same data and argue which is more useful.", covers: [dcv-08, dcv-11]}
+      - {text: "I can investigate a question by collecting, classifying and displaying my own data.", covers: [dcv-01, dcv-06]}
+  extending:
+    knowledge:
+      - {text: "I can explain back-to-back stem-and-leaf plots and box plots.", covers: []}
+      - {text: "I can explain bivariate data and scatter plots.", covers: []}
+      - {text: "I can explain how a time series shows trends and seasonal change.", covers: []}
+    application:
+      - {text: "I can compare 2 datasets with back-to-back stem-and-leaf plots or parallel box plots.", covers: []}
+      - {text: "I can draw a scatter plot and describe the relationship it shows.", covers: []}
+      - {text: "I can construct and interpret time-series graphs from real data.", covers: []}

@@ -1,0 +1,59 @@
+# MA4-ANG-C-01 Angle relationships. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: ang-angle-relationships
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise right angles, acute angles and obtuse angles.", covers: [ang-05]}
+      - {text: "I can recognise parallel lines and perpendicular lines.", covers: [ang-08, ang-10]}
+      - {text: "I can name the vertex and arms of an angle.", covers: [ang-02]}
+    application:
+      - {text: "I can measure an angle with a protractor, with help.", covers: [ang-12]}
+      - {text: "I can label points with capital letters on a diagram.", covers: [ang-01]}
+      - {text: "I can find a missing angle on a straight line when shown how.", covers: [ang-15]}
+  developing:
+    knowledge:
+      - {text: "I can describe angles at a point: right, straight, revolution and vertically opposite.", covers: [ang-05]}
+      - {text: "I can state that complementary angles add to 90° and supplementary angles add to 180°.", covers: [ang-06]}
+      - {text: "I can identify a transversal and point out alternate, corresponding and co-interior angles.", covers: [ang-11, ang-12]}
+    application:
+      - {text: "I can name an angle using 3 letters, such as ∠ABC.", covers: [ang-03]}
+      - {text: "I can mark right angles, equal angles, equal intervals and parallel lines on a diagram.", covers: [ang-04, ang-09]}
+      - {text: "I can find unknown angles using angles on a straight line, at a point and vertically opposite.", covers: [ang-15]}
+      - {text: "I can use the symbols ⊥ and ∥ to describe lines.", covers: [ang-08, ang-10]}
+  competent:
+    knowledge:
+      - {text: "I can define, label and name points, rays, lines, intervals and angles using the conventions of geometry.", covers: [ang-01, ang-02, ang-03]}
+      - {text: "I can apply the terms complementary, supplementary and adjacent, and identify vertically opposite angles and angles at a point.", covers: [ang-05, ang-06, ang-07]}
+      - {text: "I can identify and define transversals, and verify that corresponding and alternate angles are equal and co-interior angles supplementary on parallel lines.", covers: [ang-11, ang-13]}
+    application:
+      - {text: "I can use conventions to mark right angles, equal angles, intervals and parallel lines, and the symbols ⊥ and ∥.", covers: [ang-04, ang-08, ang-09, ang-10]}
+      - {text: "I can identify, name and measure alternate, corresponding and co-interior angle pairs for 2 lines cut by a transversal.", covers: [ang-12]}
+      - {text: "I can justify that 2 lines are parallel using alternate, corresponding or co-interior angles.", covers: [ang-14]}
+      - {text: "I can find unknown angles in diagrams using angles at a point and angles on parallel lines, and give reasons.", covers: [ang-15, ang-16]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why vertically opposite angles are equal using angles on a straight line.", covers: [ang-05]}
+      - {text: "I can explain the difference between the angle pairs on parallel and non-parallel lines.", covers: [ang-12, ang-13]}
+      - {text: "I can explain why reasons must name the angle relationship, not just the number.", covers: [ang-15]}
+    application:
+      - {text: "I can find several unknown angles in a diagram in a logical order, with a reason for each step.", covers: [ang-15, ang-16]}
+      - {text: "I can use algebra to find unknown angles, such as solving 3x + 20 = 110 from co-interior angles.", covers: [ang-16]}
+      - {text: "I can identify which angle relationship applies in rotated or unusual diagrams.", covers: [ang-12]}
+  mastery:
+    knowledge:
+      - {text: "I can justify a chain of reasoning about angles as a short geometric argument.", covers: [ang-14, ang-16]}
+      - {text: "I can evaluate a classmate's angle reasoning and correct any wrong reasons.", covers: [ang-15]}
+      - {text: "I can compare different routes to the same unknown angle and judge which is clearest.", covers: [ang-16]}
+    application:
+      - {text: "I can solve unfamiliar angle problems, such as those with 2 transversals or zig-zag lines between parallel lines.", covers: [ang-16]}
+      - {text: "I can add a construction line, such as an extra parallel line, to make a problem solvable.", covers: [ang-16]}
+      - {text: "I can prove whether lines are parallel from given angle sizes.", covers: [ang-14]}
+  extending:
+    knowledge:
+      - {text: "I can explain the formula for the angle sum of any polygon.", covers: []}
+      - {text: "I can explain the conditions for congruent triangles.", covers: []}
+      - {text: "I can explain what a formal geometric proof needs.", covers: []}
+    application:
+      - {text: "I can find interior and exterior angles of regular polygons.", covers: []}
+      - {text: "I can write formal proofs using angle relationships and parallel lines.", covers: []}
+      - {text: "I can use bearings to describe directions.", covers: []}

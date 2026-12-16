@@ -1,0 +1,57 @@
+# SC4-WS-08 Working scientifically: Communicating. Used across every Stage 4 topic. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: ws-communicating
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the parts of a practical report, such as aim, method, results and conclusion.", covers: [ws-35]}
+      - {text: "I can recognise scientific words used in a topic.", covers: [ws-34]}
+      - {text: "I can name ways to share findings, such as a poster, a talk or a report.", covers: [ws-34]}
+    application:
+      - {text: "I can share what I found in a sentence or a labelled drawing.", covers: [ws-34]}
+      - {text: "I can fill in a report scaffold my teacher gives me.", covers: [ws-35]}
+      - {text: "I can use one scientific word correctly.", covers: [ws-34]}
+  developing:
+    knowledge:
+      - {text: "I can describe what goes in each section of a practical report.", covers: [ws-35]}
+      - {text: "I can describe how a diagram or graph helps explain an idea.", covers: [ws-34]}
+      - {text: "I can identify the audience for a piece of communication.", covers: [ws-34]}
+    application:
+      - {text: "I can write a practical report with an aim, method, results and conclusion.", covers: [ws-35]}
+      - {text: "I can use scientific terms and a labelled diagram to explain an idea.", covers: [ws-34]}
+      - {text: "I can present my findings to my class.", covers: [ws-34]}
+  competent:
+    knowledge:
+      - {text: "I can explain how conventional scientific text structures, such as reports and explanations, organise ideas for a reader.", covers: [ws-35]}
+      - {text: "I can explain how to suit communication to its audience and purpose.", covers: [ws-34]}
+      - {text: "I can explain scientific concepts accurately using correct terms.", covers: [ws-34]}
+    application:
+      - {text: "I can present findings and ideas in a range of communication forms, using relevant scientific terms, diagrams and graphs, as appropriate to audience and purpose.", covers: [ws-34]}
+      - {text: "I can create written texts to communicate scientific concepts, ideas or investigations using conventional scientific text structures.", covers: [ws-35]}
+      - {text: "I can write a discussion that explains my results using scientific ideas.", covers: [ws-35]}
+  proficient:
+    knowledge:
+      - {text: "I can justify my choice of communication form for an audience.", covers: [ws-34]}
+      - {text: "I can explain how evidence makes a scientific explanation convincing.", covers: [ws-35]}
+      - {text: "I can link ideas in my writing with connectives, such as because, therefore and however.", covers: [ws-35]}
+    application:
+      - {text: "I can write a clear, concise report where my data, explanation and conclusion all link together.", covers: [ws-35]}
+      - {text: "I can choose and combine text, diagrams and graphs to explain an idea well.", covers: [ws-34]}
+      - {text: "I can improve my writing from feedback and explain the changes.", covers: [ws-35]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate a piece of science communication for accuracy and clarity.", covers: [ws-34]}
+      - {text: "I can assess how the same findings could be presented differently to different audiences.", covers: [ws-34]}
+      - {text: "I can analyse how a scientific text uses evidence to persuade.", covers: [ws-35]}
+    application:
+      - {text: "I can communicate a complex idea to an unfamiliar audience, choosing the form and language on my own.", covers: [ws-34]}
+      - {text: "I can write a scientific argument that uses evidence and considers another point of view.", covers: [ws-35]}
+      - {text: "I can communicate the limits of my findings honestly and clearly.", covers: [ws-35]}
+  extending:
+    knowledge:
+      - {text: "I can explain how scientists communicate through journal articles and peer review.", covers: []}
+      - {text: "I can explain the structure of a scientific paper, including the abstract.", covers: []}
+      - {text: "I can explain why scientists write in a precise and objective style.", covers: [ws-35]}
+    application:
+      - {text: "I can write an abstract that summarises my investigation.", covers: []}
+      - {text: "I can present an investigation as a scientific poster, following conventions.", covers: [ws-34]}
+      - {text: "I can write a report in the passive voice with in-text references.", covers: [ws-35]}

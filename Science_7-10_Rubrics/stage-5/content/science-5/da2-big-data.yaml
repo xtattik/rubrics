@@ -1,0 +1,58 @@
+# SC5-DA2-01 Data science 2: Big data (large datasets and evidence-based decisions). Written to ../../../LANGUAGE-GUIDE.md.
+sheet: da2-big-data
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that large datasets hold a lot of information, such as weather records.", covers: [da2-12]}
+      - {text: "I can name the mean as a type of average.", covers: [da2-15]}
+      - {text: "I can recognise that two things happening together does not always mean one causes the other.", covers: [da2-17]}
+    application:
+      - {text: "I can find a value in a large table or database, with help.", covers: [da2-13]}
+      - {text: "I can calculate a mean, with help.", covers: [da2-14]}
+      - {text: "I can make a decision about a familiar issue using one piece of data.", covers: [da2-19]}
+  developing:
+    knowledge:
+      - {text: "I can outline the features of a large dataset and how it is collected.", covers: [da2-12]}
+      - {text: "I can describe how descriptive statistics, such as mean, median and range, summarise data.", covers: [da2-15]}
+      - {text: "I can describe the difference between correlation and causation.", covers: [da2-17]}
+    application:
+      - {text: "I can write a question that a large dataset could answer.", covers: [da2-13]}
+      - {text: "I can calculate the mean, median and range of a variable in a dataset.", covers: [da2-14]}
+      - {text: "I can draw a scatter graph of two variables.", covers: [da2-16]}
+  competent:
+    knowledge:
+      - {text: "I can outline the features, collection, uses and applications of large datasets.", covers: [da2-12]}
+      - {text: "I can identify and outline the benefits of descriptive statistics in recognising and communicating patterns.", covers: [da2-15]}
+      - {text: "I can recognise the difference between causal and correlational relationships.", covers: [da2-17]}
+      - {text: "I can explore the role of large datasets and statistical analysis in validating scientific findings.", covers: [da2-18]}
+    application:
+      - {text: "I can use an available large dataset to develop and test a question.", covers: [da2-13]}
+      - {text: "I can conduct a descriptive analysis, and a univariate and a bivariate analysis, of a large dataset.", covers: [da2-14, da2-16]}
+      - {text: "I can use data to make evidence-based decisions about a familiar issue and assess the implications.", covers: [da2-19]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why a large dataset gives more reliable conclusions than a small one.", covers: [da2-18]}
+      - {text: "I can justify which statistic best describes a dataset, such as the median when there are outliers.", covers: [da2-15]}
+      - {text: "I can explain how a third variable can cause a correlation.", covers: [da2-17]}
+    application:
+      - {text: "I can use a spreadsheet to sort, filter and analyse a large dataset.", covers: [da2-14]}
+      - {text: "I can describe the strength and direction of a correlation from a scatter graph and a trend line.", covers: [da2-16]}
+      - {text: "I can justify a decision with data and consider who it affects.", covers: [da2-19]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the limitations of a large dataset, such as bias in how it was collected.", covers: [da2-12]}
+      - {text: "I can assess whether evidence shows causation, using what else is known.", covers: [da2-17]}
+      - {text: "I can evaluate the ethical issues in collecting and using large datasets.", covers: [da2-12]}
+    application:
+      - {text: "I can plan and carry out my own analysis of an unfamiliar large dataset and evaluate my conclusions.", covers: [da2-13]}
+      - {text: "I can compare groups in a large dataset and judge whether differences are meaningful.", covers: [da2-16]}
+      - {text: "I can evaluate a decision made by others using the data it was based on.", covers: [da2-19]}
+  extending:
+    knowledge:
+      - {text: "I can explain the standard deviation and what it shows about spread.", covers: [da2-15]}
+      - {text: "I can explain the correlation coefficient (r).", covers: [da2-17]}
+      - {text: "I can explain how sampling and sample size affect the confidence of a result.", covers: []}
+    application:
+      - {text: "I can calculate a correlation coefficient using a spreadsheet and interpret it.", covers: [da2-16]}
+      - {text: "I can use a spreadsheet or code to clean and analyse a large dataset.", covers: []}
+      - {text: "I can create a dashboard or visualisation that communicates patterns in a large dataset.", covers: [da2-15]}

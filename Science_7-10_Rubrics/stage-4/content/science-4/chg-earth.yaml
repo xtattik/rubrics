@@ -1,0 +1,64 @@
+# SC4-CHG-01 Change: Changing Earth (plate tectonics, rocks, fossils and Earth's composition). Written to ../../../LANGUAGE-GUIDE.md.
+sheet: chg-earth
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the layers of the Earth: the crust, the mantle and the core.", covers: []}
+      - {text: "I can recognise that earthquakes and volcanoes are signs that Earth's crust is changing.", covers: [ch-14]}
+      - {text: "I can name the three types of rock: igneous, sedimentary and metamorphic.", covers: [ch-17]}
+      - {text: "I can recognise that a fossil is the remains or trace of a living thing from long ago.", covers: [ch-18]}
+    application:
+      - {text: "I can label the crust, mantle and core on a diagram of the Earth.", covers: []}
+      - {text: "I can sort rock samples by one property, such as colour, grain size or layering, with help.", covers: [ch-16]}
+      - {text: "I can follow instructions to make a model of a fossil, such as an imprint in clay or plaster.", covers: [ch-18]}
+  developing:
+    knowledge:
+      - {text: "I can describe how tectonic plates move at their edges: moving apart, pushing together or sliding past each other.", covers: [ch-12]}
+      - {text: "I can describe the difference between a mineral and a rock.", covers: [ch-16]}
+      - {text: "I can describe how each type of rock forms: from cooled magma or lava, from layers of sediment, or from heat and pressure.", covers: [ch-17]}
+      - {text: "I can outline that in undisturbed rock layers, the lower layers are usually older than the layers above them.", covers: [ch-19]}
+    application:
+      - {text: "I can test and record properties of minerals, such as hardness, lustre and streak, by following a set method.", covers: [ch-16]}
+      - {text: "I can mark where earthquakes and volcanoes happen on a world map and see that most lie along the edges of plates.", covers: [ch-14]}
+      - {text: "I can draw a labelled flow diagram that shows the steps in how a fossil forms.", covers: [ch-18]}
+      - {text: "I can read a table or chart to list the most common elements in Earth's crust.", covers: [ch-20]}
+  competent:
+    knowledge:
+      - {text: "I can describe the processes associated with tectonic plate movement, such as convection currents in the mantle, subduction and sea-floor spreading, and explain how they change Earth's surface.", covers: [ch-12]}
+      - {text: "I can identify the evidence used to develop the theory of plate tectonics, including matching fossils and coastlines and where earthquakes and volcanoes happen, and explain what each shows.", covers: [ch-13, ch-14]}
+      - {text: "I can use the rock cycle to explain how igneous, sedimentary and metamorphic rocks form and change from one type into another.", covers: [ch-17]}
+      - {text: "I can describe how Aboriginal and/or Torres Strait Islander Cultural accounts provide evidence of earthquakes and volcanoes on Country or under the sea.", covers: [ch-15]}
+    application:
+      - {text: "I can conduct investigations or simulations to compare the observable properties of different types of minerals and rocks.", covers: [ch-16]}
+      - {text: "I can model how a fossil forms, and explain how fossils give evidence about organisms that lived in the past.", covers: [ch-18]}
+      - {text: "I can use the law of superposition to put rock layers, and the fossils in them, in order from oldest to youngest.", covers: [ch-19]}
+      - {text: "I can describe the elemental composition of the Earth and one or more other planets, using data from a table or graph.", covers: [ch-20]}
+  proficient:
+    knowledge:
+      - {text: "I can link convection currents in the mantle to plate movement, and use this to explain why earthquakes and volcanoes happen where they do.", covers: [ch-12, ch-14]}
+      - {text: "I can explain how new evidence, such as sea-floor spreading, turned the idea of continental drift into the theory of plate tectonics.", covers: [ch-13]}
+      - {text: "I can analyse how the conditions where a rock forms decide its properties, such as crystal size, layering or banding.", covers: [ch-16, ch-17]}
+      - {text: "I can relate Aboriginal and Torres Strait Islander Peoples' accounts of volcanoes and rising seas to geological evidence for when those events happened.", covers: [ch-15]}
+    application:
+      - {text: "I can justify my identification of an unknown rock or mineral using several properties I have tested.", covers: [ch-16]}
+      - {text: "I can interpret a diagram of rock strata, using superposition and the fossils in each layer, to work out the order in which events happened.", covers: [ch-18, ch-19]}
+      - {text: "I can compare my fossil model with how real fossils form, and explain where my model is like the real process and where it is not.", covers: [ch-18]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how strongly each kind of evidence supports the theory of plate tectonics.", covers: [ch-13]}
+      - {text: "I can predict the landforms and hazards at an unfamiliar plate boundary, and justify my prediction from how the plates move.", covers: [ch-12]}
+      - {text: "I can explain why the fossil record is incomplete, and assess what this means for what we can know about past life.", covers: [ch-18]}
+      - {text: "I can assess how Aboriginal and Torres Strait Islander Peoples' accounts and geological evidence together give a fuller picture of past changes on Country.", covers: [ch-15]}
+    application:
+      - {text: "I can interpret an unfamiliar rock sequence that includes a fault, a fold or an intrusion, and put its events in order.", covers: [ch-19]}
+      - {text: "I can analyse data on the composition of Earth and other planets, and propose a reason why they differ.", covers: [ch-20]}
+      - {text: "I can design a model of a plate boundary process, and evaluate how well it represents the real process.", covers: [ch-12]}
+  extending:
+    knowledge:
+      - {text: "I can explain how radioactive dating gives the actual age of a rock, and compare it with relative dating by superposition.", covers: [ch-19]}
+      - {text: "I can explain how seismic waves give evidence for the structure of Earth's interior.", covers: []}
+      - {text: "I can explain how Earth separated into layers by density as it formed, and link this to its elemental composition.", covers: [ch-20]}
+    application:
+      - {text: "I can calculate a rate of plate movement from distance and time data, such as the ages of sea-floor rocks.", covers: [ch-12]}
+      - {text: "I can use earthquake data, such as locations and depths, to map a plate boundary and identify its type.", covers: [ch-14]}
+      - {text: "I can use half-life data to estimate the age of a rock or a fossil.", covers: []}

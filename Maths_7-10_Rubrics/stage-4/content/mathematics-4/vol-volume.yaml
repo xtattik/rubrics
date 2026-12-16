@@ -1,0 +1,59 @@
+# MA4-VOL-C-01 Volume. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: vol-volume
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise volume as the space a solid takes up and capacity as how much a container holds.", covers: [vol-11]}
+      - {text: "I can name a prism and a cylinder.", covers: [vol-03]}
+      - {text: "I can recognise cubic units, such as cm³, and litres.", covers: [vol-11]}
+    application:
+      - {text: "I can count cubes to find the volume of a model.", covers: [vol-06]}
+      - {text: "I can draw the front view of a simple solid, with help.", covers: [vol-01]}
+      - {text: "I can read the capacity of a container in mL or L.", covers: [vol-11]}
+  developing:
+    knowledge:
+      - {text: "I can describe a prism as a solid with the same cross-section all the way through.", covers: [vol-04]}
+      - {text: "I can state that 1000 L = 1 kL and 1000 kL = 1 ML.", covers: [vol-09, vol-10]}
+      - {text: "I can state the formula V = Ah for a prism.", covers: [vol-06]}
+    application:
+      - {text: "I can draw the top, side and front views of a prism.", covers: [vol-01]}
+      - {text: "I can find the volume of a rectangular prism by multiplying length, breadth and height.", covers: [vol-07]}
+      - {text: "I can calculate the volume of a cylinder by substituting into V = πr²h.", covers: [vol-08]}
+      - {text: "I can convert between cm³ and mL.", covers: [vol-12]}
+  competent:
+    knowledge:
+      - {text: "I can examine the idea that a prism has a uniform cross-section equal to its base area, and determine whether a solid has one.", covers: [vol-04, vol-05]}
+      - {text: "I can develop the formula V = base area × height, leading to V = Ah.", covers: [vol-06]}
+      - {text: "I can recognise 1000 L = 1 kL and 1000 kL = 1 ML and use their abbreviations.", covers: [vol-09, vol-10]}
+    application:
+      - {text: "I can represent prisms and prism combinations in 2D from top, side, front and back views, and illustrate their cross-sections.", covers: [vol-01, vol-02, vol-03]}
+      - {text: "I can apply V = Ah to prisms and V = πr²h to cylinders to solve problems.", covers: [vol-07, vol-08]}
+      - {text: "I can choose and justify a unit for volume or capacity, and convert between metric units of volume and capacity.", covers: [vol-11, vol-12]}
+      - {text: "I can solve practical problems involving the volume and capacity of right prisms and cylinders.", covers: [vol-13]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why the cylinder formula is a special case of V = Ah.", covers: [vol-06, vol-08]}
+      - {text: "I can explain why 1 m³ = 1000 L, using the link between cm³ and mL.", covers: [vol-12]}
+      - {text: "I can explain why some solids, such as pyramids, do not have a uniform cross-section.", covers: [vol-05]}
+    application:
+      - {text: "I can find the volume of prisms with triangular, trapezium or composite cross-sections.", covers: [vol-07]}
+      - {text: "I can work backwards from a volume to find a missing dimension, such as the height of a tank.", covers: [vol-08, vol-13]}
+      - {text: "I can solve capacity problems that need unit conversions, such as how many litres fill a pool.", covers: [vol-12, vol-13]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate how the volume changes when one or more dimensions are changed.", covers: [vol-07]}
+      - {text: "I can justify which container design holds the most for a given amount of material.", covers: [vol-13]}
+      - {text: "I can compare views of a solid and justify how many cubes it could be made of.", covers: [vol-02]}
+    application:
+      - {text: "I can solve unfamiliar problems with composite solids, such as a water tank with a cylindrical and a prism part.", covers: [vol-13]}
+      - {text: "I can solve problems involving rates of filling or draining a container.", covers: [vol-13]}
+      - {text: "I can build or draw a solid from its views and check it against all views.", covers: [vol-02]}
+  extending:
+    knowledge:
+      - {text: "I can explain the volume formulas for pyramids, cones and spheres.", covers: []}
+      - {text: "I can explain how volume changes by the cube of the scale factor for similar solids.", covers: []}
+      - {text: "I can explain the difference between surface area and volume.", covers: []}
+    application:
+      - {text: "I can calculate the volume of pyramids, cones and spheres.", covers: []}
+      - {text: "I can calculate the surface area of prisms and cylinders.", covers: []}
+      - {text: "I can solve problems with composite solids that include pyramids or cones.", covers: []}

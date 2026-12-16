@@ -1,0 +1,57 @@
+# SC5-MAT-01 Materials: Hydrocarbons (chemistry of organic compounds). Written to ../../../LANGUAGE-GUIDE.md.
+sheet: mat-hydrocarbons
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise that crude oil is a mixture used to make fuels and plastics.", covers: [mat-13]}
+      - {text: "I can recognise that hydrocarbons are made of hydrogen and carbon only.", covers: [mat-12]}
+      - {text: "I can name a fuel made from crude oil, such as petrol or LPG.", covers: [mat-13]}
+    application:
+      - {text: "I can count the carbon and hydrogen atoms in a drawing of a hydrocarbon.", covers: [mat-15]}
+      - {text: "I can identify a product of burning a fuel, such as carbon dioxide or water.", covers: [mat-16]}
+      - {text: "I can find information on a use of a hydrocarbon from a source my teacher gives me.", covers: [mat-17]}
+  developing:
+    knowledge:
+      - {text: "I can describe the difference between organic and inorganic compounds.", covers: [mat-12]}
+      - {text: "I can describe how fractional distillation separates crude oil by boiling point.", covers: [mat-13]}
+      - {text: "I can describe complete combustion as producing carbon dioxide and water, and incomplete combustion as also producing carbon monoxide or soot.", covers: [mat-16]}
+    application:
+      - {text: "I can name the first four alkanes: methane, ethane, propane and butane.", covers: [mat-14]}
+      - {text: "I can draw the structural formula of methane and ethane.", covers: [mat-15]}
+      - {text: "I can describe how a use of hydrocarbons has changed over time.", covers: [mat-17]}
+  competent:
+    knowledge:
+      - {text: "I can distinguish between organic and inorganic compounds.", covers: [mat-12]}
+      - {text: "I can describe how hydrocarbons are separated from crude oil and identify the uses of these products.", covers: [mat-13]}
+      - {text: "I can describe the differences between complete and incomplete combustion of hydrocarbons, using everyday examples to compare the products and energy released.", covers: [mat-16]}
+    application:
+      - {text: "I can use IUPAC nomenclature to name simple organic compounds.", covers: [mat-14]}
+      - {text: "I can identify and reproduce the structures of simple alkanes C1 to C8.", covers: [mat-15]}
+      - {text: "I can research the uses of hydrocarbon compounds and how they have changed over time.", covers: [mat-17]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why longer hydrocarbons have higher boiling points.", covers: [mat-13]}
+      - {text: "I can explain why incomplete combustion is dangerous, and justify ways to prevent it.", covers: [mat-16]}
+      - {text: "I can link the properties of a crude oil fraction to its uses.", covers: [mat-13]}
+    application:
+      - {text: "I can write word and balanced equations for the complete combustion of simple alkanes.", covers: [mat-16]}
+      - {text: "I can name and draw alkanes and simple alkenes, and identify isomers.", covers: [mat-14, mat-15]}
+      - {text: "I can analyse data on fuel use over time and justify a conclusion.", covers: [mat-17]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the continued use of hydrocarbon fuels, weighing their benefits and environmental impacts.", covers: [mat-17]}
+      - {text: "I can apply knowledge of structure to predict the properties of an unfamiliar hydrocarbon.", covers: [mat-15]}
+      - {text: "I can analyse how energy released relates to the type of combustion and the fuel.", covers: [mat-16]}
+    application:
+      - {text: "I can design an investigation to compare the energy released by fuels and evaluate my method.", covers: [mat-16]}
+      - {text: "I can name and draw unfamiliar organic compounds using IUPAC rules.", covers: [mat-14]}
+      - {text: "I can evaluate sources about hydrocarbon use and present a balanced argument.", covers: [mat-17]}
+  extending:
+    knowledge:
+      - {text: "I can explain functional groups, such as alcohols and carboxylic acids.", covers: [mat-12]}
+      - {text: "I can explain how cracking breaks long hydrocarbons into more useful ones.", covers: [mat-13]}
+      - {text: "I can explain the general formula of alkanes (CₙH₂ₙ₊₂) and alkenes.", covers: [mat-15]}
+    application:
+      - {text: "I can calculate the heat of combustion of a fuel from experimental data.", covers: [mat-16]}
+      - {text: "I can name branched alkanes using IUPAC rules.", covers: [mat-14]}
+      - {text: "I can compare the energy content of fuels using data in kJ per gram.", covers: []}

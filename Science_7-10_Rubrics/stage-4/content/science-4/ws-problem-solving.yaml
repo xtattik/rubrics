@@ -1,0 +1,57 @@
+# SC4-WS-07 Working scientifically: Problem-solving. Used across every Stage 4 topic. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: ws-problem-solving
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can recognise a problem that science could help solve.", covers: [ws-29]}
+      - {text: "I can recognise that one thing can cause another, such as heat causing ice to melt.", covers: [ws-32]}
+      - {text: "I can state one idea to solve a simple problem.", covers: [ws-30]}
+    application:
+      - {text: "I can suggest a solution to a familiar problem, with help.", covers: [ws-30]}
+      - {text: "I can choose between two solutions using one given reason.", covers: [ws-31]}
+      - {text: "I can draw a simple model or diagram of a problem, with help.", covers: [ws-32]}
+  developing:
+    knowledge:
+      - {text: "I can describe a problem and what a good solution would need to do.", covers: [ws-29]}
+      - {text: "I can describe a cause-and-effect relationship in a familiar situation.", covers: [ws-32]}
+      - {text: "I can describe strategies for solving problems, such as brainstorming, testing or researching.", covers: [ws-29]}
+    application:
+      - {text: "I can use a given strategy to suggest possible solutions to a familiar problem.", covers: [ws-30]}
+      - {text: "I can use given criteria to rank two or three solutions.", covers: [ws-31]}
+      - {text: "I can draw a model that shows a cause and its effect.", covers: [ws-32]}
+  competent:
+    knowledge:
+      - {text: "I can identify problems and devise possible strategies or solutions.", covers: [ws-29]}
+      - {text: "I can identify cause-and-effect relationships and develop models to explain phenomena.", covers: [ws-32]}
+      - {text: "I can explain why evaluation criteria are needed to choose between solutions.", covers: [ws-31]}
+    application:
+      - {text: "I can use identified strategies to suggest possible solutions to a familiar problem.", covers: [ws-30]}
+      - {text: "I can use given evaluation criteria to select optimal solutions to problems.", covers: [ws-31]}
+      - {text: "I can evaluate the suitability of different strategies for solving an identified problem using given criteria.", covers: [ws-33]}
+  proficient:
+    knowledge:
+      - {text: "I can justify my choice of strategy for a problem.", covers: [ws-33]}
+      - {text: "I can link several causes and effects to explain a more complex situation.", covers: [ws-32]}
+      - {text: "I can explain the trade-offs between solutions, such as cost against effectiveness.", covers: [ws-31]}
+    application:
+      - {text: "I can write my own criteria to judge solutions to a familiar problem.", covers: [ws-31]}
+      - {text: "I can test a solution and improve it from the results.", covers: [ws-30]}
+      - {text: "I can use a model to predict the effect of a change and test the prediction.", covers: [ws-32]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate solutions to an unfamiliar problem, weighing benefits, costs and side effects.", covers: [ws-33]}
+      - {text: "I can propose a solution that combines ideas from more than one area of science.", covers: [ws-29]}
+      - {text: "I can evaluate a model's limits when it is used to solve a problem.", covers: [ws-32]}
+    application:
+      - {text: "I can plan, test and refine a solution to an unfamiliar problem on my own.", covers: [ws-30]}
+      - {text: "I can choose the best solution with my own criteria and justify the choice with evidence.", covers: [ws-31]}
+      - {text: "I can compare different strategies used by others to solve a problem and judge which worked best.", covers: [ws-33]}
+  extending:
+    knowledge:
+      - {text: "I can explain how engineers use a design process to solve problems.", covers: []}
+      - {text: "I can explain how a weighted decision matrix helps compare solutions.", covers: []}
+      - {text: "I can explain how unintended consequences can follow a solution, with an example.", covers: [ws-33]}
+    application:
+      - {text: "I can use a weighted decision matrix to compare solutions.", covers: [ws-31]}
+      - {text: "I can model a problem in a spreadsheet and test possible solutions.", covers: [ws-32]}
+      - {text: "I can measure how well a solution works with numbers, such as cost or time saved.", covers: [ws-30]}

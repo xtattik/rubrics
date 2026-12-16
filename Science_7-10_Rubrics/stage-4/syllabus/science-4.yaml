@@ -1,0 +1,524 @@
+# Stage 4 content points, verbatim from the syllabus, split into topic sheets (see ../../DESIGN.md). Each point has one home section; `also` lists points from other sections a sheet may cite.
+course: Science
+stage: 4
+source: 'NESA Science 7–10 Syllabus (2023), Stage 4 content and outcomes, curriculum.nsw.edu.au, copied 2026-12-14. Point ids are our own: focus area prefix and position in the syllabus. Formulas that the web page renders
+  as images were typed back in.'
+sections:
+- id: ws-observing
+  title: Observing
+  outcome: SC4-WS-01
+  outcome_text: uses scientific tools and instruments for observations
+  points:
+  - id: ws-01
+    text: Make observations using the senses to compare properties of objects, living things and events
+  - id: ws-02
+    text: Demonstrate competency when using scientific equipment to make observations
+  - id: ws-03
+    text: Make relevant observations and measure quantities, including length, mass, temperature and volume
+  - id: ws-04
+    text: Make a series of observations and measurements that are appropriate to answer a question that has been posed
+  also: []
+- id: ws-questioning
+  title: Questioning and predicting
+  outcome: SC4-WS-02
+  outcome_text: identifies questions and makes predictions to guide scientific investigations
+  points:
+  - id: ws-05
+    text: Identify questions and problems that can be investigated scientifically
+  - id: ws-06
+    text: Make predictions based on scientific knowledge and observations
+  also: []
+- id: ws-planning
+  title: Planning investigations
+  outcome: SC4-WS-03
+  outcome_text: plans safe and valid investigations
+  points:
+  - id: ws-07
+    text: Identify the purpose of an investigation
+  - id: ws-08
+    text: Identify the independent, dependent and controlled variable(s)
+  - id: ws-09
+    text: Identify the type of data that needs to be collected in a range of investigations
+  - id: ws-10
+    text: Outline the method and equipment needed to undertake an investigation
+  - id: ws-11
+    text: Outline steps to manage safety risks before, during and after an investigation
+  also: []
+- id: ws-conducting
+  title: Conducting investigations
+  outcome: SC4-WS-04
+  outcome_text: follows a planned procedure to undertake safe and valid investigations
+  points:
+  - id: ws-12
+    text: Employ safe work practices and manage risks using work health and safety (WHS) practices
+  - id: ws-13
+    text: Assemble and use appropriate equipment and resources to perform an investigation
+  - id: ws-14
+    text: Follow the planned procedure, including the measurement and control of variables
+  - id: ws-15
+    text: Record observations and measurements accurately, using correct units for physical quantities
+  - id: ws-16
+    text: Use a wide range of reliable secondary sources and acknowledge their sources
+  also: []
+- id: ws-processing
+  title: Processing data and information
+  outcome: SC4-WS-05
+  outcome_text: uses a variety of ways to process and represent data
+  points:
+  - id: ws-17
+    text: Extract information from texts, diagrams, flow charts, tables, databases, graphs and multimedia resources
+  - id: ws-18
+    text: Use a range of representations to organise data, including graphs, keys, models, diagrams, tables and spreadsheets
+  - id: ws-19
+    text: Include sources, titles, labels and scales when displaying data in a graph
+  - id: ws-20
+    text: Select the type of graph best suited to represent various single datasets and justify this choice
+  - id: ws-21
+    text: Calculate the mean and range of a dataset
+  - id: ws-22
+    text: Convert between units of measurement
+  also: []
+- id: ws-analysing
+  title: Analysing data and information
+  outcome: SC4-WS-06
+  outcome_text: uses data to identify trends, patterns and relationships, and draw conclusions
+  points:
+  - id: ws-23
+    text: Assess the reliability of gathered data and information by comparing it to observations and information from other sources, including published scientific writing
+  - id: ws-24
+    text: Identify patterns and relationships in graphs, keys, models, diagrams, tables and spreadsheets
+  - id: ws-25
+    text: Identify data which supports or refutes a testable statement being investigated or a proposed solution to a problem
+  - id: ws-26
+    text: Use scientific understanding to identify relationships and draw conclusions based on students’ data and secondary sources
+  - id: ws-27
+    text: Propose inferences based on presented information and observations
+  - id: ws-28
+    text: Evaluate the method used to investigate a question or solve a problem, including evaluating the quality of the data collected and identifying possible improvements to the investigation
+  also: []
+- id: ws-problem-solving
+  title: Problem-solving
+  outcome: SC4-WS-07
+  outcome_text: identifies problem-solving strategies and proposes solutions
+  points:
+  - id: ws-29
+    text: Identify problems and devise possible strategies or solutions
+  - id: ws-30
+    text: Use identified strategies to suggest possible solutions to a familiar problem
+  - id: ws-31
+    text: Use given evaluation criteria to select optimal solutions to problems
+  - id: ws-32
+    text: Identify cause-and-effect relationships and develop models to explain phenomena
+  - id: ws-33
+    text: Evaluate the suitability of different strategies for solving an identified problem using given criteria
+  also: []
+- id: ws-communicating
+  title: Communicating
+  outcome: SC4-WS-08
+  outcome_text: communicates scientific concepts and ideas using a range of communication forms
+  points:
+  - id: ws-34
+    text: Present findings and ideas in a range of communication forms, including using relevant scientific terms, diagrams and graphical representations, as appropriate to audience and purpose
+  - id: ws-35
+    text: Create written texts to communicate scientific concepts, ideas or investigations using conventional scientific text structures
+  also: []
+- id: otu-how-science-works
+  title: How scientists observe and measure
+  outcome: SC4-OTU-01
+  outcome_text: explains how observations are used by scientists to increase knowledge and understanding of the Universe
+  points:
+  - id: otu-01
+    text: Discuss that the purpose of science is to build knowledge and understanding of the world and the Universe through observation, experimentation and analysis
+  - id: otu-02
+    text: Recognise how scientific knowledge can be represented in branches of biology, chemistry, physics and geology, and consider how modern scientific knowledge is interdisciplinary and transdisciplinary
+  - id: otu-03
+    text: Explore why scientific research is usually collaborative and builds on the work of others
+  - id: otu-04
+    text: Identify that scientific theories and laws are based on repeated experiments and observations that describe or predict a range of natural phenomena
+  - id: otu-05
+    text: Identify that the practice of science involves using the Working scientifically processes
+  - id: otu-06
+    text: Use a variety of analog and digital measuring devices in scientific investigations to compare the range, sensitivity and accuracy of observations provided by those instruments
+  - id: otu-07
+    text: Compare and contrast the accuracy and reliability of observations made using the senses with those obtained using measuring equipment
+  - id: otu-08
+    text: Explain how observations of natural phenomena can be used to make inferences and testable predictions
+  - id: otu-09
+    text: Explore the different approaches scientists use in scientific research, including systematic observations and controlled experiments
+  - id: otu-10
+    text: Follow a sequence of instructions to safely conduct an investigation, and use scientific tools and instruments to observe how changing the independent variable of the investigation can cause a change in its dependent
+      variable
+  - id: otu-11
+    text: Conduct an investigation using scientific tools and instruments to make a series of observations over time
+  - id: otu-12
+    text: Tabulate and graph data from an investigation to identify trends, patterns and relationships, and draw conclusions
+  also: []
+- id: otu-sun-earth-moon
+  title: The Sun, Earth and Moon
+  outcome: SC4-OTU-01
+  outcome_text: explains how observations are used by scientists to increase knowledge and understanding of the Universe
+  points:
+  - id: otu-13
+    text: Compare historical and current solar system models to show how models are modified or rejected due to new scientific evidence
+  - id: otu-14
+    text: Explain that predictable and observable phenomena on the Earth are caused by the relative positions of the Sun, the Earth and the Moon
+  - id: otu-15
+    text: Use physical models or virtual simulations to explain the cyclic patterns of lunar phases and eclipses of the Sun and Moon
+  - id: otu-16
+    text: Investigate the similarities between Aboriginal and Torres Strait Islander accounts and mainstream scientific explanations about the phases of the Moon and how the phases affect tides
+  - id: otu-17
+    text: Explain how Aboriginal and Torres Strait Islander Peoples use stars to identify specific weather phenomena
+  - id: otu-18
+    text: Describe how Aboriginal and/or Torres Strait Islander Peoples predicted seasonal phenomena based on their observations of the stars and phases of the Moon to predict animal behaviour, plant cycles and tidal changes
+  - id: otu-19
+    text: Investigate how a recent advancement in science has increased knowledge of the world and the Universe
+  also: []
+- id: for-forces
+  title: Forces, gravity and weight
+  outcome: SC4-FOR-01
+  outcome_text: describes the effects of forces in everyday contexts
+  points:
+  - id: for-01
+    text: Explain forces as either direct (contact) or indirect (non-contact)
+  - id: for-02
+    text: Conduct a practical investigation on the effects of a range of direct and indirect forces
+  - id: for-03
+    text: Use force diagrams to model balanced and unbalanced forces
+  - id: for-04
+    text: Analyse force diagrams to make predictions
+  - id: for-05
+    text: Examine the relationship between force and energy
+  - id: for-06
+    text: Describe the electrostatic and gravitational forces exerted between objects
+  - id: for-07
+    text: Use the concept of forces to describe the motion of objects in orbit
+  - id: for-08
+    text: Define weight force as the mass × the acceleration due to gravity (F = mg)
+  - id: for-09
+    text: Perform calculations using the equation F = mg to solve for unknowns
+  also: []
+- id: for-magnetism
+  title: Magnets and electromagnets
+  outcome: SC4-FOR-01
+  outcome_text: describes the effects of forces in everyday contexts
+  points:
+  - id: for-10
+    text: Describe how magnets attract or repel each other based on their polarity
+  - id: for-11
+    text: Conduct a practical investigation to test the effect of distance on the action of a magnet
+  - id: for-12
+    text: Observe and map the magnetic fields of magnets
+  - id: for-13
+    text: Conduct a practical investigation to construct electromagnets and compare their strength
+  - id: for-19
+    text: Investigate examples of forces and magnetism in familiar contexts
+  also: []
+- id: for-machines
+  title: Simple machines
+  outcome: SC4-FOR-01
+  outcome_text: describes the effects of forces in everyday contexts
+  points:
+  - id: for-14
+    text: Explore the role of simple machines, from now and in the past, as used in everyday life
+  - id: for-15
+    text: Conduct a series of practical investigations using simple machines to investigate the action of forces
+  - id: for-16
+    text: Investigate how simple machines, such as levers and pulleys, are used to change the magnitude of force needed when performing a task
+  - id: for-17
+    text: Identify examples of Aboriginal and Torres Strait Islander Peoples’ application of Knowledge about forces
+  - id: for-18
+    text: Investigate how simple machines can solve everyday issues
+  also:
+  - for-19
+- id: cls-classification
+  title: Classifying living things
+  outcome: SC4-CLS-01
+  outcome_text: describes the unique features of cells in living things and how structural features can be used to classify organisms
+  points:
+  - id: cc-01
+    text: Describe the characteristics of living things
+  - id: cc-02
+    text: Discuss the role and importance of classification in ordering and organising the diversity of life on Earth
+  - id: cc-03
+    text: Classify species using scientific conventions from the binomial system of classification, including kingdom, phylum, class, order, family, genus and species
+  - id: cc-04
+    text: Conduct an investigation to observe and identify the similarities and differences of structural features within and between groups of organisms
+  - id: cc-05
+    text: Investigate how organisms in an Australian habitat are adapted to their environment and document findings in a written scientific report
+  - id: cc-06
+    text: Interpret dichotomous keys to identify organisms surveyed in an Australian habitat
+  - id: cc-07
+    text: Explain how plants and animals are classified in Aboriginal and Torres Strait Islander Cultures based on their uses, forms and functions
+  - id: cc-19
+    text: Research an organism to explain its classification and describe how it embodies all the characteristics shared by living things
+  also: []
+- id: cls-cells
+  title: Cells
+  outcome: SC4-CLS-01
+  outcome_text: describes the unique features of cells in living things and how structural features can be used to classify organisms
+  points:
+  - id: cc-08
+    text: Outline cell theory
+  - id: cc-09
+    text: Identify which cell structures and organelles are common in plant and animal cells
+  - id: cc-10
+    text: Describe the functions of the cell membrane, cytoplasm, nucleus containing DNA, mitochondria and chloroplasts
+  - id: cc-11
+    text: Compare the structure of plant and animal cells to identify similarities and differences
+  - id: cc-12
+    text: Conduct an investigation to observe and record the similarities and differences between different cells, including fungi, bacteria, plant and animal cells, using microscopes and/or images obtained from microscopes
+  - id: cc-13
+    text: Identify cellular respiration via mitochondria, and photosynthesis via chloroplasts, as examples of important processes that take place in specialised organelles
+  - id: cc-14
+    text: Draw single-celled organisms observed under a microscope
+  - id: cc-15
+    text: Describe the role of specialised cells in multicellular organisms and explain why they are needed
+  - id: cc-16
+    text: Represent the arrangement of specialised cells in tissues and in organs
+  - id: cc-17
+    text: Examine the relationship between structure and function for a range of specialised cells
+  - id: cc-18
+    text: Conduct a practical investigation to observe and compare prepared slides of specialised cells
+  also: []
+- id: sol-states
+  title: States of matter and properties of water
+  outcome: SC4-SOL-01
+  outcome_text: explains how the properties of substances enable separation in a range of techniques
+  points:
+  - id: sm-01
+    text: Identify the 3 main states of matter and how they are represented in the movement of water on earth
+  - id: sm-02
+    text: Conduct an investigation to measure and graph the temperature of water to identify the changes of state as heated over time
+  - id: sm-03
+    text: Represent changes in the state of matter in terms of particle arrangement and movement
+  - id: sm-04
+    text: Compare the properties of matter in different states, including the relative strength of attractive forces between solid, liquid and gas particles, to explain differences in the behaviours of the 3 states of matter
+  - id: sm-05
+    text: Investigate the other physical properties of water, such as density, buoyancy and surface tension
+  - id: sm-06
+    text: Conduct a practical investigation and select appropriate equipment to measure the density of water and other substances, and record the results in a table to compare the calculated density with SI data
+  - id: sm-07
+    text: Determine the volume and mass of regular-shaped and irregular-shaped objects to calculate their density using the formula (density = mass ÷ volume)
+  also: []
+- id: sol-solutions
+  title: Solutions
+  outcome: SC4-SOL-01
+  outcome_text: explains how the properties of substances enable separation in a range of techniques
+  points:
+  - id: sm-08
+    text: Investigate what substances dissolve in water and discuss findings using key terms, including soluble, insoluble, solubility, solute, solvent and solution
+  - id: sm-09
+    text: Conduct and document a practical investigation to measure solubility of different solutes in water, and present data using tables and relevant graphs
+  - id: sm-10
+    text: Qualitatively investigate the effect of temperature on solubility
+  - id: sm-11
+    text: Describe how solutions can be modelled using particle theory
+  - id: sm-12
+    text: Compare the properties of dilute, concentrated, saturated and supersaturated solutions
+  also: []
+- id: sol-mixtures
+  title: Mixtures and separating them
+  outcome: SC4-SOL-01
+  outcome_text: explains how the properties of substances enable separation in a range of techniques
+  points:
+  - id: sm-13
+    text: Distinguish between atoms, mixtures and compounds and explain their properties using particle theory
+  - id: sm-14
+    text: Classify matter as pure substances, including elements and compounds, and impure substances, including mixtures based on their particle composition
+  - id: sm-15
+    text: Explain how the physical properties of substances are used to separate mixtures
+  - id: sm-16
+    text: Conduct a series of practical investigations to explore common techniques to separate mixtures
+  - id: sm-17
+    text: Investigate techniques used by Aboriginal and/or Torres Strait Islander Peoples to separate mixtures
+  - id: sm-18
+    text: Investigate an industrial separation technique
+  - id: sm-19
+    text: Model how a body of water can become polluted, and plan and conduct a practical investigation that attempts to remove the pollutants
+  also: []
+- id: liv-organ-systems
+  title: Organ systems in animals and plants
+  outcome: SC4-LIV-01
+  outcome_text: describes the role, structure and function of a range of living systems and their components
+  points:
+  - id: ls-01
+    text: Explain the interrelationship among cells, tissues and organs
+  - id: ls-02
+    text: Identify the role of the digestive, circulatory, respiratory and excretory systems of humans, and name the major organs
+  - id: ls-03
+    text: Draw or annotate representations of models of organ systems to describe their processes and functions
+  - id: ls-04
+    text: Describe how the structures of organ systems, and the specialised cells within these systems, enable them to carry out their functions
+  - id: ls-05
+    text: Explain how a disorder or disease affecting the components of a body system, or the removal of any component in the body system, impacts on the overall functioning of the system and the organism as a whole
+  - id: ls-06
+    text: Describe how the components of each body system interact to allow the efficient functioning of an organism
+  - id: ls-07
+    text: Determine the role, structure and function of the components of a plant, including the xylem and phloem, in maintaining plants as multicellular organisms
+  - id: ls-08
+    text: Use scientific tools and instruments to observe the specialised cells and tissues involved in the structure and function of plants
+  also: []
+- id: liv-ecosystems
+  title: Ecosystems
+  outcome: SC4-LIV-01
+  outcome_text: describes the role, structure and function of a range of living systems and their components
+  points:
+  - id: ls-09
+    text: Identify the components that make up an ecosystem
+  - id: ls-10
+    text: Investigate the interactions of biotic and abiotic factors in an ecosystem
+  - id: ls-11
+    text: Identify how matter and energy are cycled through an ecosystem
+  - id: ls-12
+    text: Create a food web and ecological energy pyramid based on local area observations to describe how matter and energy move through an ecosystem
+  - id: ls-13
+    text: Create written texts to explain how energy pyramids show the amount of energy or matter at each trophic level
+  - id: ls-14
+    text: Examine secondary-source data on the factors that change populations, including the introduction of a new species to an ecosystem, to identify trends, patterns and relationships, and draw conclusions
+  - id: ls-15
+    text: Investigate factors that lead to a species becoming endangered or extinct to explain why Australia has some of the world’s highest rates of species population decline and extinction
+  also: []
+- id: prt-atoms
+  title: Atoms and the periodic table
+  outcome: SC4-PRT-01
+  outcome_text: explains how uses of elements and compounds are influenced by scientific understanding and discoveries relating to their properties
+  points:
+  - id: pt-04
+    text: Identify the atom as the smallest unit of an element that retains the properties of that element
+  - id: pt-05
+    text: Identify protons, neutrons and electrons as subatomic particles
+  - id: pt-06
+    text: Describe the location, relative charge and mass of protons, neutrons and electrons using the planetary atomic model
+  - id: pt-07
+    text: Outline how models of atomic structure have changed over time
+  - id: pt-08
+    text: Explain how observations made possible by new technologies have led to a more detailed understanding of atomic structure
+  - id: pt-09
+    text: Outline patterns and relationships found in the periodic table, including reactivity
+  - id: pt-10
+    text: Predict the properties of elements based on their position and location on the periodic table
+  - id: pt-11
+    text: Identify the unique symbol of a range of elements
+  - id: pt-12
+    text: Use the periodic table to identify the elements in some common compounds
+  - id: pt-14
+    text: Model the atomic structure of the first 18 elements to identify that atomic structure changes with increasing atomic number
+  - id: pt-15
+    text: Describe how the historical development of the periodic table demonstrated understanding of the chemical and physical properties of elements
+  also: []
+- id: prt-properties
+  title: Properties and uses of elements and compounds
+  outcome: SC4-PRT-01
+  outcome_text: explains how uses of elements and compounds are influenced by scientific understanding and discoveries relating to their properties
+  points:
+  - id: pt-01
+    text: Identify some common elements in everyday objects
+  - id: pt-02
+    text: Conduct a series of investigations to identify and compare the physical properties of metals, non-metals and metalloids
+  - id: pt-03
+    text: Explain how the properties of some common elements, compounds and alloys relate to their use(s)
+  - id: pt-13
+    text: Investigate some tests that could be used to identify metal and non-metal elements
+  - id: pt-16
+    text: Investigate how the properties and availability of materials, including metals, alloys and compounds, influence their uses
+  also: []
+- id: chg-energy
+  title: Energy transfer and transformation
+  outcome: SC4-CHG-01
+  outcome_text: explains how energy causes geological and chemical change
+  points:
+  - id: ch-01
+    text: Identify conduction, convection and radiation as different ways that energy can be transferred, and distinguish between these forms
+  - id: ch-02
+    text: Describe, using the terms ‘potential energy’ (PE) or ‘kinetic energy’ (KE), how systems can store different forms of energy, including thermal, elastic, chemical and gravitational energy
+  - id: ch-03
+    text: Identify examples of how energy can change from one form into another
+  - id: ch-04
+    text: Use practical investigations and representations to illustrate energy transformations in a system
+  - id: ch-05
+    text: Define open and closed systems to describe how energy is transferred into and out of systems, and how it cycles within a system
+  - id: ch-06
+    text: Apply the law of conservation of energy to familiar examples
+  - id: ch-07
+    text: Use representations to illustrate energy transformations, including how radiant energy from the Sun can be transformed into a different form of energy
+  - id: ch-21
+    text: Observe or design a chain reaction machine to represent energy stores and explain the transfers in the system
+  also: []
+- id: chg-chemical
+  title: Physical and chemical change
+  outcome: SC4-CHG-01
+  outcome_text: explains how energy causes geological and chemical change
+  points:
+  - id: ch-08
+    text: Undertake experiments to identify the indicators of physical and chemical changes
+  - id: ch-09
+    text: Describe the initial and final changes that are observed in a chemical reaction, including writing a word equation to represent a chemical reaction
+  - id: ch-10
+    text: Investigate and observe energy changes in different chemical reactions
+  - id: ch-11
+    text: Conduct a practical investigation to model cellular processes, including respiration and photosynthesis, and document findings in a written report
+  also: []
+- id: chg-earth
+  title: Changing Earth
+  outcome: SC4-CHG-01
+  outcome_text: explains how energy causes geological and chemical change
+  points:
+  - id: ch-12
+    text: Describe the processes associated with the movement of tectonic plates
+  - id: ch-13
+    text: Identify the evidence used to develop the theory of plate tectonics
+  - id: ch-14
+    text: Identify that earthquakes and volcanoes are natural phenomena that provide evidence of geological changes in the Earth’s crust and surface
+  - id: ch-15
+    text: Describe how Aboriginal and/or Torres Strait Islander Cultural accounts provide evidence of earthquakes and volcanoes on-Country or under the sea
+  - id: ch-16
+    text: Conduct investigations or simulations to compare the observable properties of different types of minerals and rocks
+  - id: ch-17
+    text: Use the rock cycle to explain the geological processes that lead to the formation and transformation of different types of rocks
+  - id: ch-18
+    text: Model the formation of fossils and explain how fossils show evidence that different organisms existed at different times in the past
+  - id: ch-19
+    text: Recognise that the law of superposition allows scientists to determine the relative age of rock strata
+  - id: ch-20
+    text: Describe the elemental composition of the Earth and one or more other planets
+  also: []
+- id: da1-data
+  title: Data and scientific inquiry
+  outcome: SC4-DA1-01
+  outcome_text: explains how data is used by scientists to model and predict scientific phenomena
+  points:
+  - id: ds-01
+    text: Examine a range of sources of data and their applications
+  - id: ds-02
+    text: Examine the digital footprint created by different online activities to recognise the importance of engaging safely with digital systems
+  - id: ds-03
+    text: Recognise that data science is an interdisciplinary field that uses statistics, scientific methods and processes, algorithms and systems to develop knowledge by extracting or extrapolating insights from data
+  - id: ds-04
+    text: Compare and contrast scientific inquiries of natural phenomena with nonscientific approaches
+  - id: ds-11
+    text: Formulate and investigate scientific questions that can be addressed with data
+  - id: ds-12
+    text: Conduct repeated experimental trials to calculate and compare the mean and range of data collected by different groups to discuss the accuracy and reliability of experimental data
+  - id: ds-13
+    text: Analyse data collected from a range of student investigations to look for patterns and test whether data is consistent with an initial prediction
+  also: []
+- id: da1-models
+  title: Scientific models
+  outcome: SC4-DA1-01
+  outcome_text: explains how data is used by scientists to model and predict scientific phenomena
+  points:
+  - id: ds-05
+    text: Identify that a scientific model is a representation based on data and observations of real-world phenomena
+  - id: ds-06
+    text: Identify examples of the types of models used by scientists
+  - id: ds-07
+    text: Analyse a model to identify data and trends, and generate predictions
+  - id: ds-08
+    text: Identify that computer-based models enable phenomena to be simulated, and variables can be easily changed to investigate their effect
+  - id: ds-09
+    text: Identify data and observations used by scientists for the development of a model
+  - id: ds-10
+    text: Outline how scientists develop workable theories from models
+  - id: ds-14
+    text: Create a model that can be used to explain an observable phenomenon
+  also: []

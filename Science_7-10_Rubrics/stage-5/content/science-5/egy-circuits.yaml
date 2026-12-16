@@ -1,0 +1,58 @@
+# SC5-EGY-01 Energy: Electrical circuits. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: egy-circuits
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name the parts of a circuit, such as a battery, wires, a switch and a globe.", covers: [egy-07]}
+      - {text: "I can recognise that a circuit must be complete for current to flow.", covers: [egy-07]}
+      - {text: "I can recognise an energy star label on an appliance.", covers: [egy-12]}
+    application:
+      - {text: "I can build a simple circuit that lights a globe, with help.", covers: [egy-08]}
+      - {text: "I can match circuit symbols to their components.", covers: [egy-08]}
+      - {text: "I can read a value from an ammeter or voltmeter, with help.", covers: [egy-09]}
+  developing:
+    knowledge:
+      - {text: "I can identify the elements of a complete circuit and what each does.", covers: [egy-07]}
+      - {text: "I can describe current as the flow of charge and voltage as the energy given to the charge.", covers: [egy-09]}
+      - {text: "I can describe the difference between series and parallel circuits.", covers: [egy-09]}
+    application:
+      - {text: "I can draw circuit diagrams using standard symbols.", covers: [egy-08]}
+      - {text: "I can connect an ammeter in series and a voltmeter in parallel and record readings.", covers: [egy-09]}
+      - {text: "I can substitute into V = IR to calculate one quantity.", covers: [egy-10]}
+  competent:
+    knowledge:
+      - {text: "I can explain how current and voltage behave at different points in series and parallel circuits.", covers: [egy-09]}
+      - {text: "I can explain the relationship between voltage, current and resistance described by Ohm's law (V = IR).", covers: [egy-10]}
+      - {text: "I can investigate the energy star ratings of appliances and explain the criteria used to set them.", covers: [egy-12]}
+    application:
+      - {text: "I can construct circuits with several components and draw circuit diagrams that show the flow of electricity through a complete circuit.", covers: [egy-07, egy-08]}
+      - {text: "I can measure and compare voltage and current at different points in series and parallel circuits.", covers: [egy-09]}
+      - {text: "I can conduct an investigation to determine the relationship between voltage, current and resistance, and graph my results.", covers: [egy-10]}
+      - {text: "I can conduct an investigation to compare the energy transformed over time in model circuits or appliances.", covers: [egy-11]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why parallel circuits are used in homes, using current and voltage.", covers: [egy-09]}
+      - {text: "I can link the energy used by an appliance to its power rating and the time it is on.", covers: [egy-11]}
+      - {text: "I can justify a choice between two appliances using their energy star ratings and running costs.", covers: [egy-12]}
+    application:
+      - {text: "I can rearrange V = IR to solve for any quantity, showing working and units.", covers: [egy-10]}
+      - {text: "I can use the gradient of a voltage-current graph to find resistance.", covers: [egy-10]}
+      - {text: "I can predict the current and voltage readings in a circuit before I measure them.", covers: [egy-09]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate the design of a circuit for a purpose, such as safety or energy use.", covers: [egy-08]}
+      - {text: "I can analyse why a component, such as a globe, does not follow Ohm's law.", covers: [egy-10]}
+      - {text: "I can evaluate the energy star rating system and propose how it could be improved.", covers: [egy-12]}
+    application:
+      - {text: "I can solve unfamiliar circuit problems that combine series and parallel parts.", covers: [egy-09]}
+      - {text: "I can design and build a circuit to meet a brief and test it.", covers: [egy-08]}
+      - {text: "I can plan an investigation into the energy use of appliances and evaluate the reliability of my data.", covers: [egy-11]}
+  extending:
+    knowledge:
+      - {text: "I can explain how resistances combine in series and in parallel.", covers: []}
+      - {text: "I can explain electrical power as P = VI.", covers: []}
+      - {text: "I can explain how fuses and circuit breakers protect circuits.", covers: []}
+    application:
+      - {text: "I can calculate the total resistance of resistors in series and in parallel.", covers: []}
+      - {text: "I can calculate the cost of running an appliance from its power, time and the price per kilowatt-hour.", covers: [egy-11]}
+      - {text: "I can calculate power using P = VI and P = I²R.", covers: []}

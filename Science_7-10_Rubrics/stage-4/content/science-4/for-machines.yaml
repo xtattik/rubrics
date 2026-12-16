@@ -1,0 +1,57 @@
+# SC4-FOR-01 Forces: Simple machines. Written to ../../../LANGUAGE-GUIDE.md.
+sheet: for-machines
+levels:
+  emerging:
+    knowledge:
+      - {text: "I can name simple machines, such as a lever, a pulley, a ramp and a wheel and axle.", covers: [for-14]}
+      - {text: "I can recognise that simple machines make jobs easier.", covers: [for-14]}
+      - {text: "I can recognise that Aboriginal and Torres Strait Islander Peoples used Knowledge of forces in tools, such as the woomera.", covers: [for-17]}
+    application:
+      - {text: "I can identify a simple machine in a picture of an everyday object.", covers: [for-14]}
+      - {text: "I can follow instructions to lift a load with a lever.", covers: [for-15]}
+      - {text: "I can measure a force with a spring balance, with help.", covers: [for-15]}
+  developing:
+    knowledge:
+      - {text: "I can describe the parts of a lever: the load, the effort and the fulcrum.", covers: [for-16]}
+      - {text: "I can describe how a simple machine changes the size or direction of a force.", covers: [for-16]}
+      - {text: "I can describe simple machines used in the past and now.", covers: [for-14]}
+    application:
+      - {text: "I can measure the effort needed to lift a load with and without a pulley and record the results.", covers: [for-15]}
+      - {text: "I can label the load, effort and fulcrum on a diagram of a lever.", covers: [for-16]}
+      - {text: "I can identify examples of Aboriginal and Torres Strait Islander Peoples' application of Knowledge about forces, such as the woomera or the boomerang.", covers: [for-17]}
+  competent:
+    knowledge:
+      - {text: "I can explore the role of simple machines, from now and in the past, in everyday life.", covers: [for-14]}
+      - {text: "I can explain how levers and pulleys change the magnitude of the force needed to perform a task.", covers: [for-16]}
+      - {text: "I can explain how an Aboriginal and Torres Strait Islander tool, such as the woomera, applies Knowledge about forces.", covers: [for-17]}
+    application:
+      - {text: "I can conduct a series of practical investigations using simple machines to investigate the action of forces.", covers: [for-15]}
+      - {text: "I can investigate how a simple machine can solve an everyday issue, and explain how it works.", covers: [for-18]}
+      - {text: "I can compare the effort needed with different lever lengths or pulley arrangements and describe the pattern.", covers: [for-16]}
+  proficient:
+    knowledge:
+      - {text: "I can explain why a machine that reduces the effort force means the effort must move further.", covers: [for-16]}
+      - {text: "I can link the position of the fulcrum to the effort needed, and justify where to hold a lever.", covers: [for-16]}
+      - {text: "I can analyse a complex tool, such as a bicycle, as a combination of simple machines.", covers: [for-14]}
+    application:
+      - {text: "I can calculate the mechanical advantage of a lever or pulley from my measurements.", covers: [for-15]}
+      - {text: "I can choose the best simple machine for an everyday issue and justify my choice.", covers: [for-18]}
+      - {text: "I can identify sources of error in my investigation, such as friction, and suggest improvements.", covers: [for-15]}
+  mastery:
+    knowledge:
+      - {text: "I can evaluate a simple machine's design, weighing the force saved against the distance moved and friction.", covers: [for-16]}
+      - {text: "I can assess how Aboriginal and Torres Strait Islander technologies show sophisticated Knowledge of forces.", covers: [for-17]}
+      - {text: "I can apply lever and pulley ideas to explain an unfamiliar device, such as a crane or the human arm.", covers: [for-14]}
+    application:
+      - {text: "I can design and build a simple machine to solve a problem, test it and refine the design.", covers: [for-18]}
+      - {text: "I can plan my own investigation into a simple machine and evaluate my results.", covers: [for-15]}
+      - {text: "I can predict the effort needed with an unfamiliar arrangement of pulleys or levers and test my prediction.", covers: [for-16]}
+  extending:
+    knowledge:
+      - {text: "I can explain the principle of moments and use it to explain how a lever balances.", covers: [for-16]}
+      - {text: "I can explain why no machine can be 100% efficient.", covers: []}
+      - {text: "I can explain work and energy in a simple machine, using work = force × distance.", covers: []}
+    application:
+      - {text: "I can calculate moments to find an unknown force or distance on a balanced lever.", covers: [for-16]}
+      - {text: "I can calculate the efficiency of a pulley system from my measurements.", covers: [for-15]}
+      - {text: "I can use work = force × distance to compare the work done with and without a machine.", covers: []}
