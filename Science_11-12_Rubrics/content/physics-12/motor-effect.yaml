@@ -41,6 +41,7 @@ levels:
       - {text: "I can rearrange before substituting to solve unfamiliar motor effect and torque problems, such as finding the current needed for a given torque.", covers: [mo-05, mo-08]}
       - {text: "I can analyse the torque on a loop at different angles and sketch a graph of torque against angle for one rotation.", covers: [mo-07, mo-08]}
       - {text: "I can analyse my motor effect results and justify an improvement to the method.", covers: [mo-04]}
+      - {text: "I can design a motor effect experiment for accurate, reliable and valid data, evaluating and mitigating risks such as hot wires and strong magnets.", covers: [mo-04]}
   mastery:
     knowledge:
       - {text: "I can evaluate the design of a DC motor and an AC motor for a given use, using their components and how they produce torque.", covers: [mo-09, mo-10]}

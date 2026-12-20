@@ -42,7 +42,7 @@ levels:
       - {text: "I can compare the motion of two satellites orbiting the same central mass using r³/T² = GM/(4π²), and rearrange before substituting.", covers: [gf-09]}
       - {text: "I can solve unfamiliar problems that combine a_c = v²/r, v = 2πr/T, v_orb = √(GM/r) and r³/T² = GM/(4π²), choosing the equations I need.", covers: [gf-10]}
       - {text: "I can determine the mass of a planet or star from the period and radius of something that orbits it.", covers: [gf-08, gf-10]}
-      - {text: "I can assess the reliability of my secondary sources on satellites and justify which data I used.", covers: [gf-11]}
+      - {text: "I can evaluate the reliability and validity of my secondary sources on satellites, and justify which data I used.", covers: [gf-11]}
   mastery:
     knowledge:
       - {text: "I can evaluate the circular orbit model, and explain when an elliptical orbit must be used instead and what the laws of ellipses and equal areas add.", covers: [gf-05, gf-07]}

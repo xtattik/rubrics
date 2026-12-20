@@ -40,6 +40,7 @@ levels:
       - {text: "I can compare my activity series with secondary sources and explain any differences.", covers: [cr-11]}
       - {text: "I can analyse an unfamiliar redox reaction to identify the species oxidised and reduced, using oxidation states.", covers: [cr-07]}
       - {text: "I can conduct a secondary-source investigation of a chemical reaction in medicine or agriculture and assess its impact.", covers: [cr-13]}
+      - {text: "I can design an investigation of metal reactivity for valid results, evaluating and mitigating risks such as hydrogen gas and acid splashes.", covers: [cr-10]}
   mastery:
     knowledge:
       - {text: "I can evaluate the impact of a chemical reaction in medicine or agriculture, weighing benefits, risks and evidence.", covers: [cr-13]}

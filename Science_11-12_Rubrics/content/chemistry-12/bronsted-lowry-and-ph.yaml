@@ -39,6 +39,7 @@ levels:
       - {text: "I can calculate the pH of the solution formed when an acid and a base are mixed, identifying the reactant in excess.", covers: [bl-08]}
       - {text: "I can analyse my pH and concentration data, graph pH against log concentration and compare the gradient with theory.", covers: [bl-03, bl-04]}
       - {text: "I can solve multi-step pH problems that combine dilution and mixing.", covers: [bl-06, bl-08]}
+      - {text: "I can design a pH investigation for accurate, reliable and valid data, evaluating and mitigating risks such as concentrated acids and bases.", covers: [bl-03]}
   mastery:
     knowledge:
       - {text: "I can evaluate the pH scale as a model, explaining its limits for very concentrated solutions.", covers: [bl-04]}

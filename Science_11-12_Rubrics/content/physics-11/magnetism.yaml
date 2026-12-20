@@ -43,6 +43,7 @@ levels:
       - {text: "I can rearrange B = μ_0 I/(2πr) and B = μ_0 NI/L to find an unknown current, distance, number of turns or length.", covers: [em-03, em-06]}
       - {text: "I can analyse my electromagnet data, graph strength against current or turns, and describe the relationship.", covers: [em-08]}
       - {text: "I can analyse anomalies in my electromagnet results, such as the wire heating up and changing the current, and modify the method to control them.", covers: []}
+      - {text: "I can design an electromagnet investigation for accurate, reliable and valid data, evaluating and mitigating risks such as hot wires and short circuits.", covers: [em-08]}
   mastery:
     knowledge:
       - {text: "I can evaluate how well field lines model a magnetic field, and contrast magnetic field lines, which form closed loops, with electric field lines, which start and end on charges.", covers: [em-01]}

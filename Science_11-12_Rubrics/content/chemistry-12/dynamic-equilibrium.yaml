@@ -39,6 +39,7 @@ levels:
       - {text: "I can analyse my model data and explain how it shows equal forward and reverse rates.", covers: [de-04]}
       - {text: "I can analyse graphs of rate against time to compare forward and reverse rates before and at equilibrium.", covers: [de-01]}
       - {text: "I can justify an improvement to my equilibrium model so it represents the system more closely.", covers: [de-04]}
+      - {text: "I can design an experiment to show that a reaction is reversible, evaluating and mitigating risks such as toxic or corrosive reagents.", covers: [de-03]}
   mastery:
     knowledge:
       - {text: "I can evaluate how well a physical model represents dynamic equilibrium, judging what it shows and what it leaves out.", covers: [de-04]}

@@ -43,6 +43,7 @@ levels:
       - {text: "I can analyse how the conservation of energy and momentum were applied in Chadwick's experiments to determine the existence and properties of the neutron.", covers: [ma-11]}
       - {text: "I can rearrange before substituting to solve multi-step problems, such as the wavelength of a photon from a given transition in hydrogen.", covers: [ma-16]}
       - {text: "I can use λ = h/(mv) to compare the wave properties of an electron and an everyday object, and justify why only one shows diffraction.", covers: [ma-18]}
+      - {text: "I can evaluate how well each model of the atom explained the experimental evidence of its time, and justify which evidence led to the next model.", covers: []}
   mastery:
     knowledge:
       - {text: "I can explain how the proposal of electrons as waves in atoms addresses a limitation of the stationary energy level model.", covers: [ma-20]}

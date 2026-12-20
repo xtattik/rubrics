@@ -44,6 +44,7 @@ levels:
       - {text: "I can rearrange V = IR, P = VI and P = I²R before substituting, to solve multi-step problems.", covers: [ec-07, ec-11, ec-12]}
       - {text: "I can solve combination circuits by reducing them to an equivalent resistance in stages, then finding each current and voltage.", covers: [ec-19, ec-21]}
       - {text: "I can calculate the percentage difference between measured and calculated values, and judge which source of error, such as resistor tolerance or meter resistance, matters most.", covers: [ec-22]}
+      - {text: "I can design a circuit experiment for accurate, reliable and valid data, evaluating and mitigating risks such as hot resistors and short circuits.", covers: [ec-08]}
   mastery:
     knowledge:
       - {text: "I can evaluate the water-flow analogy for a circuit, and say where it matches the physics and where it breaks down.", covers: [ec-03]}

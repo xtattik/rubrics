@@ -40,6 +40,7 @@ levels:
       - {text: "I can rearrange Faraday's law before substituting to solve multi-step problems, such as a loop rotated or pulled out of a field.", covers: [ei-02, ei-06]}
       - {text: "I can analyse a graph of flux against time to find the size and sign of the emf at different times.", covers: [ei-03]}
       - {text: "I can analyse my induction data, graph emf against the number of turns or the speed, and justify an improvement to my method.", covers: [ei-09]}
+      - {text: "I can design an induction investigation for accurate, reliable and valid data, evaluating and mitigating risks such as hot coils and short circuits.", covers: [ei-09]}
   mastery:
     knowledge:
       - {text: "I can evaluate an explanation of induction, such as a metal plate slowing as it swings through a field, using flux change, eddy currents and energy.", covers: [ei-07, ei-08]}

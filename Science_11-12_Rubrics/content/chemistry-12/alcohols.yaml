@@ -40,6 +40,7 @@ levels:
       - {text: "I can conduct an experiment to demonstrate the reactivity of primary, secondary and tertiary alcohols, and use the results to identify an unknown.", covers: [al-13]}
       - {text: "I can analyse my enthalpy of combustion results, compare them with reference values and explain the difference.", covers: [al-08, al-09]}
       - {text: "I can solve multi-step problems, such as the mass of alcohol burned to heat a given mass of water.", covers: [al-15]}
+      - {text: "I can design an enthalpy of combustion experiment that reduces heat loss, evaluating and mitigating risks such as flammable alcohols.", covers: [al-09]}
   mastery:
     knowledge:
       - {text: "I can evaluate the processes for producing ethanol from plants and from crude oil, weighing sustainability, cost and purity.", covers: [al-16]}

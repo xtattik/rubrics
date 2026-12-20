@@ -39,6 +39,7 @@ levels:
       - {text: "I can solve problems on standard reduction potentials and galvanic cells, including cells with non-metal half-cells.", covers: [rg-05]}
       - {text: "I can analyse my measured cell potentials, compare them with standard values and explain the differences.", covers: [rg-04]}
       - {text: "I can construct balanced equations for redox reactions in acidic solution from half-equations.", covers: [rg-02]}
+      - {text: "I can design a galvanic cell investigation for valid results, evaluating and mitigating risks such as toxic metal salts.", covers: [rg-04]}
   mastery:
     knowledge:
       - {text: "I can evaluate different battery technologies for a given use, weighing voltage, energy, cost and environmental impact.", covers: [rg-06]}

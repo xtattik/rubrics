@@ -43,7 +43,7 @@ levels:
       - {text: "I can rearrange a formula before substituting, and resolve vectors into components first, to solve multi-step problems in two dimensions.", covers: [qm-08]}
       - {text: "I can determine a change in velocity, Δv = v − u, by vector subtraction when the direction changes, and then calculate the acceleration.", covers: [qm-10, qm-03]}
       - {text: "I can analyse a journey with several legs to find total distance, total displacement, average speed and average velocity, and explain why they differ.", covers: [qm-05, qm-06]}
-      - {text: "I can choose the most efficient method, scale diagram, components or algebra, for a vector problem and justify my choice.", covers: []}
+      - {text: "I can evaluate which method, scale diagram, components or algebra, gives the most accurate and efficient solution to a vector problem, and justify my choice.", covers: []}
   mastery:
     knowledge:
       - {text: "I can evaluate how an average value hides detail in a motion, and judge when an instantaneous value is needed.", covers: [qm-06]}

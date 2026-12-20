@@ -39,6 +39,7 @@ levels:
       - {text: "I can analyse my percentage composition results, identify sources of error and justify an improvement to the method.", covers: [sm-03]}
       - {text: "I can design a method to separate a mixture where two components share a property, such as two soluble salts.", covers: [sm-01]}
       - {text: "I can calculate the percentage error of my result against a known composition.", covers: [sm-03]}
+      - {text: "I can evaluate the risks of my separation method, such as heating to dryness or using flammable solvents, and mitigate them.", covers: [sm-03]}
   mastery:
     knowledge:
       - {text: "I can evaluate the effectiveness of different separation methods for a complex mixture, such as one from industry, and propose the best sequence.", covers: [sm-01]}

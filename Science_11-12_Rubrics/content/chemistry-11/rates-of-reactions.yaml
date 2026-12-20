@@ -39,6 +39,7 @@ levels:
       - {text: "I can analyse my results using tangents to compare initial rates, and explain inconsistencies in the data.", covers: [rr-03]}
       - {text: "I can change my method when results show a problem, such as gas escaping, and justify the improvement.", covers: [rr-03]}
       - {text: "I can apply collision theory to an unfamiliar situation, such as flour dust explosions, and explain the risk.", covers: [rr-02]}
+      - {text: "I can design a rate experiment for accurate, reliable and valid data, evaluating and mitigating risks such as acid splashes and gas build-up.", covers: [rr-03]}
   mastery:
     knowledge:
       - {text: "I can evaluate collision theory as a model, explaining what it predicts well and what it leaves out.", covers: [rr-01]}

@@ -44,6 +44,7 @@ levels:
       - {text: "I can rearrange v = fλ and f = 1/T before substituting, to solve multi-step problems such as finding a wavelength from a period and a speed.", covers: [wp-04]}
       - {text: "I can determine the speed of a wave from a displacement–time graph and a displacement–distance graph of the same wave.", covers: [wp-05, wp-06]}
       - {text: "I can analyse my data from a wave experiment to find the frequency, wavelength and speed, and compare them with a prediction.", covers: []}
+      - {text: "I can design a model of transverse and longitudinal waves, using a rope, a spring or a simulation, and evaluate how well it shows the direction of energy transfer.", covers: [wp-01]}
   mastery:
     knowledge:
       - {text: "I can evaluate a model of wave motion, such as a rope or a spring, and say where it represents particle motion and energy transfer well and where it does not.", covers: [wp-01]}
