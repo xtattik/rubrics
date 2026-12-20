@@ -40,6 +40,7 @@ levels:
       - {text: "I can solve multi-step problems that combine gravimetric data and stoichiometry, such as the percentage of a metal in an ore.", covers: [me-08]}
       - {text: "I can analyse AAS data to decide whether a water sample meets a safety guideline, and justify the decision.", covers: [me-08]}
       - {text: "I can analyse a flow chart for an unfamiliar metal and explain the chemistry of each step.", covers: [me-03]}
+      - {text: "I can evaluate which elemental analysis method, such as AAS or gravimetric analysis, suits a given sample, and justify the choice.", covers: [me-08]}
   mastery:
     knowledge:
       - {text: "I can evaluate the environmental, social and economic issues in the extraction and processing of a base metal.", covers: [me-04]}

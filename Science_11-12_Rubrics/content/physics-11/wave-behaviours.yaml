@@ -42,7 +42,7 @@ levels:
       - {text: "I can justify why the frequency shift of sound depends on the speed of the wave in the medium, and predict whether a moving source or a moving observer at the same speed gives the bigger shift.", covers: [wb-19]}
     application:
       - {text: "I can rearrange Snell's law and the critical angle relationship to find an unknown refractive index, angle or speed, and check that the answer is reasonable.", covers: [wb-06, wb-07]}
-      - {text: "I can determine the refractive index from the gradient of a graph of sin θ_1 against sin θ_2 from my own measurements, and justify an improvement to the method.", covers: [wb-10]}
+      - {text: "I can design an experiment to determine a refractive index from the gradient of sin θ_1 against sin θ_2, evaluating and mitigating risks such as laser light, and justify an improvement.", covers: [wb-10]}
       - {text: "I can analyse how the lenses in spectacles bend light to help short-sight or long-sight, using ray diagrams from my investigation.", covers: [wb-11]}
       - {text: "I can analyse the frequencies and wavelengths of standing waves on a string, and use superposition to predict where interference gives maxima and minima on a diagram of overlapping wavefronts.", covers: [wb-15, wb-18]}
   mastery:

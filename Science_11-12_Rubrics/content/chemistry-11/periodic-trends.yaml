@@ -39,6 +39,7 @@ levels:
       - {text: "I can interpret data to explain the trends, including the exceptions, such as the dip in ionisation energy between groups 2 and 13.", covers: [pt-04]}
       - {text: "I can analyse my plotted data to identify outliers and inconsistencies and explain them.", covers: [pt-03]}
       - {text: "I can determine the effective charge for ions of transition metals from their electron configurations.", covers: [pt-02]}
+      - {text: "I can evaluate the reliability of my secondary-source data on periodic properties, and justify which values I used.", covers: [pt-03]}
   mastery:
     knowledge:
       - {text: "I can evaluate how well the simple model of nuclear charge and shielding explains all the trends, and identify where it needs refinement.", covers: [pt-04]}

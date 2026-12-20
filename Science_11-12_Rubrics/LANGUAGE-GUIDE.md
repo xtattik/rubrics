@@ -45,9 +45,11 @@ Band 1 ("minimum standard not demonstrated") has no column. A student below Emer
 | Emerging | Follow steps with help; one simple diagram or substitution; outline an investigation | I can follow… complete… outline… |
 | Developing | Routine one-step calculations with units; labelled diagrams; carry out a given method safely and record data | I can calculate… draw… record… identify a risk… |
 | Competent | Multi-step problems with formula, substitution, answer, units and direction; plan a valid investigation and evaluate risks; graph and describe data | I can solve… plan… graph… show my working… |
-| Proficient | Rearrange before substituting, resolve vectors, choose the method in unfamiliar problems; read gradients and intercepts; plan for reliable, valid data and improve a method from the results | I can rearrange… analyse… justify an improvement… |
+| Proficient | Rearrange before substituting, resolve vectors, choose the method in unfamiliar problems; read gradients and intercepts; design an investigation for accurate, reliable and valid data, evaluating and mitigating risks; evaluate a method or source and improve a method from the results | I can rearrange… analyse… design… evaluate… justify an improvement… |
 | Mastery | Plan and carry out solutions to complex, multi-concept problems; judge reliability, separating random and systematic error; design solutions and models; communicate succinctly and consistently | I can plan a solution path… evaluate reliability… design… |
 | Extending | Quantify and propagate uncertainty; use calculus, spreadsheets or code to model; design an extended investigation; critique a method like a journal reviewer | I can quantify… model… design an extended investigation… |
+
+**Band 5 check (20 December 2026).** Every topic sheet was checked against the HSC band descriptors. Band 5 asks students to design investigations, evaluate and mitigate risks, and design solutions to problems, so every topic sheet now has a Proficient Application bullet that uses *design* or *evaluate*, and every sheet with a practical asks for risks to be evaluated **and mitigated** at Proficient (Competent still says "evaluating risks", Band 4). Year 11 keeps the band captions by choice, although NESA reports Year 11 on the Common Grade Scale (A to E).
 
 ## 4. Year 11 and Year 12 use the same ladder
 

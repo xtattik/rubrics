@@ -40,6 +40,7 @@ levels:
       - {text: "I can rearrange the relativity equations to solve unfamiliar problems, such as the speed needed for a given time dilation.", covers: [sr-06]}
       - {text: "I can analyse muon data to show that it fits the prediction of time dilation from the Earth's frame and length contraction from the muon's frame.", covers: [sr-08]}
       - {text: "I can analyse a graph of relativistic momentum against speed and explain its shape as v approaches c.", covers: [sr-07]}
+      - {text: "I can evaluate how well the muon and atomic clock data support the predictions of special relativity, using the uncertainties reported.", covers: [sr-08]}
   mastery:
     knowledge:
       - {text: "I can evaluate how strongly the muon and atomic clock evidence supports special relativity, and judge its limitations.", covers: [sr-08]}

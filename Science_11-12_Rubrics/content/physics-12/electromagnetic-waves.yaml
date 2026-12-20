@@ -39,6 +39,7 @@ levels:
       - {text: "I can analyse my results to find the main sources of error and justify an improvement to the method.", covers: [ew-05]}
       - {text: "I can assess the reliability of my secondary sources on Hertz's experiment and justify which I used.", covers: [ew-04]}
       - {text: "I can rearrange c = 1/√(ε₀μ₀) and c = fλ to solve unfamiliar problems.", covers: [ew-03]}
+      - {text: "I can design an experiment to measure the speed of electromagnetic waves for accurate, reliable and valid data, evaluating and mitigating risks such as microwave radiation and hot surfaces.", covers: [ew-05]}
   mastery:
     knowledge:
       - {text: "I can evaluate how Maxwell's prediction and Hertz's experiment together show how a theory is tested and accepted.", covers: [ew-03, ew-04]}

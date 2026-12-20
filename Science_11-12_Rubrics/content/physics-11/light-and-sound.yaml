@@ -43,7 +43,7 @@ levels:
       - {text: "I can rearrange c = fλ and E = hf before substituting, to solve multi-step problems that combine them, such as finding the wavelength from a given photon energy.", covers: [ls-07]}
       - {text: "I can rearrange the inverse square law to find an unknown intensity or distance, and check that the answer is reasonable.", covers: [ls-09]}
       - {text: "I can analyse my graphs of intensity against distance and of intensity against 1/r², and explain what the shape of each shows.", covers: [ls-11]}
-      - {text: "I can analyse the data from a sound investigation to show how frequency and amplitude relate to the energy of the wave.", covers: []}
+      - {text: "I can design a light intensity or sound investigation for accurate, reliable and valid data, evaluating and mitigating risks such as a hot lamp or loud sounds.", covers: [ls-11]}
   mastery:
     knowledge:
       - {text: "I can evaluate whether a point-source model of light applies in a real situation, and say how a large source or reflections would change the intensity.", covers: [ls-10]}

@@ -41,6 +41,7 @@ levels:
       - {text: "I can derive a = g sin θ − μg cos θ for an object sliding down a slope with friction, using Newton's second law parallel to the plane.", covers: [ip-04]}
       - {text: "I can rearrange for the unknown before substituting, for example to find the coefficient of friction from the acceleration or from the angle at which an object slides at constant velocity.", covers: [ip-05]}
       - {text: "I can analyse my data by plotting acceleration against sin θ for a low-friction trolley and comparing the gradient with g, and explain why friction or rolling changes the gradient.", covers: [ip-07]}
+      - {text: "I can design an incline experiment for accurate, reliable and valid data, evaluating and mitigating risks such as a trolley rolling off the bench.", covers: [ip-07]}
   mastery:
     knowledge:
       - {text: "I can evaluate the assumptions in a model of an incline, such as a uniform surface, a constant coefficient of friction and negligible air resistance, and say how a real slope would differ.", covers: []}

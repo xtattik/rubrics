@@ -44,6 +44,7 @@ levels:
       - {text: "I can rearrange F = q_1 q_2/(4πε_0 r²) and E = V/d to find an unknown charge, distance or voltage, and check that the answer is reasonable.", covers: [es-08, es-10]}
       - {text: "I can analyse how the force and the field strength change when a charge, a distance, a plate voltage or a plate separation is doubled or halved, using proportional reasoning.", covers: [es-05, es-08, es-10]}
       - {text: "I can solve the same problem with a force method (F = qE, F = ma) and an energy method (W = qV = ΔK), and check that they agree.", covers: [es-11, es-13]}
+      - {text: "I can evaluate whether a force method or an energy method gives the more efficient solution to a charged-particle problem, and justify my choice.", covers: [es-11, es-13]}
   mastery:
     knowledge:
       - {text: "I can evaluate the field line model, and say what it shows well and what it leaves out.", covers: [es-06]}

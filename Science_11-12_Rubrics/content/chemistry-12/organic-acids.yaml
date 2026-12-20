@@ -39,6 +39,7 @@ levels:
       - {text: "I can conduct a secondary-source investigation to analyse the relationship between chain length, boiling point and solubility of carboxylic acids C1–C8.", covers: [oa-03]}
       - {text: "I can solve multi-step stoichiometry problems, such as titrating vinegar to find its ethanoic acid content.", covers: [oa-07]}
       - {text: "I can analyse my test results to distinguish a carboxylic acid from an alcohol, and justify the conclusion.", covers: [oa-05]}
+      - {text: "I can design a test to identify a carboxylic acid for valid results, evaluating and mitigating risks such as corrosive acids.", covers: [oa-05]}
   mastery:
     knowledge:
       - {text: "I can evaluate the evidence that hydrogen bonding, not only molecular mass, controls the trends across alkanes, alcohols and carboxylic acids.", covers: [oa-06]}

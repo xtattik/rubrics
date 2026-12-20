@@ -42,6 +42,7 @@ levels:
       - {text: "I can rearrange the equations of motion before substituting to solve unfamiliar problems, such as a projectile launched at an angle from a cliff.", covers: [pm-03, pm-04]}
       - {text: "I can analyse a projectile problem by choosing which component and which equation to use for each unknown, and justify the choice.", covers: [pm-04]}
       - {text: "I can analyse my projectile data, compare it with the range I predicted, and justify an improvement to my method.", covers: [pm-06]}
+      - {text: "I can design a projectile investigation for accurate, reliable and valid data, evaluating and mitigating risks such as flying objects.", covers: [pm-06]}
   mastery:
     knowledge:
       - {text: "I can evaluate the model of a projectile that ignores air resistance, and explain how air resistance changes the path, the range and the best launch angle.", covers: [pm-01, pm-04]}

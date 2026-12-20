@@ -43,6 +43,7 @@ levels:
       - {text: "I can analyse the properties of an unfamiliar substance to identify its bonding type and justify the choice with evidence.", covers: [cb-16, cb-17]}
       - {text: "I can predict which of two substances has the higher boiling point, and justify it with the types and strengths of intermolecular forces.", covers: [cb-13, cb-15]}
       - {text: "I can analyse my bonding investigation results and justify an improvement to the method.", covers: [cb-17]}
+      - {text: "I can design an investigation of bonding type for valid results, evaluating and mitigating risks such as heating unknown substances.", covers: [cb-17]}
   mastery:
     knowledge:
       - {text: "I can evaluate how models are used to show the key features of ionic, covalent and metallic compounds, including what each model leaves out.", covers: [cb-18]}

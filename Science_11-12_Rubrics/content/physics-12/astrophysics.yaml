@@ -41,6 +41,7 @@ levels:
       - {text: "I can analyse spectra of several galaxies to compare their redshifts and justify the conclusion that the universe is expanding.", covers: [ap-03]}
       - {text: "I can use Wien's law and the H-R diagram together to determine an unfamiliar star's temperature and size, justifying each step.", covers: [ap-04]}
       - {text: "I can analyse Payne-Gaposchkin's results to explain why they showed stars are mostly hydrogen and helium.", covers: [ap-02]}
+      - {text: "I can evaluate the reliability of spectral and H-R diagram data from secondary sources, and justify which data I used.", covers: []}
   mastery:
     knowledge:
       - {text: "I can explain, using binding energy per nucleon, why fusion in a star's core stops releasing energy once iron-group nuclei have formed.", covers: [ap-11]}

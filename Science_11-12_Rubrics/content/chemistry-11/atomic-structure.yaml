@@ -43,6 +43,7 @@ levels:
       - {text: "I can conduct a secondary-source investigation to justify the use of a selected radioisotope in medicine, industry or environmental monitoring.", covers: [as-11]}
       - {text: "I can explain a use of emission spectroscopy to analyse mixtures in industry or medicine, including how it identifies the elements present.", covers: [as-19]}
       - {text: "I can apply spdf notation to unfamiliar cases, such as transition metal ions, and justify the order the electrons are removed.", covers: [as-14]}
+      - {text: "I can design a flame test procedure for reliable results, evaluating and mitigating risks such as the Bunsen flame and toxic metal salts.", covers: [as-16]}
   mastery:
     knowledge:
       - {text: "I can evaluate how the work of different scientists built the model of the atom, and judge what evidence each contributed.", covers: [as-12]}

@@ -39,6 +39,7 @@ levels:
       - {text: "I can conduct a back titration to determine the concentration of an unknown substance.", covers: [qa-07]}
       - {text: "I can solve multi-step back titration problems, identifying the limiting reagent at each step.", covers: [qa-06, qa-07]}
       - {text: "I can analyse my titration results, judge their precision and justify an improvement.", covers: [qa-03]}
+      - {text: "I can design a titration procedure for accurate and reliable results, evaluating and mitigating risks such as corrosive solutions and broken glassware.", covers: [qa-03]}
   mastery:
     knowledge:
       - {text: "I can evaluate household digital probes against laboratory titration for accuracy and use.", covers: [qa-08]}

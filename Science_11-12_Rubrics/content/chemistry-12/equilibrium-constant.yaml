@@ -40,6 +40,7 @@ levels:
       - {text: "I can solve equilibrium problems using K_eq, 1/K_eq and Q, rearranging before substituting.", covers: [ek-06]}
       - {text: "I can analyse my iron(III) thiocyanate data, for example with a calibration curve, to determine K_eq and compare it with a reference value.", covers: [ek-05]}
       - {text: "I can solve ICE table problems where I must find the change from one known equilibrium concentration.", covers: [ek-02]}
+      - {text: "I can design a K_eq investigation for accurate, reliable and valid data, evaluating and mitigating risks such as handling iron(III) and thiocyanate solutions.", covers: [ek-05]}
   mastery:
     knowledge:
       - {text: "I can evaluate how useful K_eq is for predicting yield in an industrial process, and judge its limits.", covers: [ek-02, ek-04]}

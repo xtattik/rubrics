@@ -41,7 +41,7 @@ levels:
     application:
       - {text: "I can rearrange an equation of motion before substituting, and choose the equation that links the quantities I know to the one I want.", covers: [mr-04]}
       - {text: "I can determine acceleration or displacement from the gradient or the area of a graph, using a triangle on the best-fit line, and compare it with theory.", covers: [mr-02, mr-03]}
-      - {text: "I can assess the accuracy and reliability of my value of g, using percentage error and the spread of my repeated results.", covers: [mr-05]}
+      - {text: "I can design an experiment to find g by two graphical methods, evaluate the accuracy and reliability of each result, and mitigate risks such as falling objects.", covers: [mr-05]}
       - {text: "I can solve two-dimensional relative velocity problems using v_AB = v_A − v_B, with a vector diagram and components.", covers: [mr-06]}
   mastery:
     knowledge:

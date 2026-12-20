@@ -40,6 +40,7 @@ levels:
       - {text: "I can assess the risks of handling and disposing of hydrocarbons in a given task and justify the control measures.", covers: [hc-06]}
       - {text: "I can analyse boiling point data from secondary sources, plot it against chain length and explain the trend and any branching effects.", covers: [hc-09]}
       - {text: "I can solve multi-step hydrocarbon problems, such as combustion with a limiting reagent.", covers: [hc-15]}
+      - {text: "I can design a test to tell an alkane from an alkene, and evaluate how reliable the result is.", covers: [hc-07]}
   mastery:
     knowledge:
       - {text: "I can evaluate the uses of methane and ethene, weighing their benefits against their environmental impacts.", covers: [hc-14]}

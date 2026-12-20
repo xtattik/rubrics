@@ -39,6 +39,7 @@ levels:
       - {text: "I can analyse my gas data to find the mass of one litre of the gas and compare it with an expected value.", covers: [cm-02]}
       - {text: "I can solve multi-step mass-change problems, such as finding the mass of a reactant from the mass of gas lost.", covers: [cm-06]}
       - {text: "I can analyse my conservation of mass results, explain any difference from zero change and justify an improvement.", covers: [cm-05]}
+      - {text: "I can design a gas collection experiment for accurate, reliable and valid data, evaluating and mitigating risks such as pressure building up in a sealed flask.", covers: [cm-02]}
   mastery:
     knowledge:
       - {text: "I can evaluate how well a classroom experiment demonstrates conservation of mass, and judge what limits it.", covers: [cm-05]}

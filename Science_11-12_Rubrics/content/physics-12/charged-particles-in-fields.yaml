@@ -42,6 +42,7 @@ levels:
       - {text: "I can solve problems involving the trajectories of charged particles projected into uniform electric fields, treating the motion as a projectile with horizontal and vertical components.", covers: [cp-04]}
       - {text: "I can rearrange the equations before substituting to solve unfamiliar problems, such as finding the speed a particle needs to follow a given radius.", covers: [cp-08, cp-10]}
       - {text: "I can analyse a diagram of particle tracks in a magnetic field to determine the sign of each charge and compare their mass or speed.", covers: [cp-07, cp-10]}
+      - {text: "I can evaluate how well the projectile model describes a charged particle in a uniform electric field, including when gravity can be ignored.", covers: [cp-04]}
   mastery:
     knowledge:
       - {text: "I can evaluate the models used for charged particles in fields, such as ignoring gravity, and judge when that is reasonable.", covers: [cp-11]}

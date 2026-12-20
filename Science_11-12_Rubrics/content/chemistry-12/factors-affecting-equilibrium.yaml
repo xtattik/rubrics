@@ -39,6 +39,7 @@ levels:
       - {text: "I can analyse concentration–time graphs to identify what change was made and when, and justify my answer.", covers: [fe-01]}
       - {text: "I can conduct a secondary-source investigation to analyse how reaction conditions are chosen for the economical production of an industrial chemical.", covers: [fe-08]}
       - {text: "I can analyse my investigation results and justify an improvement to the method.", covers: [fe-02, fe-05]}
+      - {text: "I can design an investigation of an equilibrium system for valid results, evaluating and mitigating risks such as toxic nitrogen dioxide gas.", covers: [fe-02, fe-05]}
   mastery:
     knowledge:
       - {text: "I can evaluate the compromise conditions in an industrial process, weighing yield, rate, cost and safety.", covers: [fe-07, fe-08]}

@@ -42,6 +42,7 @@ levels:
       - {text: "I can interpret graphs of radioactive decay to determine the changing amounts of radioisotopes over time, including after several half-lives.", covers: [ra-10]}
       - {text: "I can solve multi-step decay problems, such as finding the time for an activity to fall to a given fraction, using N = N₀e^(−λt).", covers: [ra-12]}
       - {text: "I can analyse my decay model results, compare the half-life with the theoretical value and justify an improvement to the model.", covers: [ra-13]}
+      - {text: "I can design a model of radioactive decay, such as with dice or coins, evaluate how well it represents a real isotope and justify the sample size.", covers: [ra-13]}
   mastery:
     knowledge:
       - {text: "I can evaluate how well a dice or coin model represents radioactive decay, and judge where it differs from a real isotope.", covers: [ra-13]}

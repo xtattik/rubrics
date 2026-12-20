@@ -41,6 +41,7 @@ levels:
       - {text: "I can calculate the energy needed to move a satellite from one circular orbit to another, and rearrange before substituting.", covers: [oe-06, oe-07]}
       - {text: "I can solve unfamiliar problems that combine escape velocity, orbital velocity and energy, choosing the equations I need.", covers: [oe-04, oe-06]}
       - {text: "I can analyse an energy graph for an orbiting or launched object to find the energy needed to escape or to change orbit.", covers: [oe-02]}
+      - {text: "I can evaluate the energy needed for different satellite orbits, and use it to design and justify a launch to a given orbit.", covers: [oe-04, oe-06]}
   mastery:
     knowledge:
       - {text: "I can evaluate the escape velocity model, explaining what it ignores, such as air resistance and the planet's rotation, and how this affects real launches.", covers: [oe-03, oe-04]}

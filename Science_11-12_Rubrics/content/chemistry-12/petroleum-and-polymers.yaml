@@ -39,6 +39,7 @@ levels:
       - {text: "I can construct equations and diagrams for the formation of each polymer, and compare them.", covers: [pp-06]}
       - {text: "I can analyse an infrared spectrum to tell apart samples from different petroleum fractions.", covers: [pp-04]}
       - {text: "I can construct a flow chart with equations and conditions for each step from petroleum to PVC.", covers: [pp-05]}
+      - {text: "I can evaluate the reliability of my secondary sources on organic resins and modern polymers, and justify which I used.", covers: [pp-07]}
   mastery:
     knowledge:
       - {text: "I can evaluate the environmental and health impacts of using ethene, chloroethene, PTFE and polypropylene, and their polymers.", covers: [pp-08]}

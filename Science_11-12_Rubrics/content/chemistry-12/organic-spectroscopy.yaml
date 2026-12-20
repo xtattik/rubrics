@@ -39,6 +39,7 @@ levels:
       - {text: "I can interpret mass, infrared, ¹H NMR and ¹³C NMR data together to deduce the structure of a simple organic compound.", covers: [os-07]}
       - {text: "I can calculate the concentration of a pollutant from mass spectrometry data with a calibration curve.", covers: [os-02]}
       - {text: "I can analyse NMR spectra to tell isomers apart.", covers: [os-05, os-06]}
+      - {text: "I can evaluate which spectroscopic technique gives the most useful evidence about a given structure, and justify the choice.", covers: [os-07]}
   mastery:
     knowledge:
       - {text: "I can evaluate which spectroscopic techniques are best for identifying a given compound, and justify the combination.", covers: [os-07]}
