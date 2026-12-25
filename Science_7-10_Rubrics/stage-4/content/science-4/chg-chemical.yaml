@@ -32,6 +32,7 @@ levels:
   proficient:
     knowledge:
       - {text: "I can justify whether a change is physical or chemical using several pieces of evidence.", covers: [ch-08]}
+      - {text: "I can explain why a permanent colour change is stronger evidence of a chemical change than a temporary one.", covers: [ch-08]}
       - {text: "I can explain a reaction as particles rearranging to form new substances.", covers: [ch-09]}
       - {text: "I can explain why photosynthesis takes in energy and respiration gives out energy.", covers: [ch-10, ch-11]}
     application:
@@ -40,7 +41,7 @@ levels:
       - {text: "I can improve my model of respiration or photosynthesis from my results and explain the changes.", covers: [ch-11]}
   mastery:
     knowledge:
-      - {text: "I can evaluate evidence for a chemical change where the signs are unclear, such as dissolving with a colour change.", covers: [ch-08]}
+      - {text: "I can evaluate evidence for a chemical change where the signs are unclear, such as a temporary colour change, or dissolving with a colour change.", covers: [ch-08]}
       - {text: "I can assess how exothermic and endothermic reactions are useful, such as in hand warmers and cold packs.", covers: [ch-10]}
       - {text: "I can analyse how the balance of photosynthesis and respiration affects carbon dioxide in the air.", covers: [ch-11]}
     application:
